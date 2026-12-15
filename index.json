@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T20:28:40Z",
+  "updated_at": "2026-12-15T20:30:03Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -281,23 +281,44 @@
       "game_id": "Ounce2NX_DKB",
       "name": "Donkey Kong Bananza (Switch 2)",
       "version": "v0.1.5",
-      "updated_at": "2026-12-15T20:27:28Z",
+      "updated_at": "2026-12-15T20:30:03Z",
       "zip_size": 8631122317,
       "uncompressed_size": 9617097754,
       "chunk_count": 3,
       "manifest_file_id": "1Y_tkVd8J_kO_LRWAYYHYQBHtfa1-E5fG",
       "manifest_sha256": "3bbc2bb1f8e97630ced534606a4ca181c399f8eaaf5174c178043b935cf760b8",
       "folder_id": "1DwyBggEb9Eo3bBCPcIKq8nYdz_vwxf7g",
-      "launch_nro": "Donkey Kong Bananza [NSP]/Donkey Kong Bananza.nsp"
+      "launch_nro": "Donkey Kong Bananza [NSP]/Donkey Kong Bananza.nsp",
+      "icon_sha256": "d1676d8f3ad15a772637ea73140906af50dc99a140dc1ea2077708e8c1c31b44",
+      "screenshots": [
+        {
+          "file_id": "1WyzsE2fwlc4NtogDd2gCPPkDY7_KGnwP",
+          "sha256": "5919b4b5a6e882087de6044b623d5e6cdfbe6ab9e06d1c615b4c6c2fa4956f32",
+          "size": 196843,
+          "cdn_path": "media/Ounce2NX_DKB/shot_1_5919b4b5.jpg"
+        },
+        {
+          "file_id": "193KukyyQ8D5jyZO6mrDQINwc3In5Aykq",
+          "sha256": "7d0257b943847c28b47bbb063caac7bd75195eac539069dca55401a8fa52bf35",
+          "size": 155554,
+          "cdn_path": "media/Ounce2NX_DKB/shot_2_7d0257b9.jpg"
+        },
+        {
+          "file_id": "1Ns9t0QRe5XD7JX0jJJcx1Ng3JTEIrbLy",
+          "sha256": "999ba00aa36a88034be14fb5ef6ce523fb013d615755f58451aedb0da100506b",
+          "size": 185883,
+          "cdn_path": "media/Ounce2NX_DKB/shot_3_999ba00a.jpg"
+        }
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "3044244153e568f8565eb8df9eca684ffd3bcb012b7504f55915d6264c612dfd",
-    "size": 193445,
-    "updated_at": "2026-12-15T19:30:24Z",
-    "cdn_path": "icons/icons_30442441.zip"
+    "sha256": "0612e79e024169380de748c1cbade8cab431983c3628fdd97edcac949d4ed473",
+    "size": 242812,
+    "updated_at": "2026-12-15T20:29:40Z",
+    "cdn_path": "icons/icons_0612e79e.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
