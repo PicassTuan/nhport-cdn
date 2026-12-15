@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T19:28:10Z",
+  "updated_at": "2026-12-15T19:30:46Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -160,7 +160,7 @@
       "game_id": "watchdogs-nx",
       "name": "Watch Dogs (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-15T18:41:53Z",
+      "updated_at": "2026-12-15T19:30:46Z",
       "zip_size": 11071334001,
       "uncompressed_size": 12490015753,
       "chunk_count": 3,
@@ -168,7 +168,28 @@
       "manifest_sha256": "1c0a96266bf8173c9165b499c005a205b02808163a946760fcc623015c1b9e7c",
       "folder_id": "1jCBGGKlO3jf7v-vxqRwMTrsd6E4LRqTO",
       "description": "===========================================================\nTÊN GAME: Watch Dogs (Xbox 360)\nNĂM PHÁT HÀNH: 2014\nTHỂ LOẠI: Hành động phiêu lưu (Action-Adventure), Thế giới mở, Lén lút\n===========================================================\n\n[GIỚI THIỆU]\nLấy bối cảnh tại thành phố Chicago hiện đại được vận hành bởi hệ thống siêu máy tính ctOS, Watch Dogs theo chân Aiden Pearce – một hacker thiên tài mang biệt danh \"The Fox\". Sau bi kịch gia đình, Aiden dấn thân vào cuộc truy lùng những kẻ đứng sau bóng tối, biến toàn bộ hạ tầng đô thị thành vũ khí của riêng mình. Phiên bản Xbox 360 mang đến trọn vẹn chiến dịch chơi đơn kịch tính cùng thế giới mở rộng lớn của tựa game hành động đình đám từ Ubisoft.\n\n[ĐIỂM NỔI BẬT]\n- Biến thành phố thành vũ khí: Sử dụng điện thoại thông minh để xâm nhập hệ thống ctOS, điều khiển đèn giao thông, nâng cọc chắn đường, kích nổ ống dẫn khí hoặc chiếm quyền camera an ninh.\n- Lối chơi hành động đa dạng: Tự do hoàn thành nhiệm vụ theo phong cách hành động lén lút, điều khiển thiết bị từ xa hoặc đấu súng trực diện kết hợp kỹ năng làm chậm thời gian (Focus).\n- Công cụ nhận diện Profiler: Quét danh tính của mọi người dân trên phố để nghe lén cuộc gọi, đọc tin nhắn và chiếm đoạt tài khoản ngân hàng.\n- Thế giới mở Chicago sống động: Tự do khám phá đô thị sầm uất, tham gia các nhiệm vụ ngăn chặn tội phạm đường phố, đua xe và những chế độ giải trí ảo (Digital Trips) độc đáo.",
-      "launch_nro": "switch/watchdogs-nx/watchdogs_nx.nro"
+      "launch_nro": "switch/watchdogs-nx/watchdogs_nx.nro",
+      "icon_sha256": "710115ce6a5ee03889d7cf5445d8cf8e5f036e556a71b7b3a9912950c72a223b",
+      "screenshots": [
+        {
+          "file_id": "1m5yU4HOZ9iQmfw7825L7QTTMEL_ra_S4",
+          "sha256": "f353d96006158a5edf1efdcc8d57e1d2ae04809f6864e2d6ab75f41416385014",
+          "size": 233002,
+          "cdn_path": "media/watchdogs-nx/shot_1_f353d960.jpg"
+        },
+        {
+          "file_id": "1zCcsAoMrQaZMeERUHkGIHn1PQuTM7Tuz",
+          "sha256": "ddb6f617a894772f3a24bcd97655cc6a7dcd144d3a3d0a1436a65035dd6dd02a",
+          "size": 127953,
+          "cdn_path": "media/watchdogs-nx/shot_2_ddb6f617.jpg"
+        },
+        {
+          "file_id": "1ltyzXUaGHa1u7eJo4uwhypHCuz-RuDdh",
+          "sha256": "2ee1c4687cf4e68f1a7f831780032a344995b23e93597e6d11088faca4016ce3",
+          "size": 93128,
+          "cdn_path": "media/watchdogs-nx/shot_3_2ee1c468.jpg"
+        }
+      ]
     },
     {
       "game_id": "ttt2-nx",
@@ -247,10 +268,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "67f2a6c8b0650697ea7d4d81091cf082691e6b50de2040b42dabca6cf0eaea47",
-    "size": 164037,
-    "updated_at": "2026-12-15T19:27:47Z",
-    "cdn_path": "icons/icons_67f2a6c8.zip"
+    "sha256": "3044244153e568f8565eb8df9eca684ffd3bcb012b7504f55915d6264c612dfd",
+    "size": 193445,
+    "updated_at": "2026-12-15T19:30:24Z",
+    "cdn_path": "icons/icons_30442441.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
