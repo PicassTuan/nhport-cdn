@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T20:28:07Z",
+  "updated_at": "2026-12-15T20:28:26Z",
   "games": [
     {
       "game_id": "ds1-nx",
-      "name": "Dead Space (xbox360)",
+      "name": "Dead Space (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-15T18:38:48Z",
+      "updated_at": "2026-12-15T20:28:26Z",
       "zip_size": 6119849646,
       "uncompressed_size": 6898923305,
       "chunk_count": 2,
