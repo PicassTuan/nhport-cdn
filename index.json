@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T20:30:03Z",
+  "updated_at": "2026-12-15T20:30:18Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -281,7 +281,7 @@
       "game_id": "Ounce2NX_DKB",
       "name": "Donkey Kong Bananza (Switch 2)",
       "version": "v0.1.5",
-      "updated_at": "2026-12-15T20:30:03Z",
+      "updated_at": "2026-12-15T20:30:18Z",
       "zip_size": 8631122317,
       "uncompressed_size": 9617097754,
       "chunk_count": 3,
@@ -309,7 +309,8 @@
           "size": 185883,
           "cdn_path": "media/Ounce2NX_DKB/shot_3_999ba00a.jpg"
         }
-      ]
+      ],
+      "description": "===========================================================\nTÊN GAME: Donkey Kong Bananza (Nintendo Switch 2)\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Đi cảnh 3D (3D Platformer), Hành động phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nĐược phát triển bởi đội ngũ đứng sau Super Mario Odyssey, Donkey Kong Bananza đưa chàng khỉ đột biểu tượng của Nintendo vào cuộc phiêu lưu 3D hoàn toàn mới trên hệ máy Switch 2. Đồng hành cùng cô bé Pauline sở hữu giọng hát kỳ diệu, Donkey Kong dấn thân xuống hàng loạt tầng địa chất sâu thẳm dưới lòng đất để truy tìm các viên Banandium Gems và ngăn chặn âm mưu của tập đoàn hắc ám Void Company. Tựa game mang đến thế giới mở đa tầng đầy tự do, nơi sức mạnh cơ bắp và sự phá hủy mở ra vô vàn lối đi sáng tạo.\n\n[ĐIỂM NỔI BẬT]\n- Môi trường phá hủy toàn diện: Hầu hết địa hình đều có thể đập nát, đào xuyên qua hoặc nhổ từng mảng đất đá để ném vào kẻ địch và tự tạo đường đi mới.\n- Biến hình Bananza độc đáo: Nhờ tiếng hát của Pauline, DK có thể hóa thân thành các dạng thú như Ngựa vằn tăng tốc, Đà điểu lướt gió hay Voi hút địa hình để vượt chướng ngại vật.\n- Khám phá tự do đa tầng: Sử dụng kỹ năng vỗ đất (Hand Slap) phát sóng âm sonar để dò tìm hàng trăm viên Banandium Gems và kho báu ẩn giấu.\n- Nâng cấp và giải trí đa dạng: Thu thập ngọc để mở khóa cây kỹ năng mới, hỗ trợ chơi phối hợp 2 người cùng chế độ điêu khắc DK Artist tận dụng tính năng của Joy-Con 2."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
