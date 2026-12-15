@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T19:30:46Z",
+  "updated_at": "2026-12-15T19:43:32Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -263,6 +263,19 @@
       "prev_base_folders": [
         "14VV5cjuvOWPkhpq2rXh-MdPRwyu0otOH"
       ]
+    },
+    {
+      "game_id": "nfsmw-nx",
+      "name": "Need For Speed Most Wanted 2012 (Xbox360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-15T19:43:32Z",
+      "zip_size": 3735996574,
+      "uncompressed_size": 3959246411,
+      "chunk_count": 1,
+      "manifest_file_id": "1X6kMBT-jcpt7r1lHrsPi9v6FiwFmPxB8",
+      "manifest_sha256": "e0ff94d921e4e7e41219d264a17625ac910537a35f5752baaa5aa60e78d3e811",
+      "folder_id": "1hN2fOdnYZyLrMDMgzCKSGTuXU4Bl3eZ8",
+      "launch_nro": "switch/mw12/mw12.nro"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
