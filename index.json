@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T19:09:51Z",
+  "updated_at": "2026-12-15T19:14:10Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -213,9 +213,9 @@
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
     "qr_sha256": "5aced43436c29f76cb65d297bbdad9637393ca3b2056ca17ecfa5390d7b2e79d",
-    "text": "MB\r\n8701012008\r\nPham Manh Tuan",
-    "updated_at": "2026-12-15T17:09:12Z",
-    "qr_cdn_path": "donate/qr_5aced434.jpg"
+    "text": "Cảm ơn bạn đã sử dụng NHPort!\r\n\r\nNHPort là dự án cộng đồng hoàn toàn miễn phí, được duy trì để giúp anh em Switch tải game port nhanh, gọn và tiện lợi hơn.\r\n\r\nNếu thấy ứng dụng hữu ích, bạn có thể quét mã QR bên cạnh mời mình một ly cà phê để tiếp thêm động lực duy trì máy chủ, cập nhật thêm nhiều bản port mới và tối ưu app ngày càng mượt hơn.\r\n\r\nMọi sự ủng hộ dù nhỏ nhất đều vô cùng trân quý!\r\nChúc bạn chơi game vui vẻ!\r\n\r\n--- Thông tin chuyển khoản ---\r\nNgân hàng : MB Bank\r\nSố TK     : 8701012008\r\nChủ TK    : PHAM MANH TUAN",
+    "updated_at": "2026-12-15T19:14:10Z",
+    "qr_cdn_path": "donate/qr_5aced434.png"
   },
   "cdn": {
     "provider": "github_jsdelivr",
