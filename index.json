@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T20:30:18Z",
+  "updated_at": "2026-12-15T20:35:04Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -230,14 +230,35 @@
       "game_id": "nfsmw-nx",
       "name": "Need For Speed Most Wanted 2012 (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-15T20:28:07Z",
+      "updated_at": "2026-12-15T20:35:04Z",
       "zip_size": 3735996574,
       "uncompressed_size": 3959246411,
       "chunk_count": 1,
       "manifest_file_id": "1X6kMBT-jcpt7r1lHrsPi9v6FiwFmPxB8",
       "manifest_sha256": "e0ff94d921e4e7e41219d264a17625ac910537a35f5752baaa5aa60e78d3e811",
       "folder_id": "1hN2fOdnYZyLrMDMgzCKSGTuXU4Bl3eZ8",
-      "launch_nro": "switch/mw12/mw12.nro"
+      "launch_nro": "switch/mw12/mw12.nro",
+      "icon_sha256": "c17c4a8d13fe6935d2e7e90decf340862df055d05873bdafeec04b637be09682",
+      "screenshots": [
+        {
+          "file_id": "1BWbjqeYSkb-tNbaJoIs2FwH7GYrrs4D-",
+          "sha256": "865506c808ede908a07bb02a1370bb790d64dadeb26a3e4311a52b5784cd15ec",
+          "size": 158791,
+          "cdn_path": "media/nfsmw-nx/shot_1_865506c8.jpg"
+        },
+        {
+          "file_id": "1lq3E6x2w-oOounTA6eRJWPmXtnnJzk2d",
+          "sha256": "8a68dec33dc16e6baf6875ac1271bda6abd0d114aea8cd0fcd0f7ce6e95e7f9b",
+          "size": 171453,
+          "cdn_path": "media/nfsmw-nx/shot_2_8a68dec3.jpg"
+        },
+        {
+          "file_id": "1ry6faPYvR1iqpJxR7hMSXx_WKSr6Wks2",
+          "sha256": "2b23f5a430a2f21c313163fdabc477c8424aeba1db0a1e61721ae60ecb59cf0f",
+          "size": 162028,
+          "cdn_path": "media/nfsmw-nx/shot_3_2b23f5a4.jpg"
+        }
+      ]
     },
     {
       "game_id": "NHPort",
@@ -316,10 +337,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "0612e79e024169380de748c1cbade8cab431983c3628fdd97edcac949d4ed473",
-    "size": 242812,
-    "updated_at": "2026-12-15T20:29:40Z",
-    "cdn_path": "icons/icons_0612e79e.zip"
+    "sha256": "82b41b6eea9cdd56d85b331c233640c21e8055d909fadfd30fc9310f2bf71537",
+    "size": 275620,
+    "updated_at": "2026-12-15T20:34:41Z",
+    "cdn_path": "icons/icons_82b41b6e.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
