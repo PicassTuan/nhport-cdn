@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T20:27:28Z",
+  "updated_at": "2026-12-15T20:28:07Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -228,9 +228,9 @@
     },
     {
       "game_id": "nfsmw-nx",
-      "name": "Need For Speed Most Wanted 2012 (Xbox360)",
+      "name": "Need For Speed Most Wanted 2012 (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-15T19:43:32Z",
+      "updated_at": "2026-12-15T20:28:07Z",
       "zip_size": 3735996574,
       "uncompressed_size": 3959246411,
       "chunk_count": 1,
