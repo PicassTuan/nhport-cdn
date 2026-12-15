@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T20:35:42Z",
+  "updated_at": "2026-12-15T20:35:57Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -230,7 +230,7 @@
       "game_id": "nfsmw-nx",
       "name": "Need For Speed Most Wanted 2012 (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-15T20:35:04Z",
+      "updated_at": "2026-12-15T20:35:57Z",
       "zip_size": 3735996574,
       "uncompressed_size": 3959246411,
       "chunk_count": 1,
@@ -258,7 +258,8 @@
           "size": 162028,
           "cdn_path": "media/nfsmw-nx/shot_3_2b23f5a4.jpg"
         }
-      ]
+      ],
+      "description": "===========================================================\nTÊN GAME: Need for Speed: Most Wanted\nNĂM PHÁT HÀNH: 2012\nTHỂ LOẠI: Đua xe (Racing), Thế giới mở, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nĐược phát triển bởi Criterion Games – cha đẻ dòng game Burnout trứ danh, Need for Speed: Most Wanted (2012) mang đến trải nghiệm đua xe đường phố đầy tự do tại thành phố mở Fairhaven. Trò chơi lược bỏ cốt truyện truyền thống để tập trung hoàn toàn vào tốc độ, những pha va chạm nảy lửa và các màn truy đuổi cảnh sát nghẹt thở. Trên Xbox 360, tựa game ghi điểm nhờ nền đồ họa sắc nét cùng âm thanh động cơ gầm rú chân thực.\n\n[ĐIỂM NỔI BẬT]\n- Sở hữu siêu xe tự do: Hầu hết các mẫu xe đều đỗ sẵn khắp thành phố tại các điểm Jack Spots; chỉ cần tìm thấy là bạn có thể lái ngay mà không cần cày tiền mua.\n- Chinh phục danh sách Most Wanted: Tích lũy điểm Speed Points qua các cuộc đua và thử thách để khiêu chiến, đánh bại 10 tay đua sừng sỏ nhất và chiếm đoạt xe của họ.\n- Lối chơi arcade tốc độ cao: Kết hợp kỹ thuật drift mượt mà, những pha tông hạ đối thủ (Takedown) kịch tính và các cuộc vây bắt quyết liệt từ cảnh sát.\n- Hệ thống cạnh tranh Autolog 2.0: Hiển thị trực tiếp kỷ lục của bạn bè lên bản đồ và biển quảng cáo trong game, tạo động lực phá kỷ lục liên tục."
     },
     {
       "game_id": "NHPort",
