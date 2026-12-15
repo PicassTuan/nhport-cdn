@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T19:14:10Z",
+  "updated_at": "2026-12-15T19:16:27Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -153,7 +153,7 @@
       "game_id": "ttt2-nx",
       "name": "Tekken Tag Tournament 2 (WillU)",
       "version": "1.0.0",
-      "updated_at": "2026-12-15T18:41:32Z",
+      "updated_at": "2026-12-15T19:16:27Z",
       "zip_size": 9545753380,
       "uncompressed_size": 10083830790,
       "chunk_count": 3,
@@ -161,7 +161,28 @@
       "manifest_sha256": "2624241903c26ba3d3d75183d1093187fcac790672003640e316b62a7f92e85e",
       "folder_id": "18MoNqV6mqSDMgiLC_pe3h7P6CEMjKC4n",
       "description": "===========================================================\nTÊN GAME: Tekken Tag Tournament 2: Wii U Edition\nNĂM PHÁT HÀNH: 2012\nTHỂ LOẠI: Đối kháng (Fighting)\n===========================================================\n\n[GIỚI THIỆU]\nLà phiên bản đặc biệt dành riêng cho hệ máy Nintendo Wii U, Tekken Tag Tournament 2 quy tụ dàn võ sĩ đồ sộ bậc nhất lịch sử dòng game đối kháng của Bandai Namco với hơn 50 nhân vật. Tựa game tập trung vào cơ chế đấu đội 2 đấu 2 tốc độ cao, cho phép người chơi luân chuyển võ sĩ linh hoạt để tung ra những chuỗi liên hoàn (Tag Combo) đẹp mắt và uy lực. Bên cạnh toàn bộ nhân vật mở rộng có sẵn ngay từ đầu, bản Wii U còn bổ sung nhiều chế độ và trang phục độc quyền đậm chất Nintendo.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Tag Team chiến thuật: Phối hợp hai võ sĩ trong cùng trận đấu với kỹ năng đổi người liên hoàn (Tag Assault) và đòn kết hợp uy lực.\n- Nội dung độc quyền từ Nintendo: Mở khóa trang phục hóa thân thành Mario, Link, Samus, Zelda cùng chế độ Mushroom Battle ăn nấm biến đổi kích thước đầy vui nhộn.\n- Sự trở lại của Tekken Ball: Chế độ bóng chuyền bãi biển kinh điển từ Tekken 3 tái xuất, kết hợp chiêu thức võ thuật để đánh bóng hạ gục đối thủ.\n- Tận dụng Wii U GamePad: Gán phím tắt tung chiêu nhanh trên màn hình cảm ứng và hỗ trợ chơi trực tiếp trên tay cầm (Off-TV Play).",
-      "launch_nro": "switch/ttt2-nx/ttt2-nx.nro"
+      "launch_nro": "switch/ttt2-nx/ttt2-nx.nro",
+      "icon_sha256": "4a347bd1be3be50f0fc041a9cedec8555f78204c22e732117c0f684303ade1ba",
+      "screenshots": [
+        {
+          "file_id": "12vbXsKHKF55ibom1Oao5IIl5WC0Ts5RN",
+          "sha256": "45e6488f330270b11df14372a2fbcccafa509152c8c8be0f4822f986e132c93f",
+          "size": 229260,
+          "cdn_path": "media/ttt2-nx/shot_1_45e6488f.jpg"
+        },
+        {
+          "file_id": "1bdZzcmkoQ_wgFsu9ShmUJsKyfdwnwjIE",
+          "sha256": "29250540076fc14f993ae97d13cf4c626d10c3bce7bc398172d6cf84ea09be88",
+          "size": 216181,
+          "cdn_path": "media/ttt2-nx/shot_2_29250540.jpg"
+        },
+        {
+          "file_id": "1YGFFN7EVHsJZgWc6HAhspGSPMyr_GmOL",
+          "sha256": "a97e405a0b0b16020cd0583708329fd58061db315dd7c527e0d2a4c31f3d30c1",
+          "size": 176912,
+          "cdn_path": "media/ttt2-nx/shot_3_a97e405a.jpg"
+        }
+      ]
     },
     {
       "game_id": "NHPort",
@@ -205,10 +226,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "bf4826676f3311b0641bae6a2035649f2f30a196a554397524bd356da768ff56",
-    "size": 98606,
-    "updated_at": "2026-12-15T19:05:15Z",
-    "cdn_path": "icons.zip"
+    "sha256": "a5d808b9196a1884e663acd500acc8c7e6f23d4df750bca56a4599e739c9baf6",
+    "size": 121902,
+    "updated_at": "2026-12-15T19:16:05Z",
+    "cdn_path": "icons/icons_a5d808b9.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
