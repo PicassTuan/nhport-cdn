@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T18:53:41Z",
+  "updated_at": "2026-12-15T19:01:53Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -62,7 +62,7 @@
       "game_id": "pokerogue-nx",
       "name": "PokeRogue",
       "version": "0.3.0",
-      "updated_at": "2026-12-15T18:41:17Z",
+      "updated_at": "2026-12-15T19:01:53Z",
       "zip_size": 3783478,
       "uncompressed_size": 8964675,
       "chunk_count": 1,
@@ -70,28 +70,35 @@
       "manifest_sha256": "5593bef378eae14005675c901652a695deade0b291d0794db2ebdb6ed3d7a504",
       "folder_id": "1ZI-xHtmXZa80LvZEe5gARSz3JHp5o1w4",
       "description": "===========================================================\nTÊN GAME: PokéRogue\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Nhập vai (RPG), Roguelike, Chiến thuật theo lượt\n===========================================================\n\n[GIỚI THIỆU]\nPokéRogue là tựa game fan-made chạy trực tiếp trên trình duyệt, kết hợp lối chơi bắt và huấn luyện Pokémon truyền thống với cơ chế Roguelike đầy thử thách. Thay vì khám phá bản đồ rộng lớn, người chơi bước vào chuỗi trận chiến liên tục qua hàng trăm tầng ải ngẫu nhiên. Mỗi lượt chơi yêu cầu tính toán đội hình, quản lý tài nguyên và thích nghi với các biến cố bất ngờ để tiến sâu nhất có thể, mở khóa thêm Pokémon khởi đầu và nâng cấp vĩnh viễn cho những lần chơi sau.\n\n[ĐIỂM NỔI BẬT]\n- Lối chơi Roguelike gây nghiện: Chiến đấu liên tục theo từng đợt, chọn vật phẩm nâng cấp sau mỗi trận và đối mặt với các Boss hoặc Gym Leader ngẫu nhiên.\n- Hệ thống mở khóa phong phú: Quy tụ đầy đủ Pokémon từ Gen 1 đến Gen 9, bao gồm cả dạng Mega, Gigantamax và hệ thống Egg Gacha để săn Pokémon hiếm.\n- Cơ chế hợp thể độc đáo: Vật phẩm DNA Splicers cho phép dung hợp hai Pokémon bất kỳ, kết hợp hệ, chỉ số và bộ chiêu thức để tạo ra chiến thuật mới.\n- Nhẹ và tiện lợi: Chơi mượt mà trên mọi trình duyệt web mà không cần cài đặt nặng nề.",
-      "icon_sha256": "d43da0b245fb1bb7a242c902c445538ae11b4f9a4abb11940bd7f7085b176ba9",
+      "icon_sha256": "10685d43656f820a45d6730094649f780932a1802980d5b68fabe94e6f109903",
       "screenshots": [
         {
-          "file_id": "1BkgX5XJdrUZYT2IEHFbsJA65dNUDhRG_",
-          "sha256": "f6ea1289e766efd38617ab9f5502f40d788e75dc3e0ba12efed17923855bf318",
-          "size": 101135,
-          "cdn_path": "media/pokerogue-nx/shot_1_f6ea1289.jpg"
+          "file_id": "1ywi5BQ_9g2la0pr6e9Z77w3Ajfvk1R3F",
+          "sha256": "5777fef68b55267033cb89ad5b879cc66b91cc94ba210ccddc74feaa854e1658",
+          "size": 199303,
+          "cdn_path": "media/pokerogue-nx/shot_1_5777fef6.jpg"
         },
         {
-          "file_id": "1VlTSdpcrShF-A9eO6xftqNB0Vl8hrR6T",
-          "sha256": "8f17d83de17d93a28172fc402fb1c92bd196f1ed68ea4bf727217449945aa3fc",
-          "size": 107691,
-          "cdn_path": "media/pokerogue-nx/shot_2_8f17d83d.jpg"
+          "file_id": "1YJD-cwSkA-06h_4mHyytPEKiKuHYBsER",
+          "sha256": "564f8451586cfdb69fcb722a4c0508e5f9564c7d53082de7d31e9e5f18b5dc13",
+          "size": 228863,
+          "cdn_path": "media/pokerogue-nx/shot_2_564f8451.jpg"
         },
         {
-          "file_id": "1ql018LD7hv3YxA24rCVkmbtNu2pqY1Zx",
-          "sha256": "7a6e42d76aabbbf5375904a6360e774d797d8e9fae5635a32739ed932a3d8f8f",
-          "size": 116780,
-          "cdn_path": "media/pokerogue-nx/shot_3_7a6e42d7.jpg"
+          "file_id": "17DY86SrPXUINPIWf6eeBEDwzrViE8TjS",
+          "sha256": "0b2612bb14529dffb2e6dd927fdab05e7842f7622e70161852fbe305c910ba71",
+          "size": 244411,
+          "cdn_path": "media/pokerogue-nx/shot_3_0b2612bb.jpg"
         }
       ],
-      "launch_nro": "switch/pokerogue-nx/pokerogue-nx.nro"
+      "launch_nro": "switch/pokerogue-nx/pokerogue-nx.nro",
+      "prev_screenshot_batches": [
+        [
+          "1BkgX5XJdrUZYT2IEHFbsJA65dNUDhRG_",
+          "1VlTSdpcrShF-A9eO6xftqNB0Vl8hrR6T",
+          "1ql018LD7hv3YxA24rCVkmbtNu2pqY1Zx"
+        ]
+      ]
     },
     {
       "game_id": "pes21_nx",
@@ -177,9 +184,9 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "bf4f7e1d3ad104e64ed667830bdca9152e1557ca84a3fd5ee1d22db95ceb6bd0",
-    "size": 55017,
-    "updated_at": "2026-12-15T18:32:56Z",
+    "sha256": "2124803c37ce5d8d82a1d1583651660d269d866970899ed51b63ab56d741fb5e",
+    "size": 53907,
+    "updated_at": "2026-12-15T19:01:29Z",
     "cdn_path": "icons.zip"
   },
   "donate": {
