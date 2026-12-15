@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T19:01:53Z",
+  "updated_at": "2026-12-15T19:05:41Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -48,7 +48,7 @@
       "game_id": "gtav-nx",
       "name": "GTA V (Xbox 360)",
       "version": "0.1.0",
-      "updated_at": "2026-12-15T18:40:38Z",
+      "updated_at": "2026-12-15T19:05:41Z",
       "zip_size": 15612206878,
       "uncompressed_size": 16584004865,
       "chunk_count": 4,
@@ -56,7 +56,28 @@
       "manifest_sha256": "a2e71d41a65b9bff86340f5a2f6b28093b56373f8e0b35a1d48fb12af3aeb053",
       "folder_id": "1RW_-ZyMa57EUnYZOv2m_IP10Oza_nCS_",
       "description": "===========================================================\nTÊN GAME: Grand Theft Auto V (Xbox 360)\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Hành động phiêu lưu (Action-Adventure), Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nLấy bối cảnh tại thành phố Los Santos và vùng ngoại ô Blaine County, Grand Theft Auto V xoay quanh ba nhân vật chính với tính cách trái ngược: tên cướp ngân hàng giải nghệ Michael De Santa, tay anh chị đường phố Franklin Clinton và kẻ bạo lực Trevor Philips. Cả ba buộc phải hợp tác thực hiện hàng loạt phi vụ trộm cắp táo bạo để sinh tồn trước thế giới ngầm lẫn chính phủ. Phiên bản Xbox 360 là cột mốc kỹ thuật ấn tượng, khai thác tối đa phần cứng thế hệ thứ 7 để tái hiện một thế giới mở rộng lớn.\n\n[ĐIỂM NỔI BẬT]\n- Chuyển đổi ba nhân vật linh hoạt: Tự do chuyển đổi qua lại giữa Michael, Franklin và Trevor theo thời gian thực, mỗi người có cốt truyện và kỹ năng đặc biệt riêng.\n- Thế giới mở sống động: Khám phá đô thị sầm uất, sa mạc, rừng núi đến đáy đại dương cùng nhiều hoạt động phụ như đua xe, săn bắn hay chơi chứng khoán.\n- Hệ thống phi vụ cướp (Heists) kịch tính: Tự tay lên kế hoạch, tuyển dụng đồng đội và chọn hướng tiếp cận lén lút hoặc tấn công trực diện.\n- Tối ưu hóa ấn tượng trên Xbox 360: Đẩy giới hạn đồ họa và vật lý của console thế hệ cũ lên mức cao nhất với trải nghiệm chơi đơn trọn vẹn.",
-      "launch_nro": "switch/gtav-nx/gtav-nx.nro"
+      "launch_nro": "switch/gtav-nx/gtav-nx.nro",
+      "icon_sha256": "c301f24b15be14b2912f29f03c0c19dcca47f141e544d122fb61862fe2dd2f8d",
+      "screenshots": [
+        {
+          "file_id": "15RVfDNzKXEagZObuu7kuBYF4ZxgcUxsn",
+          "sha256": "97605b7413ea2626bfae7ed6f5ed5e0261c8677709326b33a5905e8f61626bfa",
+          "size": 341187,
+          "cdn_path": "media/gtav-nx/shot_1_97605b74.jpg"
+        },
+        {
+          "file_id": "1fsi3orbH6M6FPF5mTWbD-tn1ivgRrEMH",
+          "sha256": "38261248b70bf16d90c61dfef028773af82ab4ae6fae01be5f43566de5c569b5",
+          "size": 195409,
+          "cdn_path": "media/gtav-nx/shot_2_38261248.jpg"
+        },
+        {
+          "file_id": "1zVBBIQMbRxsSxWWbggV839myH6RPIz5R",
+          "sha256": "013de4781fab71c2afbcd3081e6273ed6a5517ed7fa1ed1c827ae2b6d8ff87c6",
+          "size": 176655,
+          "cdn_path": "media/gtav-nx/shot_3_013de478.jpg"
+        }
+      ]
     },
     {
       "game_id": "pokerogue-nx",
@@ -184,9 +205,9 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "2124803c37ce5d8d82a1d1583651660d269d866970899ed51b63ab56d741fb5e",
-    "size": 53907,
-    "updated_at": "2026-12-15T19:01:29Z",
+    "sha256": "bf4826676f3311b0641bae6a2035649f2f30a196a554397524bd356da768ff56",
+    "size": 98606,
+    "updated_at": "2026-12-15T19:05:15Z",
     "cdn_path": "icons.zip"
   },
   "donate": {
