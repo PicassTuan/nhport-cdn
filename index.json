@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T19:24:53Z",
+  "updated_at": "2026-12-15T19:28:10Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -125,7 +125,7 @@
       "game_id": "pes21_nx",
       "name": "PES 2021 (Mobile)",
       "version": "0.1.98",
-      "updated_at": "2026-12-15T18:41:04Z",
+      "updated_at": "2026-12-15T19:28:10Z",
       "zip_size": 3806378294,
       "uncompressed_size": 4209552910,
       "chunk_count": 1,
@@ -133,7 +133,28 @@
       "manifest_sha256": "04f8bc68c4e800d7491fc114904887275a294c2268e5a6906128bd11bc896471",
       "folder_id": "1hGS0I4SpM6lmBjmnT6f2H46DOZLLppyv",
       "description": "===========================================================\nTÊN GAME: eFootball PES 2021 Mobile\nNĂM PHÁT HÀNH: 2020\nTHỂ LOẠI: Thể thao (Sports), Mô phỏng bóng đá\n===========================================================\n\n[GIỚI THIỆU]\nĐược phát triển bởi Konami, eFootball PES 2021 Mobile mang trải nghiệm bóng đá đỉnh cao từ hệ máy console lên thiết bị di động. Sử dụng nền tảng Unreal Engine 4, tựa game tái hiện chân thực từng chuyển động của cầu thủ, quỹ đạo bóng và bầu không khí sôi động trên sân cỏ. Người chơi có thể tự tay xây dựng đội bóng trong mơ thông qua chế độ myClub, chiêu mộ các siêu sao đương đại lẫn huyền thoại bóng đá để cạnh tranh trong các giải đấu trực tuyến kịch tính.\n\n[ĐIỂM NỔI BẬT]\n- Lối chơi chân thực từ console: Tái hiện cơ chế kiểm soát bóng mượt mà, vật lý va chạm chính xác cùng các kỹ thuật rê dắt đặc trưng của từng ngôi sao.\n- Hệ thống thẻ cầu thủ đa dạng: Sưu tầm thẻ Iconic Moment và Legend tái hiện những khoảnh khắc đỉnh cao trong sự nghiệp của các huyền thoại sân cỏ.\n- Bản quyền câu lạc bộ lớn: Quy tụ nhiều đội bóng hàng đầu châu Âu như FC Barcelona, Manchester United, Bayern Munich hay Juventus với trang phục và sân vận động chi tiết.\n- Chế độ thi đấu phong phú: Tham gia sự kiện Matchday, chiến dịch theo mùa hoặc đối đầu trực tiếp thời gian thực với bạn bè qua mạng.",
-      "launch_nro": "switch/pes21_nx/pes21_nx.nro"
+      "launch_nro": "switch/pes21_nx/pes21_nx.nro",
+      "icon_sha256": "39ffb0460d6a315af80f52985a16ab612460eda24474666e765e2c63e023d8ad",
+      "screenshots": [
+        {
+          "file_id": "1RlOMO_NWlW9FAPyVYOPh8yEqoUEzrtIB",
+          "sha256": "bb971fbac1a8a60e79c226784652a984fc33b16886e1567c93a9a73644e043aa",
+          "size": 224571,
+          "cdn_path": "media/pes21_nx/shot_1_bb971fba.jpg"
+        },
+        {
+          "file_id": "1pPIFuxV1xAq7NTlI-75S-amFGVuyEXHH",
+          "sha256": "cf9662496d6f9d644c6e500d8cc9e1d71191b5e2383399da8acae0976b0ddb3d",
+          "size": 158225,
+          "cdn_path": "media/pes21_nx/shot_2_cf966249.jpg"
+        },
+        {
+          "file_id": "1cfw-ERL5UoSK98Ob5on7JQmo6jD2hPmW",
+          "sha256": "b4e2a67190cbef8d117e613eb73aa1d0dc62322138cdfba5ec1b060f0e87b705",
+          "size": 97156,
+          "cdn_path": "media/pes21_nx/shot_3_b4e2a671.jpg"
+        }
+      ]
     },
     {
       "game_id": "watchdogs-nx",
@@ -226,10 +247,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "a5d808b9196a1884e663acd500acc8c7e6f23d4df750bca56a4599e739c9baf6",
-    "size": 121902,
-    "updated_at": "2026-12-15T19:16:05Z",
-    "cdn_path": "icons/icons_a5d808b9.zip"
+    "sha256": "67f2a6c8b0650697ea7d4d81091cf082691e6b50de2040b42dabca6cf0eaea47",
+    "size": 164037,
+    "updated_at": "2026-12-15T19:27:47Z",
+    "cdn_path": "icons/icons_67f2a6c8.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
