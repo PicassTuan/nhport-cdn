@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T20:36:54Z",
+  "updated_at": "2026-12-15T20:38:11Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -303,7 +303,7 @@
       "game_id": "Ounce2NX_DKB",
       "name": "Donkey Kong Bananza (Switch 2)",
       "version": "v0.1.5",
-      "updated_at": "2026-12-15T20:35:23Z",
+      "updated_at": "2026-12-15T20:38:11Z",
       "zip_size": 8631122317,
       "uncompressed_size": 9617097754,
       "chunk_count": 3,
@@ -314,10 +314,10 @@
       "icon_sha256": "d1676d8f3ad15a772637ea73140906af50dc99a140dc1ea2077708e8c1c31b44",
       "screenshots": [
         {
-          "file_id": "1WyzsE2fwlc4NtogDd2gCPPkDY7_KGnwP",
-          "sha256": "5919b4b5a6e882087de6044b623d5e6cdfbe6ab9e06d1c615b4c6c2fa4956f32",
-          "size": 196843,
-          "cdn_path": "media/Ounce2NX_DKB/shot_1_5919b4b5.jpg"
+          "file_id": "1Vxh4FR47_0oke5w7ElMccLxBaL-96FRU",
+          "sha256": "85141f549e887b946a21cce06d4440a628137868f733d895c0112fda34869a78",
+          "size": 279345,
+          "cdn_path": "media/Ounce2NX_DKB/shot_1_85141f54.jpg"
         },
         {
           "file_id": "193KukyyQ8D5jyZO6mrDQINwc3In5Aykq",
@@ -332,7 +332,12 @@
           "cdn_path": "media/Ounce2NX_DKB/shot_3_999ba00a.jpg"
         }
       ],
-      "description": "===========================================================\nTÊN GAME: Donkey Kong Bananza\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Đi cảnh 3D (3D Platformer), Hành động phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nĐược phát triển bởi đội ngũ đứng sau Super Mario Odyssey, Donkey Kong Bananza đưa chàng khỉ đột biểu tượng của Nintendo vào cuộc phiêu lưu 3D hoàn toàn mới trên hệ máy Switch 2. Đồng hành cùng cô bé Pauline sở hữu giọng hát kỳ diệu, Donkey Kong dấn thân xuống hàng loạt tầng địa chất sâu thẳm dưới lòng đất để truy tìm các viên Banandium Gems và ngăn chặn âm mưu của tập đoàn hắc ám Void Company. Tựa game mang đến thế giới mở đa tầng đầy tự do, nơi sức mạnh cơ bắp và sự phá hủy mở ra vô vàn lối đi sáng tạo.\n\n[ĐIỂM NỔI BẬT]\n- Môi trường phá hủy toàn diện: Hầu hết địa hình đều có thể đập nát, đào xuyên qua hoặc nhổ từng mảng đất đá để ném vào kẻ địch và tự tạo đường đi mới.\n- Biến hình Bananza độc đáo: Nhờ tiếng hát của Pauline, DK có thể hóa thân thành các dạng thú như Ngựa vằn tăng tốc, Đà điểu lướt gió hay Voi hút địa hình để vượt chướng ngại vật.\n- Khám phá tự do đa tầng: Sử dụng kỹ năng vỗ đất (Hand Slap) phát sóng âm sonar để dò tìm hàng trăm viên Banandium Gems và kho báu ẩn giấu.\n- Nâng cấp và giải trí đa dạng: Thu thập ngọc để mở khóa cây kỹ năng mới, hỗ trợ chơi phối hợp 2 người cùng chế độ điêu khắc DK Artist tận dụng tính năng của Joy-Con 2."
+      "description": "===========================================================\nTÊN GAME: Donkey Kong Bananza\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Đi cảnh 3D (3D Platformer), Hành động phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nĐược phát triển bởi đội ngũ đứng sau Super Mario Odyssey, Donkey Kong Bananza đưa chàng khỉ đột biểu tượng của Nintendo vào cuộc phiêu lưu 3D hoàn toàn mới trên hệ máy Switch 2. Đồng hành cùng cô bé Pauline sở hữu giọng hát kỳ diệu, Donkey Kong dấn thân xuống hàng loạt tầng địa chất sâu thẳm dưới lòng đất để truy tìm các viên Banandium Gems và ngăn chặn âm mưu của tập đoàn hắc ám Void Company. Tựa game mang đến thế giới mở đa tầng đầy tự do, nơi sức mạnh cơ bắp và sự phá hủy mở ra vô vàn lối đi sáng tạo.\n\n[ĐIỂM NỔI BẬT]\n- Môi trường phá hủy toàn diện: Hầu hết địa hình đều có thể đập nát, đào xuyên qua hoặc nhổ từng mảng đất đá để ném vào kẻ địch và tự tạo đường đi mới.\n- Biến hình Bananza độc đáo: Nhờ tiếng hát của Pauline, DK có thể hóa thân thành các dạng thú như Ngựa vằn tăng tốc, Đà điểu lướt gió hay Voi hút địa hình để vượt chướng ngại vật.\n- Khám phá tự do đa tầng: Sử dụng kỹ năng vỗ đất (Hand Slap) phát sóng âm sonar để dò tìm hàng trăm viên Banandium Gems và kho báu ẩn giấu.\n- Nâng cấp và giải trí đa dạng: Thu thập ngọc để mở khóa cây kỹ năng mới, hỗ trợ chơi phối hợp 2 người cùng chế độ điêu khắc DK Artist tận dụng tính năng của Joy-Con 2.",
+      "prev_screenshot_batches": [
+        [
+          "1WyzsE2fwlc4NtogDd2gCPPkDY7_KGnwP"
+        ]
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
