@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T20:35:57Z",
+  "updated_at": "2026-12-15T20:36:41Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -160,14 +160,14 @@
       "game_id": "watchdogs-nx",
       "name": "Watch Dogs (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-15T19:30:46Z",
+      "updated_at": "2026-12-15T20:36:41Z",
       "zip_size": 11071334001,
       "uncompressed_size": 12490015753,
       "chunk_count": 3,
       "manifest_file_id": "1tl_bR2uNq_Lc1uYv6axrI_ajVX3pyuND",
       "manifest_sha256": "1c0a96266bf8173c9165b499c005a205b02808163a946760fcc623015c1b9e7c",
       "folder_id": "1jCBGGKlO3jf7v-vxqRwMTrsd6E4LRqTO",
-      "description": "===========================================================\nTÊN GAME: Watch Dogs (Xbox 360)\nNĂM PHÁT HÀNH: 2014\nTHỂ LOẠI: Hành động phiêu lưu (Action-Adventure), Thế giới mở, Lén lút\n===========================================================\n\n[GIỚI THIỆU]\nLấy bối cảnh tại thành phố Chicago hiện đại được vận hành bởi hệ thống siêu máy tính ctOS, Watch Dogs theo chân Aiden Pearce – một hacker thiên tài mang biệt danh \"The Fox\". Sau bi kịch gia đình, Aiden dấn thân vào cuộc truy lùng những kẻ đứng sau bóng tối, biến toàn bộ hạ tầng đô thị thành vũ khí của riêng mình. Phiên bản Xbox 360 mang đến trọn vẹn chiến dịch chơi đơn kịch tính cùng thế giới mở rộng lớn của tựa game hành động đình đám từ Ubisoft.\n\n[ĐIỂM NỔI BẬT]\n- Biến thành phố thành vũ khí: Sử dụng điện thoại thông minh để xâm nhập hệ thống ctOS, điều khiển đèn giao thông, nâng cọc chắn đường, kích nổ ống dẫn khí hoặc chiếm quyền camera an ninh.\n- Lối chơi hành động đa dạng: Tự do hoàn thành nhiệm vụ theo phong cách hành động lén lút, điều khiển thiết bị từ xa hoặc đấu súng trực diện kết hợp kỹ năng làm chậm thời gian (Focus).\n- Công cụ nhận diện Profiler: Quét danh tính của mọi người dân trên phố để nghe lén cuộc gọi, đọc tin nhắn và chiếm đoạt tài khoản ngân hàng.\n- Thế giới mở Chicago sống động: Tự do khám phá đô thị sầm uất, tham gia các nhiệm vụ ngăn chặn tội phạm đường phố, đua xe và những chế độ giải trí ảo (Digital Trips) độc đáo.",
+      "description": "===========================================================\nTÊN GAME: Watch Dogs\nNĂM PHÁT HÀNH: 2014\nTHỂ LOẠI: Hành động phiêu lưu (Action-Adventure), Thế giới mở, Lén lút\n===========================================================\n\n[GIỚI THIỆU]\nLấy bối cảnh tại thành phố Chicago hiện đại được vận hành bởi hệ thống siêu máy tính ctOS, Watch Dogs theo chân Aiden Pearce – một hacker thiên tài mang biệt danh \"The Fox\". Sau bi kịch gia đình, Aiden dấn thân vào cuộc truy lùng những kẻ đứng sau bóng tối, biến toàn bộ hạ tầng đô thị thành vũ khí của riêng mình. Phiên bản Xbox 360 mang đến trọn vẹn chiến dịch chơi đơn kịch tính cùng thế giới mở rộng lớn của tựa game hành động đình đám từ Ubisoft.\n\n[ĐIỂM NỔI BẬT]\n- Biến thành phố thành vũ khí: Sử dụng điện thoại thông minh để xâm nhập hệ thống ctOS, điều khiển đèn giao thông, nâng cọc chắn đường, kích nổ ống dẫn khí hoặc chiếm quyền camera an ninh.\n- Lối chơi hành động đa dạng: Tự do hoàn thành nhiệm vụ theo phong cách hành động lén lút, điều khiển thiết bị từ xa hoặc đấu súng trực diện kết hợp kỹ năng làm chậm thời gian (Focus).\n- Công cụ nhận diện Profiler: Quét danh tính của mọi người dân trên phố để nghe lén cuộc gọi, đọc tin nhắn và chiếm đoạt tài khoản ngân hàng.\n- Thế giới mở Chicago sống động: Tự do khám phá đô thị sầm uất, tham gia các nhiệm vụ ngăn chặn tội phạm đường phố, đua xe và những chế độ giải trí ảo (Digital Trips) độc đáo.",
       "launch_nro": "switch/watchdogs-nx/watchdogs_nx.nro",
       "icon_sha256": "710115ce6a5ee03889d7cf5445d8cf8e5f036e556a71b7b3a9912950c72a223b",
       "screenshots": [
