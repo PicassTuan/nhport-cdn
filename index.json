@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T20:35:23Z",
+  "updated_at": "2026-12-15T20:35:42Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -48,14 +48,14 @@
       "game_id": "gtav-nx",
       "name": "GTA V (Xbox 360)",
       "version": "0.1.0",
-      "updated_at": "2026-12-15T19:05:41Z",
+      "updated_at": "2026-12-15T20:35:42Z",
       "zip_size": 15612206878,
       "uncompressed_size": 16584004865,
       "chunk_count": 4,
       "manifest_file_id": "1W7HO-gVN3urqT9S87eZvrAamOhFS443L",
       "manifest_sha256": "a2e71d41a65b9bff86340f5a2f6b28093b56373f8e0b35a1d48fb12af3aeb053",
       "folder_id": "1RW_-ZyMa57EUnYZOv2m_IP10Oza_nCS_",
-      "description": "===========================================================\nTÊN GAME: Grand Theft Auto V (Xbox 360)\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Hành động phiêu lưu (Action-Adventure), Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nLấy bối cảnh tại thành phố Los Santos và vùng ngoại ô Blaine County, Grand Theft Auto V xoay quanh ba nhân vật chính với tính cách trái ngược: tên cướp ngân hàng giải nghệ Michael De Santa, tay anh chị đường phố Franklin Clinton và kẻ bạo lực Trevor Philips. Cả ba buộc phải hợp tác thực hiện hàng loạt phi vụ trộm cắp táo bạo để sinh tồn trước thế giới ngầm lẫn chính phủ. Phiên bản Xbox 360 là cột mốc kỹ thuật ấn tượng, khai thác tối đa phần cứng thế hệ thứ 7 để tái hiện một thế giới mở rộng lớn.\n\n[ĐIỂM NỔI BẬT]\n- Chuyển đổi ba nhân vật linh hoạt: Tự do chuyển đổi qua lại giữa Michael, Franklin và Trevor theo thời gian thực, mỗi người có cốt truyện và kỹ năng đặc biệt riêng.\n- Thế giới mở sống động: Khám phá đô thị sầm uất, sa mạc, rừng núi đến đáy đại dương cùng nhiều hoạt động phụ như đua xe, săn bắn hay chơi chứng khoán.\n- Hệ thống phi vụ cướp (Heists) kịch tính: Tự tay lên kế hoạch, tuyển dụng đồng đội và chọn hướng tiếp cận lén lút hoặc tấn công trực diện.\n- Tối ưu hóa ấn tượng trên Xbox 360: Đẩy giới hạn đồ họa và vật lý của console thế hệ cũ lên mức cao nhất với trải nghiệm chơi đơn trọn vẹn.",
+      "description": "===========================================================\nTÊN GAME: Grand Theft Auto V\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Hành động phiêu lưu (Action-Adventure), Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nLấy bối cảnh tại thành phố Los Santos và vùng ngoại ô Blaine County, Grand Theft Auto V xoay quanh ba nhân vật chính với tính cách trái ngược: tên cướp ngân hàng giải nghệ Michael De Santa, tay anh chị đường phố Franklin Clinton và kẻ bạo lực Trevor Philips. Cả ba buộc phải hợp tác thực hiện hàng loạt phi vụ trộm cắp táo bạo để sinh tồn trước thế giới ngầm lẫn chính phủ. Phiên bản Xbox 360 là cột mốc kỹ thuật ấn tượng, khai thác tối đa phần cứng thế hệ thứ 7 để tái hiện một thế giới mở rộng lớn.\n\n[ĐIỂM NỔI BẬT]\n- Chuyển đổi ba nhân vật linh hoạt: Tự do chuyển đổi qua lại giữa Michael, Franklin và Trevor theo thời gian thực, mỗi người có cốt truyện và kỹ năng đặc biệt riêng.\n- Thế giới mở sống động: Khám phá đô thị sầm uất, sa mạc, rừng núi đến đáy đại dương cùng nhiều hoạt động phụ như đua xe, săn bắn hay chơi chứng khoán.\n- Hệ thống phi vụ cướp (Heists) kịch tính: Tự tay lên kế hoạch, tuyển dụng đồng đội và chọn hướng tiếp cận lén lút hoặc tấn công trực diện.\n- Tối ưu hóa ấn tượng trên Xbox 360: Đẩy giới hạn đồ họa và vật lý của console thế hệ cũ lên mức cao nhất với trải nghiệm chơi đơn trọn vẹn.",
       "launch_nro": "switch/gtav-nx/gtav-nx.nro",
       "icon_sha256": "c301f24b15be14b2912f29f03c0c19dcca47f141e544d122fb61862fe2dd2f8d",
       "screenshots": [
