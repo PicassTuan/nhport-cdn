@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T20:28:26Z",
+  "updated_at": "2026-12-15T20:28:40Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -193,9 +193,9 @@
     },
     {
       "game_id": "ttt2-nx",
-      "name": "Tekken Tag Tournament 2 (WillU)",
+      "name": "Tekken Tag Tournament 2 (Will U)",
       "version": "1.0.0",
-      "updated_at": "2026-12-15T19:16:27Z",
+      "updated_at": "2026-12-15T20:28:40Z",
       "zip_size": 9545753380,
       "uncompressed_size": 10083830790,
       "chunk_count": 3,
