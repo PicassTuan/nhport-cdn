@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-15T18:53:41Z",
+  "games": [
+    {
+      "game_id": "ds1-nx",
+      "name": "Dead Space (xbox360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-15T18:38:48Z",
+      "zip_size": 6119849646,
+      "uncompressed_size": 6898923305,
+      "chunk_count": 2,
+      "manifest_file_id": "1HKiGI2R96XHxVQVinTe2xTHvFplTHWCa",
+      "manifest_sha256": "127d30e933e6ff8d4f0b8eef850ca9b70d32ea56e85d4ef04e22874840bbbca9",
+      "folder_id": "197Vjr9lb4w9jbcpEMJEXEVogVO0ssBZo",
+      "icon_sha256": "0436a20e55e7f0431dfd980b839a413ec4b03a565fb8b8e22c28c8c0e51f3e2b",
+      "screenshots": [
+        {
+          "file_id": "1u1UnXVTBYYKGJHVrQoLkVaSQAIyd22mr",
+          "sha256": "325636922481b21df3bdc61105f5a3eb0c4c5fd7be0dc06f0fd44c13fe8fa37f",
+          "size": 36088,
+          "cdn_path": "media/ds1-nx/shot_1_32563692.jpg"
+        },
+        {
+          "file_id": "1QDZZ8vZjILVSR4Ymix9GLZyrgriK-5n7",
+          "sha256": "d65dd44b0d15cd2d2fc7760311da5e9995eb5d5d3689ce4f370d6dcc31a4c8d2",
+          "size": 42783,
+          "cdn_path": "media/ds1-nx/shot_2_d65dd44b.jpg"
+        },
+        {
+          "file_id": "1Yc-hm-Bwn_yeKxUFUOlXyRoiWlCl1Wsk",
+          "sha256": "07c1b7bf17c292d4daabb8be1b111ee930c5f8e9fba6ffb1d9deec89e140061d",
+          "size": 46575,
+          "cdn_path": "media/ds1-nx/shot_3_07c1b7bf.jpg"
+        }
+      ],
+      "description": "========================================\r\nTÊN GAME: Dead Space\r\nNĂM PHÁT HÀNH: 2008\r\nTHỂ LOẠI: Kinh dị sinh tồn (Survival Horror), Bắn súng góc nhìn thứ ba\r\n========================================\r\n\r\n[GIỚI THIỆU]\r\nNăm 2508, tàu khai thác hành tinh khổng lồ USG Ishimura bất ngờ mất liên lạc tại quỹ đạo Aegis VII. Người chơi vào vai Isaac Clarke, một kỹ sư hệ thống theo đội cứu hộ lên tàu sửa chữa và tìm kiếm bạn gái. Thay vì thủy thủ đoàn, con tàu giờ đây tràn ngập Necromorph – những sinh vật biến dị khát máu được tái sinh từ xác chết. Không phải chiến binh tinh nhuệ, Isaac buộc phải tận dụng các công cụ khai thác mỏ để sinh tồn giữa không gian chật hẹp, tối tăm và đầy rẫy hiểm nguy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cơ chế cắt chi chiến thuật: Bắn vào đầu không thể hạ gục Necromorph; người chơi phải dùng súng cắt Plasma Cutter nhắm vào tay, chân để vô hiệu hóa chúng.\r\n- Giao diện tối giản (Diegetic UI): Mọi thông số như thanh máu hay lượng đạn đều hiển thị trực tiếp trên bộ giáp và vũ khí của nhân vật, tăng tối đa cảm giác nhập vai.\r\n- Công cụ sinh tồn đa năng: Kết hợp khả năng làm chậm thời gian (Stasis) và điều khiển vật thể từ xa (Kinesis) để giải đố và chiến đấu.\r\n- Bầu không khí ngột ngạt: Hiệu ứng âm thanh rùng rợn cùng các phân đoạn không trọng lực tạo áp lực tâm lý liên tục.",
+      "prev_screenshot_batches": [
+        [
+          "1-POuikNfNLSWZOKCiyUrDHgKUsauYI-y",
+          "1w71rCil0EnVsG36XxemfzD7FtTVF0IJU",
+          "1lDYcDs_eKX4nwMlYKUVr-ezjggX44LSE"
+        ]
+      ],
+      "launch_nro": "switch/ds1-nx/ds1-nx.nro"
+    },
+    {
+      "game_id": "gtav-nx",
+      "name": "GTA V (Xbox 360)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-15T18:40:38Z",
+      "zip_size": 15612206878,
+      "uncompressed_size": 16584004865,
+      "chunk_count": 4,
+      "manifest_file_id": "1W7HO-gVN3urqT9S87eZvrAamOhFS443L",
+      "manifest_sha256": "a2e71d41a65b9bff86340f5a2f6b28093b56373f8e0b35a1d48fb12af3aeb053",
+      "folder_id": "1RW_-ZyMa57EUnYZOv2m_IP10Oza_nCS_",
+      "description": "===========================================================\nTÊN GAME: Grand Theft Auto V (Xbox 360)\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Hành động phiêu lưu (Action-Adventure), Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nLấy bối cảnh tại thành phố Los Santos và vùng ngoại ô Blaine County, Grand Theft Auto V xoay quanh ba nhân vật chính với tính cách trái ngược: tên cướp ngân hàng giải nghệ Michael De Santa, tay anh chị đường phố Franklin Clinton và kẻ bạo lực Trevor Philips. Cả ba buộc phải hợp tác thực hiện hàng loạt phi vụ trộm cắp táo bạo để sinh tồn trước thế giới ngầm lẫn chính phủ. Phiên bản Xbox 360 là cột mốc kỹ thuật ấn tượng, khai thác tối đa phần cứng thế hệ thứ 7 để tái hiện một thế giới mở rộng lớn.\n\n[ĐIỂM NỔI BẬT]\n- Chuyển đổi ba nhân vật linh hoạt: Tự do chuyển đổi qua lại giữa Michael, Franklin và Trevor theo thời gian thực, mỗi người có cốt truyện và kỹ năng đặc biệt riêng.\n- Thế giới mở sống động: Khám phá đô thị sầm uất, sa mạc, rừng núi đến đáy đại dương cùng nhiều hoạt động phụ như đua xe, săn bắn hay chơi chứng khoán.\n- Hệ thống phi vụ cướp (Heists) kịch tính: Tự tay lên kế hoạch, tuyển dụng đồng đội và chọn hướng tiếp cận lén lút hoặc tấn công trực diện.\n- Tối ưu hóa ấn tượng trên Xbox 360: Đẩy giới hạn đồ họa và vật lý của console thế hệ cũ lên mức cao nhất với trải nghiệm chơi đơn trọn vẹn.",
+      "launch_nro": "switch/gtav-nx/gtav-nx.nro"
+    },
+    {
+      "game_id": "pokerogue-nx",
+      "name": "PokeRogue",
+      "version": "0.3.0",
+      "updated_at": "2026-12-15T18:41:17Z",
+      "zip_size": 3783478,
+      "uncompressed_size": 8964675,
+      "chunk_count": 1,
+      "manifest_file_id": "19_a_-uMrKsnEuNYst90V12zhmDGNA8Mf",
+      "manifest_sha256": "5593bef378eae14005675c901652a695deade0b291d0794db2ebdb6ed3d7a504",
+      "folder_id": "1ZI-xHtmXZa80LvZEe5gARSz3JHp5o1w4",
+      "description": "===========================================================\nTÊN GAME: PokéRogue\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Nhập vai (RPG), Roguelike, Chiến thuật theo lượt\n===========================================================\n\n[GIỚI THIỆU]\nPokéRogue là tựa game fan-made chạy trực tiếp trên trình duyệt, kết hợp lối chơi bắt và huấn luyện Pokémon truyền thống với cơ chế Roguelike đầy thử thách. Thay vì khám phá bản đồ rộng lớn, người chơi bước vào chuỗi trận chiến liên tục qua hàng trăm tầng ải ngẫu nhiên. Mỗi lượt chơi yêu cầu tính toán đội hình, quản lý tài nguyên và thích nghi với các biến cố bất ngờ để tiến sâu nhất có thể, mở khóa thêm Pokémon khởi đầu và nâng cấp vĩnh viễn cho những lần chơi sau.\n\n[ĐIỂM NỔI BẬT]\n- Lối chơi Roguelike gây nghiện: Chiến đấu liên tục theo từng đợt, chọn vật phẩm nâng cấp sau mỗi trận và đối mặt với các Boss hoặc Gym Leader ngẫu nhiên.\n- Hệ thống mở khóa phong phú: Quy tụ đầy đủ Pokémon từ Gen 1 đến Gen 9, bao gồm cả dạng Mega, Gigantamax và hệ thống Egg Gacha để săn Pokémon hiếm.\n- Cơ chế hợp thể độc đáo: Vật phẩm DNA Splicers cho phép dung hợp hai Pokémon bất kỳ, kết hợp hệ, chỉ số và bộ chiêu thức để tạo ra chiến thuật mới.\n- Nhẹ và tiện lợi: Chơi mượt mà trên mọi trình duyệt web mà không cần cài đặt nặng nề.",
+      "icon_sha256": "d43da0b245fb1bb7a242c902c445538ae11b4f9a4abb11940bd7f7085b176ba9",
+      "screenshots": [
+        {
+          "file_id": "1BkgX5XJdrUZYT2IEHFbsJA65dNUDhRG_",
+          "sha256": "f6ea1289e766efd38617ab9f5502f40d788e75dc3e0ba12efed17923855bf318",
+          "size": 101135,
+          "cdn_path": "media/pokerogue-nx/shot_1_f6ea1289.jpg"
+        },
+        {
+          "file_id": "1VlTSdpcrShF-A9eO6xftqNB0Vl8hrR6T",
+          "sha256": "8f17d83de17d93a28172fc402fb1c92bd196f1ed68ea4bf727217449945aa3fc",
+          "size": 107691,
+          "cdn_path": "media/pokerogue-nx/shot_2_8f17d83d.jpg"
+        },
+        {
+          "file_id": "1ql018LD7hv3YxA24rCVkmbtNu2pqY1Zx",
+          "sha256": "7a6e42d76aabbbf5375904a6360e774d797d8e9fae5635a32739ed932a3d8f8f",
+          "size": 116780,
+          "cdn_path": "media/pokerogue-nx/shot_3_7a6e42d7.jpg"
+        }
+      ],
+      "launch_nro": "switch/pokerogue-nx/pokerogue-nx.nro"
+    },
+    {
+      "game_id": "pes21_nx",
+      "name": "PES 2021 (Mobile)",
+      "version": "0.1.98",
+      "updated_at": "2026-12-15T18:41:04Z",
+      "zip_size": 3806378294,
+      "uncompressed_size": 4209552910,
+      "chunk_count": 1,
+      "manifest_file_id": "1Fi68zFuSHw5sknu9w5K61V0jf71NYZqt",
+      "manifest_sha256": "04f8bc68c4e800d7491fc114904887275a294c2268e5a6906128bd11bc896471",
+      "folder_id": "1hGS0I4SpM6lmBjmnT6f2H46DOZLLppyv",
+      "description": "===========================================================\nTÊN GAME: eFootball PES 2021 Mobile\nNĂM PHÁT HÀNH: 2020\nTHỂ LOẠI: Thể thao (Sports), Mô phỏng bóng đá\n===========================================================\n\n[GIỚI THIỆU]\nĐược phát triển bởi Konami, eFootball PES 2021 Mobile mang trải nghiệm bóng đá đỉnh cao từ hệ máy console lên thiết bị di động. Sử dụng nền tảng Unreal Engine 4, tựa game tái hiện chân thực từng chuyển động của cầu thủ, quỹ đạo bóng và bầu không khí sôi động trên sân cỏ. Người chơi có thể tự tay xây dựng đội bóng trong mơ thông qua chế độ myClub, chiêu mộ các siêu sao đương đại lẫn huyền thoại bóng đá để cạnh tranh trong các giải đấu trực tuyến kịch tính.\n\n[ĐIỂM NỔI BẬT]\n- Lối chơi chân thực từ console: Tái hiện cơ chế kiểm soát bóng mượt mà, vật lý va chạm chính xác cùng các kỹ thuật rê dắt đặc trưng của từng ngôi sao.\n- Hệ thống thẻ cầu thủ đa dạng: Sưu tầm thẻ Iconic Moment và Legend tái hiện những khoảnh khắc đỉnh cao trong sự nghiệp của các huyền thoại sân cỏ.\n- Bản quyền câu lạc bộ lớn: Quy tụ nhiều đội bóng hàng đầu châu Âu như FC Barcelona, Manchester United, Bayern Munich hay Juventus với trang phục và sân vận động chi tiết.\n- Chế độ thi đấu phong phú: Tham gia sự kiện Matchday, chiến dịch theo mùa hoặc đối đầu trực tiếp thời gian thực với bạn bè qua mạng.",
+      "launch_nro": "switch/pes21_nx/pes21_nx.nro"
+    },
+    {
+      "game_id": "watchdogs-nx",
+      "name": "Watch Dogs (Xbox 360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-15T18:41:53Z",
+      "zip_size": 11071334001,
+      "uncompressed_size": 12490015753,
+      "chunk_count": 3,
+      "manifest_file_id": "1tl_bR2uNq_Lc1uYv6axrI_ajVX3pyuND",
+      "manifest_sha256": "1c0a96266bf8173c9165b499c005a205b02808163a946760fcc623015c1b9e7c",
+      "folder_id": "1jCBGGKlO3jf7v-vxqRwMTrsd6E4LRqTO",
+      "description": "===========================================================\nTÊN GAME: Watch Dogs (Xbox 360)\nNĂM PHÁT HÀNH: 2014\nTHỂ LOẠI: Hành động phiêu lưu (Action-Adventure), Thế giới mở, Lén lút\n===========================================================\n\n[GIỚI THIỆU]\nLấy bối cảnh tại thành phố Chicago hiện đại được vận hành bởi hệ thống siêu máy tính ctOS, Watch Dogs theo chân Aiden Pearce – một hacker thiên tài mang biệt danh \"The Fox\". Sau bi kịch gia đình, Aiden dấn thân vào cuộc truy lùng những kẻ đứng sau bóng tối, biến toàn bộ hạ tầng đô thị thành vũ khí của riêng mình. Phiên bản Xbox 360 mang đến trọn vẹn chiến dịch chơi đơn kịch tính cùng thế giới mở rộng lớn của tựa game hành động đình đám từ Ubisoft.\n\n[ĐIỂM NỔI BẬT]\n- Biến thành phố thành vũ khí: Sử dụng điện thoại thông minh để xâm nhập hệ thống ctOS, điều khiển đèn giao thông, nâng cọc chắn đường, kích nổ ống dẫn khí hoặc chiếm quyền camera an ninh.\n- Lối chơi hành động đa dạng: Tự do hoàn thành nhiệm vụ theo phong cách hành động lén lút, điều khiển thiết bị từ xa hoặc đấu súng trực diện kết hợp kỹ năng làm chậm thời gian (Focus).\n- Công cụ nhận diện Profiler: Quét danh tính của mọi người dân trên phố để nghe lén cuộc gọi, đọc tin nhắn và chiếm đoạt tài khoản ngân hàng.\n- Thế giới mở Chicago sống động: Tự do khám phá đô thị sầm uất, tham gia các nhiệm vụ ngăn chặn tội phạm đường phố, đua xe và những chế độ giải trí ảo (Digital Trips) độc đáo.",
+      "launch_nro": "switch/watchdogs-nx/watchdogs_nx.nro"
+    },
+    {
+      "game_id": "ttt2-nx",
+      "name": "Tekken Tag Tournament 2 (WillU)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-15T18:41:32Z",
+      "zip_size": 9545753380,
+      "uncompressed_size": 10083830790,
+      "chunk_count": 3,
+      "manifest_file_id": "1ncBYtXj-EqhUPvHL7_jK6IjMzClbdiNI",
+      "manifest_sha256": "2624241903c26ba3d3d75183d1093187fcac790672003640e316b62a7f92e85e",
+      "folder_id": "18MoNqV6mqSDMgiLC_pe3h7P6CEMjKC4n",
+      "description": "===========================================================\nTÊN GAME: Tekken Tag Tournament 2: Wii U Edition\nNĂM PHÁT HÀNH: 2012\nTHỂ LOẠI: Đối kháng (Fighting)\n===========================================================\n\n[GIỚI THIỆU]\nLà phiên bản đặc biệt dành riêng cho hệ máy Nintendo Wii U, Tekken Tag Tournament 2 quy tụ dàn võ sĩ đồ sộ bậc nhất lịch sử dòng game đối kháng của Bandai Namco với hơn 50 nhân vật. Tựa game tập trung vào cơ chế đấu đội 2 đấu 2 tốc độ cao, cho phép người chơi luân chuyển võ sĩ linh hoạt để tung ra những chuỗi liên hoàn (Tag Combo) đẹp mắt và uy lực. Bên cạnh toàn bộ nhân vật mở rộng có sẵn ngay từ đầu, bản Wii U còn bổ sung nhiều chế độ và trang phục độc quyền đậm chất Nintendo.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Tag Team chiến thuật: Phối hợp hai võ sĩ trong cùng trận đấu với kỹ năng đổi người liên hoàn (Tag Assault) và đòn kết hợp uy lực.\n- Nội dung độc quyền từ Nintendo: Mở khóa trang phục hóa thân thành Mario, Link, Samus, Zelda cùng chế độ Mushroom Battle ăn nấm biến đổi kích thước đầy vui nhộn.\n- Sự trở lại của Tekken Ball: Chế độ bóng chuyền bãi biển kinh điển từ Tekken 3 tái xuất, kết hợp chiêu thức võ thuật để đánh bóng hạ gục đối thủ.\n- Tận dụng Wii U GamePad: Gán phím tắt tung chiêu nhanh trên màn hình cảm ứng và hỗ trợ chơi trực tiếp trên tay cầm (Off-TV Play).",
+      "launch_nro": "switch/ttt2-nx/ttt2-nx.nro"
+    },
+    {
+      "game_id": "NHPort",
+      "name": "NHPort",
+      "version": "1.2.0",
+      "updated_at": "2026-12-15T18:53:41Z",
+      "zip_size": 801959,
+      "uncompressed_size": 1573784,
+      "chunk_count": 1,
+      "manifest_file_id": "1GqIyF57bxqctBmkMo4c_jCDLpvefz_Yw",
+      "manifest_sha256": "91710d81ce8dfa150600643356b862e04bcbd9a5fdc35a318b027deb357474f4",
+      "folder_id": "1sou2Xolctb_5M4ixc2ckk1RwjQsEGnJK",
+      "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
+      "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
+      "screenshots": [
+        {
+          "file_id": "1Lt7CVZxBRT0qkyuI-mZu0BHolnTI6Eix",
+          "sha256": "645086ddb270d4bc136ded428747fa5e4db8742f55f8f279098bd10f1146ed6a",
+          "size": 31212,
+          "cdn_path": "media/NHPort/shot_1_645086dd.jpg"
+        },
+        {
+          "file_id": "10sku4553N8hgVYe596AxJSJVliPuOBXA",
+          "sha256": "b69a465a403bab421a2f06746dbcbf2f825f0288562b716242125eae373f378f",
+          "size": 37853,
+          "cdn_path": "media/NHPort/shot_2_b69a465a.jpg"
+        },
+        {
+          "file_id": "1zYcB371h3XSM_nDfyOnOKuN2QTMppRha",
+          "sha256": "8e1ef9cb24facf0c79346153cb01375c616608d46ad3d15b8fe2b92102ea3dce",
+          "size": 24230,
+          "cdn_path": "media/NHPort/shot_3_8e1ef9cb.jpg"
+        }
+      ],
+      "launch_nro": "switch/NHPortNX/NHPort.nro",
+      "prev_base_folders": [
+        "1sLcfqrXIUyu_SUoswF3wdHd6WTwps2YH"
+      ]
+    }
+  ],
+  "updated": "2026-12-14T18:56:47Z",
+  "icons_pack": {
+    "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
+    "sha256": "bf4f7e1d3ad104e64ed667830bdca9152e1557ca84a3fd5ee1d22db95ceb6bd0",
+    "size": 55017,
+    "updated_at": "2026-12-15T18:32:56Z",
+    "cdn_path": "icons.zip"
+  },
+  "donate": {
+    "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
+    "qr_sha256": "5aced43436c29f76cb65d297bbdad9637393ca3b2056ca17ecfa5390d7b2e79d",
+    "text": "MB\r\n8701012008\r\nPham Manh Tuan",
+    "updated_at": "2026-12-15T17:09:12Z",
+    "qr_cdn_path": "donate/qr_5aced434.jpg"
+  },
+  "cdn": {
+    "provider": "github_jsdelivr",
+    "repo": "PicassTuan/nhport-cdn",
+    "branch": "main",
+    "media_base": "https://cdn.jsdelivr.net/gh/PicassTuan/nhport-cdn@main/",
+    "raw_base": "https://raw.githubusercontent.com/PicassTuan/nhport-cdn/main/",
+    "index_url": "https://raw.githubusercontent.com/PicassTuan/nhport-cdn/main/index.json"
+  }
+}
