@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T20:14:36Z",
+  "updated_at": "2026-12-16T20:59:15Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -389,6 +389,20 @@
       "prev_base_folders": [
         "18SoaVkloeuueis3fDqRTIjrbUUzaYpF9"
       ]
+    },
+    {
+      "game_id": "mewgenics-nx",
+      "name": "Mewgenics (Switch 2)",
+      "version": "0.1.4.1",
+      "updated_at": "2026-12-16T20:59:15Z",
+      "zip_size": 5609195571,
+      "uncompressed_size": 5603353357,
+      "chunk_count": 2,
+      "manifest_file_id": "1dNYl60pwAylnhZK9gcgmU7sXQ0LcbLot",
+      "manifest_sha256": "398fba0c0f8e08c9b2cf63065d2fb2f210fe260eddc327b155352284884d2a4f",
+      "folder_id": "1jvIrtAQX2eGCC9HAKic-cUd3IxUrsmfQ",
+      "launch_nro": "switch/ounce2nx/install/Mewgenics.nsp",
+      "description": "===========================================================\nTÊN GAME: Mewgenics\nNĂM PHÁT HÀNH: 2026\nTHỂ LOẠI: Nhập vai chiến thuật theo lượt (Tactical RPG), Roguelike\n===========================================================\n\n[GIỚI THIỆU]\nMewgenics là siêu phẩm nhập vai chiến thuật theo lượt kết hợp yếu tố roguelike và nhân giống mèo độc đáo do bộ đôi Edmund McMillen (cha đẻ The Binding of Isaac) và Tyler Glaiel phát triển. Người chơi thu thập, lai tạo và huấn luyện một đội quân mèo với hàng nghìn đột biến gen, kỹ năng và trang bị kỳ dị để dẫn dắt chúng bước vào những chuyến thám hiểm đầy hiểm nguy. Mỗi quyết định từ chọn giống, ghép đội hình đến tận dụng địa hình trong trận đấu đều tạo nên những tình huống hài hước, bất ngờ và có chiều sâu chiến thuật cực cao.\n\n[ĐIỂM NỔI BẬT]\n- Hệ thống nhân giống và di truyền sâu sắc: Lai tạo các thế hệ mèo mang đặc tính, đột biến ngoại hình và kỹ năng thừa hưởng độc nhất vô nhị.\n- Chiến đấu chiến thuật theo lượt đầy biến hóa: Hơn 1.000 kỹ năng, hàng trăm vật phẩm và môi trường tương tác liên tục tạo ra vô số chuỗi combo sáng tạo.\n- Đa dạng lớp nhân vật (Classes): Xây dựng đội hình 4 mèo theo các vai trò như Fighter, Tank, Mage, Hunter, Cleric... để khắc chế hàng trăm loại quái vật và trùm.\n- Bản port Ounce2NX gọn nhẹ: Chạy trực tiếp trên Nintendo Switch thông qua gói cài NSP tích hợp sẵn, tự động cài đặt biểu tượng ra Home Menu."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
