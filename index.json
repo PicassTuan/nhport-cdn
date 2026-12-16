@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T19:39:49Z",
+  "updated_at": "2026-12-16T19:43:48Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -360,6 +360,19 @@
       "manifest_sha256": "4f14b351440cc7cf15ff2e4ebc888e6f4ad1a9cac178ad1d9ba1e2b945fb4f96",
       "folder_id": "1ppMw_bU878CXjh6rztICHtDwoXCaeu26",
       "launch_nro": "switch/buckshot_roulette/buckshot_roulette.nro"
+    },
+    {
+      "game_id": "SVPC-NX",
+      "name": "Stardew Valley PC (SMAPI)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-16T19:43:48Z",
+      "zip_size": 466679823,
+      "uncompressed_size": 670921504,
+      "chunk_count": 1,
+      "manifest_file_id": "1G5bN_tfWMTiomWys0OFbiXvgS8JI6M3H",
+      "manifest_sha256": "99747fea49f5ec3d403f25bb801e7a22edfecf3db165eb08f718da1b4245146a",
+      "folder_id": "1ZWWX69vDPqG5ryhihgsWlwKBdoedIKmQ",
+      "launch_nro": "switch/SVPC-NX/SVPC-NX.nro"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
