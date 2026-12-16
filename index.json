@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T19:12:34Z",
+  "updated_at": "2026-12-16T19:26:50Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -279,7 +279,8 @@
           "size": 185883,
           "cdn_path": "media/Ounce2NX_DKB/shot_3_999ba00a.jpg"
         }
-      ]
+      ],
+      "description": "===========================================================\nTÊN GAME: Donkey Kong Bananza\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Đi cảnh 3D (3D Platformer), Hành động phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nDonkey Kong Bananza đánh dấu sự trở lại ngoạn mục của chú khỉ đột huyền thoại trong một tựa game đi cảnh 3D thế giới mở hoàn toàn mới của Nintendo. Đồng hành cùng người bạn bí ẩn, Donkey Kong dấn thân vào cuộc hành trình khám phá những tầng địa chất ngầm rộng lớn để giành lại kho báu Chuối Vàng (Banandium Gems) từ tay băng nhóm VoidCo. Với sức mạnh cơ bắp phi thường, người chơi có thể đấm xuyên qua gần như mọi bề mặt địa hình, tự do tạo lối đi riêng và khám phá vô số bí mật ẩn giấu dưới lòng đất.\n\n[ĐIỂM NỔI BẬT]\n- Môi trường phá hủy toàn diện: Đấm vỡ tường đá, đào hầm xuyên lòng đất, xé mảng địa hình để ném vào kẻ địch hoặc trượt lướt tốc độ cao qua các chướng ngại vật.\n- Thế giới ngầm đa tầng sắc màu: Khám phá hàng loạt khu vực địa chất rộng lớn với thiết kế màn chơi mở sáng tạo, nhiều câu đố và thử thách ẩn.\n- Lối chơi hành động phóng khoáng: Kết hợp nhuần nhuyễn giữa leo trèo, đập phá, lăn nhào và các đòn đánh uy lực mang lại cảm giác điều khiển cực kỳ sảng khoái.\n- Trải nghiệm trên Switch: Bản port Ounce2NX mang tựa game thế hệ mới lên máy Nintendo Switch với quy trình cài đặt trực tiếp gọn nhẹ."
     },
     {
       "game_id": "NHPort",
@@ -330,7 +331,8 @@
       "manifest_file_id": "1ubUo8-KVYqPOkKhLapTRobOHQ0HUs_Ta",
       "manifest_sha256": "ff78db0973503e9fead8e358e43c553a2d221cf08559b90fc4ccb7ef2c016f9d",
       "folder_id": "1AnTWBFJgU-jaFevZeezx4UDlFKNGOvmn",
-      "launch_nro": "switch/gt4r/gt4r.nro"
+      "launch_nro": "switch/gt4r/gt4r.nro",
+      "description": "===========================================================\nTÊN GAME: Gran Turismo 4 (PS2)\nNĂM PHÁT HÀNH: 2004\nTHỂ LOẠI: Đua xe mô phỏng (Sim Racing), Thể thao (Sports)\n===========================================================\n\n[GIỚI THIỆU]\nĐược xem là một trong những tượng đài vĩ đại nhất của dòng game đua xe mô phỏng do Polyphony Digital phát triển trên PlayStation 2, Gran Turismo 4 mang đến thế giới tốc độ chân thực với quy mô đồ sộ hiếm có. Người chơi bắt đầu sự nghiệp từ những chiếc xe phổ thông, thi lấy bằng lái, tham gia hàng loạt giải đấu danh giá và tinh chỉnh từng chi tiết cơ khí để vươn tới đỉnh cao đường đua. Bản port GT4 Revisited tái biên dịch giúp trải nghiệm huyền thoại PS2 này trực tiếp ngay trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Bộ sưu tập xe khổng lồ: Quy tụ hơn 700 mẫu xe có bản quyền từ hơn 80 hãng sản xuất danh tiếng toàn cầu, trải dài từ xe cổ điển đến siêu xe đua chuyên nghiệp.\n- Hệ thống đường đua kinh điển: Chinh phục hơn 50 cung đường nổi tiếng như Nürburgring Nordschleife, Circuit de la Sarthe, Laguna Seca hay Tokyo R246.\n- Chế độ A-Spec & B-Spec linh hoạt: Tự tay cầm lái chinh phục thử thách tốc độ hoặc chuyển sang vai trò chỉ đạo chiến thuật đường đua cho tay đua AI.\n- Tùy chỉnh xe chuyên sâu: Nâng cấp động cơ, hệ thống treo, hộp số, lốp xe và cân chỉnh khí động học chi tiết theo phong cách lái riêng."
     },
     {
       "game_id": "OlympusPort",
@@ -343,7 +345,8 @@
       "manifest_file_id": "1IaZG6PL6veFMn4JlOzEKEptUbfPVg-vl",
       "manifest_sha256": "ed1f7341fde7900dd1072cc1712039b7139ba65fbb424024302c7ce95f3a4748",
       "folder_id": "1V7sok4TtKzczvJH5P6OstQXbUI3qYMxj",
-      "launch_nro": "switch/gow3/gow3_switch.nro"
+      "launch_nro": "switch/gow3/gow3_switch.nro",
+      "description": "===========================================================\nTÊN GAME: God of War III Remastered\nNĂM PHÁT HÀNH: 2015\nTHỂ LOẠI: Hành động chặt chém (Hack and Slash), Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nGod of War III Remastered là chương kết hoành tráng của bộ ba huyền thoại về Chiến thần Kratos trong thần thoại Hy Lạp, được Santa Monica Studio nâng cấp đồ họa sắc nét từ bản gốc cho hệ máy PlayStation 4. Cưỡi trên lưng các vị thần khổng lồ Titan tiến thẳng lên đỉnh Olympus, Kratos bước vào cuộc báo thù đẫm máu chống lại Zeus cùng toàn bộ chư thần đã phản bội mình. Tựa game nổi tiếng với những màn giao tranh choáng ngợp quy mô sử thi, góc quay điện ảnh mãn nhãn và nhịp độ chiến đấu dồn dập không ngừng nghỉ.\n\n[ĐIỂM NỔI BẬT]\n- Chiến đấu chặt chém tàn bạo và mãn nhãn: Làm chủ cặp song đao Blades of Exile cùng loạt vũ khí thần thánh như Nemean Cestus, Claws of Hades với những chuỗi combo uy lực.\n- Các trận đấu trùm quy mô sử thi: Đối đầu trực diện Poseidon, Hades, Helios, Cronos và Zeus trong những phân đoạn hoành tráng bậc nhất lịch sử game hành động.\n- Đồ họa Remastered nâng cấp sắc nét: Kết cấu bề mặt chi tiết, ánh sáng kịch tính và hiệu ứng chiến trường sống động tái hiện trọn vẹn sự sụp đổ của đỉnh Olympus.\n- Kết hợp giải đố và leo trèo linh hoạt: Đan xen giữa những màn giao tranh rực lửa là các câu đố cơ học thông minh và những pha đu dây, bay lượn đầy kịch tính."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
