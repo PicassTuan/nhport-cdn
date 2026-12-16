@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T20:00:49Z",
+  "updated_at": "2026-12-16T20:01:35Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -359,7 +359,8 @@
       "manifest_file_id": "1Pvo7jOAgnNHoyOKdnNsuScC7RKXA2mx6",
       "manifest_sha256": "4f14b351440cc7cf15ff2e4ebc888e6f4ad1a9cac178ad1d9ba1e2b945fb4f96",
       "folder_id": "1ppMw_bU878CXjh6rztICHtDwoXCaeu26",
-      "launch_nro": "switch/buckshot_roulette/buckshot_roulette.nro"
+      "launch_nro": "switch/buckshot_roulette/buckshot_roulette.nro",
+      "description": "===========================================================\nTÊN GAME: Buckshot Roulette\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Kinh dị tâm lý (Psychological Horror), Chiến thuật\n===========================================================\n\n[GIỚI THIỆU]\nBuckshot Roulette là tựa game kinh dị sinh tồn độc lập đầy ám ảnh do Mike Klubnika phát triển, tái hiện trò chơi cò quay Nga kinh điển nhưng thay súng lục bằng khẩu shotgun 12-gauge đầy uy lực. Bối cảnh diễn ra trong hộp đêm ngầm u tối với bầu không khí công nghiệp ngột ngạt, nơi bạn ngồi đối diện với gã Dealer bí ẩn và đặt cược chính mạng sống của mình qua từng phát đạn. Sự kết hợp giữa yếu tố may rủi, tính toán xác suất và chiến thuật sử dụng vật phẩm khiến mỗi ván đấu luôn căng thẳng đến nghẹt thở.\n\n[ĐIỂM NỔI BẬT]\n- Trò chơi sinh tử đầy tính toán: Ghi nhớ số lượng đạn thật và đạn giả trong băng để quyết định bắn đối thủ hay tự bắn mình nhằm giữ lượt đi.\n- Hệ thống vật phẩm chiến thuật đa dạng: Tận dụng kính lúp soi đạn, còng tay khóa lượt, cưa nòng nhân đôi sát thương, bia đẩy đạn hay thuốc lá hồi máu để xoay chuyển cục diện.\n- Chế độ Double or Nothing kịch tính: Sau khi đánh bại Dealer, thử vận may nhân đôi điểm thưởng qua chuỗi ván đấu vô tận ngày càng khó lường.\n- Bầu không khí Lo-Fi kinh dị đặc trưng: Đồ họa phong cách retro u ám kết hợp nhạc nền điện tử dồn dập tạo nên sức hút khó cưỡng."
     },
     {
       "game_id": "SVPC-NX",
@@ -372,7 +373,8 @@
       "manifest_file_id": "1G5bN_tfWMTiomWys0OFbiXvgS8JI6M3H",
       "manifest_sha256": "99747fea49f5ec3d403f25bb801e7a22edfecf3db165eb08f718da1b4245146a",
       "folder_id": "1ZWWX69vDPqG5ryhihgsWlwKBdoedIKmQ",
-      "launch_nro": "switch/SVPC-NX/SVPC-NX.nro"
+      "launch_nro": "switch/SVPC-NX/SVPC-NX.nro",
+      "description": "===========================================================\nTÊN GAME: Stardew Valley PC (SMAPI Mod)\nNĂM PHÁT HÀNH: 2016\nTHỂ LOẠI: Mô phỏng nông trại (Farming Sim), Nhập vai (RPG)\n===========================================================\n\n[GIỚI THIỆU]\nStardew Valley là tựa game mô phỏng cuộc sống nông trại và nhập vai kinh điển của ConcernedApe, nơi bạn rời bỏ cuộc sống văn phòng ngột ngạt để thừa kế mảnh nông trại cũ của ông nội tại thung lũng Pelican. Bản port SVPC-NX đưa phiên bản PC chạy trên nền .NET/Mono lên thẳng máy Nintendo Switch, đặc biệt tích hợp sẵn SMAPI (Stardew Modding API) giúp người chơi dễ dàng cài đặt và trải nghiệm kho mod PC khổng lồ ngay trên máy cầm tay.\n\n[ĐIỂM NỔI BẬT]\n- Hỗ trợ cài mod PC qua SMAPI: Tích hợp sẵn StardewModdingAPI và SwitchHelper, cho phép chạy các bản mod mở rộng nội dung, giao diện và tiện ích từ cộng đồng PC.\n- Xây dựng nông trại tự do: Trồng trọt theo bốn mùa, chăn nuôi gia súc, chế biến nông sản, câu cá và thiết kế trang trại mơ ước theo phong cách riêng.\n- Khám phá hang động và chiến đấu: Chinh phục các hầm mỏ chứa đầy quái vật và khoáng sản quý hiếm để nâng cấp công cụ, vũ khí.\n- Cộng đồng thị trấn sống động: Kết bạn, tham gia lễ hội theo mùa, hoàn thành nhà văn hóa cộng đồng và kết hôn cùng hơn 30 cư dân cá tính tại Pelican Town."
     },
     {
       "game_id": "pes13-nx",
@@ -385,7 +387,8 @@
       "manifest_file_id": "1JeEszcIVyyU_BG94KfvtcnKB4flDmcTV",
       "manifest_sha256": "e023558dfc55fa0cddf0c295288510d408fdf375a70713a4f464e83654c3a95b",
       "folder_id": "1fbuNvz8TGoTX6lPgZD9mRN6-QHrME97O",
-      "launch_nro": "switch/pes13-nx/pes13-nx.nro"
+      "launch_nro": "switch/pes13-nx/pes13-nx.nro",
+      "description": "===========================================================\nTÊN GAME: Pro Evolution Soccer 2013 (Xbox 360)\nNĂM PHÁT HÀNH: 2012\nTHỂ LOẠI: Thể thao (Sports), Mô phỏng bóng đá\n===========================================================\n\n[GIỚI THIỆU]\nPro Evolution Soccer 2013 (PES 2013) được cộng đồng game thủ Việt Nam và thế giới xem là một trong những phiên bản bóng đá xuất sắc và đáng nhớ nhất mọi thời đại của Konami. Với lối chơi giàu tốc độ, phản hồi sắc bén và cảm giác rê dắt, sút xa đầy uy lực, PES 2013 tái hiện trọn vẹn thời kỳ hoàng kim của những siêu sao như Cristiano Ronaldo, Lionel Messi, Neymar hay Ibrahimović. Bản port từ hệ máy Xbox 360 mang trải nghiệm sân cỏ huyền thoại này lên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Hệ thống PES FullControl tự do: Kiểm soát hoàn toàn bước đỡ bóng bước một, chuyền chọc khe thủ công và những pha dứt điểm đầy biến hóa.\n- Công nghệ Player ID chân thực: Tái hiện sống động dáng chạy, phong cách xử lý bóng và kỹ năng đặc trưng của các ngôi sao hàng đầu thế giới.\n- Bản quyền UEFA Champions League & Copa Libertadores: Trải nghiệm không khí các giải đấu cấp câu lạc bộ danh giá nhất hành tinh.\n- Chế độ Master League & Become a Legend gây nghiện: Tự tay dẫn dắt câu lạc bộ chinh phục đỉnh cao hoặc hóa thân thành một cầu thủ trẻ vươn tầm huyền thoại."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
