@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T20:02:40Z",
+  "updated_at": "2026-12-16T20:14:36Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -283,44 +283,6 @@
       "description": "===========================================================\nTÊN GAME: Donkey Kong Bananza\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Đi cảnh 3D (3D Platformer), Hành động phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nDonkey Kong Bananza đánh dấu sự trở lại ngoạn mục của chú khỉ đột huyền thoại trong một tựa game đi cảnh 3D thế giới mở hoàn toàn mới của Nintendo. Đồng hành cùng người bạn bí ẩn, Donkey Kong dấn thân vào cuộc hành trình khám phá những tầng địa chất ngầm rộng lớn để giành lại kho báu Chuối Vàng (Banandium Gems) từ tay băng nhóm VoidCo. Với sức mạnh cơ bắp phi thường, người chơi có thể đấm xuyên qua gần như mọi bề mặt địa hình, tự do tạo lối đi riêng và khám phá vô số bí mật ẩn giấu dưới lòng đất.\n\n[ĐIỂM NỔI BẬT]\n- Môi trường phá hủy toàn diện: Đấm vỡ tường đá, đào hầm xuyên lòng đất, xé mảng địa hình để ném vào kẻ địch hoặc trượt lướt tốc độ cao qua các chướng ngại vật.\n- Thế giới ngầm đa tầng sắc màu: Khám phá hàng loạt khu vực địa chất rộng lớn với thiết kế màn chơi mở sáng tạo, nhiều câu đố và thử thách ẩn.\n- Lối chơi hành động phóng khoáng: Kết hợp nhuần nhuyễn giữa leo trèo, đập phá, lăn nhào và các đòn đánh uy lực mang lại cảm giác điều khiển cực kỳ sảng khoái.\n- Trải nghiệm trên Switch: Bản port Ounce2NX mang tựa game thế hệ mới lên máy Nintendo Switch với quy trình cài đặt trực tiếp gọn nhẹ."
     },
     {
-      "game_id": "NHPort",
-      "name": "NHPort",
-      "version": "1.4.0",
-      "updated_at": "2026-12-16T18:30:40Z",
-      "zip_size": 820895,
-      "uncompressed_size": 1606552,
-      "chunk_count": 1,
-      "manifest_file_id": "11VVu2zr6RmAqIk5TZdclwMCqZCh8Vrid",
-      "manifest_sha256": "3fa1f31714bca9d52d7116e8dc9f533ed410750fea9f124f9997deb9ca00d9b7",
-      "folder_id": "18SoaVkloeuueis3fDqRTIjrbUUzaYpF9",
-      "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
-      "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
-      "screenshots": [
-        {
-          "file_id": "1Lt7CVZxBRT0qkyuI-mZu0BHolnTI6Eix",
-          "sha256": "645086ddb270d4bc136ded428747fa5e4db8742f55f8f279098bd10f1146ed6a",
-          "size": 31212,
-          "cdn_path": "media/NHPort/shot_1_645086dd.jpg"
-        },
-        {
-          "file_id": "10sku4553N8hgVYe596AxJSJVliPuOBXA",
-          "sha256": "b69a465a403bab421a2f06746dbcbf2f825f0288562b716242125eae373f378f",
-          "size": 37853,
-          "cdn_path": "media/NHPort/shot_2_b69a465a.jpg"
-        },
-        {
-          "file_id": "1zYcB371h3XSM_nDfyOnOKuN2QTMppRha",
-          "sha256": "8e1ef9cb24facf0c79346153cb01375c616608d46ad3d15b8fe2b92102ea3dce",
-          "size": 24230,
-          "cdn_path": "media/NHPort/shot_3_8e1ef9cb.jpg"
-        }
-      ],
-      "launch_nro": "switch/NHPortNX/NHPort.nro",
-      "prev_base_folders": [
-        "1f5_BVfRAU7qFTNnnY9GUsUQp6RhB6rel"
-      ]
-    },
-    {
       "game_id": "GT4-revisited",
       "name": "Gran Turismo 4 Revisited (PS2)",
       "version": "0.2.1",
@@ -389,6 +351,44 @@
       "folder_id": "1fbuNvz8TGoTX6lPgZD9mRN6-QHrME97O",
       "launch_nro": "switch/pes13-nx/pes13-nx.nro",
       "description": "===========================================================\nTÊN GAME: Pro Evolution Soccer 2013 (Xbox 360)\nNĂM PHÁT HÀNH: 2012\nTHỂ LOẠI: Thể thao (Sports), Mô phỏng bóng đá\n===========================================================\n\n[GIỚI THIỆU]\nPro Evolution Soccer 2013 (PES 2013) được cộng đồng game thủ Việt Nam và thế giới xem là một trong những phiên bản bóng đá xuất sắc và đáng nhớ nhất mọi thời đại của Konami. Với lối chơi giàu tốc độ, phản hồi sắc bén và cảm giác rê dắt, sút xa đầy uy lực, PES 2013 tái hiện trọn vẹn thời kỳ hoàng kim của những siêu sao như Cristiano Ronaldo, Lionel Messi, Neymar hay Ibrahimović. Bản port từ hệ máy Xbox 360 mang trải nghiệm sân cỏ huyền thoại này lên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Hệ thống PES FullControl tự do: Kiểm soát hoàn toàn bước đỡ bóng bước một, chuyền chọc khe thủ công và những pha dứt điểm đầy biến hóa.\n- Công nghệ Player ID chân thực: Tái hiện sống động dáng chạy, phong cách xử lý bóng và kỹ năng đặc trưng của các ngôi sao hàng đầu thế giới.\n- Bản quyền UEFA Champions League & Copa Libertadores: Trải nghiệm không khí các giải đấu cấp câu lạc bộ danh giá nhất hành tinh.\n- Chế độ Master League & Become a Legend gây nghiện: Tự tay dẫn dắt câu lạc bộ chinh phục đỉnh cao hoặc hóa thân thành một cầu thủ trẻ vươn tầm huyền thoại."
+    },
+    {
+      "game_id": "NHPort",
+      "name": "NHPort",
+      "version": "1.4.1",
+      "updated_at": "2026-12-16T20:14:36Z",
+      "zip_size": 820923,
+      "uncompressed_size": 1606552,
+      "chunk_count": 1,
+      "manifest_file_id": "1q8dIOHLjoXdUhRVEEWOtUSNIPXPQeP1x",
+      "manifest_sha256": "b13d967688a9a14dc7c6eb7cea0c31e54a8af32b4257d68a220ffb7b1935f172",
+      "folder_id": "1wHy10wMPD9anKjUycIypN81YgsSTtSfD",
+      "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
+      "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
+      "screenshots": [
+        {
+          "file_id": "1Lt7CVZxBRT0qkyuI-mZu0BHolnTI6Eix",
+          "sha256": "645086ddb270d4bc136ded428747fa5e4db8742f55f8f279098bd10f1146ed6a",
+          "size": 31212,
+          "cdn_path": "media/NHPort/shot_1_645086dd.jpg"
+        },
+        {
+          "file_id": "10sku4553N8hgVYe596AxJSJVliPuOBXA",
+          "sha256": "b69a465a403bab421a2f06746dbcbf2f825f0288562b716242125eae373f378f",
+          "size": 37853,
+          "cdn_path": "media/NHPort/shot_2_b69a465a.jpg"
+        },
+        {
+          "file_id": "1zYcB371h3XSM_nDfyOnOKuN2QTMppRha",
+          "sha256": "8e1ef9cb24facf0c79346153cb01375c616608d46ad3d15b8fe2b92102ea3dce",
+          "size": 24230,
+          "cdn_path": "media/NHPort/shot_3_8e1ef9cb.jpg"
+        }
+      ],
+      "launch_nro": "switch/NHPortNX/NHPort.nro",
+      "prev_base_folders": [
+        "18SoaVkloeuueis3fDqRTIjrbUUzaYpF9"
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
