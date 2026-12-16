@@ -35,13 +35,6 @@
         }
       ],
       "description": "========================================\r\nTÊN GAME: Dead Space\r\nNĂM PHÁT HÀNH: 2008\r\nTHỂ LOẠI: Kinh dị sinh tồn (Survival Horror), Bắn súng góc nhìn thứ ba\r\n========================================\r\n\r\n[GIỚI THIỆU]\r\nNăm 2508, tàu khai thác hành tinh khổng lồ USG Ishimura bất ngờ mất liên lạc tại quỹ đạo Aegis VII. Người chơi vào vai Isaac Clarke, một kỹ sư hệ thống theo đội cứu hộ lên tàu sửa chữa và tìm kiếm bạn gái. Thay vì thủy thủ đoàn, con tàu giờ đây tràn ngập Necromorph – những sinh vật biến dị khát máu được tái sinh từ xác chết. Không phải chiến binh tinh nhuệ, Isaac buộc phải tận dụng các công cụ khai thác mỏ để sinh tồn giữa không gian chật hẹp, tối tăm và đầy rẫy hiểm nguy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cơ chế cắt chi chiến thuật: Bắn vào đầu không thể hạ gục Necromorph; người chơi phải dùng súng cắt Plasma Cutter nhắm vào tay, chân để vô hiệu hóa chúng.\r\n- Giao diện tối giản (Diegetic UI): Mọi thông số như thanh máu hay lượng đạn đều hiển thị trực tiếp trên bộ giáp và vũ khí của nhân vật, tăng tối đa cảm giác nhập vai.\r\n- Công cụ sinh tồn đa năng: Kết hợp khả năng làm chậm thời gian (Stasis) và điều khiển vật thể từ xa (Kinesis) để giải đố và chiến đấu.\r\n- Bầu không khí ngột ngạt: Hiệu ứng âm thanh rùng rợn cùng các phân đoạn không trọng lực tạo áp lực tâm lý liên tục.",
-      "prev_screenshot_batches": [
-        [
-          "1-POuikNfNLSWZOKCiyUrDHgKUsauYI-y",
-          "1w71rCil0EnVsG36XxemfzD7FtTVF0IJU",
-          "1lDYcDs_eKX4nwMlYKUVr-ezjggX44LSE"
-        ]
-      ],
       "launch_nro": "switch/ds1-nx/ds1-nx.nro"
     },
     {
@@ -112,14 +105,7 @@
           "cdn_path": "media/pokerogue-nx/shot_3_0b2612bb.jpg"
         }
       ],
-      "launch_nro": "switch/pokerogue-nx/pokerogue-nx.nro",
-      "prev_screenshot_batches": [
-        [
-          "1BkgX5XJdrUZYT2IEHFbsJA65dNUDhRG_",
-          "1VlTSdpcrShF-A9eO6xftqNB0Vl8hrR6T",
-          "1ql018LD7hv3YxA24rCVkmbtNu2pqY1Zx"
-        ]
-      ]
+      "launch_nro": "switch/pokerogue-nx/pokerogue-nx.nro"
     },
     {
       "game_id": "pes21_nx",
