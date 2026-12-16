@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T18:56:03Z",
+  "updated_at": "2026-12-16T19:12:34Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -345,6 +345,19 @@
       "manifest_sha256": "ff78db0973503e9fead8e358e43c553a2d221cf08559b90fc4ccb7ef2c016f9d",
       "folder_id": "1AnTWBFJgU-jaFevZeezx4UDlFKNGOvmn",
       "launch_nro": "switch/gt4r/gt4r.nro"
+    },
+    {
+      "game_id": "OlympusPort",
+      "name": "God of War III Remastered (PS4)",
+      "version": "0.1.4",
+      "updated_at": "2026-12-16T19:12:34Z",
+      "zip_size": 22588475555,
+      "uncompressed_size": 26178984278,
+      "chunk_count": 6,
+      "manifest_file_id": "1IaZG6PL6veFMn4JlOzEKEptUbfPVg-vl",
+      "manifest_sha256": "ed1f7341fde7900dd1072cc1712039b7139ba65fbb424024302c7ce95f3a4748",
+      "folder_id": "1V7sok4TtKzczvJH5P6OstQXbUI3qYMxj",
+      "launch_nro": "switch/gow3/gow3_switch.nro"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
