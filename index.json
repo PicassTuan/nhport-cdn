@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T18:30:40Z",
+  "updated_at": "2026-12-16T18:44:20Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -311,6 +311,19 @@
       "prev_base_folders": [
         "1f5_BVfRAU7qFTNnnY9GUsUQp6RhB6rel"
       ]
+    },
+    {
+      "game_id": "GT4-revisited",
+      "name": "Gran Turismo 4 Revisited (PS2)",
+      "version": "0.2.1",
+      "updated_at": "2026-12-16T18:44:20Z",
+      "zip_size": 4706289597,
+      "uncompressed_size": 5336925226,
+      "chunk_count": 2,
+      "manifest_file_id": "1ubUo8-KVYqPOkKhLapTRobOHQ0HUs_Ta",
+      "manifest_sha256": "ff78db0973503e9fead8e358e43c553a2d221cf08559b90fc4ccb7ef2c016f9d",
+      "folder_id": "1AnTWBFJgU-jaFevZeezx4UDlFKNGOvmn",
+      "launch_nro": "switch/gt4r/gt4r.nro"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
