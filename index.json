@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T20:01:35Z",
+  "updated_at": "2026-12-16T20:02:40Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -350,9 +350,9 @@
     },
     {
       "game_id": "buckshot_roulette-nx",
-      "name": "Buckshot Roulette",
+      "name": "Buckshot Roulette (PC)",
       "version": "1.0.1",
-      "updated_at": "2026-12-16T19:39:49Z",
+      "updated_at": "2026-12-16T20:02:40Z",
       "zip_size": 483369601,
       "uncompressed_size": 799761809,
       "chunk_count": 1,
