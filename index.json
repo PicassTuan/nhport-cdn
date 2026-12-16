@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T18:06:05Z",
+  "updated_at": "2026-12-16T18:29:37Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -298,6 +298,19 @@
       "prev_base_folders": [
         "1qMNSrpp5EpDeSr7mjaBasstfWNJqSfBq"
       ]
+    },
+    {
+      "game_id": "Ounce2NX_DKB",
+      "name": "Donkey Kong Bananza (Switch 2)",
+      "version": "0.1.5",
+      "updated_at": "2026-12-16T18:29:37Z",
+      "zip_size": 9615610974,
+      "uncompressed_size": 9615608130,
+      "chunk_count": 3,
+      "manifest_file_id": "1FrFBSeVko1z4_ofjzEhyFo7ZpPh5R7Ly",
+      "manifest_sha256": "d8ed62448d37032fa5274b16e94aca56e0610bd2c10ae99dc65afd0a2ca7ff90",
+      "folder_id": "1qFxTGyVmWeoZ4F6dNuhBpwp_S-zGRTWn",
+      "launch_nro": "switch/ounce2nx/install/Donkey Kong Bananza.nsp"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
