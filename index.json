@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T18:29:37Z",
+  "updated_at": "2026-12-16T18:30:40Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -262,16 +262,29 @@
       "description": "===========================================================\nTÊN GAME: Need for Speed: Most Wanted\nNĂM PHÁT HÀNH: 2012\nTHỂ LOẠI: Đua xe (Racing), Thế giới mở, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nĐược phát triển bởi Criterion Games – cha đẻ dòng game Burnout trứ danh, Need for Speed: Most Wanted (2012) mang đến trải nghiệm đua xe đường phố đầy tự do tại thành phố mở Fairhaven. Trò chơi lược bỏ cốt truyện truyền thống để tập trung hoàn toàn vào tốc độ, những pha va chạm nảy lửa và các màn truy đuổi cảnh sát nghẹt thở. Trên Xbox 360, tựa game ghi điểm nhờ nền đồ họa sắc nét cùng âm thanh động cơ gầm rú chân thực.\n\n[ĐIỂM NỔI BẬT]\n- Sở hữu siêu xe tự do: Hầu hết các mẫu xe đều đỗ sẵn khắp thành phố tại các điểm Jack Spots; chỉ cần tìm thấy là bạn có thể lái ngay mà không cần cày tiền mua.\n- Chinh phục danh sách Most Wanted: Tích lũy điểm Speed Points qua các cuộc đua và thử thách để khiêu chiến, đánh bại 10 tay đua sừng sỏ nhất và chiếm đoạt xe của họ.\n- Lối chơi arcade tốc độ cao: Kết hợp kỹ thuật drift mượt mà, những pha tông hạ đối thủ (Takedown) kịch tính và các cuộc vây bắt quyết liệt từ cảnh sát.\n- Hệ thống cạnh tranh Autolog 2.0: Hiển thị trực tiếp kỷ lục của bạn bè lên bản đồ và biển quảng cáo trong game, tạo động lực phá kỷ lục liên tục."
     },
     {
+      "game_id": "Ounce2NX_DKB",
+      "name": "Donkey Kong Bananza (Switch 2)",
+      "version": "0.1.5",
+      "updated_at": "2026-12-16T18:29:37Z",
+      "zip_size": 9615610974,
+      "uncompressed_size": 9615608130,
+      "chunk_count": 3,
+      "manifest_file_id": "1FrFBSeVko1z4_ofjzEhyFo7ZpPh5R7Ly",
+      "manifest_sha256": "d8ed62448d37032fa5274b16e94aca56e0610bd2c10ae99dc65afd0a2ca7ff90",
+      "folder_id": "1qFxTGyVmWeoZ4F6dNuhBpwp_S-zGRTWn",
+      "launch_nro": "switch/ounce2nx/install/Donkey Kong Bananza.nsp"
+    },
+    {
       "game_id": "NHPort",
       "name": "NHPort",
-      "version": "1.3.2",
-      "updated_at": "2026-12-16T18:04:42Z",
-      "zip_size": 818813,
-      "uncompressed_size": 1602456,
+      "version": "1.4.0",
+      "updated_at": "2026-12-16T18:30:40Z",
+      "zip_size": 820895,
+      "uncompressed_size": 1606552,
       "chunk_count": 1,
-      "manifest_file_id": "18Eebwm66fxS-LDKQn-MHgtaRE0ot19aE",
-      "manifest_sha256": "d2068948def759022e853800afc9e71ebcd9021888ed44aff658d2fa5257db6c",
-      "folder_id": "1f5_BVfRAU7qFTNnnY9GUsUQp6RhB6rel",
+      "manifest_file_id": "11VVu2zr6RmAqIk5TZdclwMCqZCh8Vrid",
+      "manifest_sha256": "3fa1f31714bca9d52d7116e8dc9f533ed410750fea9f124f9997deb9ca00d9b7",
+      "folder_id": "18SoaVkloeuueis3fDqRTIjrbUUzaYpF9",
       "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
       "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
       "screenshots": [
@@ -296,21 +309,8 @@
       ],
       "launch_nro": "switch/NHPortNX/NHPort.nro",
       "prev_base_folders": [
-        "1qMNSrpp5EpDeSr7mjaBasstfWNJqSfBq"
+        "1f5_BVfRAU7qFTNnnY9GUsUQp6RhB6rel"
       ]
-    },
-    {
-      "game_id": "Ounce2NX_DKB",
-      "name": "Donkey Kong Bananza (Switch 2)",
-      "version": "0.1.5",
-      "updated_at": "2026-12-16T18:29:37Z",
-      "zip_size": 9615610974,
-      "uncompressed_size": 9615608130,
-      "chunk_count": 3,
-      "manifest_file_id": "1FrFBSeVko1z4_ofjzEhyFo7ZpPh5R7Ly",
-      "manifest_sha256": "d8ed62448d37032fa5274b16e94aca56e0610bd2c10ae99dc65afd0a2ca7ff90",
-      "folder_id": "1qFxTGyVmWeoZ4F6dNuhBpwp_S-zGRTWn",
-      "launch_nro": "switch/ounce2nx/install/Donkey Kong Bananza.nsp"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
