@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T18:04:42Z",
+  "updated_at": "2026-12-16T18:06:05Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -260,46 +260,6 @@
         }
       ],
       "description": "===========================================================\nTÊN GAME: Need for Speed: Most Wanted\nNĂM PHÁT HÀNH: 2012\nTHỂ LOẠI: Đua xe (Racing), Thế giới mở, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nĐược phát triển bởi Criterion Games – cha đẻ dòng game Burnout trứ danh, Need for Speed: Most Wanted (2012) mang đến trải nghiệm đua xe đường phố đầy tự do tại thành phố mở Fairhaven. Trò chơi lược bỏ cốt truyện truyền thống để tập trung hoàn toàn vào tốc độ, những pha va chạm nảy lửa và các màn truy đuổi cảnh sát nghẹt thở. Trên Xbox 360, tựa game ghi điểm nhờ nền đồ họa sắc nét cùng âm thanh động cơ gầm rú chân thực.\n\n[ĐIỂM NỔI BẬT]\n- Sở hữu siêu xe tự do: Hầu hết các mẫu xe đều đỗ sẵn khắp thành phố tại các điểm Jack Spots; chỉ cần tìm thấy là bạn có thể lái ngay mà không cần cày tiền mua.\n- Chinh phục danh sách Most Wanted: Tích lũy điểm Speed Points qua các cuộc đua và thử thách để khiêu chiến, đánh bại 10 tay đua sừng sỏ nhất và chiếm đoạt xe của họ.\n- Lối chơi arcade tốc độ cao: Kết hợp kỹ thuật drift mượt mà, những pha tông hạ đối thủ (Takedown) kịch tính và các cuộc vây bắt quyết liệt từ cảnh sát.\n- Hệ thống cạnh tranh Autolog 2.0: Hiển thị trực tiếp kỷ lục của bạn bè lên bản đồ và biển quảng cáo trong game, tạo động lực phá kỷ lục liên tục."
-    },
-    {
-      "game_id": "Ounce2NX_DKB",
-      "name": "Donkey Kong Bananza (Switch 2)",
-      "version": "v0.1.5",
-      "updated_at": "2026-12-15T20:39:49Z",
-      "zip_size": 8631122317,
-      "uncompressed_size": 9617097754,
-      "chunk_count": 3,
-      "manifest_file_id": "1Y_tkVd8J_kO_LRWAYYHYQBHtfa1-E5fG",
-      "manifest_sha256": "3bbc2bb1f8e97630ced534606a4ca181c399f8eaaf5174c178043b935cf760b8",
-      "folder_id": "1DwyBggEb9Eo3bBCPcIKq8nYdz_vwxf7g",
-      "launch_nro": "Donkey Kong Bananza [NSP]/Donkey Kong Bananza.nsp",
-      "icon_sha256": "d1676d8f3ad15a772637ea73140906af50dc99a140dc1ea2077708e8c1c31b44",
-      "screenshots": [
-        {
-          "file_id": "1J7coQmZE3QOyCSdus0XIiURHKRYL0qyY",
-          "sha256": "85141f549e887b946a21cce06d4440a628137868f733d895c0112fda34869a78",
-          "size": 279345,
-          "cdn_path": "media/Ounce2NX_DKB/shot_1_85141f54.jpg"
-        },
-        {
-          "file_id": "193KukyyQ8D5jyZO6mrDQINwc3In5Aykq",
-          "sha256": "7d0257b943847c28b47bbb063caac7bd75195eac539069dca55401a8fa52bf35",
-          "size": 155554,
-          "cdn_path": "media/Ounce2NX_DKB/shot_2_7d0257b9.jpg"
-        },
-        {
-          "file_id": "1Ns9t0QRe5XD7JX0jJJcx1Ng3JTEIrbLy",
-          "sha256": "999ba00aa36a88034be14fb5ef6ce523fb013d615755f58451aedb0da100506b",
-          "size": 185883,
-          "cdn_path": "media/Ounce2NX_DKB/shot_3_999ba00a.jpg"
-        }
-      ],
-      "description": "===========================================================\nTÊN GAME: Donkey Kong Bananza\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Đi cảnh 3D (3D Platformer), Hành động phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nĐược phát triển bởi đội ngũ đứng sau Super Mario Odyssey, Donkey Kong Bananza đưa chàng khỉ đột biểu tượng của Nintendo vào cuộc phiêu lưu 3D hoàn toàn mới trên hệ máy Switch 2. Đồng hành cùng cô bé Pauline sở hữu giọng hát kỳ diệu, Donkey Kong dấn thân xuống hàng loạt tầng địa chất sâu thẳm dưới lòng đất để truy tìm các viên Banandium Gems và ngăn chặn âm mưu của tập đoàn hắc ám Void Company. Tựa game mang đến thế giới mở đa tầng đầy tự do, nơi sức mạnh cơ bắp và sự phá hủy mở ra vô vàn lối đi sáng tạo.\n\n[ĐIỂM NỔI BẬT]\n- Môi trường phá hủy toàn diện: Hầu hết địa hình đều có thể đập nát, đào xuyên qua hoặc nhổ từng mảng đất đá để ném vào kẻ địch và tự tạo đường đi mới.\n- Biến hình Bananza độc đáo: Nhờ tiếng hát của Pauline, DK có thể hóa thân thành các dạng thú như Ngựa vằn tăng tốc, Đà điểu lướt gió hay Voi hút địa hình để vượt chướng ngại vật.\n- Khám phá tự do đa tầng: Sử dụng kỹ năng vỗ đất (Hand Slap) phát sóng âm sonar để dò tìm hàng trăm viên Banandium Gems và kho báu ẩn giấu.\n- Nâng cấp và giải trí đa dạng: Thu thập ngọc để mở khóa cây kỹ năng mới, hỗ trợ chơi phối hợp 2 người cùng chế độ điêu khắc DK Artist tận dụng tính năng của Joy-Con 2.",
-      "prev_screenshot_batches": [
-        [
-          "1Vxh4FR47_0oke5w7ElMccLxBaL-96FRU"
-        ]
-      ]
     },
     {
       "game_id": "NHPort",
