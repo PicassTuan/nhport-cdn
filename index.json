@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T22:40:40Z",
+  "updated_at": "2026-12-16T22:49:01Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -353,44 +353,6 @@
       "description": "===========================================================\nTÊN GAME: Pro Evolution Soccer 2013 (Xbox 360)\nNĂM PHÁT HÀNH: 2012\nTHỂ LOẠI: Thể thao (Sports), Mô phỏng bóng đá\n===========================================================\n\n[GIỚI THIỆU]\nPro Evolution Soccer 2013 (PES 2013) được cộng đồng game thủ Việt Nam và thế giới xem là một trong những phiên bản bóng đá xuất sắc và đáng nhớ nhất mọi thời đại của Konami. Với lối chơi giàu tốc độ, phản hồi sắc bén và cảm giác rê dắt, sút xa đầy uy lực, PES 2013 tái hiện trọn vẹn thời kỳ hoàng kim của những siêu sao như Cristiano Ronaldo, Lionel Messi, Neymar hay Ibrahimović. Bản port từ hệ máy Xbox 360 mang trải nghiệm sân cỏ huyền thoại này lên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Hệ thống PES FullControl tự do: Kiểm soát hoàn toàn bước đỡ bóng bước một, chuyền chọc khe thủ công và những pha dứt điểm đầy biến hóa.\n- Công nghệ Player ID chân thực: Tái hiện sống động dáng chạy, phong cách xử lý bóng và kỹ năng đặc trưng của các ngôi sao hàng đầu thế giới.\n- Bản quyền UEFA Champions League & Copa Libertadores: Trải nghiệm không khí các giải đấu cấp câu lạc bộ danh giá nhất hành tinh.\n- Chế độ Master League & Become a Legend gây nghiện: Tự tay dẫn dắt câu lạc bộ chinh phục đỉnh cao hoặc hóa thân thành một cầu thủ trẻ vươn tầm huyền thoại."
     },
     {
-      "game_id": "NHPort",
-      "name": "NHPort",
-      "version": "1.4.1",
-      "updated_at": "2026-12-16T20:14:36Z",
-      "zip_size": 820923,
-      "uncompressed_size": 1606552,
-      "chunk_count": 1,
-      "manifest_file_id": "1q8dIOHLjoXdUhRVEEWOtUSNIPXPQeP1x",
-      "manifest_sha256": "b13d967688a9a14dc7c6eb7cea0c31e54a8af32b4257d68a220ffb7b1935f172",
-      "folder_id": "1wHy10wMPD9anKjUycIypN81YgsSTtSfD",
-      "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
-      "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
-      "screenshots": [
-        {
-          "file_id": "1Lt7CVZxBRT0qkyuI-mZu0BHolnTI6Eix",
-          "sha256": "645086ddb270d4bc136ded428747fa5e4db8742f55f8f279098bd10f1146ed6a",
-          "size": 31212,
-          "cdn_path": "media/NHPort/shot_1_645086dd.jpg"
-        },
-        {
-          "file_id": "10sku4553N8hgVYe596AxJSJVliPuOBXA",
-          "sha256": "b69a465a403bab421a2f06746dbcbf2f825f0288562b716242125eae373f378f",
-          "size": 37853,
-          "cdn_path": "media/NHPort/shot_2_b69a465a.jpg"
-        },
-        {
-          "file_id": "1zYcB371h3XSM_nDfyOnOKuN2QTMppRha",
-          "sha256": "8e1ef9cb24facf0c79346153cb01375c616608d46ad3d15b8fe2b92102ea3dce",
-          "size": 24230,
-          "cdn_path": "media/NHPort/shot_3_8e1ef9cb.jpg"
-        }
-      ],
-      "launch_nro": "switch/NHPortNX/NHPort.nro",
-      "prev_base_folders": [
-        "18SoaVkloeuueis3fDqRTIjrbUUzaYpF9"
-      ]
-    },
-    {
       "game_id": "mewgenics-nx",
       "name": "Mewgenics (Switch 2)",
       "version": "0.1.4.1",
@@ -417,6 +379,44 @@
       "folder_id": "1cvimTsj3klDumdLjGS4KgqABSoKaYoxy",
       "launch_nro": "switch/InfiniteFusionAtmosphere.nro",
       "description": "===========================================================\nTÊN GAME: Pokémon Infinite Fusion\nNĂM PHÁT HÀNH: 2015\nTHỂ LOẠI: Nhập vai (RPG), Bắt thú, Chiến thuật theo lượt\n===========================================================\n\n[GIỚI THIỆU]\nPokémon Infinite Fusion là tựa game fan-made nổi tiếng toàn cầu được xây dựng trên nền Pokémon Essentials (RPG Maker XP), cho phép người chơi kết hợp bất kỳ hai loài Pokémon nào để tạo ra hơn 200.000 biến thể lai độc nhất vô nhị. Mỗi Pokémon sau khi dung hợp đều sở hữu ngoại hình, hệ, chỉ số, kỹ năng và bộ chiêu thức pha trộn từ cả hai bản thể gốc, đi kèm kho hàng trăm nghìn sprite vẽ tay cực kỳ sáng tạo từ cộng đồng. Bản port trên Nintendo Switch chạy qua nền tảng mkxp-z giúp bạn mang trọn vẹn thế giới Kanto – Johto mở rộng này đi mọi nơi.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế dung hợp Pokémon tự do: Sử dụng DNA Splicers để lai tạo hai Pokémon bất kỳ thành một cá thể hoàn toàn mới với chỉ số, hệ và kỹ năng kết hợp.\n- Hơn 200.000 tạo hình độc đáo: Tích hợp sẵn gói sprite phong phú do cộng đồng nghệ sĩ vẽ tay, biến mỗi lần tiến hóa hay dung hợp thành một bất ngờ thú vị.\n- Hai vùng đất Kanto & Johto rộng lớn: Khám phá cốt truyện mở rộng qua 16 hội quán, hàng loạt nhiệm vụ phụ, khu vực bí mật và các trận đấu trùm huyền thoại.\n- Chế độ Randomizer & Modern linh hoạt: Tùy biến toàn bộ Pokémon hoang dã, huấn luyện viên và vật phẩm để mỗi lần chơi lại là một hành trình hoàn toàn mới."
+    },
+    {
+      "game_id": "NHPort",
+      "name": "NHPort",
+      "version": "1.4.2",
+      "updated_at": "2026-12-16T22:49:01Z",
+      "zip_size": 825717,
+      "uncompressed_size": 1611280,
+      "chunk_count": 1,
+      "manifest_file_id": "1KIHY93Wz_JqHC69Xdp-zzOND3lorCSoY",
+      "manifest_sha256": "97dd82e18a76c3559085d3e53030e2e49307e2b691cbb747c39643f29319a02a",
+      "folder_id": "1HyvScdWkuxVr5pkZ4t63glihNdxQRKhw",
+      "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
+      "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
+      "screenshots": [
+        {
+          "file_id": "1Lt7CVZxBRT0qkyuI-mZu0BHolnTI6Eix",
+          "sha256": "645086ddb270d4bc136ded428747fa5e4db8742f55f8f279098bd10f1146ed6a",
+          "size": 31212,
+          "cdn_path": "media/NHPort/shot_1_645086dd.jpg"
+        },
+        {
+          "file_id": "10sku4553N8hgVYe596AxJSJVliPuOBXA",
+          "sha256": "b69a465a403bab421a2f06746dbcbf2f825f0288562b716242125eae373f378f",
+          "size": 37853,
+          "cdn_path": "media/NHPort/shot_2_b69a465a.jpg"
+        },
+        {
+          "file_id": "1zYcB371h3XSM_nDfyOnOKuN2QTMppRha",
+          "sha256": "8e1ef9cb24facf0c79346153cb01375c616608d46ad3d15b8fe2b92102ea3dce",
+          "size": 24230,
+          "cdn_path": "media/NHPort/shot_3_8e1ef9cb.jpg"
+        }
+      ],
+      "launch_nro": "switch/NHPortNX/NHPort.nro",
+      "prev_base_folders": [
+        "1wHy10wMPD9anKjUycIypN81YgsSTtSfD"
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
