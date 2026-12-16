@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T20:59:15Z",
+  "updated_at": "2026-12-16T22:40:40Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -403,6 +403,20 @@
       "folder_id": "1jvIrtAQX2eGCC9HAKic-cUd3IxUrsmfQ",
       "launch_nro": "switch/ounce2nx/install/Mewgenics.nsp",
       "description": "===========================================================\nTÊN GAME: Mewgenics\nNĂM PHÁT HÀNH: 2026\nTHỂ LOẠI: Nhập vai chiến thuật theo lượt (Tactical RPG), Roguelike\n===========================================================\n\n[GIỚI THIỆU]\nMewgenics là siêu phẩm nhập vai chiến thuật theo lượt kết hợp yếu tố roguelike và nhân giống mèo độc đáo do bộ đôi Edmund McMillen (cha đẻ The Binding of Isaac) và Tyler Glaiel phát triển. Người chơi thu thập, lai tạo và huấn luyện một đội quân mèo với hàng nghìn đột biến gen, kỹ năng và trang bị kỳ dị để dẫn dắt chúng bước vào những chuyến thám hiểm đầy hiểm nguy. Mỗi quyết định từ chọn giống, ghép đội hình đến tận dụng địa hình trong trận đấu đều tạo nên những tình huống hài hước, bất ngờ và có chiều sâu chiến thuật cực cao.\n\n[ĐIỂM NỔI BẬT]\n- Hệ thống nhân giống và di truyền sâu sắc: Lai tạo các thế hệ mèo mang đặc tính, đột biến ngoại hình và kỹ năng thừa hưởng độc nhất vô nhị.\n- Chiến đấu chiến thuật theo lượt đầy biến hóa: Hơn 1.000 kỹ năng, hàng trăm vật phẩm và môi trường tương tác liên tục tạo ra vô số chuỗi combo sáng tạo.\n- Đa dạng lớp nhân vật (Classes): Xây dựng đội hình 4 mèo theo các vai trò như Fighter, Tank, Mage, Hunter, Cleric... để khắc chế hàng trăm loại quái vật và trùm.\n- Bản port Ounce2NX gọn nhẹ: Chạy trực tiếp trên Nintendo Switch thông qua gói cài NSP tích hợp sẵn, tự động cài đặt biểu tượng ra Home Menu."
+    },
+    {
+      "game_id": "infinitefusion-nx",
+      "name": "Pokemon Infinite Fusion (PC)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-16T22:40:40Z",
+      "zip_size": 5608947966,
+      "uncompressed_size": 5520625952,
+      "chunk_count": 2,
+      "manifest_file_id": "15v3IQThSREaEcmwsCoFYMTYEZJ39z7uD",
+      "manifest_sha256": "682cc6d769a575815320734baeb631ba9fd946e2f8df9cc47dba544502fa3132",
+      "folder_id": "1cvimTsj3klDumdLjGS4KgqABSoKaYoxy",
+      "launch_nro": "switch/InfiniteFusionAtmosphere.nro",
+      "description": "===========================================================\nTÊN GAME: Pokémon Infinite Fusion\nNĂM PHÁT HÀNH: 2015\nTHỂ LOẠI: Nhập vai (RPG), Bắt thú, Chiến thuật theo lượt\n===========================================================\n\n[GIỚI THIỆU]\nPokémon Infinite Fusion là tựa game fan-made nổi tiếng toàn cầu được xây dựng trên nền Pokémon Essentials (RPG Maker XP), cho phép người chơi kết hợp bất kỳ hai loài Pokémon nào để tạo ra hơn 200.000 biến thể lai độc nhất vô nhị. Mỗi Pokémon sau khi dung hợp đều sở hữu ngoại hình, hệ, chỉ số, kỹ năng và bộ chiêu thức pha trộn từ cả hai bản thể gốc, đi kèm kho hàng trăm nghìn sprite vẽ tay cực kỳ sáng tạo từ cộng đồng. Bản port trên Nintendo Switch chạy qua nền tảng mkxp-z giúp bạn mang trọn vẹn thế giới Kanto – Johto mở rộng này đi mọi nơi.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế dung hợp Pokémon tự do: Sử dụng DNA Splicers để lai tạo hai Pokémon bất kỳ thành một cá thể hoàn toàn mới với chỉ số, hệ và kỹ năng kết hợp.\n- Hơn 200.000 tạo hình độc đáo: Tích hợp sẵn gói sprite phong phú do cộng đồng nghệ sĩ vẽ tay, biến mỗi lần tiến hóa hay dung hợp thành một bất ngờ thú vị.\n- Hai vùng đất Kanto & Johto rộng lớn: Khám phá cốt truyện mở rộng qua 16 hội quán, hàng loạt nhiệm vụ phụ, khu vực bí mật và các trận đấu trùm huyền thoại.\n- Chế độ Randomizer & Modern linh hoạt: Tùy biến toàn bộ Pokémon hoang dã, huấn luyện viên và vật phẩm để mỗi lần chơi lại là một hành trình hoàn toàn mới."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
