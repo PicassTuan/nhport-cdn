@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T23:20:52Z",
+  "updated_at": "2026-12-16T23:46:57Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -431,6 +431,20 @@
       "prev_base_folders": [
         "1HyvScdWkuxVr5pkZ4t63glihNdxQRKhw"
       ]
+    },
+    {
+      "game_id": "pokopia-nx",
+      "name": "Pokemon Pokopia (Switch 2)",
+      "version": "0.1.3",
+      "updated_at": "2026-12-16T23:46:57Z",
+      "zip_size": 12425675625,
+      "uncompressed_size": 12425656181,
+      "chunk_count": 4,
+      "manifest_file_id": "14mf6RvAThcPyLhC-KDOdAvArYOdQINJ0",
+      "manifest_sha256": "38b18d1a3b220f3db5003345adf181978010d455a69db71c92b04bb449545f16",
+      "folder_id": "1YAJZGswwlaU7dDeW6FOYuQcHLhivmBbH",
+      "launch_nro": "switch/ounce2nx/install/Pokopia.nsp",
+      "description": "===========================================================\nTÊN GAME: Pokémon Pokopia\nNĂM PHÁT HÀNH: 2026\nTHỂ LOẠI: Mô phỏng đời sống (Life Sim), Xây dựng, Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nPokémon Pokopia là tựa game mô phỏng cuộc sống và xây dựng thị trấn nhẹ nhàng hoàn toàn mới thuộc vũ trụ Pokémon do Game Freak hợp tác cùng Omega Force (Koei Tecmo) phát triển cho Nintendo Switch 2. Người chơi vào vai một chú Ditto biến hình thành con người, đặt chân đến vùng đất hoang sơ để kiến tạo nên một thiên đường yên bình cho các loài Pokémon cùng chung sống. Bằng cách kết bạn và học hỏi kỹ năng từ chính những người bạn Pokémon quanh mình, bạn từng bước cải tạo địa hình, trồng trọt, chế tạo đồ đạc và mở rộng cộng đồng sống động theo nhịp điệu thư giãn.\n\n[ĐIỂM NỔI BẬT]\n- Học kỹ năng trực tiếp từ Pokémon: Tận dụng chiêu thức của các Pokémon như Bulbasaur, Squirtle hay Pikachu để trồng cây, tưới nước, phá đá và tạo hình thế giới.\n- Tự do xây dựng và trang trí hòn đảo: Thu thập tài nguyên, chế tạo nội thất, kiến tạo nhà cửa và thiết kế không gian sống lý tưởng thu hút thêm nhiều loài Pokémon mới.\n- Lối chơi thư giãn đậm chất Life Sim: Chu kỳ ngày – đêm cùng thời tiết thay đổi tự nhiên mang lại cảm giác ấm áp, nhẹ nhàng và dễ gây nghiện.\n- Bản port Ounce2NX tiện lợi: Tích hợp sẵn gói cài NSP tự động cài biểu tượng ra Home Menu trên Nintendo Switch mà không cần thao tác thủ công."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
