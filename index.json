@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T19:26:50Z",
+  "updated_at": "2026-12-16T19:39:49Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -347,6 +347,19 @@
       "folder_id": "1V7sok4TtKzczvJH5P6OstQXbUI3qYMxj",
       "launch_nro": "switch/gow3/gow3_switch.nro",
       "description": "===========================================================\nTÊN GAME: God of War III Remastered\nNĂM PHÁT HÀNH: 2015\nTHỂ LOẠI: Hành động chặt chém (Hack and Slash), Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nGod of War III Remastered là chương kết hoành tráng của bộ ba huyền thoại về Chiến thần Kratos trong thần thoại Hy Lạp, được Santa Monica Studio nâng cấp đồ họa sắc nét từ bản gốc cho hệ máy PlayStation 4. Cưỡi trên lưng các vị thần khổng lồ Titan tiến thẳng lên đỉnh Olympus, Kratos bước vào cuộc báo thù đẫm máu chống lại Zeus cùng toàn bộ chư thần đã phản bội mình. Tựa game nổi tiếng với những màn giao tranh choáng ngợp quy mô sử thi, góc quay điện ảnh mãn nhãn và nhịp độ chiến đấu dồn dập không ngừng nghỉ.\n\n[ĐIỂM NỔI BẬT]\n- Chiến đấu chặt chém tàn bạo và mãn nhãn: Làm chủ cặp song đao Blades of Exile cùng loạt vũ khí thần thánh như Nemean Cestus, Claws of Hades với những chuỗi combo uy lực.\n- Các trận đấu trùm quy mô sử thi: Đối đầu trực diện Poseidon, Hades, Helios, Cronos và Zeus trong những phân đoạn hoành tráng bậc nhất lịch sử game hành động.\n- Đồ họa Remastered nâng cấp sắc nét: Kết cấu bề mặt chi tiết, ánh sáng kịch tính và hiệu ứng chiến trường sống động tái hiện trọn vẹn sự sụp đổ của đỉnh Olympus.\n- Kết hợp giải đố và leo trèo linh hoạt: Đan xen giữa những màn giao tranh rực lửa là các câu đố cơ học thông minh và những pha đu dây, bay lượn đầy kịch tính."
+    },
+    {
+      "game_id": "buckshot_roulette-nx",
+      "name": "Buckshot Roulette",
+      "version": "1.0.1",
+      "updated_at": "2026-12-16T19:39:49Z",
+      "zip_size": 483369601,
+      "uncompressed_size": 799761809,
+      "chunk_count": 1,
+      "manifest_file_id": "1Pvo7jOAgnNHoyOKdnNsuScC7RKXA2mx6",
+      "manifest_sha256": "4f14b351440cc7cf15ff2e4ebc888e6f4ad1a9cac178ad1d9ba1e2b945fb4f96",
+      "folder_id": "1ppMw_bU878CXjh6rztICHtDwoXCaeu26",
+      "launch_nro": "switch/buckshot_roulette/buckshot_roulette.nro"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
