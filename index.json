@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T19:43:48Z",
+  "updated_at": "2026-12-16T20:00:49Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -373,6 +373,19 @@
       "manifest_sha256": "99747fea49f5ec3d403f25bb801e7a22edfecf3db165eb08f718da1b4245146a",
       "folder_id": "1ZWWX69vDPqG5ryhihgsWlwKBdoedIKmQ",
       "launch_nro": "switch/SVPC-NX/SVPC-NX.nro"
+    },
+    {
+      "game_id": "pes13-nx",
+      "name": "PES 2013 (Xbox 360)",
+      "version": "1.0.1",
+      "updated_at": "2026-12-16T20:00:49Z",
+      "zip_size": 6015163127,
+      "uncompressed_size": 6015155065,
+      "chunk_count": 2,
+      "manifest_file_id": "1JeEszcIVyyU_BG94KfvtcnKB4flDmcTV",
+      "manifest_sha256": "e023558dfc55fa0cddf0c295288510d408fdf375a70713a4f464e83654c3a95b",
+      "folder_id": "1fbuNvz8TGoTX6lPgZD9mRN6-QHrME97O",
+      "launch_nro": "switch/pes13-nx/pes13-nx.nro"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
