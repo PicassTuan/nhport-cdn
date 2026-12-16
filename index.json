@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T22:49:01Z",
+  "updated_at": "2026-12-16T23:15:22Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -417,6 +417,20 @@
       "prev_base_folders": [
         "1wHy10wMPD9anKjUycIypN81YgsSTtSfD"
       ]
+    },
+    {
+      "game_id": "ff13-nx",
+      "name": "Final Fantasy XIII (Xbox 360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-16T23:15:22Z",
+      "zip_size": 16012475532,
+      "uncompressed_size": 16012455616,
+      "chunk_count": 5,
+      "manifest_file_id": "1xPoIFhFe-OxSxNIz9gpk-9IqnItWdyGO",
+      "manifest_sha256": "6288f93fd6c33dee07d11fcd0b51aa927780516342cb9a0de34afd52366cf525",
+      "folder_id": "1vkmS3AXxPviAoK9_t2eEjIMVunJo2Hma",
+      "launch_nro": "switch/fnxf_xiii/fnxf_xiii_o3_lto.nro",
+      "description": "===========================================================\nTÊN GAME: Final Fantasy XIII\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Nhập vai Nhật Bản (JRPG), Hành động chiến thuật\n===========================================================\n\n[GIỚI THIỆU]\nFinal Fantasy XIII là phần game chính tuyến nổi tiếng của Square Enix, đưa người chơi bước vào thế giới giả tưởng giàu màu sắc công nghệ giữa thiên đường bay Cocoon và vùng đất hoang dã Gran Pulse. Bạn đồng hành cùng Lightning và nhóm chiến binh bị đánh dấu bởi lời nguyền l'Cie, buộc phải chiến đấu chống lại số phận và lực lượng quân sự Sanctum để cứu lấy những người thân yêu. Với nền đồ họa điện ảnh hoành tráng, cốt truyện kịch tính và bản nhạc nền xuất sắc của Masashi Hamauzu, bản port recomp-nx mang siêu phẩm Xbox 360 này lên máy Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Hệ thống chiến đấu Paradigm Shift tốc độ cao: Linh hoạt chuyển đổi vai trò tổ đội (Commando, Ravager, Medic, Sentinel...) ngay giữa trận đánh để phá giáp (Stagger) kẻ địch.\n- Đồ họa và cắt cảnh điện ảnh đỉnh cao: Tái hiện sống động kiến trúc tương lai của Cocoon cùng những vùng thảo nguyên kỳ vĩ trên Gran Pulse.\n- Hệ thống phát triển Crystarium chuyên sâu: Mở khóa kỹ năng, phép thuật và chỉ số riêng biệt theo từng vai trò chiến đấu của mỗi nhân vật.\n- Triệu hồi thần thú Eidolons đầy uy lực: Gọi ra các sinh vật huyền thoại như Odin, Shiva, Bahamut có thể biến hình chiến đấu trực diện cùng nhân vật."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
