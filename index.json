@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T15:57:18Z",
+  "updated_at": "2026-12-17T16:00:57Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -646,12 +646,12 @@
       "game_id": "NHPort",
       "name": "NHPort",
       "version": "1.5.5",
-      "updated_at": "2026-12-17T15:57:18Z",
-      "zip_size": 834492,
+      "updated_at": "2026-12-17T16:00:57Z",
+      "zip_size": 834496,
       "uncompressed_size": 1627664,
       "chunk_count": 1,
-      "manifest_file_id": "1Z8z_EqquFfr01-Ruc2t0gA63CK9JMvWg",
-      "manifest_sha256": "1cc361184073efad513c077d03270b803e5eade2651e5ca4c2c5b77dc830799a",
+      "manifest_file_id": "1zho0ZA8U8edPteSVGTXOTsdM1Itp3dEs",
+      "manifest_sha256": "8448d7a1fa2fb9b1783b424432dfea6c8b4fe52ee3538a4b75ec602b3055cb83",
       "folder_id": "1h4RMhgLp4m7UWD93uGRTOHMwGEr5R_We",
       "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
       "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
