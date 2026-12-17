@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T06:32:55Z",
+  "updated_at": "2026-12-17T06:35:05Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -391,7 +391,7 @@
       "game_id": "SVPC-NX",
       "name": "Stardew Valley PC (SMAPI)",
       "version": "1.0.0",
-      "updated_at": "2026-12-16T19:43:48Z",
+      "updated_at": "2026-12-17T06:35:05Z",
       "zip_size": 466679823,
       "uncompressed_size": 670921504,
       "chunk_count": 1,
@@ -399,7 +399,28 @@
       "manifest_sha256": "99747fea49f5ec3d403f25bb801e7a22edfecf3db165eb08f718da1b4245146a",
       "folder_id": "1ZWWX69vDPqG5ryhihgsWlwKBdoedIKmQ",
       "launch_nro": "switch/SVPC-NX/SVPC-NX.nro",
-      "description": "===========================================================\nTÊN GAME: Stardew Valley PC (SMAPI Mod)\nNĂM PHÁT HÀNH: 2016\nTHỂ LOẠI: Mô phỏng nông trại (Farming Sim), Nhập vai (RPG)\n===========================================================\n\n[GIỚI THIỆU]\nStardew Valley là tựa game mô phỏng cuộc sống nông trại và nhập vai kinh điển của ConcernedApe, nơi bạn rời bỏ cuộc sống văn phòng ngột ngạt để thừa kế mảnh nông trại cũ của ông nội tại thung lũng Pelican. Bản port SVPC-NX đưa phiên bản PC chạy trên nền .NET/Mono lên thẳng máy Nintendo Switch, đặc biệt tích hợp sẵn SMAPI (Stardew Modding API) giúp người chơi dễ dàng cài đặt và trải nghiệm kho mod PC khổng lồ ngay trên máy cầm tay.\n\n[ĐIỂM NỔI BẬT]\n- Hỗ trợ cài mod PC qua SMAPI: Tích hợp sẵn StardewModdingAPI và SwitchHelper, cho phép chạy các bản mod mở rộng nội dung, giao diện và tiện ích từ cộng đồng PC.\n- Xây dựng nông trại tự do: Trồng trọt theo bốn mùa, chăn nuôi gia súc, chế biến nông sản, câu cá và thiết kế trang trại mơ ước theo phong cách riêng.\n- Khám phá hang động và chiến đấu: Chinh phục các hầm mỏ chứa đầy quái vật và khoáng sản quý hiếm để nâng cấp công cụ, vũ khí.\n- Cộng đồng thị trấn sống động: Kết bạn, tham gia lễ hội theo mùa, hoàn thành nhà văn hóa cộng đồng và kết hôn cùng hơn 30 cư dân cá tính tại Pelican Town."
+      "description": "===========================================================\nTÊN GAME: Stardew Valley PC (SMAPI Mod)\nNĂM PHÁT HÀNH: 2016\nTHỂ LOẠI: Mô phỏng nông trại (Farming Sim), Nhập vai (RPG)\n===========================================================\n\n[GIỚI THIỆU]\nStardew Valley là tựa game mô phỏng cuộc sống nông trại và nhập vai kinh điển của ConcernedApe, nơi bạn rời bỏ cuộc sống văn phòng ngột ngạt để thừa kế mảnh nông trại cũ của ông nội tại thung lũng Pelican. Bản port SVPC-NX đưa phiên bản PC chạy trên nền .NET/Mono lên thẳng máy Nintendo Switch, đặc biệt tích hợp sẵn SMAPI (Stardew Modding API) giúp người chơi dễ dàng cài đặt và trải nghiệm kho mod PC khổng lồ ngay trên máy cầm tay.\n\n[ĐIỂM NỔI BẬT]\n- Hỗ trợ cài mod PC qua SMAPI: Tích hợp sẵn StardewModdingAPI và SwitchHelper, cho phép chạy các bản mod mở rộng nội dung, giao diện và tiện ích từ cộng đồng PC.\n- Xây dựng nông trại tự do: Trồng trọt theo bốn mùa, chăn nuôi gia súc, chế biến nông sản, câu cá và thiết kế trang trại mơ ước theo phong cách riêng.\n- Khám phá hang động và chiến đấu: Chinh phục các hầm mỏ chứa đầy quái vật và khoáng sản quý hiếm để nâng cấp công cụ, vũ khí.\n- Cộng đồng thị trấn sống động: Kết bạn, tham gia lễ hội theo mùa, hoàn thành nhà văn hóa cộng đồng và kết hôn cùng hơn 30 cư dân cá tính tại Pelican Town.",
+      "icon_sha256": "54cea429b5e11c7853492be8b3f120077da7f0e5576be50546a15263eb000378",
+      "screenshots": [
+        {
+          "file_id": "12f0eUqFv4Nm8W-FzCLNDLX21K9taoeZG",
+          "sha256": "f3f375065d6b93cb9c555673b0d21c1f49fbd26bf2a2ab0a3b95b2abd265b8c1",
+          "size": 210678,
+          "cdn_path": "media/SVPC-NX/shot_1_f3f37506.jpg"
+        },
+        {
+          "file_id": "17RxAU0tS0AR6gbxB8DdWfrWZwzFnDN-e",
+          "sha256": "8b9298d68f6dfb339cc6c343e321e02091806d8c9105ca8a3979b7c19f529a4a",
+          "size": 337582,
+          "cdn_path": "media/SVPC-NX/shot_2_8b9298d6.jpg"
+        },
+        {
+          "file_id": "1AACzh4Qy-JAV2WpsPm5hHnrN5tZV8MCv",
+          "sha256": "5890c612e222e871741231b1d9f4ca914e0354c69f90c7aba3a548a046de2101",
+          "size": 369388,
+          "cdn_path": "media/SVPC-NX/shot_3_5890c612.jpg"
+        }
+      ]
     },
     {
       "game_id": "pes13-nx",
@@ -576,10 +597,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "990f4ba6271784c6a77c7d9204295bd32e07a543478174eb876e25b3b25a0676",
-    "size": 453503,
-    "updated_at": "2026-12-17T06:32:31Z",
-    "cdn_path": "icons/icons_990f4ba6.zip"
+    "sha256": "39520fe41eb47156e7b02dc25f6a9189e73a213f5cc9b377144e5aca1ebb106b",
+    "size": 480671,
+    "updated_at": "2026-12-17T06:34:41Z",
+    "cdn_path": "icons/icons_39520fe4.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
