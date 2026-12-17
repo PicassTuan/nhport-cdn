@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T13:18:30Z",
+  "updated_at": "2026-12-17T13:25:03Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -611,7 +611,7 @@
       "game_id": "mario-tennis-fever-nx",
       "name": "Mario Tennis Fever (Switch 2)",
       "version": "0.1.1",
-      "updated_at": "2026-12-17T13:18:30Z",
+      "updated_at": "2026-12-17T13:25:03Z",
       "zip_size": 9053407784,
       "uncompressed_size": 9175120982,
       "chunk_count": 3,
@@ -623,22 +623,22 @@
       "icon_sha256": "40eaac91b5dd0abb0d4381fee06b815ef4dd2240c0613688077bf520c4e6818a",
       "screenshots": [
         {
-          "file_id": "1jhT1H78D_oDGNhbn3IYs2_gmld6rcvRQ",
-          "sha256": "7845469a203aef4594577859ff1422e9beb35e051064310a0145f8286319dfef",
-          "size": 593257,
-          "cdn_path": "media/mario-tennis-fever-nx/shot_1_7845469a.jpg"
+          "file_id": "16AQuNL3Ss61bV61q2kcBep0sUTMbtpky",
+          "sha256": "cb126cee76eb59f4375f58510aebe43cdb1cd0c404b334497061c90411a65099",
+          "size": 548946,
+          "cdn_path": "media/mario-tennis-fever-nx/shot_1_cb126cee.jpg"
         },
         {
-          "file_id": "1jS2yHGwV4fPV42BmvHFxb5oHIM-qgazN",
-          "sha256": "f815306e4eba42c8e91f90b9c98efd5a6aa0f64dd3b87434828535b5c1ff8508",
-          "size": 503588,
-          "cdn_path": "media/mario-tennis-fever-nx/shot_2_f815306e.jpg"
+          "file_id": "1GqaQm7W9V6r1eB8QTZPgj_eys_1hA2l2",
+          "sha256": "4e30a5583488bae330af0853a73ca5f424b7a80a7da0b617c60a2e7f2bc5f667",
+          "size": 324164,
+          "cdn_path": "media/mario-tennis-fever-nx/shot_2_4e30a558.jpg"
         },
         {
-          "file_id": "18-f97qWPpc-FjFU66d2B-pDCh2HSvc0-",
-          "sha256": "6531ab10b2ec9aa1f0d3bab90db191b73aa85200d8d1b2e05d2949df424a70c7",
-          "size": 527725,
-          "cdn_path": "media/mario-tennis-fever-nx/shot_3_6531ab10.jpg"
+          "file_id": "1CARqRZejbPnBoI-wcz9MOSx8DYyNd9g3",
+          "sha256": "cbd8463b4bd052876e8c65936cefb6cee2e2b620f9ba9f5ce1cda84b6c582515",
+          "size": 324343,
+          "cdn_path": "media/mario-tennis-fever-nx/shot_3_cbd8463b.jpg"
         }
       ]
     },
