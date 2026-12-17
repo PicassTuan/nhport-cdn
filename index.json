@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T06:39:41Z",
+  "updated_at": "2026-12-17T06:40:40Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -426,7 +426,7 @@
       "game_id": "pes13-nx",
       "name": "PES 2013 (Xbox 360)",
       "version": "1.0.1",
-      "updated_at": "2026-12-16T20:00:49Z",
+      "updated_at": "2026-12-17T06:40:40Z",
       "zip_size": 6015163127,
       "uncompressed_size": 6015155065,
       "chunk_count": 2,
@@ -434,7 +434,28 @@
       "manifest_sha256": "e023558dfc55fa0cddf0c295288510d408fdf375a70713a4f464e83654c3a95b",
       "folder_id": "1fbuNvz8TGoTX6lPgZD9mRN6-QHrME97O",
       "launch_nro": "switch/pes13-nx/pes13-nx.nro",
-      "description": "===========================================================\nTÊN GAME: Pro Evolution Soccer 2013 (Xbox 360)\nNĂM PHÁT HÀNH: 2012\nTHỂ LOẠI: Thể thao (Sports), Mô phỏng bóng đá\n===========================================================\n\n[GIỚI THIỆU]\nPro Evolution Soccer 2013 (PES 2013) được cộng đồng game thủ Việt Nam và thế giới xem là một trong những phiên bản bóng đá xuất sắc và đáng nhớ nhất mọi thời đại của Konami. Với lối chơi giàu tốc độ, phản hồi sắc bén và cảm giác rê dắt, sút xa đầy uy lực, PES 2013 tái hiện trọn vẹn thời kỳ hoàng kim của những siêu sao như Cristiano Ronaldo, Lionel Messi, Neymar hay Ibrahimović. Bản port từ hệ máy Xbox 360 mang trải nghiệm sân cỏ huyền thoại này lên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Hệ thống PES FullControl tự do: Kiểm soát hoàn toàn bước đỡ bóng bước một, chuyền chọc khe thủ công và những pha dứt điểm đầy biến hóa.\n- Công nghệ Player ID chân thực: Tái hiện sống động dáng chạy, phong cách xử lý bóng và kỹ năng đặc trưng của các ngôi sao hàng đầu thế giới.\n- Bản quyền UEFA Champions League & Copa Libertadores: Trải nghiệm không khí các giải đấu cấp câu lạc bộ danh giá nhất hành tinh.\n- Chế độ Master League & Become a Legend gây nghiện: Tự tay dẫn dắt câu lạc bộ chinh phục đỉnh cao hoặc hóa thân thành một cầu thủ trẻ vươn tầm huyền thoại."
+      "description": "===========================================================\nTÊN GAME: Pro Evolution Soccer 2013 (Xbox 360)\nNĂM PHÁT HÀNH: 2012\nTHỂ LOẠI: Thể thao (Sports), Mô phỏng bóng đá\n===========================================================\n\n[GIỚI THIỆU]\nPro Evolution Soccer 2013 (PES 2013) được cộng đồng game thủ Việt Nam và thế giới xem là một trong những phiên bản bóng đá xuất sắc và đáng nhớ nhất mọi thời đại của Konami. Với lối chơi giàu tốc độ, phản hồi sắc bén và cảm giác rê dắt, sút xa đầy uy lực, PES 2013 tái hiện trọn vẹn thời kỳ hoàng kim của những siêu sao như Cristiano Ronaldo, Lionel Messi, Neymar hay Ibrahimović. Bản port từ hệ máy Xbox 360 mang trải nghiệm sân cỏ huyền thoại này lên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Hệ thống PES FullControl tự do: Kiểm soát hoàn toàn bước đỡ bóng bước một, chuyền chọc khe thủ công và những pha dứt điểm đầy biến hóa.\n- Công nghệ Player ID chân thực: Tái hiện sống động dáng chạy, phong cách xử lý bóng và kỹ năng đặc trưng của các ngôi sao hàng đầu thế giới.\n- Bản quyền UEFA Champions League & Copa Libertadores: Trải nghiệm không khí các giải đấu cấp câu lạc bộ danh giá nhất hành tinh.\n- Chế độ Master League & Become a Legend gây nghiện: Tự tay dẫn dắt câu lạc bộ chinh phục đỉnh cao hoặc hóa thân thành một cầu thủ trẻ vươn tầm huyền thoại.",
+      "icon_sha256": "727201c94d553e51af36d37bda99781c0dc88e487ad89834e4e0a8cf02db9b0f",
+      "screenshots": [
+        {
+          "file_id": "1ldpwPFESDhLS_Xd3rJuc7iTvJpvXdL9O",
+          "sha256": "a57cb0a9ab32d6321fe0e506ce63369faced6453a88db26efbe1dc3b31caa246",
+          "size": 190403,
+          "cdn_path": "media/pes13-nx/shot_1_a57cb0a9.jpg"
+        },
+        {
+          "file_id": "1-nQXt_z_v5yJTu0M1KVWynA6RHZYwPXG",
+          "sha256": "3e674e159e2d9c4fe3c69f33392ff0743b8c5de1e4cad4854d175a1965ddd1e1",
+          "size": 155815,
+          "cdn_path": "media/pes13-nx/shot_2_3e674e15.jpg"
+        },
+        {
+          "file_id": "1bB0rGPN145ThS1zAkhJAq9JEox1KzdPh",
+          "sha256": "8f0c7424d2836f545f197717be49c8f7e57a0480af2c9d55cd63b75db30f394d",
+          "size": 131965,
+          "cdn_path": "media/pes13-nx/shot_3_8f0c7424.jpg"
+        }
+      ]
     },
     {
       "game_id": "mewgenics-nx",
@@ -628,10 +649,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "3803defc238ffb5abe1cd7a103aeab5307b3db2a1db3a6a555f880a2e665f8d5",
-    "size": 542619,
-    "updated_at": "2026-12-17T06:38:06Z",
-    "cdn_path": "icons/icons_3803defc.zip"
+    "sha256": "ffcfc442d55997b27c8419f8089f2d5c46888edd5dc6e4287bf67de98b3e1c77",
+    "size": 577183,
+    "updated_at": "2026-12-17T06:40:16Z",
+    "cdn_path": "icons/icons_ffcfc442.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
