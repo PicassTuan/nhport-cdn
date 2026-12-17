@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T13:14:14Z",
+  "updated_at": "2026-12-17T13:18:30Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -611,7 +611,7 @@
       "game_id": "mario-tennis-fever-nx",
       "name": "Mario Tennis Fever (Switch 2)",
       "version": "0.1.1",
-      "updated_at": "2026-12-17T12:19:23Z",
+      "updated_at": "2026-12-17T13:18:30Z",
       "zip_size": 9053407784,
       "uncompressed_size": 9175120982,
       "chunk_count": 3,
@@ -619,7 +619,28 @@
       "manifest_sha256": "e7d2155fef54f788e1bacab585d41a30997598ddc97a48516c7190ca4c3634bf",
       "folder_id": "1vcqKPikR_3Q_YMvGObzXfK_IJz8aCP0i",
       "launch_nro": "switch/ounce2nx/install/Mario Tennis Fever.nsp",
-      "description": "===========================================================\nTÊN GAME: Mario Tennis Fever\nNĂM PHÁT HÀNH: 2026\nTHỂ LOẠI: Thể thao (Sports), Quần vợt Arcade\n===========================================================\n\n[GIỚI THIỆU]\nMario Tennis Fever là phần game quần vợt tốc độ cao mới nhất thuộc vũ trụ Mario do Camelot Software Planning phát triển cho Nintendo Switch 2. Người chơi nhập vai Mario, Luigi, Peach, Bowser cùng dàn nhân vật quen thuộc bước vào những trận cầu rực lửa với nhịp độ dồn dập, kết hợp kỹ thuật đánh bóng chuẩn xác cùng các tuyệt chiêu Fever độc đáo có khả năng lật ngược thế cờ chỉ trong tích tắc. Với hệ thống sân đấu đa dạng hiệu ứng môi trường và nhiều chế độ thi đấu đơn lẫn nhiều người chơi, tựa game mang đến trải nghiệm giải trí sôi động và giàu tính cạnh tranh.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Fever Rackets bùng nổ: Tích lũy thanh năng lượng qua chuỗi đánh bóng liên hoàn để kích hoạt cú đánh đặc biệt tạo hiệu ứng băng, lửa hoặc chướng ngại vật ngay trên sân.\n- Dàn nhân vật đông đảo nhất dòng game: Quy tụ hàng chục nhân vật quen thuộc với chỉ số tốc độ, sức mạnh, xoáy bóng và phong cách thi đấu riêng biệt.\n- Chế độ chơi đa dạng: Tham gia giải đấu Tournament, chế độ phiêu lưu cốt truyện, các thử thách kỹ năng và đấu đối kháng cục bộ vui nhộn cùng bạn bè.\n- Bản port Ounce2NX gọn nhẹ: Tích hợp sẵn gói cài NSP tự động tạo biểu tượng trò chơi trực tiếp ra Home Menu trên Nintendo Switch."
+      "description": "===========================================================\nTÊN GAME: Mario Tennis Fever\nNĂM PHÁT HÀNH: 2026\nTHỂ LOẠI: Thể thao (Sports), Quần vợt Arcade\n===========================================================\n\n[GIỚI THIỆU]\nMario Tennis Fever là phần game quần vợt tốc độ cao mới nhất thuộc vũ trụ Mario do Camelot Software Planning phát triển cho Nintendo Switch 2. Người chơi nhập vai Mario, Luigi, Peach, Bowser cùng dàn nhân vật quen thuộc bước vào những trận cầu rực lửa với nhịp độ dồn dập, kết hợp kỹ thuật đánh bóng chuẩn xác cùng các tuyệt chiêu Fever độc đáo có khả năng lật ngược thế cờ chỉ trong tích tắc. Với hệ thống sân đấu đa dạng hiệu ứng môi trường và nhiều chế độ thi đấu đơn lẫn nhiều người chơi, tựa game mang đến trải nghiệm giải trí sôi động và giàu tính cạnh tranh.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Fever Rackets bùng nổ: Tích lũy thanh năng lượng qua chuỗi đánh bóng liên hoàn để kích hoạt cú đánh đặc biệt tạo hiệu ứng băng, lửa hoặc chướng ngại vật ngay trên sân.\n- Dàn nhân vật đông đảo nhất dòng game: Quy tụ hàng chục nhân vật quen thuộc với chỉ số tốc độ, sức mạnh, xoáy bóng và phong cách thi đấu riêng biệt.\n- Chế độ chơi đa dạng: Tham gia giải đấu Tournament, chế độ phiêu lưu cốt truyện, các thử thách kỹ năng và đấu đối kháng cục bộ vui nhộn cùng bạn bè.\n- Bản port Ounce2NX gọn nhẹ: Tích hợp sẵn gói cài NSP tự động tạo biểu tượng trò chơi trực tiếp ra Home Menu trên Nintendo Switch.",
+      "icon_sha256": "40eaac91b5dd0abb0d4381fee06b815ef4dd2240c0613688077bf520c4e6818a",
+      "screenshots": [
+        {
+          "file_id": "1jhT1H78D_oDGNhbn3IYs2_gmld6rcvRQ",
+          "sha256": "7845469a203aef4594577859ff1422e9beb35e051064310a0145f8286319dfef",
+          "size": 593257,
+          "cdn_path": "media/mario-tennis-fever-nx/shot_1_7845469a.jpg"
+        },
+        {
+          "file_id": "1jS2yHGwV4fPV42BmvHFxb5oHIM-qgazN",
+          "sha256": "f815306e4eba42c8e91f90b9c98efd5a6aa0f64dd3b87434828535b5c1ff8508",
+          "size": 503588,
+          "cdn_path": "media/mario-tennis-fever-nx/shot_2_f815306e.jpg"
+        },
+        {
+          "file_id": "18-f97qWPpc-FjFU66d2B-pDCh2HSvc0-",
+          "sha256": "6531ab10b2ec9aa1f0d3bab90db191b73aa85200d8d1b2e05d2949df424a70c7",
+          "size": 527725,
+          "cdn_path": "media/mario-tennis-fever-nx/shot_3_6531ab10.jpg"
+        }
+      ]
     },
     {
       "game_id": "NHPort",
@@ -663,10 +684,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "ffcfc442d55997b27c8419f8089f2d5c46888edd5dc6e4287bf67de98b3e1c77",
-    "size": 577183,
-    "updated_at": "2026-12-17T06:40:16Z",
-    "cdn_path": "icons/icons_ffcfc442.zip"
+    "sha256": "4dc4df4cb8fd86d5b9918ba68efd85b04fcd7f6289402043a8451740a11228a8",
+    "size": 647415,
+    "updated_at": "2026-12-17T13:18:05Z",
+    "cdn_path": "icons/icons_4dc4df4c.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
