@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T04:25:51Z",
+  "updated_at": "2026-12-17T05:06:18Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -419,7 +419,7 @@
       "game_id": "mewgenics-nx",
       "name": "Mewgenics (Switch 2)",
       "version": "0.1.4.1",
-      "updated_at": "2026-12-17T04:25:51Z",
+      "updated_at": "2026-12-17T05:06:18Z",
       "zip_size": 5609195571,
       "uncompressed_size": 5603353357,
       "chunk_count": 2,
@@ -431,19 +431,19 @@
       "icon_sha256": "0d2164d77a32db13245ec69953a396ca81a3c01d9c238f5f5add42d5b3911e42",
       "screenshots": [
         {
-          "file_id": "1AFELRLklNA327sCsm-gEv3RPzj-UU65z",
+          "file_id": "1IwLZifNlIEm7lrEM01MPX6K1VnhR-8al",
           "sha256": "6e06c71852e16d573242e386cdad72f0bda9621688622a94375250cb5b75c21e",
           "size": 161055,
           "cdn_path": "media/mewgenics-nx/shot_1_6e06c718.jpg"
         },
         {
-          "file_id": "1G3ZkAp_YeryNOpXSp3nYA5XJM6Vgl0XH",
+          "file_id": "1lWGQr8S8lMy2pADPJ9Ow6PyVu3yCFs3-",
           "sha256": "e11093cd43b21d55bae6a751bcfa922db8acc034a911b9c49aac8cef9f97d15a",
           "size": 172805,
           "cdn_path": "media/mewgenics-nx/shot_2_e11093cd.jpg"
         },
         {
-          "file_id": "1hdqCIJwlhSkAa-Li8rjoEfciIy06noth",
+          "file_id": "1J1w-2QxjDsQRBrf3sJsxqL8KYYlvVepn",
           "sha256": "9a704b0d46158b850730f4672be86273ae747b069d22c63d15e84ae55ba74809",
           "size": 199279,
           "cdn_path": "media/mewgenics-nx/shot_3_9a704b0d.jpg"
@@ -555,10 +555,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "44d843c36fab4c30b271a60858b9c482976b1482d34f21876278ba26393c8528",
+    "sha256": "9af1e7143596ae0c7604989f2918b57b4af04c4299e13d089876b2000a137655",
     "size": 407361,
-    "updated_at": "2026-12-17T04:25:23Z",
-    "cdn_path": "icons/icons_44d843c3.zip"
+    "updated_at": "2026-12-17T05:05:44Z",
+    "cdn_path": "icons/icons_9af1e714.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
