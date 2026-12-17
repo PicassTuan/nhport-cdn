@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T06:40:40Z",
+  "updated_at": "2026-12-17T07:17:21Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -564,9 +564,9 @@
     },
     {
       "game_id": "pokopia-nx",
-      "name": "Pokemon Pokopia (Switch 2)",
+      "name": "Pokemon Pokopia (Switch 2) [VH]",
       "version": "3.0.0",
-      "updated_at": "2026-12-17T06:39:41Z",
+      "updated_at": "2026-12-17T07:17:21Z",
       "zip_size": 12425675625,
       "uncompressed_size": 12425656181,
       "chunk_count": 4,
