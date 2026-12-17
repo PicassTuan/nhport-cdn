@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T16:09:02Z",
+  "updated_at": "2026-12-17T16:13:00Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -679,15 +679,30 @@
       "prev_base_folders": [
         "1h4RMhgLp4m7UWD93uGRTOHMwGEr5R_We"
       ]
+    },
+    {
+      "game_id": "nhport-beta",
+      "name": "NHPort Beta (Test)",
+      "version": "v1.6.0-b1",
+      "updated_at": "2026-12-17T16:12:52Z",
+      "zip_size": 834768,
+      "uncompressed_size": 1627664,
+      "chunk_count": 1,
+      "manifest_file_id": "1f4XWJDrDzG0XLPg0kP3uwuK2YnvieB2-",
+      "manifest_sha256": "8f34f9bfd2e1313314c3ebeef12b94c57ed7f9b68db4af10f6479481dc6c99ba",
+      "folder_id": "1OWLzYOYKfkKOpKeUbQvwkm2Kv5DKGSF0",
+      "launch_nro": "switch/NHPortBeta/NHPortBeta.nro",
+      "description": "===========================================================\r\nTÊN GAME: NHPort Beta (Test)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Ứng dụng Homebrew / Thử nghiệm (Store Beta)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNHPort Beta là phiên bản thử nghiệm riêng biệt của kho tải game port NHPort dành cho Nintendo Switch, được cài đặt độc lập tại thư mục /switch/NHPortBeta/NHPortBeta.nro để kiểm thử các cải tiến tốc độ tải, tối ưu giao diện và cơ chế luồng mạng mới mà hoàn toàn không ảnh hưởng hay ghi đè bản NHPort ổn định.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cài đặt song song an toàn: Tách biệt hoàn toàn khỏi NHPort bản chính thức và dùng chung bộ đệm icon/danh sách game đã cài.\r\n- Luồng tải keep-alive thích ứng: Ưu tiên kênh API chính với cửa sổ 16 MiB giữ kết nối và tự hạ bậc khi máy chủ giới hạn băng thông.\r\n- Bộ đếm thời gian đầy đủ: Hiển thị đồng thời thời gian Đã chạy và ước tính Còn lại cùng tốc độ làm mượt 3 giây.\r\n- Tự động cập nhật riêng kênh Beta: Nhận bản thử nghiệm mới liên tục mà không xung đột với nhánh ổn định.",
+      "icon_sha256": "a004880bd98579bcdf6772e5f2a39f42adc5ba2204676f534fe6c9be502b2a41"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "4dc4df4cb8fd86d5b9918ba68efd85b04fcd7f6289402043a8451740a11228a8",
-    "size": 647415,
-    "updated_at": "2026-12-17T13:18:05Z",
-    "cdn_path": "icons/icons_4dc4df4c.zip"
+    "sha256": "315dabc1a0da0b9414c2789f1295c136e136e2a416bb0d7d061c8e26966c76ad",
+    "size": 677123,
+    "updated_at": "2026-12-17T16:12:56Z",
+    "cdn_path": "icons/icons_315dabc1.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
