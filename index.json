@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T23:46:57Z",
+  "updated_at": "2026-12-17T02:49:00Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -314,7 +314,7 @@
       "game_id": "buckshot_roulette-nx",
       "name": "Buckshot Roulette (PC)",
       "version": "1.0.1",
-      "updated_at": "2026-12-16T20:02:40Z",
+      "updated_at": "2026-12-17T02:49:00Z",
       "zip_size": 483369601,
       "uncompressed_size": 799761809,
       "chunk_count": 1,
@@ -322,7 +322,28 @@
       "manifest_sha256": "4f14b351440cc7cf15ff2e4ebc888e6f4ad1a9cac178ad1d9ba1e2b945fb4f96",
       "folder_id": "1ppMw_bU878CXjh6rztICHtDwoXCaeu26",
       "launch_nro": "switch/buckshot_roulette/buckshot_roulette.nro",
-      "description": "===========================================================\nTÊN GAME: Buckshot Roulette\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Kinh dị tâm lý (Psychological Horror), Chiến thuật\n===========================================================\n\n[GIỚI THIỆU]\nBuckshot Roulette là tựa game kinh dị sinh tồn độc lập đầy ám ảnh do Mike Klubnika phát triển, tái hiện trò chơi cò quay Nga kinh điển nhưng thay súng lục bằng khẩu shotgun 12-gauge đầy uy lực. Bối cảnh diễn ra trong hộp đêm ngầm u tối với bầu không khí công nghiệp ngột ngạt, nơi bạn ngồi đối diện với gã Dealer bí ẩn và đặt cược chính mạng sống của mình qua từng phát đạn. Sự kết hợp giữa yếu tố may rủi, tính toán xác suất và chiến thuật sử dụng vật phẩm khiến mỗi ván đấu luôn căng thẳng đến nghẹt thở.\n\n[ĐIỂM NỔI BẬT]\n- Trò chơi sinh tử đầy tính toán: Ghi nhớ số lượng đạn thật và đạn giả trong băng để quyết định bắn đối thủ hay tự bắn mình nhằm giữ lượt đi.\n- Hệ thống vật phẩm chiến thuật đa dạng: Tận dụng kính lúp soi đạn, còng tay khóa lượt, cưa nòng nhân đôi sát thương, bia đẩy đạn hay thuốc lá hồi máu để xoay chuyển cục diện.\n- Chế độ Double or Nothing kịch tính: Sau khi đánh bại Dealer, thử vận may nhân đôi điểm thưởng qua chuỗi ván đấu vô tận ngày càng khó lường.\n- Bầu không khí Lo-Fi kinh dị đặc trưng: Đồ họa phong cách retro u ám kết hợp nhạc nền điện tử dồn dập tạo nên sức hút khó cưỡng."
+      "description": "===========================================================\nTÊN GAME: Buckshot Roulette\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Kinh dị tâm lý (Psychological Horror), Chiến thuật\n===========================================================\n\n[GIỚI THIỆU]\nBuckshot Roulette là tựa game kinh dị sinh tồn độc lập đầy ám ảnh do Mike Klubnika phát triển, tái hiện trò chơi cò quay Nga kinh điển nhưng thay súng lục bằng khẩu shotgun 12-gauge đầy uy lực. Bối cảnh diễn ra trong hộp đêm ngầm u tối với bầu không khí công nghiệp ngột ngạt, nơi bạn ngồi đối diện với gã Dealer bí ẩn và đặt cược chính mạng sống của mình qua từng phát đạn. Sự kết hợp giữa yếu tố may rủi, tính toán xác suất và chiến thuật sử dụng vật phẩm khiến mỗi ván đấu luôn căng thẳng đến nghẹt thở.\n\n[ĐIỂM NỔI BẬT]\n- Trò chơi sinh tử đầy tính toán: Ghi nhớ số lượng đạn thật và đạn giả trong băng để quyết định bắn đối thủ hay tự bắn mình nhằm giữ lượt đi.\n- Hệ thống vật phẩm chiến thuật đa dạng: Tận dụng kính lúp soi đạn, còng tay khóa lượt, cưa nòng nhân đôi sát thương, bia đẩy đạn hay thuốc lá hồi máu để xoay chuyển cục diện.\n- Chế độ Double or Nothing kịch tính: Sau khi đánh bại Dealer, thử vận may nhân đôi điểm thưởng qua chuỗi ván đấu vô tận ngày càng khó lường.\n- Bầu không khí Lo-Fi kinh dị đặc trưng: Đồ họa phong cách retro u ám kết hợp nhạc nền điện tử dồn dập tạo nên sức hút khó cưỡng.",
+      "icon_sha256": "1f3c4a95d77392fab9c4b1c6a33255bd11f48e6e4051d89c5d35a73985f38e12",
+      "screenshots": [
+        {
+          "file_id": "17E5w7lxtrAfREnaG3EwCqV-GqTmnDKuf",
+          "sha256": "f739f7d96f98ec389b3271239f1cd50045a02bcc91eb0fb5cca93d0f1dae7445",
+          "size": 130191,
+          "cdn_path": "media/buckshot_roulette-nx/shot_1_f739f7d9.jpg"
+        },
+        {
+          "file_id": "1X_gOJg6vCT0YO-Jx5P8u07HBRKsePZbV",
+          "sha256": "1239b0159ac9dd2dffe95e13bc031e2f0ca35e1e640d41f55a9168cad33c9f8f",
+          "size": 136448,
+          "cdn_path": "media/buckshot_roulette-nx/shot_2_1239b015.jpg"
+        },
+        {
+          "file_id": "13V42KmMXE66E5FKz7qxZO1bm92YPTCTY",
+          "sha256": "f97c08496d9d9eb5e636ca72e3b367c83c146c8d7308d506d0e63e94deb2f8c5",
+          "size": 249841,
+          "cdn_path": "media/buckshot_roulette-nx/shot_3_f97c0849.jpg"
+        }
+      ]
     },
     {
       "game_id": "SVPC-NX",
@@ -450,10 +471,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "335636ba765967f25f48b3e08121f49d67ddb4a39970d8501e8d2b8f9476dc36",
-    "size": 277198,
-    "updated_at": "2026-12-16T18:55:38Z",
-    "cdn_path": "icons/icons_335636ba.zip"
+    "sha256": "a945720dfe9386288976e0ecf79d17055c4c7cb68bce4c46f380ad3363cbd6a4",
+    "size": 300769,
+    "updated_at": "2026-12-17T02:48:29Z",
+    "cdn_path": "icons/icons_a945720d.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
