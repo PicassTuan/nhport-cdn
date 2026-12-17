@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T04:22:55Z",
+  "updated_at": "2026-12-17T04:25:51Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -419,7 +419,7 @@
       "game_id": "mewgenics-nx",
       "name": "Mewgenics (Switch 2)",
       "version": "0.1.4.1",
-      "updated_at": "2026-12-16T20:59:15Z",
+      "updated_at": "2026-12-17T04:25:51Z",
       "zip_size": 5609195571,
       "uncompressed_size": 5603353357,
       "chunk_count": 2,
@@ -427,7 +427,28 @@
       "manifest_sha256": "398fba0c0f8e08c9b2cf63065d2fb2f210fe260eddc327b155352284884d2a4f",
       "folder_id": "1jvIrtAQX2eGCC9HAKic-cUd3IxUrsmfQ",
       "launch_nro": "switch/ounce2nx/install/Mewgenics.nsp",
-      "description": "===========================================================\nTÊN GAME: Mewgenics\nNĂM PHÁT HÀNH: 2026\nTHỂ LOẠI: Nhập vai chiến thuật theo lượt (Tactical RPG), Roguelike\n===========================================================\n\n[GIỚI THIỆU]\nMewgenics là siêu phẩm nhập vai chiến thuật theo lượt kết hợp yếu tố roguelike và nhân giống mèo độc đáo do bộ đôi Edmund McMillen (cha đẻ The Binding of Isaac) và Tyler Glaiel phát triển. Người chơi thu thập, lai tạo và huấn luyện một đội quân mèo với hàng nghìn đột biến gen, kỹ năng và trang bị kỳ dị để dẫn dắt chúng bước vào những chuyến thám hiểm đầy hiểm nguy. Mỗi quyết định từ chọn giống, ghép đội hình đến tận dụng địa hình trong trận đấu đều tạo nên những tình huống hài hước, bất ngờ và có chiều sâu chiến thuật cực cao.\n\n[ĐIỂM NỔI BẬT]\n- Hệ thống nhân giống và di truyền sâu sắc: Lai tạo các thế hệ mèo mang đặc tính, đột biến ngoại hình và kỹ năng thừa hưởng độc nhất vô nhị.\n- Chiến đấu chiến thuật theo lượt đầy biến hóa: Hơn 1.000 kỹ năng, hàng trăm vật phẩm và môi trường tương tác liên tục tạo ra vô số chuỗi combo sáng tạo.\n- Đa dạng lớp nhân vật (Classes): Xây dựng đội hình 4 mèo theo các vai trò như Fighter, Tank, Mage, Hunter, Cleric... để khắc chế hàng trăm loại quái vật và trùm.\n- Bản port Ounce2NX gọn nhẹ: Chạy trực tiếp trên Nintendo Switch thông qua gói cài NSP tích hợp sẵn, tự động cài đặt biểu tượng ra Home Menu."
+      "description": "===========================================================\nTÊN GAME: Mewgenics\nNĂM PHÁT HÀNH: 2026\nTHỂ LOẠI: Nhập vai chiến thuật theo lượt (Tactical RPG), Roguelike\n===========================================================\n\n[GIỚI THIỆU]\nMewgenics là siêu phẩm nhập vai chiến thuật theo lượt kết hợp yếu tố roguelike và nhân giống mèo độc đáo do bộ đôi Edmund McMillen (cha đẻ The Binding of Isaac) và Tyler Glaiel phát triển. Người chơi thu thập, lai tạo và huấn luyện một đội quân mèo với hàng nghìn đột biến gen, kỹ năng và trang bị kỳ dị để dẫn dắt chúng bước vào những chuyến thám hiểm đầy hiểm nguy. Mỗi quyết định từ chọn giống, ghép đội hình đến tận dụng địa hình trong trận đấu đều tạo nên những tình huống hài hước, bất ngờ và có chiều sâu chiến thuật cực cao.\n\n[ĐIỂM NỔI BẬT]\n- Hệ thống nhân giống và di truyền sâu sắc: Lai tạo các thế hệ mèo mang đặc tính, đột biến ngoại hình và kỹ năng thừa hưởng độc nhất vô nhị.\n- Chiến đấu chiến thuật theo lượt đầy biến hóa: Hơn 1.000 kỹ năng, hàng trăm vật phẩm và môi trường tương tác liên tục tạo ra vô số chuỗi combo sáng tạo.\n- Đa dạng lớp nhân vật (Classes): Xây dựng đội hình 4 mèo theo các vai trò như Fighter, Tank, Mage, Hunter, Cleric... để khắc chế hàng trăm loại quái vật và trùm.\n- Bản port Ounce2NX gọn nhẹ: Chạy trực tiếp trên Nintendo Switch thông qua gói cài NSP tích hợp sẵn, tự động cài đặt biểu tượng ra Home Menu.",
+      "icon_sha256": "0d2164d77a32db13245ec69953a396ca81a3c01d9c238f5f5add42d5b3911e42",
+      "screenshots": [
+        {
+          "file_id": "1AFELRLklNA327sCsm-gEv3RPzj-UU65z",
+          "sha256": "6e06c71852e16d573242e386cdad72f0bda9621688622a94375250cb5b75c21e",
+          "size": 161055,
+          "cdn_path": "media/mewgenics-nx/shot_1_6e06c718.jpg"
+        },
+        {
+          "file_id": "1G3ZkAp_YeryNOpXSp3nYA5XJM6Vgl0XH",
+          "sha256": "e11093cd43b21d55bae6a751bcfa922db8acc034a911b9c49aac8cef9f97d15a",
+          "size": 172805,
+          "cdn_path": "media/mewgenics-nx/shot_2_e11093cd.jpg"
+        },
+        {
+          "file_id": "1hdqCIJwlhSkAa-Li8rjoEfciIy06noth",
+          "sha256": "9a704b0d46158b850730f4672be86273ae747b069d22c63d15e84ae55ba74809",
+          "size": 199279,
+          "cdn_path": "media/mewgenics-nx/shot_3_9a704b0d.jpg"
+        }
+      ]
     },
     {
       "game_id": "infinitefusion-nx",
@@ -534,10 +555,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "e9d863eaec103a8170de8c9b029fbaeaa474df7fc3bb0c7f11ecf6d1e569a5a3",
-    "size": 381980,
-    "updated_at": "2026-12-17T04:22:30Z",
-    "cdn_path": "icons/icons_e9d863ea.zip"
+    "sha256": "44d843c36fab4c30b271a60858b9c482976b1482d34f21876278ba26393c8528",
+    "size": 407361,
+    "updated_at": "2026-12-17T04:25:23Z",
+    "cdn_path": "icons/icons_44d843c3.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
