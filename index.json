@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T02:49:00Z",
+  "updated_at": "2026-12-17T02:51:10Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -405,7 +405,7 @@
       "game_id": "ff13-nx",
       "name": "Final Fantasy XIII (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-16T23:15:22Z",
+      "updated_at": "2026-12-17T02:51:10Z",
       "zip_size": 16012475532,
       "uncompressed_size": 16012455616,
       "chunk_count": 5,
@@ -413,7 +413,28 @@
       "manifest_sha256": "6288f93fd6c33dee07d11fcd0b51aa927780516342cb9a0de34afd52366cf525",
       "folder_id": "1vkmS3AXxPviAoK9_t2eEjIMVunJo2Hma",
       "launch_nro": "switch/fnxf_xiii/fnxf_xiii_o3_lto.nro",
-      "description": "===========================================================\nTÊN GAME: Final Fantasy XIII\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Nhập vai Nhật Bản (JRPG), Hành động chiến thuật\n===========================================================\n\n[GIỚI THIỆU]\nFinal Fantasy XIII là phần game chính tuyến nổi tiếng của Square Enix, đưa người chơi bước vào thế giới giả tưởng giàu màu sắc công nghệ giữa thiên đường bay Cocoon và vùng đất hoang dã Gran Pulse. Bạn đồng hành cùng Lightning và nhóm chiến binh bị đánh dấu bởi lời nguyền l'Cie, buộc phải chiến đấu chống lại số phận và lực lượng quân sự Sanctum để cứu lấy những người thân yêu. Với nền đồ họa điện ảnh hoành tráng, cốt truyện kịch tính và bản nhạc nền xuất sắc của Masashi Hamauzu, bản port recomp-nx mang siêu phẩm Xbox 360 này lên máy Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Hệ thống chiến đấu Paradigm Shift tốc độ cao: Linh hoạt chuyển đổi vai trò tổ đội (Commando, Ravager, Medic, Sentinel...) ngay giữa trận đánh để phá giáp (Stagger) kẻ địch.\n- Đồ họa và cắt cảnh điện ảnh đỉnh cao: Tái hiện sống động kiến trúc tương lai của Cocoon cùng những vùng thảo nguyên kỳ vĩ trên Gran Pulse.\n- Hệ thống phát triển Crystarium chuyên sâu: Mở khóa kỹ năng, phép thuật và chỉ số riêng biệt theo từng vai trò chiến đấu của mỗi nhân vật.\n- Triệu hồi thần thú Eidolons đầy uy lực: Gọi ra các sinh vật huyền thoại như Odin, Shiva, Bahamut có thể biến hình chiến đấu trực diện cùng nhân vật."
+      "description": "===========================================================\nTÊN GAME: Final Fantasy XIII\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Nhập vai Nhật Bản (JRPG), Hành động chiến thuật\n===========================================================\n\n[GIỚI THIỆU]\nFinal Fantasy XIII là phần game chính tuyến nổi tiếng của Square Enix, đưa người chơi bước vào thế giới giả tưởng giàu màu sắc công nghệ giữa thiên đường bay Cocoon và vùng đất hoang dã Gran Pulse. Bạn đồng hành cùng Lightning và nhóm chiến binh bị đánh dấu bởi lời nguyền l'Cie, buộc phải chiến đấu chống lại số phận và lực lượng quân sự Sanctum để cứu lấy những người thân yêu. Với nền đồ họa điện ảnh hoành tráng, cốt truyện kịch tính và bản nhạc nền xuất sắc của Masashi Hamauzu, bản port recomp-nx mang siêu phẩm Xbox 360 này lên máy Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Hệ thống chiến đấu Paradigm Shift tốc độ cao: Linh hoạt chuyển đổi vai trò tổ đội (Commando, Ravager, Medic, Sentinel...) ngay giữa trận đánh để phá giáp (Stagger) kẻ địch.\n- Đồ họa và cắt cảnh điện ảnh đỉnh cao: Tái hiện sống động kiến trúc tương lai của Cocoon cùng những vùng thảo nguyên kỳ vĩ trên Gran Pulse.\n- Hệ thống phát triển Crystarium chuyên sâu: Mở khóa kỹ năng, phép thuật và chỉ số riêng biệt theo từng vai trò chiến đấu của mỗi nhân vật.\n- Triệu hồi thần thú Eidolons đầy uy lực: Gọi ra các sinh vật huyền thoại như Odin, Shiva, Bahamut có thể biến hình chiến đấu trực diện cùng nhân vật.",
+      "icon_sha256": "c425660919661b6bff0669acf04d042a2e1ba482ee2cf9130103659d1e15bfea",
+      "screenshots": [
+        {
+          "file_id": "1N82qxg9GE3LLntEysUcfRMN4f3FX57MI",
+          "sha256": "16ff6192feaa3796fc7920b8e0d46f6d9191f1381964ed556a3e696db2f54c4c",
+          "size": 143850,
+          "cdn_path": "media/ff13-nx/shot_1_16ff6192.jpg"
+        },
+        {
+          "file_id": "1mFtTJHnqpVh1kNlsnnnAwGVnP2OucT7i",
+          "sha256": "6d606e1c35f5741748a49df7f9ee34ceab743d7b93746bec6090d00ac448b079",
+          "size": 158374,
+          "cdn_path": "media/ff13-nx/shot_2_6d606e1c.jpg"
+        },
+        {
+          "file_id": "1hQMv3djr_DKZfRFsUyvcOVVkh4OY1xm_",
+          "sha256": "3a2d3e19ae24547aaf929f9ccdbf6eaf3725d72658b2233741aa84d748cf1bc8",
+          "size": 289477,
+          "cdn_path": "media/ff13-nx/shot_3_3a2d3e19.jpg"
+        }
+      ]
     },
     {
       "game_id": "NHPort",
@@ -471,10 +492,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "a945720dfe9386288976e0ecf79d17055c4c7cb68bce4c46f380ad3363cbd6a4",
-    "size": 300769,
-    "updated_at": "2026-12-17T02:48:29Z",
-    "cdn_path": "icons/icons_a945720d.zip"
+    "sha256": "92fcec049110d656232156b9648d17e32be7a32266baca96de1a663d243ff613",
+    "size": 332864,
+    "updated_at": "2026-12-17T02:50:41Z",
+    "cdn_path": "icons/icons_92fcec04.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
