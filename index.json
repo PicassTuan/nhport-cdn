@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T18:04:33Z",
+  "updated_at": "2026-12-17T18:06:22Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -643,24 +643,6 @@
       ]
     },
     {
-      "game_id": "nhport-test",
-      "name": "NHPort Beta (Test)",
-      "version": "1.6.5",
-      "updated_at": "2026-12-17T17:52:39Z",
-      "zip_size": 842633,
-      "uncompressed_size": 1635856,
-      "chunk_count": 1,
-      "manifest_file_id": "1nC3H0YuGOeb6X8GcQanYAe6Rg5UaotQv",
-      "manifest_sha256": "7c4e0d0563b07afdb0ec01ef7bcd09a25f16191993b2e752d676d24811a86fb9",
-      "folder_id": "1VnvBNFUTcLbOgoDa7WG9ulUj3BoI4zxP",
-      "description": "===========================================================\r\nTÊN GAME: NHPort Beta (Test)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Ứng dụng Homebrew / Thử nghiệm (Store Beta)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNHPort Beta là phiên bản thử nghiệm riêng biệt của kho tải game port NHPort dành cho Nintendo Switch, được cài đặt độc lập tại thư mục /switch/NHPortBeta/NHPortBeta.nro để kiểm thử các cải tiến tốc độ tải, tối ưu giao diện và cơ chế luồng mạng mới mà hoàn toàn không ảnh hưởng hay ghi đè bản NHPort ổn định.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cài đặt song song an toàn: Tách biệt hoàn toàn khỏi NHPort bản chính thức và dùng chung bộ đệm icon/danh sách game đã cài.\r\n- Luồng tải keep-alive thích ứng: Ưu tiên kênh API chính với cửa sổ 16 MiB giữ kết nối và tự hạ bậc khi máy chủ giới hạn băng thông.\r\n- Bộ đếm thời gian đầy đủ: Hiển thị đồng thời thời gian Đã chạy và ước tính Còn lại cùng tốc độ làm mượt 3 giây.\r\n- Tự động cập nhật riêng kênh Beta: Nhận bản thử nghiệm mới liên tục mà không xung đột với nhánh ổn định.",
-      "icon_sha256": "a004880bd98579bcdf6772e5f2a39f42adc5ba2204676f534fe6c9be502b2a41",
-      "launch_nro": "switch/NHPortBeta/NHPortBeta.nro",
-      "prev_base_folders": [
-        "18DazorF6iDDWyRqzzaMUY0gc__RvorsZ"
-      ]
-    },
-    {
       "game_id": "NHPort",
       "name": "NHPort",
       "version": "1.6.4",
@@ -696,6 +678,24 @@
       "launch_nro": "switch/NHPortNX/NHPort.nro",
       "prev_base_folders": [
         "1cvGqjdSYZdv89tIjGh7mPbTnsPb7Twpy"
+      ]
+    },
+    {
+      "game_id": "nhport-test",
+      "name": "NHPort Beta (Test)",
+      "version": "1.6.6",
+      "updated_at": "2026-12-17T18:06:22Z",
+      "zip_size": 842690,
+      "uncompressed_size": 1635856,
+      "chunk_count": 1,
+      "manifest_file_id": "1YZMBgZaWmkFFMnG0GpZq6khKjcKGU_oj",
+      "manifest_sha256": "f900444d1c6fbe34d589a54213354b7750aa70f9fdc6292f101a1569eff063ad",
+      "folder_id": "1mSokP4a8zHOVloJS57qbkgugVTLkG5jH",
+      "description": "===========================================================\r\nTÊN GAME: NHPort Beta (Test)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Ứng dụng Homebrew / Thử nghiệm (Store Beta)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNHPort Beta là phiên bản thử nghiệm riêng biệt của kho tải game port NHPort dành cho Nintendo Switch, được cài đặt độc lập tại thư mục /switch/NHPortBeta/NHPortBeta.nro để kiểm thử các cải tiến tốc độ tải, tối ưu giao diện và cơ chế luồng mạng mới mà hoàn toàn không ảnh hưởng hay ghi đè bản NHPort ổn định.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cài đặt song song an toàn: Tách biệt hoàn toàn khỏi NHPort bản chính thức và dùng chung bộ đệm icon/danh sách game đã cài.\r\n- Luồng tải keep-alive thích ứng: Ưu tiên kênh API chính với cửa sổ 16 MiB giữ kết nối và tự hạ bậc khi máy chủ giới hạn băng thông.\r\n- Bộ đếm thời gian đầy đủ: Hiển thị đồng thời thời gian Đã chạy và ước tính Còn lại cùng tốc độ làm mượt 3 giây.\r\n- Tự động cập nhật riêng kênh Beta: Nhận bản thử nghiệm mới liên tục mà không xung đột với nhánh ổn định.",
+      "icon_sha256": "a004880bd98579bcdf6772e5f2a39f42adc5ba2204676f534fe6c9be502b2a41",
+      "launch_nro": "switch/NHPortBeta/NHPortBeta.nro",
+      "prev_base_folders": [
+        "1VnvBNFUTcLbOgoDa7WG9ulUj3BoI4zxP"
       ]
     }
   ],
