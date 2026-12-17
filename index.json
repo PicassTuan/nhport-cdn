@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T04:12:44Z",
+  "updated_at": "2026-12-17T04:19:22Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -300,7 +300,7 @@
       "game_id": "OlympusPort",
       "name": "God of War III Remastered (PS4)",
       "version": "0.1.4",
-      "updated_at": "2026-12-16T19:12:34Z",
+      "updated_at": "2026-12-17T04:19:22Z",
       "zip_size": 22588475555,
       "uncompressed_size": 26178984278,
       "chunk_count": 6,
@@ -308,7 +308,28 @@
       "manifest_sha256": "ed1f7341fde7900dd1072cc1712039b7139ba65fbb424024302c7ce95f3a4748",
       "folder_id": "1V7sok4TtKzczvJH5P6OstQXbUI3qYMxj",
       "launch_nro": "switch/gow3/gow3_switch.nro",
-      "description": "===========================================================\nTÊN GAME: God of War III Remastered\nNĂM PHÁT HÀNH: 2015\nTHỂ LOẠI: Hành động chặt chém (Hack and Slash), Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nGod of War III Remastered là chương kết hoành tráng của bộ ba huyền thoại về Chiến thần Kratos trong thần thoại Hy Lạp, được Santa Monica Studio nâng cấp đồ họa sắc nét từ bản gốc cho hệ máy PlayStation 4. Cưỡi trên lưng các vị thần khổng lồ Titan tiến thẳng lên đỉnh Olympus, Kratos bước vào cuộc báo thù đẫm máu chống lại Zeus cùng toàn bộ chư thần đã phản bội mình. Tựa game nổi tiếng với những màn giao tranh choáng ngợp quy mô sử thi, góc quay điện ảnh mãn nhãn và nhịp độ chiến đấu dồn dập không ngừng nghỉ.\n\n[ĐIỂM NỔI BẬT]\n- Chiến đấu chặt chém tàn bạo và mãn nhãn: Làm chủ cặp song đao Blades of Exile cùng loạt vũ khí thần thánh như Nemean Cestus, Claws of Hades với những chuỗi combo uy lực.\n- Các trận đấu trùm quy mô sử thi: Đối đầu trực diện Poseidon, Hades, Helios, Cronos và Zeus trong những phân đoạn hoành tráng bậc nhất lịch sử game hành động.\n- Đồ họa Remastered nâng cấp sắc nét: Kết cấu bề mặt chi tiết, ánh sáng kịch tính và hiệu ứng chiến trường sống động tái hiện trọn vẹn sự sụp đổ của đỉnh Olympus.\n- Kết hợp giải đố và leo trèo linh hoạt: Đan xen giữa những màn giao tranh rực lửa là các câu đố cơ học thông minh và những pha đu dây, bay lượn đầy kịch tính."
+      "description": "===========================================================\nTÊN GAME: God of War III Remastered\nNĂM PHÁT HÀNH: 2015\nTHỂ LOẠI: Hành động chặt chém (Hack and Slash), Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nGod of War III Remastered là chương kết hoành tráng của bộ ba huyền thoại về Chiến thần Kratos trong thần thoại Hy Lạp, được Santa Monica Studio nâng cấp đồ họa sắc nét từ bản gốc cho hệ máy PlayStation 4. Cưỡi trên lưng các vị thần khổng lồ Titan tiến thẳng lên đỉnh Olympus, Kratos bước vào cuộc báo thù đẫm máu chống lại Zeus cùng toàn bộ chư thần đã phản bội mình. Tựa game nổi tiếng với những màn giao tranh choáng ngợp quy mô sử thi, góc quay điện ảnh mãn nhãn và nhịp độ chiến đấu dồn dập không ngừng nghỉ.\n\n[ĐIỂM NỔI BẬT]\n- Chiến đấu chặt chém tàn bạo và mãn nhãn: Làm chủ cặp song đao Blades of Exile cùng loạt vũ khí thần thánh như Nemean Cestus, Claws of Hades với những chuỗi combo uy lực.\n- Các trận đấu trùm quy mô sử thi: Đối đầu trực diện Poseidon, Hades, Helios, Cronos và Zeus trong những phân đoạn hoành tráng bậc nhất lịch sử game hành động.\n- Đồ họa Remastered nâng cấp sắc nét: Kết cấu bề mặt chi tiết, ánh sáng kịch tính và hiệu ứng chiến trường sống động tái hiện trọn vẹn sự sụp đổ của đỉnh Olympus.\n- Kết hợp giải đố và leo trèo linh hoạt: Đan xen giữa những màn giao tranh rực lửa là các câu đố cơ học thông minh và những pha đu dây, bay lượn đầy kịch tính.",
+      "icon_sha256": "781d825e12b32b48cb39e868c4fea291deddc9147062308b9a30df1312a6fb30",
+      "screenshots": [
+        {
+          "file_id": "1DLw4V07xSa2mHhIURB5pWSlMAhE_rTt7",
+          "sha256": "07ac2e4759149db2c95bae851dbde3bdf62d87629f4823e53b4abb557c859ca8",
+          "size": 236294,
+          "cdn_path": "media/OlympusPort/shot_1_07ac2e47.jpg"
+        },
+        {
+          "file_id": "1SNxqHh34Cas3XDjd99xa28OvT8x6e-Kc",
+          "sha256": "552a392527f1432b1a9684f8326b9744ba6845434c605e01dbef46bc2ad92a62",
+          "size": 234598,
+          "cdn_path": "media/OlympusPort/shot_2_552a3925.jpg"
+        },
+        {
+          "file_id": "16VvfGeP-eLBd1QGEsmy46T44d0i-iNrg",
+          "sha256": "d093be00e4478c86e9a70d926ad93afcc17ad931ec14439d283da32f7ec51ef3",
+          "size": 192529,
+          "cdn_path": "media/OlympusPort/shot_3_d093be00.jpg"
+        }
+      ]
     },
     {
       "game_id": "buckshot_roulette-nx",
@@ -492,10 +513,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "92fcec049110d656232156b9648d17e32be7a32266baca96de1a663d243ff613",
-    "size": 332864,
-    "updated_at": "2026-12-17T02:50:41Z",
-    "cdn_path": "icons/icons_92fcec04.zip"
+    "sha256": "d4866547e66830db632aa653ece1bf66b476781769a8f96ff8d200fd3640936a",
+    "size": 363571,
+    "updated_at": "2026-12-17T04:18:58Z",
+    "cdn_path": "icons/icons_d4866547.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
