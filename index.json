@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T04:19:22Z",
+  "updated_at": "2026-12-17T04:22:55Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -286,7 +286,7 @@
       "game_id": "GT4-revisited",
       "name": "Gran Turismo 4 Revisited (PS2)",
       "version": "0.2.1",
-      "updated_at": "2026-12-16T18:44:20Z",
+      "updated_at": "2026-12-17T04:22:55Z",
       "zip_size": 4706289597,
       "uncompressed_size": 5336925226,
       "chunk_count": 2,
@@ -294,7 +294,28 @@
       "manifest_sha256": "ff78db0973503e9fead8e358e43c553a2d221cf08559b90fc4ccb7ef2c016f9d",
       "folder_id": "1AnTWBFJgU-jaFevZeezx4UDlFKNGOvmn",
       "launch_nro": "switch/gt4r/gt4r.nro",
-      "description": "===========================================================\nTÊN GAME: Gran Turismo 4 (PS2)\nNĂM PHÁT HÀNH: 2004\nTHỂ LOẠI: Đua xe mô phỏng (Sim Racing), Thể thao (Sports)\n===========================================================\n\n[GIỚI THIỆU]\nĐược xem là một trong những tượng đài vĩ đại nhất của dòng game đua xe mô phỏng do Polyphony Digital phát triển trên PlayStation 2, Gran Turismo 4 mang đến thế giới tốc độ chân thực với quy mô đồ sộ hiếm có. Người chơi bắt đầu sự nghiệp từ những chiếc xe phổ thông, thi lấy bằng lái, tham gia hàng loạt giải đấu danh giá và tinh chỉnh từng chi tiết cơ khí để vươn tới đỉnh cao đường đua. Bản port GT4 Revisited tái biên dịch giúp trải nghiệm huyền thoại PS2 này trực tiếp ngay trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Bộ sưu tập xe khổng lồ: Quy tụ hơn 700 mẫu xe có bản quyền từ hơn 80 hãng sản xuất danh tiếng toàn cầu, trải dài từ xe cổ điển đến siêu xe đua chuyên nghiệp.\n- Hệ thống đường đua kinh điển: Chinh phục hơn 50 cung đường nổi tiếng như Nürburgring Nordschleife, Circuit de la Sarthe, Laguna Seca hay Tokyo R246.\n- Chế độ A-Spec & B-Spec linh hoạt: Tự tay cầm lái chinh phục thử thách tốc độ hoặc chuyển sang vai trò chỉ đạo chiến thuật đường đua cho tay đua AI.\n- Tùy chỉnh xe chuyên sâu: Nâng cấp động cơ, hệ thống treo, hộp số, lốp xe và cân chỉnh khí động học chi tiết theo phong cách lái riêng."
+      "description": "===========================================================\nTÊN GAME: Gran Turismo 4 (PS2)\nNĂM PHÁT HÀNH: 2004\nTHỂ LOẠI: Đua xe mô phỏng (Sim Racing), Thể thao (Sports)\n===========================================================\n\n[GIỚI THIỆU]\nĐược xem là một trong những tượng đài vĩ đại nhất của dòng game đua xe mô phỏng do Polyphony Digital phát triển trên PlayStation 2, Gran Turismo 4 mang đến thế giới tốc độ chân thực với quy mô đồ sộ hiếm có. Người chơi bắt đầu sự nghiệp từ những chiếc xe phổ thông, thi lấy bằng lái, tham gia hàng loạt giải đấu danh giá và tinh chỉnh từng chi tiết cơ khí để vươn tới đỉnh cao đường đua. Bản port GT4 Revisited tái biên dịch giúp trải nghiệm huyền thoại PS2 này trực tiếp ngay trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Bộ sưu tập xe khổng lồ: Quy tụ hơn 700 mẫu xe có bản quyền từ hơn 80 hãng sản xuất danh tiếng toàn cầu, trải dài từ xe cổ điển đến siêu xe đua chuyên nghiệp.\n- Hệ thống đường đua kinh điển: Chinh phục hơn 50 cung đường nổi tiếng như Nürburgring Nordschleife, Circuit de la Sarthe, Laguna Seca hay Tokyo R246.\n- Chế độ A-Spec & B-Spec linh hoạt: Tự tay cầm lái chinh phục thử thách tốc độ hoặc chuyển sang vai trò chỉ đạo chiến thuật đường đua cho tay đua AI.\n- Tùy chỉnh xe chuyên sâu: Nâng cấp động cơ, hệ thống treo, hộp số, lốp xe và cân chỉnh khí động học chi tiết theo phong cách lái riêng.",
+      "icon_sha256": "22e0b26776f3ab7e01941cd96915bb555f1e111d0371dcee552700f179380d30",
+      "screenshots": [
+        {
+          "file_id": "1QeS7Ez1CuIW6T-CEK_O5P2x-i3G6Ael7",
+          "sha256": "962d8bf2f0f13bd8b1f6dc389025f1629cbb74669f511724db356ee759d311a4",
+          "size": 185721,
+          "cdn_path": "media/GT4-revisited/shot_1_962d8bf2.jpg"
+        },
+        {
+          "file_id": "1qEDNblkOlI3xlEnY2Jc2Q9FIJ2d5DUjP",
+          "sha256": "4e1f5063b3f1744e9f7231c3841d93cf4da150eee695af8556db5ad123f8840a",
+          "size": 163004,
+          "cdn_path": "media/GT4-revisited/shot_2_4e1f5063.jpg"
+        },
+        {
+          "file_id": "1_1Kkq8H0GRY2EEUvXaQ5fh6V26oyThl8",
+          "sha256": "017fd749a7ecd5d38f29c78a39d24f1c644eabf72465f79e8a97cc48e8bdd190",
+          "size": 96698,
+          "cdn_path": "media/GT4-revisited/shot_3_017fd749.jpg"
+        }
+      ]
     },
     {
       "game_id": "OlympusPort",
@@ -513,10 +534,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "d4866547e66830db632aa653ece1bf66b476781769a8f96ff8d200fd3640936a",
-    "size": 363571,
-    "updated_at": "2026-12-17T04:18:58Z",
-    "cdn_path": "icons/icons_d4866547.zip"
+    "sha256": "e9d863eaec103a8170de8c9b029fbaeaa474df7fc3bb0c7f11ecf6d1e569a5a3",
+    "size": 381980,
+    "updated_at": "2026-12-17T04:22:30Z",
+    "cdn_path": "icons/icons_e9d863ea.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
