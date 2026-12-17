@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T06:35:05Z",
+  "updated_at": "2026-12-17T06:38:34Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -475,7 +475,7 @@
       "game_id": "infinitefusion-nx",
       "name": "Pokemon Infinite Fusion (PC)",
       "version": "1.0.0",
-      "updated_at": "2026-12-16T22:40:40Z",
+      "updated_at": "2026-12-17T06:38:34Z",
       "zip_size": 5608947966,
       "uncompressed_size": 5520625952,
       "chunk_count": 2,
@@ -483,7 +483,28 @@
       "manifest_sha256": "682cc6d769a575815320734baeb631ba9fd946e2f8df9cc47dba544502fa3132",
       "folder_id": "1cvimTsj3klDumdLjGS4KgqABSoKaYoxy",
       "launch_nro": "switch/InfiniteFusionAtmosphere.nro",
-      "description": "===========================================================\nTÊN GAME: Pokémon Infinite Fusion\nNĂM PHÁT HÀNH: 2015\nTHỂ LOẠI: Nhập vai (RPG), Bắt thú, Chiến thuật theo lượt\n===========================================================\n\n[GIỚI THIỆU]\nPokémon Infinite Fusion là tựa game fan-made nổi tiếng toàn cầu được xây dựng trên nền Pokémon Essentials (RPG Maker XP), cho phép người chơi kết hợp bất kỳ hai loài Pokémon nào để tạo ra hơn 200.000 biến thể lai độc nhất vô nhị. Mỗi Pokémon sau khi dung hợp đều sở hữu ngoại hình, hệ, chỉ số, kỹ năng và bộ chiêu thức pha trộn từ cả hai bản thể gốc, đi kèm kho hàng trăm nghìn sprite vẽ tay cực kỳ sáng tạo từ cộng đồng. Bản port trên Nintendo Switch chạy qua nền tảng mkxp-z giúp bạn mang trọn vẹn thế giới Kanto – Johto mở rộng này đi mọi nơi.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế dung hợp Pokémon tự do: Sử dụng DNA Splicers để lai tạo hai Pokémon bất kỳ thành một cá thể hoàn toàn mới với chỉ số, hệ và kỹ năng kết hợp.\n- Hơn 200.000 tạo hình độc đáo: Tích hợp sẵn gói sprite phong phú do cộng đồng nghệ sĩ vẽ tay, biến mỗi lần tiến hóa hay dung hợp thành một bất ngờ thú vị.\n- Hai vùng đất Kanto & Johto rộng lớn: Khám phá cốt truyện mở rộng qua 16 hội quán, hàng loạt nhiệm vụ phụ, khu vực bí mật và các trận đấu trùm huyền thoại.\n- Chế độ Randomizer & Modern linh hoạt: Tùy biến toàn bộ Pokémon hoang dã, huấn luyện viên và vật phẩm để mỗi lần chơi lại là một hành trình hoàn toàn mới."
+      "description": "===========================================================\nTÊN GAME: Pokémon Infinite Fusion\nNĂM PHÁT HÀNH: 2015\nTHỂ LOẠI: Nhập vai (RPG), Bắt thú, Chiến thuật theo lượt\n===========================================================\n\n[GIỚI THIỆU]\nPokémon Infinite Fusion là tựa game fan-made nổi tiếng toàn cầu được xây dựng trên nền Pokémon Essentials (RPG Maker XP), cho phép người chơi kết hợp bất kỳ hai loài Pokémon nào để tạo ra hơn 200.000 biến thể lai độc nhất vô nhị. Mỗi Pokémon sau khi dung hợp đều sở hữu ngoại hình, hệ, chỉ số, kỹ năng và bộ chiêu thức pha trộn từ cả hai bản thể gốc, đi kèm kho hàng trăm nghìn sprite vẽ tay cực kỳ sáng tạo từ cộng đồng. Bản port trên Nintendo Switch chạy qua nền tảng mkxp-z giúp bạn mang trọn vẹn thế giới Kanto – Johto mở rộng này đi mọi nơi.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế dung hợp Pokémon tự do: Sử dụng DNA Splicers để lai tạo hai Pokémon bất kỳ thành một cá thể hoàn toàn mới với chỉ số, hệ và kỹ năng kết hợp.\n- Hơn 200.000 tạo hình độc đáo: Tích hợp sẵn gói sprite phong phú do cộng đồng nghệ sĩ vẽ tay, biến mỗi lần tiến hóa hay dung hợp thành một bất ngờ thú vị.\n- Hai vùng đất Kanto & Johto rộng lớn: Khám phá cốt truyện mở rộng qua 16 hội quán, hàng loạt nhiệm vụ phụ, khu vực bí mật và các trận đấu trùm huyền thoại.\n- Chế độ Randomizer & Modern linh hoạt: Tùy biến toàn bộ Pokémon hoang dã, huấn luyện viên và vật phẩm để mỗi lần chơi lại là một hành trình hoàn toàn mới.",
+      "icon_sha256": "dc6ffc09e4fba4fca5b800736ca61c1313269a9c912c87cb637f5ce4934230e3",
+      "screenshots": [
+        {
+          "file_id": "1Ce00su4SUOH2xSHgqH_DTgL6LsS0K_M8",
+          "sha256": "2819e7e8961430f0fbcaea9cd83598b914366590fa4e77bbdbe9194682f97ff4",
+          "size": 338347,
+          "cdn_path": "media/infinitefusion-nx/shot_1_2819e7e8.jpg"
+        },
+        {
+          "file_id": "1ieYLjijxLAPcH_YwRGMFjgLRTE0TSdof",
+          "sha256": "2d2ee32e83f2c70db88bf94f7ccdc2f418b399a7d256400c88311a731e4e70e6",
+          "size": 231230,
+          "cdn_path": "media/infinitefusion-nx/shot_2_2d2ee32e.jpg"
+        },
+        {
+          "file_id": "1UvP1bpOMqThECZFViiwkRT1idPFphEk7",
+          "sha256": "8197a0def666051c85349acecd43f66255113c58f31b04ed2cfd89a140ac6fba",
+          "size": 272277,
+          "cdn_path": "media/infinitefusion-nx/shot_3_8197a0de.jpg"
+        }
+      ]
     },
     {
       "game_id": "ff13-nx",
@@ -597,10 +618,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "39520fe41eb47156e7b02dc25f6a9189e73a213f5cc9b377144e5aca1ebb106b",
-    "size": 480671,
-    "updated_at": "2026-12-17T06:34:41Z",
-    "cdn_path": "icons/icons_39520fe4.zip"
+    "sha256": "3803defc238ffb5abe1cd7a103aeab5307b3db2a1db3a6a555f880a2e665f8d5",
+    "size": 542619,
+    "updated_at": "2026-12-17T06:38:06Z",
+    "cdn_path": "icons/icons_3803defc.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
