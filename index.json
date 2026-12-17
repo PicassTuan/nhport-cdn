@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T12:19:23Z",
+  "updated_at": "2026-12-17T13:14:14Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -608,16 +608,30 @@
       }
     },
     {
+      "game_id": "mario-tennis-fever-nx",
+      "name": "Mario Tennis Fever (Switch 2)",
+      "version": "0.1.1",
+      "updated_at": "2026-12-17T12:19:23Z",
+      "zip_size": 9053407784,
+      "uncompressed_size": 9175120982,
+      "chunk_count": 3,
+      "manifest_file_id": "1SncMkTBmeAnvW199O6ppWJGcUUg4xxU5",
+      "manifest_sha256": "e7d2155fef54f788e1bacab585d41a30997598ddc97a48516c7190ca4c3634bf",
+      "folder_id": "1vcqKPikR_3Q_YMvGObzXfK_IJz8aCP0i",
+      "launch_nro": "switch/ounce2nx/install/Mario Tennis Fever.nsp",
+      "description": "===========================================================\nTÊN GAME: Mario Tennis Fever\nNĂM PHÁT HÀNH: 2026\nTHỂ LOẠI: Thể thao (Sports), Quần vợt Arcade\n===========================================================\n\n[GIỚI THIỆU]\nMario Tennis Fever là phần game quần vợt tốc độ cao mới nhất thuộc vũ trụ Mario do Camelot Software Planning phát triển cho Nintendo Switch 2. Người chơi nhập vai Mario, Luigi, Peach, Bowser cùng dàn nhân vật quen thuộc bước vào những trận cầu rực lửa với nhịp độ dồn dập, kết hợp kỹ thuật đánh bóng chuẩn xác cùng các tuyệt chiêu Fever độc đáo có khả năng lật ngược thế cờ chỉ trong tích tắc. Với hệ thống sân đấu đa dạng hiệu ứng môi trường và nhiều chế độ thi đấu đơn lẫn nhiều người chơi, tựa game mang đến trải nghiệm giải trí sôi động và giàu tính cạnh tranh.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Fever Rackets bùng nổ: Tích lũy thanh năng lượng qua chuỗi đánh bóng liên hoàn để kích hoạt cú đánh đặc biệt tạo hiệu ứng băng, lửa hoặc chướng ngại vật ngay trên sân.\n- Dàn nhân vật đông đảo nhất dòng game: Quy tụ hàng chục nhân vật quen thuộc với chỉ số tốc độ, sức mạnh, xoáy bóng và phong cách thi đấu riêng biệt.\n- Chế độ chơi đa dạng: Tham gia giải đấu Tournament, chế độ phiêu lưu cốt truyện, các thử thách kỹ năng và đấu đối kháng cục bộ vui nhộn cùng bạn bè.\n- Bản port Ounce2NX gọn nhẹ: Tích hợp sẵn gói cài NSP tự động tạo biểu tượng trò chơi trực tiếp ra Home Menu trên Nintendo Switch."
+    },
+    {
       "game_id": "NHPort",
       "name": "NHPort",
-      "version": "1.5.2",
-      "updated_at": "2026-12-17T11:56:45Z",
-      "zip_size": 836163,
-      "uncompressed_size": 1627664,
+      "version": "1.5.3",
+      "updated_at": "2026-12-17T13:14:14Z",
+      "zip_size": 837267,
+      "uncompressed_size": 1631760,
       "chunk_count": 1,
-      "manifest_file_id": "1hxPVqpMQCpuYfO_HPzh6VTi9rD8q60xn",
-      "manifest_sha256": "502f74ec9377ee68525cd85be04d26923135e1e7f0a6b0dca3fc9d281c5c8cd4",
-      "folder_id": "1WgnPlwS7-MlnqxS52v7c9BD-wI9gP71U",
+      "manifest_file_id": "1vV6QD6gO1t3EBOWdzzWA2D92tF1JpSMg",
+      "manifest_sha256": "b182c1513df32c8ed3d98bfb8598388a4f04b1c0d6fdd7be82e2d9429d531f21",
+      "folder_id": "1SlotIq59ii7DYza7LX2t_CUBEfyEGhvg",
       "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
       "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
       "screenshots": [
@@ -642,22 +656,8 @@
       ],
       "launch_nro": "switch/NHPortNX/NHPort.nro",
       "prev_base_folders": [
-        "1C1n5CDGnL-5p4EaMBT0WAmpDPWUyDaQM"
+        "1WgnPlwS7-MlnqxS52v7c9BD-wI9gP71U"
       ]
-    },
-    {
-      "game_id": "mario-tennis-fever-nx",
-      "name": "Mario Tennis Fever (Switch 2)",
-      "version": "0.1.1",
-      "updated_at": "2026-12-17T12:19:23Z",
-      "zip_size": 9053407784,
-      "uncompressed_size": 9175120982,
-      "chunk_count": 3,
-      "manifest_file_id": "1SncMkTBmeAnvW199O6ppWJGcUUg4xxU5",
-      "manifest_sha256": "e7d2155fef54f788e1bacab585d41a30997598ddc97a48516c7190ca4c3634bf",
-      "folder_id": "1vcqKPikR_3Q_YMvGObzXfK_IJz8aCP0i",
-      "launch_nro": "switch/ounce2nx/install/Mario Tennis Fever.nsp",
-      "description": "===========================================================\nTÊN GAME: Mario Tennis Fever\nNĂM PHÁT HÀNH: 2026\nTHỂ LOẠI: Thể thao (Sports), Quần vợt Arcade\n===========================================================\n\n[GIỚI THIỆU]\nMario Tennis Fever là phần game quần vợt tốc độ cao mới nhất thuộc vũ trụ Mario do Camelot Software Planning phát triển cho Nintendo Switch 2. Người chơi nhập vai Mario, Luigi, Peach, Bowser cùng dàn nhân vật quen thuộc bước vào những trận cầu rực lửa với nhịp độ dồn dập, kết hợp kỹ thuật đánh bóng chuẩn xác cùng các tuyệt chiêu Fever độc đáo có khả năng lật ngược thế cờ chỉ trong tích tắc. Với hệ thống sân đấu đa dạng hiệu ứng môi trường và nhiều chế độ thi đấu đơn lẫn nhiều người chơi, tựa game mang đến trải nghiệm giải trí sôi động và giàu tính cạnh tranh.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Fever Rackets bùng nổ: Tích lũy thanh năng lượng qua chuỗi đánh bóng liên hoàn để kích hoạt cú đánh đặc biệt tạo hiệu ứng băng, lửa hoặc chướng ngại vật ngay trên sân.\n- Dàn nhân vật đông đảo nhất dòng game: Quy tụ hàng chục nhân vật quen thuộc với chỉ số tốc độ, sức mạnh, xoáy bóng và phong cách thi đấu riêng biệt.\n- Chế độ chơi đa dạng: Tham gia giải đấu Tournament, chế độ phiêu lưu cốt truyện, các thử thách kỹ năng và đấu đối kháng cục bộ vui nhộn cùng bạn bè.\n- Bản port Ounce2NX gọn nhẹ: Tích hợp sẵn gói cài NSP tự động tạo biểu tượng trò chơi trực tiếp ra Home Menu trên Nintendo Switch."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
