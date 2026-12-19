@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T16:51:25Z",
+  "updated_at": "2026-12-19T16:54:02Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -858,7 +858,8 @@
     "branch": "main",
     "media_base": "https://cdn.jsdelivr.net/gh/PicassTuan/nhport-cdn@main/",
     "raw_base": "https://raw.githubusercontent.com/PicassTuan/nhport-cdn/main/",
-    "index_url": "https://api.github.com/repos/PicassTuan/nhport-cdn/contents/index.json?ref=main"
+    "index_url": "https://api.github.com/repos/PicassTuan/nhport-cdn/contents/index.json?ref=main",
+    "proxy_base": "https://nhp.22042008.xyz/dl/"
   },
   "announcement": {
     "enabled": true,
