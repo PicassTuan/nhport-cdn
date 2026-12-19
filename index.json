@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T19:50:44Z",
+  "updated_at": "2026-12-19T20:32:46Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -973,15 +973,30 @@
           "cdn_path": "media/wifi5g-fw23-nx/shot_3_bc399ad4.jpg"
         }
       ]
+    },
+    {
+      "game_id": "codwaw-nx",
+      "name": "Call of Duty: World at War",
+      "version": "0.0.1",
+      "updated_at": "2026-12-19T20:32:37Z",
+      "zip_size": 6301295257,
+      "uncompressed_size": 6991179537,
+      "chunk_count": 2,
+      "manifest_file_id": "1e_7cTL05FTNpsEnT5O-jX2I6W0jspB3u",
+      "manifest_sha256": "8ec34732d6bc152efe8d8fd62a077d16df2837419e54c0174bc3d3ed391e5ab7",
+      "folder_id": "1ybTGa1aDzW9GeEa2OIMBZMzkIFMW2pf5",
+      "launch_nro": "switch/codwaw/codwaw.nro",
+      "description": "===========================================================\nTÊN GAME: Call of Duty: World at War\nNĂM PHÁT HÀNH: 2008\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ nhất\n===========================================================\n\n[GIỚI THIỆU]\nCall of Duty: World at War đưa người chơi trở lại chiến trường Thế chiến thứ II khốc liệt tại Mặt trận Thái Bình Dương và Mặt trận Đông Âu. Với bầu không khí u ám, chân thực cùng chế độ sinh tồn Zombies kinh điển, trò chơi mang đến trải nghiệm bắn súng đầy kịch tính trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Hai mặt trận khốc liệt: Chiến đấu qua các chiến dịch của Thủy quân Lục chiến Mỹ và Hồng quân Liên Xô.\n- Kho vũ khí Thế chiến II đa dạng: Sử dụng súng trường, súng máy, súng phun lửa và lựu đạn đặc trưng của thời kỳ này.\n- Chế độ Zombies kinh điển: Sinh tồn qua từng đợt tấn công của lũ thây ma với độ khó tăng dần.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
+      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "f8023542832632c55e55389a312ae7dc9443df178839faf7842f619467267e5f",
-    "size": 931527,
-    "updated_at": "2026-12-19T19:46:46Z",
-    "cdn_path": "icons/icons_f8023542.zip"
+    "sha256": "bc248fd8e1284f2031b8bbfc557b67a7feda8c79353434ac323a4ce4c65b57d1",
+    "size": 938275,
+    "updated_at": "2026-12-19T20:32:42Z",
+    "cdn_path": "icons/icons_bc248fd8.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
