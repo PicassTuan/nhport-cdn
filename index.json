@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T21:29:31Z",
+  "updated_at": "2026-12-19T21:31:11Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -993,7 +993,7 @@
       "game_id": "wangan-midnight-maximum-t-nx",
       "name": "Wangan Midnight Maximum Tune 3DX+",
       "version": "1.0.0",
-      "updated_at": "2026-12-19T20:37:20Z",
+      "updated_at": "2026-12-19T21:31:11Z",
       "zip_size": 1125483571,
       "uncompressed_size": 3289307485,
       "chunk_count": 1,
@@ -1001,7 +1001,28 @@
       "manifest_sha256": "c18821ca72f21ea1326480a72c4d220b495992c67b1d4dcdf2101adccfcd6bee",
       "folder_id": "1KUkoiw5tIc0YmB_M_zCKE0naPmyAIzsK",
       "launch_nro": "switch/Super3DXPlus/Super3DXPlus.nro",
-      "description": "===========================================================\nTÊN GAME: Wangan Midnight Maximum Tune 3DX+\nNĂM PHÁT HÀNH: 2010\nTHỂ LOẠI: Đua xe, Arcade\n===========================================================\n\n[GIỚI THIỆU]\nWangan Midnight Maximum Tune 3DX+ là tựa game đua xe đường phố tốc độ cao lấy bối cảnh hệ thống cao tốc Shuto tại Nhật Bản. Người chơi sẽ điều khiển những mẫu xe thể thao Nhật Bản huyền thoại, vượt qua các khúc cua gắt và cạnh tranh tốc độ trên đường cao tốc rực rỡ ánh đèn.\n\n[ĐIỂM NỔI BẬT]\n- Đua xe cao tốc Shuto: Trải nghiệm cảm giác bứt tốc nghẹt thở trên các tuyến đường cao tốc nổi tiếng của Tokyo.\n- Dàn xe thể thao Nhật Bản: Quy tụ nhiều dòng xe JDM biểu tượng với khả năng tùy chỉnh và nâng cấp động cơ.\n- Chế độ Story & Time Attack: Chinh phục các đối thủ trong cốt truyện Wangan Midnight hoặc phá kỷ lục thời gian.\n- Tối ưu cho Nintendo Switch: Cài đặt gọn nhẹ với đầy đủ dữ liệu cần thiết để chơi ngay trên máy."
+      "description": "===========================================================\nTÊN GAME: Wangan Midnight Maximum Tune 3DX+\nNĂM PHÁT HÀNH: 2010\nTHỂ LOẠI: Đua xe, Arcade\n===========================================================\n\n[GIỚI THIỆU]\nWangan Midnight Maximum Tune 3DX+ là tựa game đua xe đường phố tốc độ cao lấy bối cảnh hệ thống cao tốc Shuto tại Nhật Bản. Người chơi sẽ điều khiển những mẫu xe thể thao Nhật Bản huyền thoại, vượt qua các khúc cua gắt và cạnh tranh tốc độ trên đường cao tốc rực rỡ ánh đèn.\n\n[ĐIỂM NỔI BẬT]\n- Đua xe cao tốc Shuto: Trải nghiệm cảm giác bứt tốc nghẹt thở trên các tuyến đường cao tốc nổi tiếng của Tokyo.\n- Dàn xe thể thao Nhật Bản: Quy tụ nhiều dòng xe JDM biểu tượng với khả năng tùy chỉnh và nâng cấp động cơ.\n- Chế độ Story & Time Attack: Chinh phục các đối thủ trong cốt truyện Wangan Midnight hoặc phá kỷ lục thời gian.\n- Tối ưu cho Nintendo Switch: Cài đặt gọn nhẹ với đầy đủ dữ liệu cần thiết để chơi ngay trên máy.",
+      "icon_sha256": "c96b6c1bb14766678ce8b321b0d53dcc3d8f234a4b8d2a7c9f929383d7adc50a",
+      "screenshots": [
+        {
+          "file_id": "19NLtxtNSAYkUrHjaaR_yweFCAi5BeKvE",
+          "sha256": "af2b4f90ad2254dfb4fe6cd404df931175dfe72cd7269950e750d630e1f99dad",
+          "size": 195758,
+          "cdn_path": "media/wangan-midnight-maximum-t-nx/shot_1_af2b4f90.jpg"
+        },
+        {
+          "file_id": "1ephTKeI6QRVtfGwKO32zM_KeueE7gVi2",
+          "sha256": "cbba87084e1e7643543167570ab3cc51ab41a6940eb620fb6465fefb2e4614fb",
+          "size": 175758,
+          "cdn_path": "media/wangan-midnight-maximum-t-nx/shot_2_cbba8708.jpg"
+        },
+        {
+          "file_id": "12UF7irBt7rcbVs9ADgos4nY1mLPCYuHh",
+          "sha256": "d6695a0c5aef9c69caacdca1dbe5f69ff3e654b929cb29399b7d77fdcfd387ad",
+          "size": 289386,
+          "cdn_path": "media/wangan-midnight-maximum-t-nx/shot_3_d6695a0c.jpg"
+        }
+      ]
     },
     {
       "game_id": "pes6-switch-nx",
@@ -1072,10 +1093,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "f20b56a7097b6706eaf97c0aa9c03c634ce8d19175eecc8d5365fdb2784be755",
-    "size": 1044103,
-    "updated_at": "2026-12-19T21:29:07Z",
-    "cdn_path": "icons/icons_f20b56a7.zip"
+    "sha256": "201d997c22797c1fb797f454ec81acc511457e0dae58fbfa970c75c6775f854d",
+    "size": 1071107,
+    "updated_at": "2026-12-19T21:30:47Z",
+    "cdn_path": "icons/icons_201d997c.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
