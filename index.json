@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T14:59:49Z",
+  "updated_at": "2026-12-19T15:16:53Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -706,44 +706,6 @@
       ]
     },
     {
-      "game_id": "NHPort",
-      "name": "NHPort",
-      "version": "1.6.8",
-      "updated_at": "2026-12-19T13:53:42Z",
-      "zip_size": 857194,
-      "uncompressed_size": 1668624,
-      "chunk_count": 1,
-      "manifest_file_id": "1V2GA6DO9_15eWQm0jk_V1vOY1eEU7Ik4",
-      "manifest_sha256": "e78919fcada479493426c28f4ad15d496330a7903572f2231a777d48e03999fe",
-      "folder_id": "1rbPs5dTixo5XDCJyIvL2oisEgBBgrKy9",
-      "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
-      "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
-      "screenshots": [
-        {
-          "file_id": "1Lt7CVZxBRT0qkyuI-mZu0BHolnTI6Eix",
-          "sha256": "645086ddb270d4bc136ded428747fa5e4db8742f55f8f279098bd10f1146ed6a",
-          "size": 31212,
-          "cdn_path": "media/NHPort/shot_1_645086dd.jpg"
-        },
-        {
-          "file_id": "10sku4553N8hgVYe596AxJSJVliPuOBXA",
-          "sha256": "b69a465a403bab421a2f06746dbcbf2f825f0288562b716242125eae373f378f",
-          "size": 37853,
-          "cdn_path": "media/NHPort/shot_2_b69a465a.jpg"
-        },
-        {
-          "file_id": "1zYcB371h3XSM_nDfyOnOKuN2QTMppRha",
-          "sha256": "8e1ef9cb24facf0c79346153cb01375c616608d46ad3d15b8fe2b92102ea3dce",
-          "size": 24230,
-          "cdn_path": "media/NHPort/shot_3_8e1ef9cb.jpg"
-        }
-      ],
-      "launch_nro": "switch/NHPortNX/NHPort.nro",
-      "prev_base_folders": [
-        "15OynHA9kYlXuF5P23AaHwX4fCW92nIN9"
-      ]
-    },
-    {
       "game_id": "nhport-test",
       "name": "NHPort Beta (Test)",
       "version": "1.6.10",
@@ -774,6 +736,44 @@
       "folder_id": "1lmVGgvNV7TCVTJmXoCQcHP0QHMyXpLdU",
       "launch_nro": "switch/ounce2nx/install/Fast Fusion.nsp",
       "description": "===========================================================\nTÊN GAME: Fast Fusion\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Đua xe tốc độ cao (Anti-Gravity Racing), Hành động\n===========================================================\n\n[GIỚI THIỆU]\nFast Fusion là siêu phẩm đua xe phản trọng lực tốc độ cực đại do Shin'en Multimedia phát triển độc quyền cho Nintendo Switch 2, kế thừa và nâng cấp toàn diện tinh hoa từ dòng game Fast RMX. Người chơi sẽ cầm lái những cỗ máy bay lượn siêu thanh vượt qua các đường đua tương lai đầy cạm bẫy như rừng cây khổng lồ, đỉnh núi tuyết hay thành phố rực sáng ánh đèn neon. Điểm nhấn hoàn toàn mới của trò chơi là cơ chế Hợp Nhất (Fusion), cho phép kết hợp hai chiến xa bất kỳ để tạo ra hàng trăm mẫu xe lai độc đáo với chỉ số và ngoại hình riêng biệt.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Fusion độc đáo: Dung hợp bất kỳ hai mẫu xe phản trọng lực nào để chế tạo hàng trăm chiến xa mới, tối ưu hóa tốc độ tối đa, gia tốc và độ bám cua theo phong cách riêng.\n- Lối chơi chuyển pha (Phase Switching) kịch tính: Đổi màu năng lượng xanh – đỏ tức thì để ăn bệ tăng tốc chuẩn xác, kết hợp kỹ năng Hyper Jump bật nhảy qua hố sâu và mở lối tắt trên không.\n- Hệ thống đường đua mãn nhãn: Tranh tài qua hàng loạt chặng đua đầy bão tố, sạt lở và chướng ngại vật biến đổi liên tục ở tốc độ khung hình mượt mà.\n- Tích hợp gói NSP biểu tượng mới: Bản port Ounce2NX gộp sẵn file Fast Fusion.nsp đã cập nhật icon sắc nét, tự động cài thẳng ra Home Menu trên Nintendo Switch."
+    },
+    {
+      "game_id": "NHPort",
+      "name": "NHPort",
+      "version": "1.6.9",
+      "updated_at": "2026-12-19T15:16:53Z",
+      "zip_size": 863873,
+      "uncompressed_size": 1680912,
+      "chunk_count": 1,
+      "manifest_file_id": "185qcNKIpljMcEJYosnBlUQWpM5kKIsNc",
+      "manifest_sha256": "835fb64b53107273785d39bb93532261d10f2c6c6003741c2c6557c151b996ef",
+      "folder_id": "1EFPKOGStvjRo7Q5QskBwHQ2gbQ4SkGte",
+      "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
+      "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
+      "screenshots": [
+        {
+          "file_id": "1Lt7CVZxBRT0qkyuI-mZu0BHolnTI6Eix",
+          "sha256": "645086ddb270d4bc136ded428747fa5e4db8742f55f8f279098bd10f1146ed6a",
+          "size": 31212,
+          "cdn_path": "media/NHPort/shot_1_645086dd.jpg"
+        },
+        {
+          "file_id": "10sku4553N8hgVYe596AxJSJVliPuOBXA",
+          "sha256": "b69a465a403bab421a2f06746dbcbf2f825f0288562b716242125eae373f378f",
+          "size": 37853,
+          "cdn_path": "media/NHPort/shot_2_b69a465a.jpg"
+        },
+        {
+          "file_id": "1zYcB371h3XSM_nDfyOnOKuN2QTMppRha",
+          "sha256": "8e1ef9cb24facf0c79346153cb01375c616608d46ad3d15b8fe2b92102ea3dce",
+          "size": 24230,
+          "cdn_path": "media/NHPort/shot_3_8e1ef9cb.jpg"
+        }
+      ],
+      "launch_nro": "switch/NHPortNX/NHPort.nro",
+      "prev_base_folders": [
+        "1rbPs5dTixo5XDCJyIvL2oisEgBBgrKy9"
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
