@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T16:28:02Z",
+  "updated_at": "2026-12-19T16:38:09Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -709,7 +709,7 @@
       "game_id": "fast-fusion-nx",
       "name": "Fast Fusion (Switch 2)",
       "version": "1.0.0",
-      "updated_at": "2026-12-19T14:59:49Z",
+      "updated_at": "2026-12-19T16:38:09Z",
       "zip_size": 3657464792,
       "uncompressed_size": 3959000572,
       "chunk_count": 1,
@@ -717,7 +717,28 @@
       "manifest_sha256": "4a0cfdeb106cae8e7017291e642cff9b55af67380be12110bf3d99439d1d0f09",
       "folder_id": "1lmVGgvNV7TCVTJmXoCQcHP0QHMyXpLdU",
       "launch_nro": "switch/ounce2nx/install/Fast Fusion.nsp",
-      "description": "===========================================================\nTÊN GAME: Fast Fusion\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Đua xe tốc độ cao (Anti-Gravity Racing), Hành động\n===========================================================\n\n[GIỚI THIỆU]\nFast Fusion là siêu phẩm đua xe phản trọng lực tốc độ cực đại do Shin'en Multimedia phát triển độc quyền cho Nintendo Switch 2, kế thừa và nâng cấp toàn diện tinh hoa từ dòng game Fast RMX. Người chơi sẽ cầm lái những cỗ máy bay lượn siêu thanh vượt qua các đường đua tương lai đầy cạm bẫy như rừng cây khổng lồ, đỉnh núi tuyết hay thành phố rực sáng ánh đèn neon. Điểm nhấn hoàn toàn mới của trò chơi là cơ chế Hợp Nhất (Fusion), cho phép kết hợp hai chiến xa bất kỳ để tạo ra hàng trăm mẫu xe lai độc đáo với chỉ số và ngoại hình riêng biệt.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Fusion độc đáo: Dung hợp bất kỳ hai mẫu xe phản trọng lực nào để chế tạo hàng trăm chiến xa mới, tối ưu hóa tốc độ tối đa, gia tốc và độ bám cua theo phong cách riêng.\n- Lối chơi chuyển pha (Phase Switching) kịch tính: Đổi màu năng lượng xanh – đỏ tức thì để ăn bệ tăng tốc chuẩn xác, kết hợp kỹ năng Hyper Jump bật nhảy qua hố sâu và mở lối tắt trên không.\n- Hệ thống đường đua mãn nhãn: Tranh tài qua hàng loạt chặng đua đầy bão tố, sạt lở và chướng ngại vật biến đổi liên tục ở tốc độ khung hình mượt mà.\n- Tích hợp gói NSP biểu tượng mới: Bản port Ounce2NX gộp sẵn file Fast Fusion.nsp đã cập nhật icon sắc nét, tự động cài thẳng ra Home Menu trên Nintendo Switch."
+      "description": "===========================================================\nTÊN GAME: Fast Fusion\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Đua xe tốc độ cao (Anti-Gravity Racing), Hành động\n===========================================================\n\n[GIỚI THIỆU]\nFast Fusion là siêu phẩm đua xe phản trọng lực tốc độ cực đại do Shin'en Multimedia phát triển độc quyền cho Nintendo Switch 2, kế thừa và nâng cấp toàn diện tinh hoa từ dòng game Fast RMX. Người chơi sẽ cầm lái những cỗ máy bay lượn siêu thanh vượt qua các đường đua tương lai đầy cạm bẫy như rừng cây khổng lồ, đỉnh núi tuyết hay thành phố rực sáng ánh đèn neon. Điểm nhấn hoàn toàn mới của trò chơi là cơ chế Hợp Nhất (Fusion), cho phép kết hợp hai chiến xa bất kỳ để tạo ra hàng trăm mẫu xe lai độc đáo với chỉ số và ngoại hình riêng biệt.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Fusion độc đáo: Dung hợp bất kỳ hai mẫu xe phản trọng lực nào để chế tạo hàng trăm chiến xa mới, tối ưu hóa tốc độ tối đa, gia tốc và độ bám cua theo phong cách riêng.\n- Lối chơi chuyển pha (Phase Switching) kịch tính: Đổi màu năng lượng xanh – đỏ tức thì để ăn bệ tăng tốc chuẩn xác, kết hợp kỹ năng Hyper Jump bật nhảy qua hố sâu và mở lối tắt trên không.\n- Hệ thống đường đua mãn nhãn: Tranh tài qua hàng loạt chặng đua đầy bão tố, sạt lở và chướng ngại vật biến đổi liên tục ở tốc độ khung hình mượt mà.\n- Tích hợp gói NSP biểu tượng mới: Bản port Ounce2NX gộp sẵn file Fast Fusion.nsp đã cập nhật icon sắc nét, tự động cài thẳng ra Home Menu trên Nintendo Switch.",
+      "icon_sha256": "3d5e0b7a0c9b411fcf04be94353efb7c717f39e9dc1b1a962ff8c9a3dd52f071",
+      "screenshots": [
+        {
+          "file_id": "1OaswJWLBw8BPWfRwq4HsoV9mT2v-BCD1",
+          "sha256": "27b998a96950189f1603372bf7362faf691cd9cf99a8c203aa661f047a9d110a",
+          "size": 333132,
+          "cdn_path": "media/fast-fusion-nx/shot_1_27b998a9.jpg"
+        },
+        {
+          "file_id": "1cTxuKbOWc0Y0mwtzz98_D8f0efNPwTJV",
+          "sha256": "1b6f8ba0f7d488f6106e8f6b3de34199b4edabc466d7d9b1c736b809de35dab5",
+          "size": 167273,
+          "cdn_path": "media/fast-fusion-nx/shot_2_1b6f8ba0.jpg"
+        },
+        {
+          "file_id": "1ottj9ZeUmASIu2DlVD6RP3e6MfGl0JsC",
+          "sha256": "2c3dffbc86dd2bc5bb1162ad584bf1220e1b1a5e865066298947f6db3a759e66",
+          "size": 320512,
+          "cdn_path": "media/fast-fusion-nx/shot_3_2c3dffbc.jpg"
+        }
+      ]
     },
     {
       "game_id": "NHPort",
@@ -779,10 +800,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "a287346cd51c8a6bb3d016dd301418fac65578b9998d581a3c51e962d3ae54ab",
-    "size": 755341,
-    "updated_at": "2026-12-19T14:31:00Z",
-    "cdn_path": "icons/icons_a287346c.zip"
+    "sha256": "92c40209ff0d816c1a1ad9e2a7522ca4420b14467adb3dafec6d5cc82682a1b4",
+    "size": 804351,
+    "updated_at": "2026-12-19T16:37:45Z",
+    "cdn_path": "icons/icons_92c40209.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
