@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T20:37:20Z",
+  "updated_at": "2026-12-19T20:42:14Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1002,15 +1002,30 @@
       "folder_id": "1KUkoiw5tIc0YmB_M_zCKE0naPmyAIzsK",
       "launch_nro": "switch/Super3DXPlus/Super3DXPlus.nro",
       "description": "===========================================================\nTÊN GAME: Wangan Midnight Maximum Tune 3DX+\nNĂM PHÁT HÀNH: 2010\nTHỂ LOẠI: Đua xe, Arcade\n===========================================================\n\n[GIỚI THIỆU]\nWangan Midnight Maximum Tune 3DX+ là tựa game đua xe đường phố tốc độ cao lấy bối cảnh hệ thống cao tốc Shuto tại Nhật Bản. Người chơi sẽ điều khiển những mẫu xe thể thao Nhật Bản huyền thoại, vượt qua các khúc cua gắt và cạnh tranh tốc độ trên đường cao tốc rực rỡ ánh đèn.\n\n[ĐIỂM NỔI BẬT]\n- Đua xe cao tốc Shuto: Trải nghiệm cảm giác bứt tốc nghẹt thở trên các tuyến đường cao tốc nổi tiếng của Tokyo.\n- Dàn xe thể thao Nhật Bản: Quy tụ nhiều dòng xe JDM biểu tượng với khả năng tùy chỉnh và nâng cấp động cơ.\n- Chế độ Story & Time Attack: Chinh phục các đối thủ trong cốt truyện Wangan Midnight hoặc phá kỷ lục thời gian.\n- Tối ưu cho Nintendo Switch: Cài đặt gọn nhẹ với đầy đủ dữ liệu cần thiết để chơi ngay trên máy."
+    },
+    {
+      "game_id": "pes6-switch-nx",
+      "name": "PES 6",
+      "version": "0.1.0-C48-JIT",
+      "updated_at": "2026-12-19T20:42:06Z",
+      "zip_size": 1158184808,
+      "uncompressed_size": 1514965636,
+      "chunk_count": 1,
+      "manifest_file_id": "1DrUs9Gt59N53bqDXsuXvrEnyQFLlNqAp",
+      "manifest_sha256": "6da506ce52b6e6902061c47a7103ea8c425416c88ad2315f8632994861120119",
+      "folder_id": "1SL1sejTIz4-JuE1jEethlfK5OWOsGDtA",
+      "launch_nro": "switch/pes6-switch/pes6-switch.nro",
+      "description": "===========================================================\nTÊN GAME: Pro Evolution Soccer 6\nNĂM PHÁT HÀNH: 2006\nTHỂ LOẠI: Thể thao, Bóng đá\n===========================================================\n\n[GIỚI THIỆU]\nPro Evolution Soccer 6 (PES 6) là một trong những phiên bản bóng đá kinh điển được yêu thích nhất mọi thời đại. Với lối chơi cân bằng, nhịp độ trận đấu cuốn hút và cơ chế điều khiển trực quan, trò chơi mang lại những trận cầu đỉnh cao ngay trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Lối chơi bóng đá kinh điển: Cảm giác chuyền bóng, sút xa và tranh chấp chân thực làm nên thương hiệu PES.\n- Nhiều giải đấu hấp dẫn: Tham gia Master League, các giải vô địch quốc gia và cúp châu Âu.\n- Đội hình huyền thoại: Góp mặt nhiều câu lạc bộ và đội tuyển quốc gia nổi tiếng cùng các danh thủ thập niên 2000.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
+      "icon_sha256": "075f7a87097b130a5c7b6f2c9045d4f4f756bc8289f97a26abaf8132e2a6b70d"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "bc248fd8e1284f2031b8bbfc557b67a7feda8c79353434ac323a4ce4c65b57d1",
-    "size": 938275,
-    "updated_at": "2026-12-19T20:32:42Z",
-    "cdn_path": "icons/icons_bc248fd8.zip"
+    "sha256": "87c2e46a09710c6ef627c021ed31ea5cf235920f39c7180a62d5abc8b16b4155",
+    "size": 978990,
+    "updated_at": "2026-12-19T20:42:10Z",
+    "cdn_path": "icons/icons_87c2e46a.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
