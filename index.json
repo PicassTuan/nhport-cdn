@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T18:30:11Z",
+  "updated_at": "2026-12-19T18:42:10Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -850,15 +850,30 @@
       "launch_nro": "switch/dmc_devil/dmc_devil.nro",
       "description": "===========================================================\nTÊN GAME: DmC Devil May Cry\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Hành động, Chặt chém\n===========================================================\n\n[GIỚI THIỆU]\nDmC Devil May Cry mang đến một góc nhìn mới mẻ về chàng thợ săn quỷ Dante trong cuộc chiến chống lại thế lực quỷ dữ thống trị thế giới ngầm Limbo. Với nhịp độ chiến đấu dồn dập, hệ thống combo biến hóa linh hoạt và phong cách nghệ thuật đậm chất nổi loạn, trò chơi đem lại trải nghiệm hành động mãn nhãn trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Hệ thống chiến đấu đa dạng: Kết hợp mượt mà giữa kiếm Rebellion, cặp súng Ebony & Ivory cùng vũ khí Thiên Thần và Ác Quỷ.\n- Thế giới Limbo biến đổi liên tục: Môi trường xung quanh luôn thay đổi và tấn công người chơi, tạo nên những màn vượt chướng ngại vật kịch tính.\n- Đấu trùm hoành tráng: Đối đầu với những con trùm khổng lồ có cơ chế chiến đấu độc đáo và đầy thử thách.\n- Hỗ trợ chơi mượt trên Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
       "icon_sha256": "eda9cb5c7b8e89779a02bfff9d54fb03424d7be1e99c741e29bcb95e0e090362"
+    },
+    {
+      "game_id": "gears-of-war-nx",
+      "name": "Gears of War",
+      "version": "1.0.0",
+      "updated_at": "2026-12-19T18:42:02Z",
+      "zip_size": 6536035525,
+      "uncompressed_size": 7422965795,
+      "chunk_count": 2,
+      "manifest_file_id": "1OOPPRy7q4rNGzGNWApuM7hJGOIQ3kCxY",
+      "manifest_sha256": "1e6d3c9e767a8dd1e6fbd73e15b9b04a57b2abe4066f7e9ea911c46a04a7a31f",
+      "folder_id": "1_LhPvcTfXCAIoVQIp9zbQ2bl7N8IStTY",
+      "launch_nro": "switch/gears-nx/gears-nx.nro",
+      "description": "===========================================================\nTÊN GAME: Gears of War\nNĂM PHÁT HÀNH: 2006\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ ba\n===========================================================\n\n[GIỚI THIỆU]\nGears of War đưa bạn vào vai Marcus Fenix cùng biệt đội Delta chiến đấu bảo vệ nhân loại trên hành tinh Sera trước cuộc xâm lăng tàn khốc của chủng tộc quái vật Locust. Trò chơi nổi tiếng với cơ chế bắn súng ẩn nấp chiến thuật, bầu không khí u ám đậm chất điện ảnh và những pha hành động nghẹt thở.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế ẩn nấp chiến thuật: Tận dụng địa hình để né đạn, bọc sườn và tiêu diệt kẻ địch một cách thông minh.\n- Vũ khí biểu tượng Lancer: Khẩu súng trường gắn cưa máy đặc trưng cho phép kết liễu kẻ địch ở cự ly gần đầy uy lực.\n- Chiến dịch cốt truyện hấp dẫn: Hành trình đầy cảm xúc qua các thành phố đổ nát và hang ổ ngầm của quân Locust.\n- Tối ưu cho Nintendo Switch: Cài đặt gọn nhẹ với đầy đủ dữ liệu cần thiết để trải nghiệm ngay trên máy.",
+      "icon_sha256": "58df467e16cd098acc677aa850acc611fdf1e70a6e4bf7f66ed2d7dd07833009"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "cb9bbe3943880058cc8a02a4ea0e6ffa32f80713bcba147f063f5cc0a3c3da80",
-    "size": 842116,
-    "updated_at": "2026-12-19T18:30:08Z",
-    "cdn_path": "icons/icons_cb9bbe39.zip"
+    "sha256": "d7375d5e1d16e6a9b71ffd456a59f95f47a648b561f925c35c2af93e07dad3b4",
+    "size": 883517,
+    "updated_at": "2026-12-19T18:42:06Z",
+    "cdn_path": "icons/icons_d7375d5e.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
