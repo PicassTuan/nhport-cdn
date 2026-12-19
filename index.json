@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T13:34:05Z",
+  "updated_at": "2026-12-19T13:52:32Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -40,8 +40,8 @@
     {
       "game_id": "gtav-nx",
       "name": "GTA V (Xbox 360)",
-      "version": "0.1.0",
-      "updated_at": "2026-12-15T20:35:42Z",
+      "version": "0.1.1",
+      "updated_at": "2026-12-19T13:52:32Z",
       "zip_size": 15612206878,
       "uncompressed_size": 16584004865,
       "chunk_count": 4,
@@ -70,7 +70,17 @@
           "size": 176655,
           "cdn_path": "media/gtav-nx/shot_3_013de478.jpg"
         }
-      ]
+      ],
+      "patch": {
+        "version": "0.1.1",
+        "updated_at": "2026-12-19T13:52:32Z",
+        "zip_size": 180636336,
+        "uncompressed_size": 251365599,
+        "chunk_count": 1,
+        "manifest_file_id": "1WjBJwKua2yhhQcf7LYxqsZ04FWwrVY1O",
+        "manifest_sha256": "cad61f461bc07a5996d41edf372108bb1c621b6efa51e4a9ef50bd4c742cd32f",
+        "folder_id": "1hMcW3E02lPy5KM5NCgeZxHs7QGePWVub"
+      }
     },
     {
       "game_id": "pokerogue-nx",
