@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T15:17:57Z",
+  "updated_at": "2026-12-19T15:31:54Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -720,16 +720,34 @@
       "description": "===========================================================\nTÊN GAME: Fast Fusion\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Đua xe tốc độ cao (Anti-Gravity Racing), Hành động\n===========================================================\n\n[GIỚI THIỆU]\nFast Fusion là siêu phẩm đua xe phản trọng lực tốc độ cực đại do Shin'en Multimedia phát triển độc quyền cho Nintendo Switch 2, kế thừa và nâng cấp toàn diện tinh hoa từ dòng game Fast RMX. Người chơi sẽ cầm lái những cỗ máy bay lượn siêu thanh vượt qua các đường đua tương lai đầy cạm bẫy như rừng cây khổng lồ, đỉnh núi tuyết hay thành phố rực sáng ánh đèn neon. Điểm nhấn hoàn toàn mới của trò chơi là cơ chế Hợp Nhất (Fusion), cho phép kết hợp hai chiến xa bất kỳ để tạo ra hàng trăm mẫu xe lai độc đáo với chỉ số và ngoại hình riêng biệt.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Fusion độc đáo: Dung hợp bất kỳ hai mẫu xe phản trọng lực nào để chế tạo hàng trăm chiến xa mới, tối ưu hóa tốc độ tối đa, gia tốc và độ bám cua theo phong cách riêng.\n- Lối chơi chuyển pha (Phase Switching) kịch tính: Đổi màu năng lượng xanh – đỏ tức thì để ăn bệ tăng tốc chuẩn xác, kết hợp kỹ năng Hyper Jump bật nhảy qua hố sâu và mở lối tắt trên không.\n- Hệ thống đường đua mãn nhãn: Tranh tài qua hàng loạt chặng đua đầy bão tố, sạt lở và chướng ngại vật biến đổi liên tục ở tốc độ khung hình mượt mà.\n- Tích hợp gói NSP biểu tượng mới: Bản port Ounce2NX gộp sẵn file Fast Fusion.nsp đã cập nhật icon sắc nét, tự động cài thẳng ra Home Menu trên Nintendo Switch."
     },
     {
+      "game_id": "nhport-test",
+      "name": "NHPort Beta (Test)",
+      "version": "1.6.11",
+      "updated_at": "2026-12-19T15:17:57Z",
+      "zip_size": 867527,
+      "uncompressed_size": 1689104,
+      "chunk_count": 1,
+      "manifest_file_id": "1CzHe9L4SdjGVXG5zX55sb7eBVWqNFi8z",
+      "manifest_sha256": "8400bc0ae5e435e7e230be3e7b483513918c6d75fe0c3eba5c9901d9ced96cdc",
+      "folder_id": "1H5NOOd-fiWJdLhexgZFNxdqfM7MEUnfe",
+      "description": "===========================================================\r\nTÊN GAME: NHPort Beta (Test)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Ứng dụng Homebrew / Thử nghiệm (Store Beta)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNHPort Beta là phiên bản thử nghiệm riêng biệt của kho tải game port NHPort dành cho Nintendo Switch, được cài đặt độc lập tại thư mục /switch/NHPortBeta/NHPortBeta.nro để kiểm thử các cải tiến tốc độ tải, tối ưu giao diện và cơ chế luồng mạng mới mà hoàn toàn không ảnh hưởng hay ghi đè bản NHPort ổn định.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cài đặt song song an toàn: Tách biệt hoàn toàn khỏi NHPort bản chính thức và dùng chung bộ đệm icon/danh sách game đã cài.\r\n- Luồng tải keep-alive thích ứng: Ưu tiên kênh API chính với cửa sổ 16 MiB giữ kết nối và tự hạ bậc khi máy chủ giới hạn băng thông.\r\n- Bộ đếm thời gian đầy đủ: Hiển thị đồng thời thời gian Đã chạy và ước tính Còn lại cùng tốc độ làm mượt 3 giây.\r\n- Tự động cập nhật riêng kênh Beta: Nhận bản thử nghiệm mới liên tục mà không xung đột với nhánh ổn định.",
+      "icon_sha256": "a004880bd98579bcdf6772e5f2a39f42adc5ba2204676f534fe6c9be502b2a41",
+      "launch_nro": "switch/NHPortBeta/NHPortBeta.nro",
+      "prev_base_folders": [
+        "1f62rBFsy7iOtVrEdrrVfO8w5NwZPYJ1N"
+      ]
+    },
+    {
       "game_id": "NHPort",
       "name": "NHPort",
-      "version": "1.6.9",
-      "updated_at": "2026-12-19T15:16:53Z",
-      "zip_size": 863873,
-      "uncompressed_size": 1680912,
+      "version": "1.6.10",
+      "updated_at": "2026-12-19T15:31:54Z",
+      "zip_size": 870733,
+      "uncompressed_size": 1693200,
       "chunk_count": 1,
-      "manifest_file_id": "185qcNKIpljMcEJYosnBlUQWpM5kKIsNc",
-      "manifest_sha256": "835fb64b53107273785d39bb93532261d10f2c6c6003741c2c6557c151b996ef",
-      "folder_id": "1EFPKOGStvjRo7Q5QskBwHQ2gbQ4SkGte",
+      "manifest_file_id": "1Dp1ZsWidT1Xc0YXewbzyFePDyQRNBauC",
+      "manifest_sha256": "5d6dfb7904c858e820907bc5dca9cb411fc71d57cf9d46562d9d5d17b76dc915",
+      "folder_id": "1J68W9HbzqkfGHAd54-fsgKOSMWBWa-sx",
       "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
       "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
       "screenshots": [
@@ -754,25 +772,7 @@
       ],
       "launch_nro": "switch/NHPortNX/NHPort.nro",
       "prev_base_folders": [
-        "1rbPs5dTixo5XDCJyIvL2oisEgBBgrKy9"
-      ]
-    },
-    {
-      "game_id": "nhport-test",
-      "name": "NHPort Beta (Test)",
-      "version": "1.6.11",
-      "updated_at": "2026-12-19T15:17:57Z",
-      "zip_size": 867527,
-      "uncompressed_size": 1689104,
-      "chunk_count": 1,
-      "manifest_file_id": "1CzHe9L4SdjGVXG5zX55sb7eBVWqNFi8z",
-      "manifest_sha256": "8400bc0ae5e435e7e230be3e7b483513918c6d75fe0c3eba5c9901d9ced96cdc",
-      "folder_id": "1H5NOOd-fiWJdLhexgZFNxdqfM7MEUnfe",
-      "description": "===========================================================\r\nTÊN GAME: NHPort Beta (Test)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Ứng dụng Homebrew / Thử nghiệm (Store Beta)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNHPort Beta là phiên bản thử nghiệm riêng biệt của kho tải game port NHPort dành cho Nintendo Switch, được cài đặt độc lập tại thư mục /switch/NHPortBeta/NHPortBeta.nro để kiểm thử các cải tiến tốc độ tải, tối ưu giao diện và cơ chế luồng mạng mới mà hoàn toàn không ảnh hưởng hay ghi đè bản NHPort ổn định.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cài đặt song song an toàn: Tách biệt hoàn toàn khỏi NHPort bản chính thức và dùng chung bộ đệm icon/danh sách game đã cài.\r\n- Luồng tải keep-alive thích ứng: Ưu tiên kênh API chính với cửa sổ 16 MiB giữ kết nối và tự hạ bậc khi máy chủ giới hạn băng thông.\r\n- Bộ đếm thời gian đầy đủ: Hiển thị đồng thời thời gian Đã chạy và ước tính Còn lại cùng tốc độ làm mượt 3 giây.\r\n- Tự động cập nhật riêng kênh Beta: Nhận bản thử nghiệm mới liên tục mà không xung đột với nhánh ổn định.",
-      "icon_sha256": "a004880bd98579bcdf6772e5f2a39f42adc5ba2204676f534fe6c9be502b2a41",
-      "launch_nro": "switch/NHPortBeta/NHPortBeta.nro",
-      "prev_base_folders": [
-        "1f62rBFsy7iOtVrEdrrVfO8w5NwZPYJ1N"
+        "1EFPKOGStvjRo7Q5QskBwHQ2gbQ4SkGte"
       ]
     }
   ],
