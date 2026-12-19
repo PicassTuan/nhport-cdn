@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T11:50:41Z",
+  "updated_at": "2026-12-19T12:27:57Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -705,6 +705,20 @@
       "launch_nro": "switch/XMOW/XMOW.nro",
       "description": "===========================================================\nTÊN GAME: X-Men Origins: Wolverine\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Hành động (Action), Chặt chém (Hack and Slash)\n===========================================================\n\n[GIỚI THIỆU]\nX-Men Origins: Wolverine là tựa game hành động chặt chém mãn nhãn do Raven Software phát triển, tái hiện hành trình đầy máu lửa của Logan trước và trong sự kiện phim cùng tên từ rừng rậm châu Phi đến căn cứ Weapon X. Bản port Xbox 360 dành cho Nintendo Switch giữ trọn lối chơi tốc độ cao, uy lực và tàn khốc đặc trưng của dòng game hành động kinh điển.\n\n[ĐIỂM NỔI BẬT]\n- Chiến đấu chặt chém cuồng bạo: Kết hợp bộ móng vuốt Adamantium sắc lẹm cùng chiêu lao Lunge áp sát kẻ thù từ xa và hàng loạt đòn kết liễu đầy uy lực.\n- Cơ chế hồi phục chân thực: Cơ thể Wolverine hiển thị vết thương theo thời gian thực trong giao tranh và tự động tái tạo lại khi thoát khỏi nguy hiểm.\n- Nâng cấp kỹ năng & đột biến: Thu thập điểm kinh nghiệm để mở khóa chiêu thức mới, nâng cấp giáp Mutagen và tối ưu phong cách chiến đấu.\n- Hệ thống Feral Senses: Kích hoạt giác quan thú tính giúp phát hiện điểm yếu kẻ địch, lộ trình ẩn và giải đố môi trường nhanh chóng.",
       "icon_sha256": "ae5290905818162841a287a259a9fbd5d48efad0f9f90bc4c92e3a4dc2692ed3"
+    },
+    {
+      "game_id": "p3r-nx",
+      "name": "Persona 3 Reload (Switch 2)",
+      "version": "0.1.5",
+      "updated_at": "2026-12-19T12:27:57Z",
+      "zip_size": 22544703906,
+      "uncompressed_size": 22746641391,
+      "chunk_count": 6,
+      "manifest_file_id": "1ZcP_uqS2Z56vwh4bQ8rD9Qt285i8YiGg",
+      "manifest_sha256": "1b6dd32e2e626da5e9077168c70d688f84efe50c34bc1ef3e2f7c68bc91d4193",
+      "folder_id": "18f-OS-NVpyS1BWVb262pDygwb758Rm4V",
+      "launch_nro": "switch/ounce2nx/install/Persona 3 Reload.nsp",
+      "description": "===========================================================\nTÊN GAME: Persona 3 Reload\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Nhập vai (JRPG), Mô phỏng đời sống học đường\n===========================================================\n\n[GIỚI THIỆU]\nPersona 3 Reload là bản làm lại toàn diện bằng Unreal Engine của siêu phẩm JRPG kinh điển từ Atlus, đưa người chơi hóa thân thành nam sinh chuyển trường thức tỉnh sức mạnh Persona và gia nhập biệt đội SEES khám phá tòa tháp Tartarus trong Giờ Hắc Ám (Dark Hour). Bản port Switch 2 chạy qua Ounce2NX được tinh chỉnh sẵn shader và cấu hình tối ưu cho Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa & giao diện lột xác hoàn toàn: Thiết kế lại sắc nét bằng Unreal Engine với phong cách mỹ thuật xanh dương đặc trưng và các đoạn cắt cảnh sống động.\n- Chiến đấu theo lượt chiến thuật cải tiến: Bổ sung cơ chế Shift chuyển lượt linh hoạt, tuyệt kỹ Theurgy mãn nhãn và hàng trăm Persona để triệu hồi, dung hợp.\n- Nhịp sống học đường & Social Link sâu sắc: Cân bằng giữa việc xây dựng mối quan hệ ban ngày với bạn bè và chinh phục tầng tháp Tartarus mỗi đêm.\n- Đóng gói sẵn tối ưu Ounce2NX: Tích hợp đầy đủ dữ liệu cập nhật, gói shader dựng sẵn và tệp cài đặt trực tiếp giúp khởi chạy thuận tiện trên Switch."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
