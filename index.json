@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T18:12:57Z",
+  "updated_at": "2026-12-19T11:00:46Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -563,51 +563,6 @@
       ]
     },
     {
-      "game_id": "pokopia-nx",
-      "name": "Pokemon Pokopia (Switch 2) [VH]",
-      "version": "3.0.0",
-      "updated_at": "2026-12-17T07:17:21Z",
-      "zip_size": 9700014957,
-      "uncompressed_size": 12425656181,
-      "chunk_count": 3,
-      "manifest_file_id": "1LpwvQ0L52J3uGbTLy26erPT85RH_Wr6h",
-      "manifest_sha256": "4027d0fe63f6bc65b14cf67ab576dc9ded88d5f4affb7e067967387650adc0da",
-      "folder_id": "1RAVUJKSD-Q2AVsl6tEGePWDhrr_LlyBD",
-      "launch_nro": "switch/ounce2nx/install/Pokopia.nsp",
-      "description": "===========================================================\nTÊN GAME: Pokémon Pokopia\nNĂM PHÁT HÀNH: 2026\nTHỂ LOẠI: Mô phỏng đời sống (Life Sim), Xây dựng, Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nPokémon Pokopia là tựa game mô phỏng cuộc sống và xây dựng thị trấn nhẹ nhàng hoàn toàn mới thuộc vũ trụ Pokémon do Game Freak hợp tác cùng Omega Force (Koei Tecmo) phát triển cho Nintendo Switch 2. Người chơi vào vai một chú Ditto biến hình thành con người, đặt chân đến vùng đất hoang sơ để kiến tạo nên một thiên đường yên bình cho các loài Pokémon cùng chung sống. Bằng cách kết bạn và học hỏi kỹ năng từ chính những người bạn Pokémon quanh mình, bạn từng bước cải tạo địa hình, trồng trọt, chế tạo đồ đạc và mở rộng cộng đồng sống động theo nhịp điệu thư giãn.\n\n[ĐIỂM NỔI BẬT]\n- Học kỹ năng trực tiếp từ Pokémon: Tận dụng chiêu thức của các Pokémon như Bulbasaur, Squirtle hay Pikachu để trồng cây, tưới nước, phá đá và tạo hình thế giới.\n- Tự do xây dựng và trang trí hòn đảo: Thu thập tài nguyên, chế tạo nội thất, kiến tạo nhà cửa và thiết kế không gian sống lý tưởng thu hút thêm nhiều loài Pokémon mới.\n- Lối chơi thư giãn đậm chất Life Sim: Chu kỳ ngày – đêm cùng thời tiết thay đổi tự nhiên mang lại cảm giác ấm áp, nhẹ nhàng và dễ gây nghiện.\n- Bản port Ounce2NX tiện lợi: Tích hợp sẵn gói cài NSP tự động cài biểu tượng ra Home Menu trên Nintendo Switch mà không cần thao tác thủ công.",
-      "icon_sha256": "3b9524ee82f2ce8fa9bbe651f8849bb844692babae38d4c640fae9b948d5fd67",
-      "screenshots": [
-        {
-          "file_id": "1NIb9AJlAESOQhQOP-0l5jcZr2UhcjiXB",
-          "sha256": "4736e7ec95d5f60f1e4531298eb2a63b4821c66151ab939c1ce1bc5dac8e8b42",
-          "size": 218061,
-          "cdn_path": "media/pokopia-nx/shot_1_4736e7ec.jpg"
-        },
-        {
-          "file_id": "1Mvnbo9ZLJxaRMklJLg0ecgdEY25Yuiq_",
-          "sha256": "625961ab885955369d3653403cdb00a594999d2d9a3efd1daf7bb024c82952af",
-          "size": 189843,
-          "cdn_path": "media/pokopia-nx/shot_2_625961ab.jpg"
-        },
-        {
-          "file_id": "1dN7iC0zMnCro9GkH8LPvllnLbwLOECgl",
-          "sha256": "9e42e13524bab0c665f402501792dea9735c294164beab96f031bff93a49f77a",
-          "size": 157182,
-          "cdn_path": "media/pokopia-nx/shot_3_9e42e135.jpg"
-        }
-      ],
-      "patch": {
-        "version": "3.0.0",
-        "updated_at": "2026-12-17T06:39:41Z",
-        "zip_size": 756410527,
-        "uncompressed_size": 919157619,
-        "chunk_count": 1,
-        "manifest_file_id": "1L-9L4_8D2ag3j8GlqffoRc2FXap19jx6",
-        "manifest_sha256": "48903642ef5cab03e759b1ecca6b80c6cfb3546bc4f6d1d4c3236972fa8f58f7",
-        "folder_id": "12es653m5m195ZpFL4bmoy9cw_wbFIYP0"
-      }
-    },
-    {
       "game_id": "mario-tennis-fever-nx",
       "name": "Mario Tennis Fever (Switch 2)",
       "version": "0.1.1",
@@ -696,6 +651,44 @@
       "launch_nro": "switch/NHPortBeta/NHPortBeta.nro",
       "prev_base_folders": [
         "1VnvBNFUTcLbOgoDa7WG9ulUj3BoI4zxP"
+      ]
+    },
+    {
+      "game_id": "pokopia-nx",
+      "name": "Pokemon Pokopia (Switch 2) [VH]",
+      "version": "3.0.0",
+      "updated_at": "2026-12-19T11:00:46Z",
+      "zip_size": 9701979812,
+      "uncompressed_size": 12428235952,
+      "chunk_count": 3,
+      "manifest_file_id": "1x5gvDFQ2THxO4LLuaZiJO1RWMXPksuRP",
+      "manifest_sha256": "7ab065291715a53bc56e16f2de2faf1f964f86778cb6239f6b5593bdaca52716",
+      "folder_id": "1Ex5Wt1eGDM462YwX0nvMlVBlrmsVZVpt",
+      "description": "===========================================================\nTÊN GAME: Pokémon Pokopia\nNĂM PHÁT HÀNH: 2026\nTHỂ LOẠI: Mô phỏng đời sống (Life Sim), Xây dựng, Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nPokémon Pokopia là tựa game mô phỏng cuộc sống và xây dựng thị trấn nhẹ nhàng hoàn toàn mới thuộc vũ trụ Pokémon do Game Freak hợp tác cùng Omega Force (Koei Tecmo) phát triển cho Nintendo Switch 2. Người chơi vào vai một chú Ditto biến hình thành con người, đặt chân đến vùng đất hoang sơ để kiến tạo nên một thiên đường yên bình cho các loài Pokémon cùng chung sống. Bằng cách kết bạn và học hỏi kỹ năng từ chính những người bạn Pokémon quanh mình, bạn từng bước cải tạo địa hình, trồng trọt, chế tạo đồ đạc và mở rộng cộng đồng sống động theo nhịp điệu thư giãn.\n\n[ĐIỂM NỔI BẬT]\n- Học kỹ năng trực tiếp từ Pokémon: Tận dụng chiêu thức của các Pokémon như Bulbasaur, Squirtle hay Pikachu để trồng cây, tưới nước, phá đá và tạo hình thế giới.\n- Tự do xây dựng và trang trí hòn đảo: Thu thập tài nguyên, chế tạo nội thất, kiến tạo nhà cửa và thiết kế không gian sống lý tưởng thu hút thêm nhiều loài Pokémon mới.\n- Lối chơi thư giãn đậm chất Life Sim: Chu kỳ ngày – đêm cùng thời tiết thay đổi tự nhiên mang lại cảm giác ấm áp, nhẹ nhàng và dễ gây nghiện.\n- Bản port Ounce2NX tiện lợi: Tích hợp sẵn gói cài NSP tự động cài biểu tượng ra Home Menu trên Nintendo Switch mà không cần thao tác thủ công.",
+      "icon_sha256": "3b9524ee82f2ce8fa9bbe651f8849bb844692babae38d4c640fae9b948d5fd67",
+      "screenshots": [
+        {
+          "file_id": "1NIb9AJlAESOQhQOP-0l5jcZr2UhcjiXB",
+          "sha256": "4736e7ec95d5f60f1e4531298eb2a63b4821c66151ab939c1ce1bc5dac8e8b42",
+          "size": 218061,
+          "cdn_path": "media/pokopia-nx/shot_1_4736e7ec.jpg"
+        },
+        {
+          "file_id": "1Mvnbo9ZLJxaRMklJLg0ecgdEY25Yuiq_",
+          "sha256": "625961ab885955369d3653403cdb00a594999d2d9a3efd1daf7bb024c82952af",
+          "size": 189843,
+          "cdn_path": "media/pokopia-nx/shot_2_625961ab.jpg"
+        },
+        {
+          "file_id": "1dN7iC0zMnCro9GkH8LPvllnLbwLOECgl",
+          "sha256": "9e42e13524bab0c665f402501792dea9735c294164beab96f031bff93a49f77a",
+          "size": 157182,
+          "cdn_path": "media/pokopia-nx/shot_3_9e42e135.jpg"
+        }
+      ],
+      "launch_nro": "switch/ounce2nx/install/Pokopia.nsp",
+      "prev_base_folders": [
+        "1RAVUJKSD-Q2AVsl6tEGePWDhrr_LlyBD"
       ]
     }
   ],
