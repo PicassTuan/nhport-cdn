@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T21:01:42Z",
+  "updated_at": "2026-12-19T21:19:22Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1031,15 +1031,30 @@
       "folder_id": "1RkxbOxQuiFdXRVMBmFJP22PgPuWmexti",
       "launch_nro": "switch/initial-d3-nx/install/Initial D3.nsp",
       "description": "===========================================================\nTÊN GAME: Initial D Arcade Stage 3\nNĂM PHÁT HÀNH: 2004\nTHỂ LOẠI: Đua xe, Arcade\n===========================================================\n\n[GIỚI THIỆU]\nInitial D Arcade Stage 3 (Initial D3) là tựa game đua xe drift nổi tiếng lấy cảm hứng từ bộ manga/anime huyền thoại Initial D. Người chơi sẽ cầm lái những chiếc xe thể thao Nhật Bản kinh điển chinh phục các cung đường đèo hiểm trở với kỹ thuật drift điêu luyện trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Đua xe đèo núi kịch tính: Chinh phục các cung đường nổi tiếng như Akina, Myogi, Akagi và Irohazaka.\n- Kỹ thuật drift đặc trưng: Hệ thống điều khiển arcade mượt mà giúp thực hiện những pha vào cua tốc độ cao.\n- Dàn xe JDM huyền thoại: Cầm lái AE86 Trueno, RX-7, Skyline GT-R cùng nhiều mẫu xe biểu tượng khác.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt NSP, sẵn sàng trải nghiệm ngay trên máy."
+    },
+    {
+      "game_id": "mgrr-nx",
+      "name": "Metal Gear Rising: Revengeance",
+      "version": "0.4",
+      "updated_at": "2026-12-19T21:19:14Z",
+      "zip_size": 7655939276,
+      "uncompressed_size": 7900189789,
+      "chunk_count": 2,
+      "manifest_file_id": "1PW7zFuY62ExibxGjc0cKe341bRXDdHKS",
+      "manifest_sha256": "7b48e6bd6a74fa8f2ebdf53854ee83ef718a6a2dd691e5e5aa15ebaa3e5d6331",
+      "folder_id": "1t4qXsb9WfJQLpBOBVR5b1g4WVVqDk1Fz",
+      "launch_nro": "switch/Mgrr-nx/Mgrr-nx.nro",
+      "description": "===========================================================\nTÊN GAME: Metal Gear Rising: Revengeance\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Hành động, Chặt chém\n===========================================================\n\n[GIỚI THIỆU]\nMetal Gear Rising: Revengeance đưa người chơi vào vai Raiden, một chiến binh cyborg sở hữu thanh kiếm cao tần sắc bén đối đầu với các thế lực quân sự tư nhân hùng mạnh. Với nhịp độ chiến đấu siêu tốc và cơ chế chém tự do Blade Mode độc đáo, trò chơi mang đến những màn hành động đỉnh cao trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Blade Mode độc đáo: Tự do cắt đứt kẻ địch và vật thể theo mọi góc độ với độ chính xác cao.\n- Chiến đấu tốc độ cao: Hệ thống đỡ đòn (Parry) đòi hỏi phản xạ nhanh nhạy và tạo cảm giác cực kỳ đã tay.\n- Đấu trùm ấn tượng: Đối đầu với những con trùm cyborg đầy cá tính cùng nhạc nền rock sôi động.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
+      "icon_sha256": "6227accb057a1a38273dccb80891e7d0a284757e7cb042de8273475fa03bb815"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "87c2e46a09710c6ef627c021ed31ea5cf235920f39c7180a62d5abc8b16b4155",
-    "size": 978990,
-    "updated_at": "2026-12-19T20:42:10Z",
-    "cdn_path": "icons/icons_87c2e46a.zip"
+    "sha256": "7e27d63d3c39e2f51fe6cb9f6efd4dd042a05d3af0911d48a6e738cb0259b6ca",
+    "size": 1016073,
+    "updated_at": "2026-12-19T21:19:18Z",
+    "cdn_path": "icons/icons_7e27d63d.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
