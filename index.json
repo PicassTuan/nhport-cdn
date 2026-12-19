@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T14:32:09Z",
+  "updated_at": "2026-12-19T14:59:49Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -760,6 +760,20 @@
       "prev_base_folders": [
         "1R3LQ0EGB4DYlwd0STPFK_k2YhFXY1RuT"
       ]
+    },
+    {
+      "game_id": "fast-fusion-nx",
+      "name": "Fast Fusion (Switch 2)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-19T14:59:49Z",
+      "zip_size": 3657464792,
+      "uncompressed_size": 3959000572,
+      "chunk_count": 1,
+      "manifest_file_id": "1mXFczDtznbdmVgSUYFCxxM93VEVfDJIE",
+      "manifest_sha256": "4a0cfdeb106cae8e7017291e642cff9b55af67380be12110bf3d99439d1d0f09",
+      "folder_id": "1lmVGgvNV7TCVTJmXoCQcHP0QHMyXpLdU",
+      "launch_nro": "switch/ounce2nx/install/Fast Fusion.nsp",
+      "description": "===========================================================\nTÊN GAME: Fast Fusion\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Đua xe tốc độ cao (Anti-Gravity Racing), Hành động\n===========================================================\n\n[GIỚI THIỆU]\nFast Fusion là siêu phẩm đua xe phản trọng lực tốc độ cực đại do Shin'en Multimedia phát triển độc quyền cho Nintendo Switch 2, kế thừa và nâng cấp toàn diện tinh hoa từ dòng game Fast RMX. Người chơi sẽ cầm lái những cỗ máy bay lượn siêu thanh vượt qua các đường đua tương lai đầy cạm bẫy như rừng cây khổng lồ, đỉnh núi tuyết hay thành phố rực sáng ánh đèn neon. Điểm nhấn hoàn toàn mới của trò chơi là cơ chế Hợp Nhất (Fusion), cho phép kết hợp hai chiến xa bất kỳ để tạo ra hàng trăm mẫu xe lai độc đáo với chỉ số và ngoại hình riêng biệt.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Fusion độc đáo: Dung hợp bất kỳ hai mẫu xe phản trọng lực nào để chế tạo hàng trăm chiến xa mới, tối ưu hóa tốc độ tối đa, gia tốc và độ bám cua theo phong cách riêng.\n- Lối chơi chuyển pha (Phase Switching) kịch tính: Đổi màu năng lượng xanh – đỏ tức thì để ăn bệ tăng tốc chuẩn xác, kết hợp kỹ năng Hyper Jump bật nhảy qua hố sâu và mở lối tắt trên không.\n- Hệ thống đường đua mãn nhãn: Tranh tài qua hàng loạt chặng đua đầy bão tố, sạt lở và chướng ngại vật biến đổi liên tục ở tốc độ khung hình mượt mà.\n- Tích hợp gói NSP biểu tượng mới: Bản port Ounce2NX gộp sẵn file Fast Fusion.nsp đã cập nhật icon sắc nét, tự động cài thẳng ra Home Menu trên Nintendo Switch."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
