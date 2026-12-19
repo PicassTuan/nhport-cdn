@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T18:27:13Z",
+  "updated_at": "2026-12-19T18:30:11Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -835,15 +835,30 @@
       "prev_base_folders": [
         "1opfeidER0GgBf1cDpZd3MjXNJiAUUoNk"
       ]
+    },
+    {
+      "game_id": "dmc-devil-may-cry-nx",
+      "name": "DmC Devil May Cry",
+      "version": "1.0.0",
+      "updated_at": "2026-12-19T18:30:03Z",
+      "zip_size": 9253593554,
+      "uncompressed_size": 9770589170,
+      "chunk_count": 3,
+      "manifest_file_id": "1CI3iyze29hqf2R1DOnVdSmJp9LpoLqTb",
+      "manifest_sha256": "c666bf1a0d0931d88d741c85990d242dfddb381b9f8fb2abbe8a324b5ca511ae",
+      "folder_id": "1AdXhOOk8UGw5BCud27DNkh2n8Ss0Gz1l",
+      "launch_nro": "switch/dmc_devil/dmc_devil.nro",
+      "description": "===========================================================\nTÊN GAME: DmC Devil May Cry\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Hành động, Chặt chém\n===========================================================\n\n[GIỚI THIỆU]\nDmC Devil May Cry mang đến một góc nhìn mới mẻ về chàng thợ săn quỷ Dante trong cuộc chiến chống lại thế lực quỷ dữ thống trị thế giới ngầm Limbo. Với nhịp độ chiến đấu dồn dập, hệ thống combo biến hóa linh hoạt và phong cách nghệ thuật đậm chất nổi loạn, trò chơi đem lại trải nghiệm hành động mãn nhãn trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Hệ thống chiến đấu đa dạng: Kết hợp mượt mà giữa kiếm Rebellion, cặp súng Ebony & Ivory cùng vũ khí Thiên Thần và Ác Quỷ.\n- Thế giới Limbo biến đổi liên tục: Môi trường xung quanh luôn thay đổi và tấn công người chơi, tạo nên những màn vượt chướng ngại vật kịch tính.\n- Đấu trùm hoành tráng: Đối đầu với những con trùm khổng lồ có cơ chế chiến đấu độc đáo và đầy thử thách.\n- Hỗ trợ chơi mượt trên Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
+      "icon_sha256": "eda9cb5c7b8e89779a02bfff9d54fb03424d7be1e99c741e29bcb95e0e090362"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "92c40209ff0d816c1a1ad9e2a7522ca4420b14467adb3dafec6d5cc82682a1b4",
-    "size": 804351,
-    "updated_at": "2026-12-19T16:37:45Z",
-    "cdn_path": "icons/icons_92c40209.zip"
+    "sha256": "cb9bbe3943880058cc8a02a4ea0e6ffa32f80713bcba147f063f5cc0a3c3da80",
+    "size": 842116,
+    "updated_at": "2026-12-19T18:30:08Z",
+    "cdn_path": "icons/icons_cb9bbe39.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
