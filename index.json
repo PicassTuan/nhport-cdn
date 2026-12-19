@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T19:00:13Z",
+  "updated_at": "2026-12-19T19:22:59Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -865,15 +865,30 @@
       "prev_base_folders": [
         "1RbIxffU06v8x1NI9el6YM48H5LqkxgsW"
       ]
+    },
+    {
+      "game_id": "sleeping-dogs-nx",
+      "name": "Sleeping Dogs",
+      "version": "1.0.2",
+      "updated_at": "2026-12-19T19:22:50Z",
+      "zip_size": 14677494868,
+      "uncompressed_size": 16162605942,
+      "chunk_count": 4,
+      "manifest_file_id": "18H1R85CeCoIqKiZojV58LV-Sqsk4kwrc",
+      "manifest_sha256": "cfba866dd9890e97d3fa3df53d25dfb03a03fc26bc0fdee3b73b451e92e6c1f8",
+      "folder_id": "1-gW-bzkGDdXZUujfhTRHJooLAA-w2vJV",
+      "launch_nro": "switch/Sleeping_Dogs-nx/Sleeping_Dogs-nx.nro",
+      "description": "===========================================================\nTÊN GAME: Sleeping Dogs\nNĂM PHÁT HÀNH: 2012\nTHỂ LOẠI: Hành động, Thế giới mở, Võ thuật\n===========================================================\n\n[GIỚI THIỆU]\nSleeping Dogs đưa người chơi vào vai Wei Shen, một cảnh sát chìm thâm nhập vào tổ chức Tam Hoàng khét tiếng tại Hong Kong. Với thế giới mở sống động, cốt truyện hình sự kịch tính và hệ thống cận chiến võ thuật đặc trưng, trò chơi mang đến trải nghiệm phiêu lưu hành động đầy lôi cuốn trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Cận chiến võ thuật mãn nhãn: Kết hợp các đòn thế kung fu, phản đòn và tận dụng môi trường xung quanh để hạ gục kẻ địch.\n- Thế giới mở Hong Kong sống động: Tự do khám phá các khu chợ đêm rực rỡ ánh đèn, đường phố đông đúc và những cuộc đua xe tốc độ cao.\n- Cốt truyện cảnh sát chìm sâu sắc: Giằng xé giữa lòng trung thành với lực lượng cảnh sát và tình huynh đệ trong thế giới ngầm.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
+      "icon_sha256": "5fae7a11e3ad5ca72bfb03580e5d1faa43bacc583d3d91c5411cb32a9da640bb"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "d7375d5e1d16e6a9b71ffd456a59f95f47a648b561f925c35c2af93e07dad3b4",
-    "size": 883517,
-    "updated_at": "2026-12-19T18:42:06Z",
-    "cdn_path": "icons/icons_d7375d5e.zip"
+    "sha256": "2dc6439b7f33851c9273337aeddea440971c3c157258853d79c090d3f907739c",
+    "size": 919938,
+    "updated_at": "2026-12-19T19:22:55Z",
+    "cdn_path": "icons/icons_2dc6439b.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
