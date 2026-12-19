@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T19:49:14Z",
+  "updated_at": "2026-12-19T19:49:53Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -802,7 +802,7 @@
       "game_id": "dmc-devil-may-cry-nx",
       "name": "DmC Devil May Cry",
       "version": "1.0.0",
-      "updated_at": "2026-12-19T18:30:03Z",
+      "updated_at": "2026-12-19T19:49:53Z",
       "zip_size": 9253593554,
       "uncompressed_size": 9770589170,
       "chunk_count": 3,
@@ -811,7 +811,27 @@
       "folder_id": "1AdXhOOk8UGw5BCud27DNkh2n8Ss0Gz1l",
       "launch_nro": "switch/dmc_devil/dmc_devil.nro",
       "description": "===========================================================\nTÊN GAME: DmC Devil May Cry\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Hành động, Chặt chém\n===========================================================\n\n[GIỚI THIỆU]\nDmC Devil May Cry mang đến một góc nhìn mới mẻ về chàng thợ săn quỷ Dante trong cuộc chiến chống lại thế lực quỷ dữ thống trị thế giới ngầm Limbo. Với nhịp độ chiến đấu dồn dập, hệ thống combo biến hóa linh hoạt và phong cách nghệ thuật đậm chất nổi loạn, trò chơi đem lại trải nghiệm hành động mãn nhãn trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Hệ thống chiến đấu đa dạng: Kết hợp mượt mà giữa kiếm Rebellion, cặp súng Ebony & Ivory cùng vũ khí Thiên Thần và Ác Quỷ.\n- Thế giới Limbo biến đổi liên tục: Môi trường xung quanh luôn thay đổi và tấn công người chơi, tạo nên những màn vượt chướng ngại vật kịch tính.\n- Đấu trùm hoành tráng: Đối đầu với những con trùm khổng lồ có cơ chế chiến đấu độc đáo và đầy thử thách.\n- Hỗ trợ chơi mượt trên Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
-      "icon_sha256": "eda9cb5c7b8e89779a02bfff9d54fb03424d7be1e99c741e29bcb95e0e090362"
+      "icon_sha256": "eda9cb5c7b8e89779a02bfff9d54fb03424d7be1e99c741e29bcb95e0e090362",
+      "screenshots": [
+        {
+          "file_id": "1tdVt98OwQK0zXWB95dZ1wHxxX9lZeDJG",
+          "sha256": "106048c775a976d2f84f3ab94565a8d66135f238014c550ada80d2dbf5dda0d5",
+          "size": 312875,
+          "cdn_path": "media/dmc-devil-may-cry-nx/shot_1_106048c7.jpg"
+        },
+        {
+          "file_id": "1YDBgye85ONd04RrBOUAI4GD4ymdVHVye",
+          "sha256": "0d59b6a6f28aef9ad131763857ef8551a3077fc41e72d035cd21932e62cd9532",
+          "size": 312066,
+          "cdn_path": "media/dmc-devil-may-cry-nx/shot_2_0d59b6a6.jpg"
+        },
+        {
+          "file_id": "1AA63PkGHLxPggUDnifEw2eA_LH8bFh0n",
+          "sha256": "9c12dfc4bf53aa87e764dd69a32da3ddeb3bd98f5131859a5ef7b765c7e6c701",
+          "size": 284109,
+          "cdn_path": "media/dmc-devil-may-cry-nx/shot_3_9c12dfc4.jpg"
+        }
+      ]
     },
     {
       "game_id": "gears-of-war-nx",
