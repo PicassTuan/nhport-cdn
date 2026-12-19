@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T21:19:22Z",
+  "updated_at": "2026-12-19T21:29:31Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1022,7 +1022,7 @@
       "game_id": "initial-d3-nx",
       "name": "Initial D3",
       "version": "1.0.0",
-      "updated_at": "2026-12-19T21:01:42Z",
+      "updated_at": "2026-12-19T21:29:31Z",
       "zip_size": 2238586742,
       "uncompressed_size": 2238586072,
       "chunk_count": 1,
@@ -1030,7 +1030,28 @@
       "manifest_sha256": "5f55b648209fd379b1c820a37b78bb5ab988d65ffd54bb669d9f2357e3c36002",
       "folder_id": "1RkxbOxQuiFdXRVMBmFJP22PgPuWmexti",
       "launch_nro": "switch/initial-d3-nx/install/Initial D3.nsp",
-      "description": "===========================================================\nTÊN GAME: Initial D Arcade Stage 3\nNĂM PHÁT HÀNH: 2004\nTHỂ LOẠI: Đua xe, Arcade\n===========================================================\n\n[GIỚI THIỆU]\nInitial D Arcade Stage 3 (Initial D3) là tựa game đua xe drift nổi tiếng lấy cảm hứng từ bộ manga/anime huyền thoại Initial D. Người chơi sẽ cầm lái những chiếc xe thể thao Nhật Bản kinh điển chinh phục các cung đường đèo hiểm trở với kỹ thuật drift điêu luyện trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Đua xe đèo núi kịch tính: Chinh phục các cung đường nổi tiếng như Akina, Myogi, Akagi và Irohazaka.\n- Kỹ thuật drift đặc trưng: Hệ thống điều khiển arcade mượt mà giúp thực hiện những pha vào cua tốc độ cao.\n- Dàn xe JDM huyền thoại: Cầm lái AE86 Trueno, RX-7, Skyline GT-R cùng nhiều mẫu xe biểu tượng khác.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt NSP, sẵn sàng trải nghiệm ngay trên máy."
+      "description": "===========================================================\nTÊN GAME: Initial D Arcade Stage 3\nNĂM PHÁT HÀNH: 2004\nTHỂ LOẠI: Đua xe, Arcade\n===========================================================\n\n[GIỚI THIỆU]\nInitial D Arcade Stage 3 (Initial D3) là tựa game đua xe drift nổi tiếng lấy cảm hứng từ bộ manga/anime huyền thoại Initial D. Người chơi sẽ cầm lái những chiếc xe thể thao Nhật Bản kinh điển chinh phục các cung đường đèo hiểm trở với kỹ thuật drift điêu luyện trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Đua xe đèo núi kịch tính: Chinh phục các cung đường nổi tiếng như Akina, Myogi, Akagi và Irohazaka.\n- Kỹ thuật drift đặc trưng: Hệ thống điều khiển arcade mượt mà giúp thực hiện những pha vào cua tốc độ cao.\n- Dàn xe JDM huyền thoại: Cầm lái AE86 Trueno, RX-7, Skyline GT-R cùng nhiều mẫu xe biểu tượng khác.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt NSP, sẵn sàng trải nghiệm ngay trên máy.",
+      "icon_sha256": "a2efa6dbfa88dfb569b392dd8eb69e014171f0b3705c4f0beca9b1954107129e",
+      "screenshots": [
+        {
+          "file_id": "1U-0Fx8y_gJAOmbD9wu7z9zIID5S2s98i",
+          "sha256": "aa2d39cd584191ccff2519626340783a51cdc66ab4c03ad197c60673cca841a4",
+          "size": 188378,
+          "cdn_path": "media/initial-d3-nx/shot_1_aa2d39cd.jpg"
+        },
+        {
+          "file_id": "18jpWs0Jnt0HHkPgw50VbgK3bD0qWXJ7s",
+          "sha256": "899c30e70cc43631c4abaa95b5aab1eb4b4376f4ae2d5dd572d2f2f5ab267692",
+          "size": 390833,
+          "cdn_path": "media/initial-d3-nx/shot_2_899c30e7.jpg"
+        },
+        {
+          "file_id": "1ArPDdaHCKmJLn9qoAhTLNPG8ul5ulDV9",
+          "sha256": "b6be081b9d1190a87987f1314115d8589ab678055a928a36cf318594d00c97f6",
+          "size": 335911,
+          "cdn_path": "media/initial-d3-nx/shot_3_b6be081b.jpg"
+        }
+      ]
     },
     {
       "game_id": "mgrr-nx",
@@ -1051,10 +1072,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "7e27d63d3c39e2f51fe6cb9f6efd4dd042a05d3af0911d48a6e738cb0259b6ca",
-    "size": 1016073,
-    "updated_at": "2026-12-19T21:19:18Z",
-    "cdn_path": "icons/icons_7e27d63d.zip"
+    "sha256": "f20b56a7097b6706eaf97c0aa9c03c634ce8d19175eecc8d5365fdb2784be755",
+    "size": 1044103,
+    "updated_at": "2026-12-19T21:29:07Z",
+    "cdn_path": "icons/icons_f20b56a7.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
