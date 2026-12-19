@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T20:32:46Z",
+  "updated_at": "2026-12-19T20:36:55Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -942,9 +942,9 @@
     },
     {
       "game_id": "wifi5g-fw23-nx",
-      "name": "5GhzPrefer ( fw 23)",
+      "name": "5GhzPrefer (fw 23)",
       "version": "23.5.0",
-      "updated_at": "2026-12-19T19:50:44Z",
+      "updated_at": "2026-12-19T20:36:55Z",
       "zip_size": 778,
       "uncompressed_size": 300,
       "chunk_count": 1,
