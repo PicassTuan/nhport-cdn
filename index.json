@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:46:33Z",
+  "updated_at": "2026-12-19T22:48:16Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1179,7 +1179,7 @@
     "image_file_id": "1wY2pgVEpfO8GUazYyplzct52zJY7C76k",
     "image_sha256": "0a5f33fdcc142fe53952fe375b9e43a0e51c5317fcab248e6db0bf48cd513127",
     "image_cdn_path": "announcement/popup_0a5f33fd.png",
-    "text": "mn quét qr để tham gia server discord của app.\nlink: https://discord.gg/sE5ZTdaZ4\n\n🚀 NHPort v1.6.20 — Nâng cấp lớn về tốc độ tải & cài đặt!\n\n✨ Có gì mới:\n• Động cơ tải 2 luồng Raw Socket mới (lát lớn 64 MiB): bỏ cổ chai mã hóa, kéo ổn định và tận dụng tối đa băng thông Wi-Fi 5 GHz (giảm hẳn tình trạng tụt tốc giữa chừng).\n• Tăng tốc giải nén & kiểm tra tệp bằng phần cứng ARMv8 (CRC32) + ghi thẻ SD block 4 MiB tối ưu cả game nặng > 4 GiB.\n• Xóa game siêu tốc kèm thanh tiến độ mượt mà (dù game hàng chục nghìn tệp nhỏ).\n• Tối ưu hiển thị tốc độ & giảm tải giao diện khi tải để dồn tối đa CPU cho việc cài game.\n\n📌 Cách cập nhật: Mở NHPort trên Switch, app sẽ tự động cập nhật lên bản mới nhất.",
-    "updated_at": "2026-12-19T22:46:33Z"
+    "text": "mn quét qr để tham gia server discord của app.\nlink: https://discord.gg/sE5ZTdaZ4\n\n🚀 NHPort v1.6.18 — Nâng cấp lớn về tốc độ tải & cài đặt!\n\n✨ Có gì mới:\n• Động cơ tải 2 luồng Raw Socket mới (lát lớn 64 MiB): bỏ cổ chai mã hóa, kéo ổn định và tận dụng tối đa băng thông Wi-Fi 5 GHz (giảm hẳn tình trạng tụt tốc giữa chừng).\n• Tăng tốc giải nén & kiểm tra tệp bằng phần cứng ARMv8 (CRC32) + ghi thẻ SD block 4 MiB tối ưu cả game nặng > 4 GiB.\n• Xóa game siêu tốc kèm thanh tiến độ mượt mà (dù game hàng chục nghìn tệp nhỏ).\n• Tối ưu hiển thị tốc độ & giảm tải giao diện khi tải để dồn tối đa CPU cho việc cài game.\n\n📌 Cách cập nhật: Mở NHPort trên Switch, app sẽ tự động cập nhật lên bản mới nhất.",
+    "updated_at": "2026-12-19T22:48:16Z"
   }
 }
