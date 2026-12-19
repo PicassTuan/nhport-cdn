@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T13:32:58Z",
+  "updated_at": "2026-12-19T13:34:05Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -665,24 +665,6 @@
       "description": "===========================================================\nTÊN GAME: Persona 3 Reload\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Nhập vai (JRPG), Mô phỏng đời sống học đường\n===========================================================\n\n[GIỚI THIỆU]\nPersona 3 Reload là bản làm lại toàn diện bằng Unreal Engine của siêu phẩm JRPG kinh điển từ Atlus, đưa người chơi hóa thân thành nam sinh chuyển trường thức tỉnh sức mạnh Persona và gia nhập biệt đội SEES khám phá tòa tháp Tartarus trong Giờ Hắc Ám (Dark Hour). Bản port Switch 2 chạy qua Ounce2NX được tinh chỉnh sẵn shader và cấu hình tối ưu cho Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa & giao diện lột xác hoàn toàn: Thiết kế lại sắc nét bằng Unreal Engine với phong cách mỹ thuật xanh dương đặc trưng và các đoạn cắt cảnh sống động.\n- Chiến đấu theo lượt chiến thuật cải tiến: Bổ sung cơ chế Shift chuyển lượt linh hoạt, tuyệt kỹ Theurgy mãn nhãn và hàng trăm Persona để triệu hồi, dung hợp.\n- Nhịp sống học đường & Social Link sâu sắc: Cân bằng giữa việc xây dựng mối quan hệ ban ngày với bạn bè và chinh phục tầng tháp Tartarus mỗi đêm.\n- Đóng gói sẵn tối ưu Ounce2NX: Tích hợp đầy đủ dữ liệu cập nhật, gói shader dựng sẵn và tệp cài đặt trực tiếp giúp khởi chạy thuận tiện trên Switch."
     },
     {
-      "game_id": "nhport-test",
-      "name": "NHPort Beta (Test)",
-      "version": "1.6.8",
-      "updated_at": "2026-12-19T13:05:49Z",
-      "zip_size": 859185,
-      "uncompressed_size": 1676816,
-      "chunk_count": 1,
-      "manifest_file_id": "1kdacux7iUGlIeOtlRFUs9DqcQUAYu6HG",
-      "manifest_sha256": "6acf91acad721e3043b394bd6e16dbdc6419750c6179b4a95596f2126e78b598",
-      "folder_id": "14FW2MGH3Y6y9Uz86GUB4uLWc2epVbjt4",
-      "description": "===========================================================\r\nTÊN GAME: NHPort Beta (Test)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Ứng dụng Homebrew / Thử nghiệm (Store Beta)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNHPort Beta là phiên bản thử nghiệm riêng biệt của kho tải game port NHPort dành cho Nintendo Switch, được cài đặt độc lập tại thư mục /switch/NHPortBeta/NHPortBeta.nro để kiểm thử các cải tiến tốc độ tải, tối ưu giao diện và cơ chế luồng mạng mới mà hoàn toàn không ảnh hưởng hay ghi đè bản NHPort ổn định.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cài đặt song song an toàn: Tách biệt hoàn toàn khỏi NHPort bản chính thức và dùng chung bộ đệm icon/danh sách game đã cài.\r\n- Luồng tải keep-alive thích ứng: Ưu tiên kênh API chính với cửa sổ 16 MiB giữ kết nối và tự hạ bậc khi máy chủ giới hạn băng thông.\r\n- Bộ đếm thời gian đầy đủ: Hiển thị đồng thời thời gian Đã chạy và ước tính Còn lại cùng tốc độ làm mượt 3 giây.\r\n- Tự động cập nhật riêng kênh Beta: Nhận bản thử nghiệm mới liên tục mà không xung đột với nhánh ổn định.",
-      "icon_sha256": "a004880bd98579bcdf6772e5f2a39f42adc5ba2204676f534fe6c9be502b2a41",
-      "launch_nro": "switch/NHPortBeta/NHPortBeta.nro",
-      "prev_base_folders": [
-        "1c9D5pwbvgQ5NV2wMkfyMvQaS2z5TtKeZ"
-      ]
-    },
-    {
       "game_id": "NHPort",
       "name": "NHPort",
       "version": "1.6.7",
@@ -718,6 +700,24 @@
       "launch_nro": "switch/NHPortNX/NHPort.nro",
       "prev_base_folders": [
         "12hggh5HcnsBxj7U_vAAOB0ngJaBb8use"
+      ]
+    },
+    {
+      "game_id": "nhport-test",
+      "name": "NHPort Beta (Test)",
+      "version": "1.6.9",
+      "updated_at": "2026-12-19T13:34:05Z",
+      "zip_size": 859890,
+      "uncompressed_size": 1676816,
+      "chunk_count": 1,
+      "manifest_file_id": "1_AjjJ0ujGTSajU82jiI6PdS9ms4V3thY",
+      "manifest_sha256": "cdbb890162cc19c5150c3c701fe3d9aa5cee0c0226bbb9badb6c426c022f2907",
+      "folder_id": "1R3LQ0EGB4DYlwd0STPFK_k2YhFXY1RuT",
+      "description": "===========================================================\r\nTÊN GAME: NHPort Beta (Test)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Ứng dụng Homebrew / Thử nghiệm (Store Beta)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNHPort Beta là phiên bản thử nghiệm riêng biệt của kho tải game port NHPort dành cho Nintendo Switch, được cài đặt độc lập tại thư mục /switch/NHPortBeta/NHPortBeta.nro để kiểm thử các cải tiến tốc độ tải, tối ưu giao diện và cơ chế luồng mạng mới mà hoàn toàn không ảnh hưởng hay ghi đè bản NHPort ổn định.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cài đặt song song an toàn: Tách biệt hoàn toàn khỏi NHPort bản chính thức và dùng chung bộ đệm icon/danh sách game đã cài.\r\n- Luồng tải keep-alive thích ứng: Ưu tiên kênh API chính với cửa sổ 16 MiB giữ kết nối và tự hạ bậc khi máy chủ giới hạn băng thông.\r\n- Bộ đếm thời gian đầy đủ: Hiển thị đồng thời thời gian Đã chạy và ước tính Còn lại cùng tốc độ làm mượt 3 giây.\r\n- Tự động cập nhật riêng kênh Beta: Nhận bản thử nghiệm mới liên tục mà không xung đột với nhánh ổn định.",
+      "icon_sha256": "a004880bd98579bcdf6772e5f2a39f42adc5ba2204676f534fe6c9be502b2a41",
+      "launch_nro": "switch/NHPortBeta/NHPortBeta.nro",
+      "prev_base_folders": [
+        "14FW2MGH3Y6y9Uz86GUB4uLWc2epVbjt4"
       ]
     }
   ],
