@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T16:41:42Z",
+  "updated_at": "2026-12-19T16:51:25Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -863,9 +863,9 @@
   "announcement": {
     "enabled": true,
     "image_file_id": "1wY2pgVEpfO8GUazYyplzct52zJY7C76k",
-    "image_sha256": "68186e86bfe000679d72c03510cbcf31d8f8763ee8fb16e78c5c14fd2b723a07",
-    "image_cdn_path": "announcement/popup_68186e86.png",
+    "image_sha256": "0a5f33fdcc142fe53952fe375b9e43a0e51c5317fcab248e6db0bf48cd513127",
+    "image_cdn_path": "announcement/popup_0a5f33fd.png",
     "text": "mn quét qr để tham gia server discord của app.\nlink: https://discord.gg/sE5ZTdaZ4",
-    "updated_at": "2026-12-19T13:13:06Z"
+    "updated_at": "2026-12-19T16:51:25Z"
   }
 }
