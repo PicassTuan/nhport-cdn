@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:34:18Z",
+  "updated_at": "2026-12-19T22:35:18Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -972,7 +972,7 @@
       "game_id": "pes6-switch-nx",
       "name": "PES 6 [VH]",
       "version": "0.1.0-C48-JIT",
-      "updated_at": "2026-12-19T22:29:38Z",
+      "updated_at": "2026-12-19T22:35:18Z",
       "zip_size": 1158184808,
       "uncompressed_size": 1514965636,
       "chunk_count": 1,
@@ -981,7 +981,27 @@
       "folder_id": "1SL1sejTIz4-JuE1jEethlfK5OWOsGDtA",
       "launch_nro": "switch/pes6-switch/pes6-switch.nro",
       "description": "===========================================================\nTÊN GAME: Pro Evolution Soccer 6\nNĂM PHÁT HÀNH: 2006\nTHỂ LOẠI: Thể thao, Bóng đá\n===========================================================\n\n[GIỚI THIỆU]\nPro Evolution Soccer 6 (PES 6) là một trong những phiên bản bóng đá kinh điển được yêu thích nhất mọi thời đại. Với lối chơi cân bằng, nhịp độ trận đấu cuốn hút và cơ chế điều khiển trực quan, trò chơi mang lại những trận cầu đỉnh cao ngay trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Lối chơi bóng đá kinh điển: Cảm giác chuyền bóng, sút xa và tranh chấp chân thực làm nên thương hiệu PES.\n- Nhiều giải đấu hấp dẫn: Tham gia Master League, các giải vô địch quốc gia và cúp châu Âu.\n- Đội hình huyền thoại: Góp mặt nhiều câu lạc bộ và đội tuyển quốc gia nổi tiếng cùng các danh thủ thập niên 2000.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
-      "icon_sha256": "075f7a87097b130a5c7b6f2c9045d4f4f756bc8289f97a26abaf8132e2a6b70d"
+      "icon_sha256": "075f7a87097b130a5c7b6f2c9045d4f4f756bc8289f97a26abaf8132e2a6b70d",
+      "screenshots": [
+        {
+          "file_id": "1yznbIJszrnzmXUH6VkYriEsIeB0snciV",
+          "sha256": "26599a35376bf3ad3c928955205ba19fdb8c26bb8720929225919d31214e53b0",
+          "size": 291572,
+          "cdn_path": "media/pes6-switch-nx/shot_1_26599a35.jpg"
+        },
+        {
+          "file_id": "1JsFZQUssjj0nkAAYduJTki9Vxc3-R0Ea",
+          "sha256": "51b7839f0771d786edea837029de27a36a34a531fb2923a95ebec07e9ab52efb",
+          "size": 156281,
+          "cdn_path": "media/pes6-switch-nx/shot_2_51b7839f.jpg"
+        },
+        {
+          "file_id": "1dZ9EIVDihknsHo8f20vFLbs1ZcT1se9g",
+          "sha256": "34c2a265d0278e4ee96892cc8ca2bfe6bf6690de9d2df145c68667c16f9c4b67",
+          "size": 284695,
+          "cdn_path": "media/pes6-switch-nx/shot_3_34c2a265.jpg"
+        }
+      ]
     },
     {
       "game_id": "initial-d3-nx",
