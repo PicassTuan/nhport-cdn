@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T23:37:32Z",
+  "updated_at": "2026-12-19T23:58:09Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1198,15 +1198,30 @@
       "launch_nro": "switch/celosia_nx/celosia_nx.nro",
       "description": "===========================================================\nTÊN GAME: Shadow of the Colossus\nNĂM PHÁT HÀNH: 2005\nTHỂ LOẠI: Hành động, Phiêu lưu, Giải đố\n===========================================================\n\n[GIỚI THIỆU]\nShadow of the Colossus đưa người chơi theo chân chàng trai trẻ Wander cùng chú ngựa Agro tiến vào vùng đất cấm để hồi sinh người con gái mình yêu. Nhiệm vụ của bạn là tìm kiếm và hạ gục 16 gã khổng lồ Colossus uy nghi trong một thế giới hoang vắng nhưng đầy chất thơ trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- 16 trận đấu trùm khổng lồ: Mỗi Colossus là một câu đố sống động đòi hỏi khả năng quan sát, leo trèo và tìm điểm yếu.\n- Thế giới mở trầm mặc: Khám phá những đồng cỏ bát ngát, tàn tích cổ xưa và sa mạc rộng lớn cùng chú ngựa Agro.\n- Âm nhạc và bầu không khí sâu lắng: Nhạc nền giao hưởng hoành tráng hòa quyện cùng sự tĩnh lặng đầy cảm xúc.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
       "icon_sha256": "8f3bcb6eca3c3334a128dc41bfbb2d8e636e2eaba8c6473f26311f8202bfb562"
+    },
+    {
+      "game_id": "wfc-nx",
+      "name": "Transformers: War for Cybertron",
+      "version": "0.1.1",
+      "updated_at": "2026-12-19T23:58:01Z",
+      "zip_size": 6389531272,
+      "uncompressed_size": 7096742276,
+      "chunk_count": 2,
+      "manifest_file_id": "1QyLAQIcmFFBKCOEislS5vIDybKRAfZ6P",
+      "manifest_sha256": "acd0058ca3a54deabfea580c172269881d3041a102c1807e4ef90e1821f1f9d9",
+      "folder_id": "1xyjyrBv9mASfkE75OKpfJ6ye-EKpFjWD",
+      "launch_nro": "switch/wfc/wfc.nro",
+      "description": "===========================================================\nTÊN GAME: Transformers: War for Cybertron\nNĂM PHÁT HÀNH: 2010\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ ba\n===========================================================\n\n[GIỚI THIỆU]\nTransformers: War for Cybertron đưa bạn trở về hành tinh quê hương Cybertron trong cuộc nội chiến khốc liệt giữa hai phe Autobot và Decepticon. Với khả năng biến hình linh hoạt giữa dạng robot và phương tiện chiến đấu, trò chơi mang đến những màn đọ súng tốc độ cao đầy phấn khích trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Hai chiến dịch song song: Trải nghiệm cốt truyện từ cả góc nhìn của phe Autobot lẫn phe Decepticon.\n- Biến hình tức thì: Chuyển đổi mượt mà giữa dạng robot chiến đấu và xe cơ giới hoặc máy bay ngay trong giao tranh.\n- Dàn nhân vật biểu tượng: Điều khiển Optimus Prime, Bumblebee, Megatron, Starscream với kỹ năng riêng biệt.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
+      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "5702b31d1a8a5952b892321923bd89f7c0d225eb7bf679aa34575d98ac2d8f27",
-    "size": 1177764,
-    "updated_at": "2026-12-19T23:37:28Z",
-    "cdn_path": "icons/icons_5702b31d.zip"
+    "sha256": "04c379b601a13143409b30ad2cb5fd1b89d831f3c05148c8246017a987db9fb7",
+    "size": 1184506,
+    "updated_at": "2026-12-19T23:58:06Z",
+    "cdn_path": "icons/icons_04c379b6.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
