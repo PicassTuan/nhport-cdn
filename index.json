@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T13:05:49Z",
+  "updated_at": "2026-12-19T13:08:55Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -743,5 +743,13 @@
     "media_base": "https://cdn.jsdelivr.net/gh/PicassTuan/nhport-cdn@main/",
     "raw_base": "https://raw.githubusercontent.com/PicassTuan/nhport-cdn/main/",
     "index_url": "https://api.github.com/repos/PicassTuan/nhport-cdn/contents/index.json?ref=main"
+  },
+  "announcement": {
+    "enabled": false,
+    "image_file_id": "1wY2pgVEpfO8GUazYyplzct52zJY7C76k",
+    "image_sha256": "68186e86bfe000679d72c03510cbcf31d8f8763ee8fb16e78c5c14fd2b723a07",
+    "image_cdn_path": "announcement/popup_68186e86.png",
+    "text": "mn quét qr để tham gia server discord của app.\r\nlink: https://discord.gg/sE5ZTdaZ4",
+    "updated_at": "2026-12-19T13:08:55Z"
   }
 }
