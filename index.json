@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T19:46:50Z",
+  "updated_at": "2026-12-19T19:47:15Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -885,14 +885,14 @@
       "game_id": "wifi5g-fw23-nx",
       "name": "5GhzPrefer ( fw 23)",
       "version": "23.5.0",
-      "updated_at": "2026-12-19T19:46:50Z",
+      "updated_at": "2026-12-19T19:47:15Z",
       "zip_size": 778,
       "uncompressed_size": 300,
       "chunk_count": 1,
       "manifest_file_id": "11rUhAMYVL9nNFTk0skkUnI_zHnX_m7AC",
       "manifest_sha256": "9fa5bd1f7b35bf7ef46c81db3f3805c2b69e95054f22176530bff41ad1d86efa",
       "folder_id": "1cNPb-yOWqivzT_IT83MBlqCGQaKvA8sy",
-      "description": "===========================================================\r\nTÊN GAME: Ưu tiên 5Ghz ( fw 23)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Patch Hệ Thống / Tối Ưu Wi-Fi (Atmosphère FW 23.5.0)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nBản patch ExeFS IPS32 siêu nhẹ (0 byte RAM nền) dành riêng cho Nintendo Switch chạy Atmosphère trên Firmware 23.5.0, giúp máy tự động chọn và ưu tiên kết nối băng tần Wi-Fi 5GHz ngay cả trên các bộ phát Wi-Fi gộp chung 1 tên (Smart Connect / Mesh không chia băng tần). Cách dùng: Bấm [A] cài đặt trực tiếp từ NHPort, sau đó khởi động lại (Reboot) máy vào Atmosphère; vào System Settings -> Internet chọn kết nối lại Wi-Fi (hoặc tắt/bật Wi-Fi) rồi kiểm tra mục Frequency Band sẽ tự chuyển sang 5 GHz. Khi muốn gỡ, chỉ cần bấm [Y] Gỡ cài đặt ngay trong NHPort rồi khởi động lại máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cơ chế hoạt động tầng gốc (nifm & wlan): Patch trực tiếp hàm chấm điểm chọn sóng trong nifm (010000000000000F) và wpa_scan_res_compar trong wlan (0100000000000016), khắc phục việc Horizon OS mặc định chỉ so RSSI thô khiến máy luôn dính 2.4GHz.\r\n- Tự động chuyển mượt về 2.4GHz khi xa router: Chỉ ép ưu tiên 5GHz (kênh >= 32) khi cường độ sóng đạt RSSI >= -78 dBm; nếu bạn đi ra xa sóng 5GHz yếu hơn -78 dBm, máy tự hạ về 2.4GHz để không bao giờ bị rớt mạng.\r\n- Không tốn RAM, không xung đột sysmodule: Hoạt động bằng 2 file IPS32 siêu nhẹ (300 byte) nạp sẵn lúc boot vào /atmosphere/exefs_patches/wifi5g/, không chạy tiến trình nền và không xung đột sys-clk hay ldn_mitm.\r\n- An toàn tuyệt đối khi nâng cấp Firmware: Patch khóa đúng theo Build ID của FW 23.5.0; nếu sau này bạn cập nhật lên FW mới hơn, Atmosphère tự động bỏ qua patch và không bao giờ gây lỗi boot.",
+      "description": "===========================================================\r\nTÊN GAME: Ưu tiên 5Ghz ( fw 23)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Patch Hệ Thống / Tối Ưu Wi-Fi (Atmosphère FW 23.5.0)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nBản patch ExeFS IPS32 siêu nhẹ (0 byte RAM nền) dành riêng cho Nintendo Switch chạy Atmosphère trên Firmware 23.5.0, giúp máy tự động chọn và ưu tiên kết nối băng tần Wi-Fi 5GHz ngay cả trên các bộ phát Wi-Fi gộp chung 1 tên (Smart Connect / Mesh không chia băng tần). Cách dùng: Bấm [A] cài đặt trực tiếp từ NHPort, sau đó khởi động lại (Reboot) máy vào Atmosphère; vào System Settings -> Internet chọn kết nối lại Wi-Fi (hoặc tắt/bật Wi-Fi) rồi kiểm tra mục Frequency Band sẽ tự chuyển sang 5 GHz. Khi muốn gỡ, chỉ cần bấm [Y] Gỡ cài đặt ngay trong NHPort rồi khởi động lại máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cơ chế hoạt động tầng gốc (nifm & wlan): Patch trực tiếp hàm chấm điểm chọn sóng trong nifm (010000000000000F) và wpa_scan_res_compar trong wlan (0100000000000016), khắc phục việc Horizon OS mặc định chỉ so RSSI thô khiến máy luôn dính 2.4GHz.\r\n- Tự động chuyển mượt về 2.4GHz khi xa router: Chỉ ép ưu tiên 5GHz (kênh >= 32) khi cường độ sóng đạt RSSI >= -78 dBm; nếu bạn đi ra xa sóng 5GHz yếu hơn -78 dBm, máy tự hạ về 2.4GHz để không bao giờ bị rớt mạng.\r\n- Không tốn RAM, không xung đột sysmodule: Hoạt động bằng 2 file IPS32 siêu nhẹ (300 byte) nạp sẵn lúc boot vào /atmosphere/exefs_patches/wifi5g/, không chạy tiến trình nền và không xung đột sys-clk hay ldn_mitm.\r\n- An toàn tuyệt đối khi nâng cấp Firmware: Patch khóa đúng theo Build ID của FW 23; nếu sau này bạn cập nhật lên FW mới hơn, Atmosphère tự động bỏ qua patch và không bao giờ gây lỗi boot.",
       "icon_sha256": "099c1a8246a18799e5f4a8290bc0458383ccc590f731add9ff4dd692c9da4615"
     }
   ],
