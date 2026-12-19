@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T23:23:57Z",
+  "updated_at": "2026-12-19T23:30:11Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1148,6 +1148,20 @@
       "prev_base_folders": [
         "162QM8Pafi7GP3XTcbJ5SHHTtAW97-KjW"
       ]
+    },
+    {
+      "game_id": "mw2nx-nx",
+      "name": "Call of Duty: Modern Warfare 2",
+      "version": "1.0.0",
+      "updated_at": "2026-12-19T23:30:11Z",
+      "zip_size": 7581510310,
+      "uncompressed_size": 8248331977,
+      "chunk_count": 2,
+      "manifest_file_id": "1Z5-4vW7C1vTsPBJzgxN44ESEapc57w7m",
+      "manifest_sha256": "c165c82e35b0ce86611f63eab1a46990de83f67c0dd474a68775603332fde531",
+      "folder_id": "18AVq2YtG6k4TF2WL26WTG6hRNJ62JaGX",
+      "launch_nro": "switch/mw2nx-nx/install/mw2nx-1.0.0-01F2D6C0A9E40000.nsp",
+      "description": "===========================================================\nTÊN GAME: Call of Duty: Modern Warfare 2\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ nhất\n===========================================================\n\n[GIỚI THIỆU]\nCall of Duty: Modern Warfare 2 tiếp nối câu chuyện kịch tính của biệt đội Task Force 141 trong cuộc chiến chống lại tổ chức khủng bố toàn cầu. Với những màn chơi điện ảnh mãn nhãn, nhịp độ hành động dồn dập và kho vũ khí hiện đại, trò chơi mang đến trải nghiệm bắn súng đỉnh cao trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Chiến dịch điện ảnh: Tham gia các nhiệm vụ nghẹt thở từ vùng tuyết lạnh đến chiến trường đô thị khốc liệt.\n- Chế độ Special Ops: Thử thách kỹ năng chiến đấu qua hàng loạt nhiệm vụ ngắn đầy kịch tính.\n- Kho vũ khí hiện đại: Trang bị đa dạng súng trường tấn công, súng ngắm và các thiết bị hỗ trợ tác chiến.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
