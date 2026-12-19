@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T18:42:10Z",
+  "updated_at": "2026-12-19T18:44:56Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -799,44 +799,6 @@
       ]
     },
     {
-      "game_id": "NHPort",
-      "name": "NHPort",
-      "version": "1.6.14",
-      "updated_at": "2026-12-19T18:27:13Z",
-      "zip_size": 878406,
-      "uncompressed_size": 1709584,
-      "chunk_count": 1,
-      "manifest_file_id": "1h0A5KnGiyzRh2lmezDUzk9fuBYLG-0VX",
-      "manifest_sha256": "fb69ba765771b915702f63fad478c1500d4512cccbc7e767c765ff4065b130e1",
-      "folder_id": "1wfikWhNIFQ6DCj1M9vmlEzvI9oxixvHF",
-      "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
-      "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
-      "screenshots": [
-        {
-          "file_id": "1Lt7CVZxBRT0qkyuI-mZu0BHolnTI6Eix",
-          "sha256": "645086ddb270d4bc136ded428747fa5e4db8742f55f8f279098bd10f1146ed6a",
-          "size": 31212,
-          "cdn_path": "media/NHPort/shot_1_645086dd.jpg"
-        },
-        {
-          "file_id": "10sku4553N8hgVYe596AxJSJVliPuOBXA",
-          "sha256": "b69a465a403bab421a2f06746dbcbf2f825f0288562b716242125eae373f378f",
-          "size": 37853,
-          "cdn_path": "media/NHPort/shot_2_b69a465a.jpg"
-        },
-        {
-          "file_id": "1zYcB371h3XSM_nDfyOnOKuN2QTMppRha",
-          "sha256": "8e1ef9cb24facf0c79346153cb01375c616608d46ad3d15b8fe2b92102ea3dce",
-          "size": 24230,
-          "cdn_path": "media/NHPort/shot_3_8e1ef9cb.jpg"
-        }
-      ],
-      "launch_nro": "switch/NHPortNX/NHPort.nro",
-      "prev_base_folders": [
-        "1opfeidER0GgBf1cDpZd3MjXNJiAUUoNk"
-      ]
-    },
-    {
       "game_id": "dmc-devil-may-cry-nx",
       "name": "DmC Devil May Cry",
       "version": "1.0.0",
@@ -865,6 +827,44 @@
       "launch_nro": "switch/gears-nx/gears-nx.nro",
       "description": "===========================================================\nTÊN GAME: Gears of War\nNĂM PHÁT HÀNH: 2006\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ ba\n===========================================================\n\n[GIỚI THIỆU]\nGears of War đưa bạn vào vai Marcus Fenix cùng biệt đội Delta chiến đấu bảo vệ nhân loại trên hành tinh Sera trước cuộc xâm lăng tàn khốc của chủng tộc quái vật Locust. Trò chơi nổi tiếng với cơ chế bắn súng ẩn nấp chiến thuật, bầu không khí u ám đậm chất điện ảnh và những pha hành động nghẹt thở.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế ẩn nấp chiến thuật: Tận dụng địa hình để né đạn, bọc sườn và tiêu diệt kẻ địch một cách thông minh.\n- Vũ khí biểu tượng Lancer: Khẩu súng trường gắn cưa máy đặc trưng cho phép kết liễu kẻ địch ở cự ly gần đầy uy lực.\n- Chiến dịch cốt truyện hấp dẫn: Hành trình đầy cảm xúc qua các thành phố đổ nát và hang ổ ngầm của quân Locust.\n- Tối ưu cho Nintendo Switch: Cài đặt gọn nhẹ với đầy đủ dữ liệu cần thiết để trải nghiệm ngay trên máy.",
       "icon_sha256": "58df467e16cd098acc677aa850acc611fdf1e70a6e4bf7f66ed2d7dd07833009"
+    },
+    {
+      "game_id": "NHPort",
+      "name": "NHPort",
+      "version": "1.6.15",
+      "updated_at": "2026-12-19T18:44:56Z",
+      "zip_size": 881522,
+      "uncompressed_size": 1717776,
+      "chunk_count": 1,
+      "manifest_file_id": "1ivBJ_q1WQuGuWQR80iKG7fT6B3WdZ24c",
+      "manifest_sha256": "9c632241965376bbc87d9d6557b7638ce0370459535c3fafb2f92a7dc78c0208",
+      "folder_id": "1RbIxffU06v8x1NI9el6YM48H5LqkxgsW",
+      "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
+      "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
+      "screenshots": [
+        {
+          "file_id": "1Lt7CVZxBRT0qkyuI-mZu0BHolnTI6Eix",
+          "sha256": "645086ddb270d4bc136ded428747fa5e4db8742f55f8f279098bd10f1146ed6a",
+          "size": 31212,
+          "cdn_path": "media/NHPort/shot_1_645086dd.jpg"
+        },
+        {
+          "file_id": "10sku4553N8hgVYe596AxJSJVliPuOBXA",
+          "sha256": "b69a465a403bab421a2f06746dbcbf2f825f0288562b716242125eae373f378f",
+          "size": 37853,
+          "cdn_path": "media/NHPort/shot_2_b69a465a.jpg"
+        },
+        {
+          "file_id": "1zYcB371h3XSM_nDfyOnOKuN2QTMppRha",
+          "sha256": "8e1ef9cb24facf0c79346153cb01375c616608d46ad3d15b8fe2b92102ea3dce",
+          "size": 24230,
+          "cdn_path": "media/NHPort/shot_3_8e1ef9cb.jpg"
+        }
+      ],
+      "launch_nro": "switch/NHPortNX/NHPort.nro",
+      "prev_base_folders": [
+        "1wfikWhNIFQ6DCj1M9vmlEzvI9oxixvHF"
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
