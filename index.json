@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:29:38Z",
+  "updated_at": "2026-12-19T22:30:50Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1002,7 +1002,7 @@
       "game_id": "mgrr-nx",
       "name": "Metal Gear Rising: Revengeance",
       "version": "0.4",
-      "updated_at": "2026-12-19T21:19:14Z",
+      "updated_at": "2026-12-19T22:30:50Z",
       "zip_size": 7655939276,
       "uncompressed_size": 7900189789,
       "chunk_count": 2,
@@ -1011,7 +1011,27 @@
       "folder_id": "1t4qXsb9WfJQLpBOBVR5b1g4WVVqDk1Fz",
       "launch_nro": "switch/Mgrr-nx/Mgrr-nx.nro",
       "description": "===========================================================\nTÊN GAME: Metal Gear Rising: Revengeance\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Hành động, Chặt chém\n===========================================================\n\n[GIỚI THIỆU]\nMetal Gear Rising: Revengeance đưa người chơi vào vai Raiden, một chiến binh cyborg sở hữu thanh kiếm cao tần sắc bén đối đầu với các thế lực quân sự tư nhân hùng mạnh. Với nhịp độ chiến đấu siêu tốc và cơ chế chém tự do Blade Mode độc đáo, trò chơi mang đến những màn hành động đỉnh cao trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Blade Mode độc đáo: Tự do cắt đứt kẻ địch và vật thể theo mọi góc độ với độ chính xác cao.\n- Chiến đấu tốc độ cao: Hệ thống đỡ đòn (Parry) đòi hỏi phản xạ nhanh nhạy và tạo cảm giác cực kỳ đã tay.\n- Đấu trùm ấn tượng: Đối đầu với những con trùm cyborg đầy cá tính cùng nhạc nền rock sôi động.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
-      "icon_sha256": "6227accb057a1a38273dccb80891e7d0a284757e7cb042de8273475fa03bb815"
+      "icon_sha256": "7f1b4ccfe842618b5143ba4c4e4a9286dd25f3f91f8026dc6cf04699f54802b1",
+      "screenshots": [
+        {
+          "file_id": "1n_MqeeZ8j1dgkvxGH_u32HlqCr9lCfVV",
+          "sha256": "1943a38174b3ea8cb7b73e142697f87325b5535161a987c53162a2047df2af9a",
+          "size": 266016,
+          "cdn_path": "media/mgrr-nx/shot_1_1943a381.jpg"
+        },
+        {
+          "file_id": "16sOPl8zPQ7BZfw15GVZMoj79vIGfr2jV",
+          "sha256": "3a95224d1cb10bedbe466402bbafa3f9e6d783348be6dcfad5f8f9e8d921818a",
+          "size": 243096,
+          "cdn_path": "media/mgrr-nx/shot_2_3a95224d.jpg"
+        },
+        {
+          "file_id": "1bJPjwd9fmH_1ARpYJgtQ4qe81d9mwmZC",
+          "sha256": "78b0c3375144ebc224d350a954af067db3a18ab52d9ac5b545d285f9ffdcabf5",
+          "size": 261096,
+          "cdn_path": "media/mgrr-nx/shot_3_78b0c337.jpg"
+        }
+      ]
     },
     {
       "game_id": "nhport-test",
@@ -1093,10 +1113,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "201d997c22797c1fb797f454ec81acc511457e0dae58fbfa970c75c6775f854d",
-    "size": 1071107,
-    "updated_at": "2026-12-19T21:30:47Z",
-    "cdn_path": "icons/icons_201d997c.zip"
+    "sha256": "498cb671169e98c9700ac69c8be0483697fdd8d909b35b42188daf432b731f0d",
+    "size": 1076496,
+    "updated_at": "2026-12-19T22:30:24Z",
+    "cdn_path": "icons/icons_498cb671.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
