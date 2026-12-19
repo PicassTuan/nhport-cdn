@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T19:48:14Z",
+  "updated_at": "2026-12-19T19:49:14Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -817,7 +817,7 @@
       "game_id": "gears-of-war-nx",
       "name": "Gears of War",
       "version": "1.0.0",
-      "updated_at": "2026-12-19T18:42:02Z",
+      "updated_at": "2026-12-19T19:49:14Z",
       "zip_size": 6536035525,
       "uncompressed_size": 7422965795,
       "chunk_count": 2,
@@ -826,7 +826,26 @@
       "folder_id": "1_LhPvcTfXCAIoVQIp9zbQ2bl7N8IStTY",
       "launch_nro": "switch/gears-nx/gears-nx.nro",
       "description": "===========================================================\nTÊN GAME: Gears of War\nNĂM PHÁT HÀNH: 2006\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ ba\n===========================================================\n\n[GIỚI THIỆU]\nGears of War đưa bạn vào vai Marcus Fenix cùng biệt đội Delta chiến đấu bảo vệ nhân loại trên hành tinh Sera trước cuộc xâm lăng tàn khốc của chủng tộc quái vật Locust. Trò chơi nổi tiếng với cơ chế bắn súng ẩn nấp chiến thuật, bầu không khí u ám đậm chất điện ảnh và những pha hành động nghẹt thở.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế ẩn nấp chiến thuật: Tận dụng địa hình để né đạn, bọc sườn và tiêu diệt kẻ địch một cách thông minh.\n- Vũ khí biểu tượng Lancer: Khẩu súng trường gắn cưa máy đặc trưng cho phép kết liễu kẻ địch ở cự ly gần đầy uy lực.\n- Chiến dịch cốt truyện hấp dẫn: Hành trình đầy cảm xúc qua các thành phố đổ nát và hang ổ ngầm của quân Locust.\n- Tối ưu cho Nintendo Switch: Cài đặt gọn nhẹ với đầy đủ dữ liệu cần thiết để trải nghiệm ngay trên máy.",
-      "icon_sha256": "58df467e16cd098acc677aa850acc611fdf1e70a6e4bf7f66ed2d7dd07833009"
+      "icon_sha256": "58df467e16cd098acc677aa850acc611fdf1e70a6e4bf7f66ed2d7dd07833009",
+      "screenshots": [
+        {
+          "file_id": "1gAZFeCDg56HY2yhBBP-FyeRy7w4lBqUD",
+          "sha256": "9d84d85a28e9f22ba836db4bd0f822798e52674d0a46b5dd22de42ca974d5a91",
+          "size": 328974
+        },
+        {
+          "file_id": "1VoyU9pPZ7mTliqbjhI1xowE1CLafhdGD",
+          "sha256": "22f7fe1f6419dedd1fafd02af47ff4f563e930a6a6608c82654ae9083f17dbd8",
+          "size": 232943,
+          "cdn_path": "media/gears-of-war-nx/shot_2_22f7fe1f.jpg"
+        },
+        {
+          "file_id": "1_HwZIko-dVxg9F7DnCatDcYima8cLvnA",
+          "sha256": "e5f727ff3c4217dd965359a66ee2be10100bed6e574b0964206cac910b9f3ccd",
+          "size": 227948,
+          "cdn_path": "media/gears-of-war-nx/shot_3_e5f727ff.jpg"
+        }
+      ]
     },
     {
       "game_id": "NHPort",
