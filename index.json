@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T19:22:59Z",
+  "updated_at": "2026-12-19T19:41:39Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -880,6 +880,19 @@
       "launch_nro": "switch/Sleeping_Dogs-nx/Sleeping_Dogs-nx.nro",
       "description": "===========================================================\nTÊN GAME: Sleeping Dogs\nNĂM PHÁT HÀNH: 2012\nTHỂ LOẠI: Hành động, Thế giới mở, Võ thuật\n===========================================================\n\n[GIỚI THIỆU]\nSleeping Dogs đưa người chơi vào vai Wei Shen, một cảnh sát chìm thâm nhập vào tổ chức Tam Hoàng khét tiếng tại Hong Kong. Với thế giới mở sống động, cốt truyện hình sự kịch tính và hệ thống cận chiến võ thuật đặc trưng, trò chơi mang đến trải nghiệm phiêu lưu hành động đầy lôi cuốn trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Cận chiến võ thuật mãn nhãn: Kết hợp các đòn thế kung fu, phản đòn và tận dụng môi trường xung quanh để hạ gục kẻ địch.\n- Thế giới mở Hong Kong sống động: Tự do khám phá các khu chợ đêm rực rỡ ánh đèn, đường phố đông đúc và những cuộc đua xe tốc độ cao.\n- Cốt truyện cảnh sát chìm sâu sắc: Giằng xé giữa lòng trung thành với lực lượng cảnh sát và tình huynh đệ trong thế giới ngầm.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
       "icon_sha256": "5fae7a11e3ad5ca72bfb03580e5d1faa43bacc583d3d91c5411cb32a9da640bb"
+    },
+    {
+      "game_id": "wifi5g-fw23-nx",
+      "name": "Ưu tiên 5Ghz ( fw 23)",
+      "version": "23.5.0",
+      "updated_at": "2026-12-19T19:41:39Z",
+      "zip_size": 778,
+      "uncompressed_size": 300,
+      "chunk_count": 1,
+      "manifest_file_id": "11rUhAMYVL9nNFTk0skkUnI_zHnX_m7AC",
+      "manifest_sha256": "9fa5bd1f7b35bf7ef46c81db3f3805c2b69e95054f22176530bff41ad1d86efa",
+      "folder_id": "1cNPb-yOWqivzT_IT83MBlqCGQaKvA8sy",
+      "description": "===========================================================\r\nTÊN GAME: Ưu tiên 5Ghz ( fw 23)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Patch Hệ Thống / Tối Ưu Wi-Fi (Atmosphère FW 23.5.0)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nBản patch ExeFS IPS32 siêu nhẹ (0 byte RAM nền) dành riêng cho Nintendo Switch chạy Atmosphère trên Firmware 23.5.0, giúp máy tự động chọn và ưu tiên kết nối băng tần Wi-Fi 5GHz ngay cả trên các bộ phát Wi-Fi gộp chung 1 tên (Smart Connect / Mesh không chia băng tần). Cách dùng: Bấm [A] cài đặt trực tiếp từ NHPort, sau đó khởi động lại (Reboot) máy vào Atmosphère; vào System Settings -> Internet chọn kết nối lại Wi-Fi (hoặc tắt/bật Wi-Fi) rồi kiểm tra mục Frequency Band sẽ tự chuyển sang 5 GHz. Khi muốn gỡ, chỉ cần bấm [Y] Gỡ cài đặt ngay trong NHPort rồi khởi động lại máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cơ chế hoạt động tầng gốc (nifm & wlan): Patch trực tiếp hàm chấm điểm chọn sóng trong nifm (010000000000000F) và wpa_scan_res_compar trong wlan (0100000000000016), khắc phục việc Horizon OS mặc định chỉ so RSSI thô khiến máy luôn dính 2.4GHz.\r\n- Tự động chuyển mượt về 2.4GHz khi xa router: Chỉ ép ưu tiên 5GHz (kênh >= 32) khi cường độ sóng đạt RSSI >= -78 dBm; nếu bạn đi ra xa sóng 5GHz yếu hơn -78 dBm, máy tự hạ về 2.4GHz để không bao giờ bị rớt mạng.\r\n- Không tốn RAM, không xung đột sysmodule: Hoạt động bằng 2 file IPS32 siêu nhẹ (300 byte) nạp sẵn lúc boot vào /atmosphere/exefs_patches/wifi5g/, không chạy tiến trình nền và không xung đột sys-clk hay ldn_mitm.\r\n- An toàn tuyệt đối khi nâng cấp Firmware: Patch khóa đúng theo Build ID của FW 23.5.0; nếu sau này bạn cập nhật lên FW mới hơn, Atmosphère tự động bỏ qua patch và không bao giờ gây lỗi boot."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
