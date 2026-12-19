@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T16:38:09Z",
+  "updated_at": "2026-12-19T16:39:08Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -659,7 +659,7 @@
       "game_id": "xmow-nx",
       "name": "X-Men Origins: Wolverine (Xbox 360)",
       "version": "0.1.34",
-      "updated_at": "2026-12-19T11:50:33Z",
+      "updated_at": "2026-12-19T16:39:08Z",
       "zip_size": 6641802092,
       "uncompressed_size": 7766803541,
       "chunk_count": 2,
@@ -668,7 +668,27 @@
       "folder_id": "1IqkVdDBF8TFcI7zEVvqvkNj1mYFpLNvp",
       "launch_nro": "switch/XMOW/XMOW.nro",
       "description": "===========================================================\nTÊN GAME: X-Men Origins: Wolverine\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Hành động (Action), Chặt chém (Hack and Slash)\n===========================================================\n\n[GIỚI THIỆU]\nX-Men Origins: Wolverine là tựa game hành động chặt chém mãn nhãn do Raven Software phát triển, tái hiện hành trình đầy máu lửa của Logan trước và trong sự kiện phim cùng tên từ rừng rậm châu Phi đến căn cứ Weapon X. Bản port Xbox 360 dành cho Nintendo Switch giữ trọn lối chơi tốc độ cao, uy lực và tàn khốc đặc trưng của dòng game hành động kinh điển.\n\n[ĐIỂM NỔI BẬT]\n- Chiến đấu chặt chém cuồng bạo: Kết hợp bộ móng vuốt Adamantium sắc lẹm cùng chiêu lao Lunge áp sát kẻ thù từ xa và hàng loạt đòn kết liễu đầy uy lực.\n- Cơ chế hồi phục chân thực: Cơ thể Wolverine hiển thị vết thương theo thời gian thực trong giao tranh và tự động tái tạo lại khi thoát khỏi nguy hiểm.\n- Nâng cấp kỹ năng & đột biến: Thu thập điểm kinh nghiệm để mở khóa chiêu thức mới, nâng cấp giáp Mutagen và tối ưu phong cách chiến đấu.\n- Hệ thống Feral Senses: Kích hoạt giác quan thú tính giúp phát hiện điểm yếu kẻ địch, lộ trình ẩn và giải đố môi trường nhanh chóng.",
-      "icon_sha256": "ae5290905818162841a287a259a9fbd5d48efad0f9f90bc4c92e3a4dc2692ed3"
+      "icon_sha256": "ae5290905818162841a287a259a9fbd5d48efad0f9f90bc4c92e3a4dc2692ed3",
+      "screenshots": [
+        {
+          "file_id": "1ixyEuAYnFWSkcese7UVBW-q4UUcw5D0z",
+          "sha256": "0a8a7a0e8e5a810e36b61690368ba939b0ac934e49acf91b9d3c727b866f2d79",
+          "size": 242596,
+          "cdn_path": "media/xmow-nx/shot_1_0a8a7a0e.jpg"
+        },
+        {
+          "file_id": "1Kaj47OvEHvUfLRoe8AtDaH2JaShhI7JF",
+          "sha256": "92802a85f0aa8ce76c5380a73ebb9c4a00ea33b699bd4e4eea080a96ad011f0a",
+          "size": 290645,
+          "cdn_path": "media/xmow-nx/shot_2_92802a85.jpg"
+        },
+        {
+          "file_id": "1EgKToota3fhJlUsP0QedxJ1BxHFH-vNS",
+          "sha256": "3f57f6d94e9ea586dae40bb143698bfe74dc87ca7b67e6dc76a5003bc2c01125",
+          "size": 285875,
+          "cdn_path": "media/xmow-nx/shot_3_3f57f6d9.jpg"
+        }
+      ]
     },
     {
       "game_id": "p3r-nx",
