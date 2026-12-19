@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T22:30:50Z",
+  "updated_at": "2026-12-19T22:33:29Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -902,7 +902,7 @@
       "game_id": "codwaw-nx",
       "name": "Call of Duty: World at War",
       "version": "0.0.1",
-      "updated_at": "2026-12-19T20:32:37Z",
+      "updated_at": "2026-12-19T22:33:29Z",
       "zip_size": 6301295257,
       "uncompressed_size": 6991179537,
       "chunk_count": 2,
@@ -911,7 +911,27 @@
       "folder_id": "1ybTGa1aDzW9GeEa2OIMBZMzkIFMW2pf5",
       "launch_nro": "switch/codwaw/codwaw.nro",
       "description": "===========================================================\nTÊN GAME: Call of Duty: World at War\nNĂM PHÁT HÀNH: 2008\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ nhất\n===========================================================\n\n[GIỚI THIỆU]\nCall of Duty: World at War đưa người chơi trở lại chiến trường Thế chiến thứ II khốc liệt tại Mặt trận Thái Bình Dương và Mặt trận Đông Âu. Với bầu không khí u ám, chân thực cùng chế độ sinh tồn Zombies kinh điển, trò chơi mang đến trải nghiệm bắn súng đầy kịch tính trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Hai mặt trận khốc liệt: Chiến đấu qua các chiến dịch của Thủy quân Lục chiến Mỹ và Hồng quân Liên Xô.\n- Kho vũ khí Thế chiến II đa dạng: Sử dụng súng trường, súng máy, súng phun lửa và lựu đạn đặc trưng của thời kỳ này.\n- Chế độ Zombies kinh điển: Sinh tồn qua từng đợt tấn công của lũ thây ma với độ khó tăng dần.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
-      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+      "icon_sha256": "f8413423affab1470bb1cc151b524fbdb67bfb448086ba8b63ef451c749f1371",
+      "screenshots": [
+        {
+          "file_id": "1z1cd9bybg6PzXsgLDw7q3QjAWkz7r66q",
+          "sha256": "0771b52b13cc2d28e1f6102daaddc4a081a10fb2fdc606b7ae69f114e40ff95e",
+          "size": 298343,
+          "cdn_path": "media/codwaw-nx/shot_1_0771b52b.jpg"
+        },
+        {
+          "file_id": "1tNU2Xff-4mMvfXnetZ1ZEv5rFvXAtyGY",
+          "sha256": "b59cbc0e5a9da067a9bc92070c25e0fbb559c5def414b67ff040dd8c33349048",
+          "size": 136901,
+          "cdn_path": "media/codwaw-nx/shot_2_b59cbc0e.jpg"
+        },
+        {
+          "file_id": "1p6Jj7utXkUYy5G8sidENqcnCVc9MtzB0",
+          "sha256": "3d825f49ff6e8d212ff3c285e8315c719de3039a654ad79570262ae3607ce747",
+          "size": 224691,
+          "cdn_path": "media/codwaw-nx/shot_3_3d825f49.jpg"
+        }
+      ]
     },
     {
       "game_id": "wangan-midnight-maximum-t-nx",
@@ -1113,10 +1133,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "498cb671169e98c9700ac69c8be0483697fdd8d909b35b42188daf432b731f0d",
-    "size": 1076496,
-    "updated_at": "2026-12-19T22:30:24Z",
-    "cdn_path": "icons/icons_498cb671.zip"
+    "sha256": "4254d5e1ca318e74dce3e3208de444e3a147c611dd3b88b2d6979c1385d18071",
+    "size": 1111317,
+    "updated_at": "2026-12-19T22:33:04Z",
+    "cdn_path": "icons/icons_4254d5e1.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
