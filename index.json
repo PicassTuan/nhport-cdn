@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T23:30:52Z",
+  "updated_at": "2026-12-19T23:36:04Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1153,7 +1153,7 @@
       "game_id": "mw2nx-nx",
       "name": "Call of Duty: Modern Warfare 2",
       "version": "1.0.0",
-      "updated_at": "2026-12-19T23:30:11Z",
+      "updated_at": "2026-12-19T23:36:04Z",
       "zip_size": 7581510310,
       "uncompressed_size": 8248331977,
       "chunk_count": 2,
@@ -1161,16 +1161,37 @@
       "manifest_sha256": "c165c82e35b0ce86611f63eab1a46990de83f67c0dd474a68775603332fde531",
       "folder_id": "18AVq2YtG6k4TF2WL26WTG6hRNJ62JaGX",
       "launch_nro": "switch/mw2nx-nx/install/mw2nx-1.0.0-01F2D6C0A9E40000.nsp",
-      "description": "===========================================================\nTÊN GAME: Call of Duty: Modern Warfare 2\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ nhất\n===========================================================\n\n[GIỚI THIỆU]\nCall of Duty: Modern Warfare 2 tiếp nối câu chuyện kịch tính của biệt đội Task Force 141 trong cuộc chiến chống lại tổ chức khủng bố toàn cầu. Với những màn chơi điện ảnh mãn nhãn, nhịp độ hành động dồn dập và kho vũ khí hiện đại, trò chơi mang đến trải nghiệm bắn súng đỉnh cao trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Chiến dịch điện ảnh: Tham gia các nhiệm vụ nghẹt thở từ vùng tuyết lạnh đến chiến trường đô thị khốc liệt.\n- Chế độ Special Ops: Thử thách kỹ năng chiến đấu qua hàng loạt nhiệm vụ ngắn đầy kịch tính.\n- Kho vũ khí hiện đại: Trang bị đa dạng súng trường tấn công, súng ngắm và các thiết bị hỗ trợ tác chiến.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy."
+      "description": "===========================================================\nTÊN GAME: Call of Duty: Modern Warfare 2\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ nhất\n===========================================================\n\n[GIỚI THIỆU]\nCall of Duty: Modern Warfare 2 tiếp nối câu chuyện kịch tính của biệt đội Task Force 141 trong cuộc chiến chống lại tổ chức khủng bố toàn cầu. Với những màn chơi điện ảnh mãn nhãn, nhịp độ hành động dồn dập và kho vũ khí hiện đại, trò chơi mang đến trải nghiệm bắn súng đỉnh cao trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Chiến dịch điện ảnh: Tham gia các nhiệm vụ nghẹt thở từ vùng tuyết lạnh đến chiến trường đô thị khốc liệt.\n- Chế độ Special Ops: Thử thách kỹ năng chiến đấu qua hàng loạt nhiệm vụ ngắn đầy kịch tính.\n- Kho vũ khí hiện đại: Trang bị đa dạng súng trường tấn công, súng ngắm và các thiết bị hỗ trợ tác chiến.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
+      "icon_sha256": "e4ba83b6960c5759e7f2c1f087c7186dc194c09e37d7db5e600e85fbed6f924b",
+      "screenshots": [
+        {
+          "file_id": "1RxqqMmMD60DdlRO3BLVOHlahVEeVaqoz",
+          "sha256": "978324096b4a311def41eb79c234640288b056d5235c1c9ed2b15d278de1029a",
+          "size": 190466,
+          "cdn_path": "media/mw2nx-nx/shot_1_97832409.jpg"
+        },
+        {
+          "file_id": "1yAbw5QePezJ3N0B9qIVw_0hJuy3fMemz",
+          "sha256": "9e47c2242b83de6a81a88fc25bec241e2e110d20f42c8e27084e8627dd820810",
+          "size": 330821,
+          "cdn_path": "media/mw2nx-nx/shot_2_9e47c224.jpg"
+        },
+        {
+          "file_id": "14c822ZI35-IEY1MgDRVvmWaUYyGXDdwL",
+          "sha256": "ba39e340a8f6605c08f27a55f3d6e7829f8309c7d971b785073b502bb6cdfa58",
+          "size": 261862,
+          "cdn_path": "media/mw2nx-nx/shot_3_ba39e340.jpg"
+        }
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "4254d5e1ca318e74dce3e3208de444e3a147c611dd3b88b2d6979c1385d18071",
-    "size": 1111317,
-    "updated_at": "2026-12-19T22:33:04Z",
-    "cdn_path": "icons/icons_4254d5e1.zip"
+    "sha256": "f335c38bfff934d95ae7e94d05366f23128b42f1d1dd8810ed9fc8b8abf78499",
+    "size": 1146294,
+    "updated_at": "2026-12-19T23:35:39Z",
+    "cdn_path": "icons/icons_f335c38b.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
