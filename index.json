@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T23:36:04Z",
+  "updated_at": "2026-12-19T23:37:32Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1183,15 +1183,30 @@
           "cdn_path": "media/mw2nx-nx/shot_3_ba39e340.jpg"
         }
       ]
+    },
+    {
+      "game_id": "shadow-of-the-colossus-nx",
+      "name": "Shadow of the Colossus",
+      "version": "0.1.0",
+      "updated_at": "2026-12-19T23:37:23Z",
+      "zip_size": 1674182554,
+      "uncompressed_size": 3731486108,
+      "chunk_count": 1,
+      "manifest_file_id": "1nPpRrtnvqODl8-paW5DX-xzz3eWrE-uv",
+      "manifest_sha256": "e15d04e8efcb07dd0920173f8ab1458a2acb8bb9c34994126ccab6e3c91fd13f",
+      "folder_id": "1luDXt6OwZaJUcbyh5d1qKngd2rHtx8Qy",
+      "launch_nro": "switch/celosia_nx/celosia_nx.nro",
+      "description": "===========================================================\nTÊN GAME: Shadow of the Colossus\nNĂM PHÁT HÀNH: 2005\nTHỂ LOẠI: Hành động, Phiêu lưu, Giải đố\n===========================================================\n\n[GIỚI THIỆU]\nShadow of the Colossus đưa người chơi theo chân chàng trai trẻ Wander cùng chú ngựa Agro tiến vào vùng đất cấm để hồi sinh người con gái mình yêu. Nhiệm vụ của bạn là tìm kiếm và hạ gục 16 gã khổng lồ Colossus uy nghi trong một thế giới hoang vắng nhưng đầy chất thơ trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- 16 trận đấu trùm khổng lồ: Mỗi Colossus là một câu đố sống động đòi hỏi khả năng quan sát, leo trèo và tìm điểm yếu.\n- Thế giới mở trầm mặc: Khám phá những đồng cỏ bát ngát, tàn tích cổ xưa và sa mạc rộng lớn cùng chú ngựa Agro.\n- Âm nhạc và bầu không khí sâu lắng: Nhạc nền giao hưởng hoành tráng hòa quyện cùng sự tĩnh lặng đầy cảm xúc.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
+      "icon_sha256": "8f3bcb6eca3c3334a128dc41bfbb2d8e636e2eaba8c6473f26311f8202bfb562"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "f335c38bfff934d95ae7e94d05366f23128b42f1d1dd8810ed9fc8b8abf78499",
-    "size": 1146294,
-    "updated_at": "2026-12-19T23:35:39Z",
-    "cdn_path": "icons/icons_f335c38b.zip"
+    "sha256": "5702b31d1a8a5952b892321923bd89f7c0d225eb7bf679aa34575d98ac2d8f27",
+    "size": 1177764,
+    "updated_at": "2026-12-19T23:37:28Z",
+    "cdn_path": "icons/icons_5702b31d.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
