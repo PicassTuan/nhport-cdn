@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T14:11:16Z",
+  "updated_at": "2026-12-19T14:31:24Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -664,7 +664,7 @@
       "game_id": "p3r-nx",
       "name": "Persona 3 Reload (Switch 2)",
       "version": "0.1.5",
-      "updated_at": "2026-12-19T12:27:57Z",
+      "updated_at": "2026-12-19T14:31:24Z",
       "zip_size": 22544703906,
       "uncompressed_size": 22746641391,
       "chunk_count": 6,
@@ -672,7 +672,28 @@
       "manifest_sha256": "1b6dd32e2e626da5e9077168c70d688f84efe50c34bc1ef3e2f7c68bc91d4193",
       "folder_id": "18f-OS-NVpyS1BWVb262pDygwb758Rm4V",
       "launch_nro": "switch/ounce2nx/install/Persona 3 Reload.nsp",
-      "description": "===========================================================\nTÊN GAME: Persona 3 Reload\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Nhập vai (JRPG), Mô phỏng đời sống học đường\n===========================================================\n\n[GIỚI THIỆU]\nPersona 3 Reload là bản làm lại toàn diện bằng Unreal Engine của siêu phẩm JRPG kinh điển từ Atlus, đưa người chơi hóa thân thành nam sinh chuyển trường thức tỉnh sức mạnh Persona và gia nhập biệt đội SEES khám phá tòa tháp Tartarus trong Giờ Hắc Ám (Dark Hour). Bản port Switch 2 chạy qua Ounce2NX được tinh chỉnh sẵn shader và cấu hình tối ưu cho Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa & giao diện lột xác hoàn toàn: Thiết kế lại sắc nét bằng Unreal Engine với phong cách mỹ thuật xanh dương đặc trưng và các đoạn cắt cảnh sống động.\n- Chiến đấu theo lượt chiến thuật cải tiến: Bổ sung cơ chế Shift chuyển lượt linh hoạt, tuyệt kỹ Theurgy mãn nhãn và hàng trăm Persona để triệu hồi, dung hợp.\n- Nhịp sống học đường & Social Link sâu sắc: Cân bằng giữa việc xây dựng mối quan hệ ban ngày với bạn bè và chinh phục tầng tháp Tartarus mỗi đêm.\n- Đóng gói sẵn tối ưu Ounce2NX: Tích hợp đầy đủ dữ liệu cập nhật, gói shader dựng sẵn và tệp cài đặt trực tiếp giúp khởi chạy thuận tiện trên Switch."
+      "description": "===========================================================\nTÊN GAME: Persona 3 Reload\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Nhập vai (JRPG), Mô phỏng đời sống học đường\n===========================================================\n\n[GIỚI THIỆU]\nPersona 3 Reload là bản làm lại toàn diện bằng Unreal Engine của siêu phẩm JRPG kinh điển từ Atlus, đưa người chơi hóa thân thành nam sinh chuyển trường thức tỉnh sức mạnh Persona và gia nhập biệt đội SEES khám phá tòa tháp Tartarus trong Giờ Hắc Ám (Dark Hour). Bản port Switch 2 chạy qua Ounce2NX được tinh chỉnh sẵn shader và cấu hình tối ưu cho Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa & giao diện lột xác hoàn toàn: Thiết kế lại sắc nét bằng Unreal Engine với phong cách mỹ thuật xanh dương đặc trưng và các đoạn cắt cảnh sống động.\n- Chiến đấu theo lượt chiến thuật cải tiến: Bổ sung cơ chế Shift chuyển lượt linh hoạt, tuyệt kỹ Theurgy mãn nhãn và hàng trăm Persona để triệu hồi, dung hợp.\n- Nhịp sống học đường & Social Link sâu sắc: Cân bằng giữa việc xây dựng mối quan hệ ban ngày với bạn bè và chinh phục tầng tháp Tartarus mỗi đêm.\n- Đóng gói sẵn tối ưu Ounce2NX: Tích hợp đầy đủ dữ liệu cập nhật, gói shader dựng sẵn và tệp cài đặt trực tiếp giúp khởi chạy thuận tiện trên Switch.",
+      "icon_sha256": "245d1c6361ebb373757f3757f9a3a2070494678fa4ea65cf27662718ccec0e09",
+      "screenshots": [
+        {
+          "file_id": "1urfi_nPDP-ukGCE6phWCj8cVktqq3S-t",
+          "sha256": "cd4c7d41b479dc4363c948c5dca3cc770237d19f4f800d35b1b6f3f12e703c83",
+          "size": 266895,
+          "cdn_path": "media/p3r-nx/shot_1_cd4c7d41.jpg"
+        },
+        {
+          "file_id": "1S7eV5GtCUynUJLx7yH4cF-BRfbFqUfkU",
+          "sha256": "449166fc9c792eaa4ff8db7af60ecac130afc79334d966dede164ce1a0cf8f1b",
+          "size": 242398,
+          "cdn_path": "media/p3r-nx/shot_2_449166fc.jpg"
+        },
+        {
+          "file_id": "1fHa7j8cFSXXrMMomguxiVRkBeLX9w0iO",
+          "sha256": "2c40afdc9b5f407ecd0b81a575159ca16253bec05809c26e843bf431f72c8716",
+          "size": 233985,
+          "cdn_path": "media/p3r-nx/shot_3_2c40afdc.jpg"
+        }
+      ]
     },
     {
       "game_id": "NHPort",
@@ -734,10 +755,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "5a17c5c81b06c609e6b5d55c4acbc55ee35e843ba46d2f05f2bf71e4d33d81b9",
-    "size": 705699,
-    "updated_at": "2026-12-19T11:50:38Z",
-    "cdn_path": "icons/icons_5a17c5c8.zip"
+    "sha256": "a287346cd51c8a6bb3d016dd301418fac65578b9998d581a3c51e962d3ae54ab",
+    "size": 755341,
+    "updated_at": "2026-12-19T14:31:00Z",
+    "cdn_path": "icons/icons_a287346c.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
