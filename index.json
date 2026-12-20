@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T13:05:41Z",
+  "updated_at": "2026-12-20T13:06:58Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1516,7 +1516,7 @@
       "game_id": "ffxiii2-nx",
       "name": "Final Fantasy XIII-2",
       "version": "0.1.0",
-      "updated_at": "2026-12-20T11:52:37Z",
+      "updated_at": "2026-12-20T13:06:58Z",
       "zip_size": 8505390653,
       "uncompressed_size": 8836811249,
       "chunk_count": 3,
@@ -1525,7 +1525,27 @@
       "folder_id": "1D5zCPo3f822p7UUoLMWRd45UxAyX5Zes",
       "launch_nro": "switch/ffxiii2-nx/ffxiii2.nro",
       "description": "===========================================================\nTÊN GAME: Final Fantasy XIII-2\nNĂM PHÁT HÀNH: 2011\nTHỂ LOẠI: Nhập vai, Phiêu lưu, Giả tưởng\n===========================================================\n\n[GIỚI THIỆU]\nFinal Fantasy XIII-2 tiếp nối câu chuyện sau phần XIII, đưa người chơi theo chân Serah Farron và Noel Kreiss du hành xuyên thời gian để tìm kiếm Lightning và thay đổi tương lai. Với hệ thống chiến đấu Paradigm Shift cải tiến và cơ chế thu phục quái vật đồng hành, trò chơi mang đến hành trình nhập vai hấp dẫn trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Du hành thời gian tự do: Khám phá nhiều dòng thời gian và kết thúc khác nhau thông qua hệ thống Historia Crux.\n- Chiến đấu Paradigm Shift: Chuyển đổi linh hoạt giữa các vai trò chiến đấu với nhịp độ nhanh và chiến thuật cao.\n- Thu phục quái vật: Bắt và huấn luyện hơn 150 loại quái vật để chiến đấu cùng đội hình chính.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
-      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+      "icon_sha256": "cf96da31aaa0c49a6babcb5b872eee2cdf6a44a6cdbdafcfd747779219348565",
+      "screenshots": [
+        {
+          "file_id": "1NPqija3w5mOxDfK6S1eGYPzAH7NAu0bi",
+          "sha256": "7816f46e20fc533df9cba3f94a0b0ed6f24fc5e50e17b83751fbe5277b2dd981",
+          "size": 166100,
+          "cdn_path": "media/ffxiii2-nx/shot_1_7816f46e.jpg"
+        },
+        {
+          "file_id": "1FxnI1FP9h4HZWqBp2QOdyftPXOnCVvxR",
+          "sha256": "a9643672ef711d6140933799dbc3f89cc24bb025c5e8e3a30b48de6a83ba6986",
+          "size": 425599,
+          "cdn_path": "media/ffxiii2-nx/shot_2_a9643672.jpg"
+        },
+        {
+          "file_id": "1bYAXNejNvhmuDVvFfZLrrVR2UVi3jQxq",
+          "sha256": "21a793be6ac28b578835d9c82eac12f6cfe5965d5c3cd4fc184421e21e0e38b6",
+          "size": 442871,
+          "cdn_path": "media/ffxiii2-nx/shot_3_21a793be.jpg"
+        }
+      ]
     },
     {
       "game_id": "ct3-nx",
@@ -1611,10 +1631,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "2b77171ab74d1940381b6e1b4a8283ee3223bff71272aa54bc96f3a6779bc409",
-    "size": 1623096,
-    "updated_at": "2026-12-20T12:14:06Z",
-    "cdn_path": "icons/icons_2b77171a.zip"
+    "sha256": "a7cb2880390e6953a6f1b9e57c1507dbc584f876431863bdece1a0a41f885484",
+    "size": 1642369,
+    "updated_at": "2026-12-20T13:06:54Z",
+    "cdn_path": "icons/icons_a7cb2880.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
