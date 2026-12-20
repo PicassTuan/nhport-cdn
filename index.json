@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:01:04Z",
+  "updated_at": "2026-12-20T12:05:03Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1521,15 +1521,30 @@
       "launch_nro": "switch/ct3/ct3.nro",
       "description": "===========================================================\nTÊN GAME: Crazy Taxi 3: High Roller\nNĂM PHÁT HÀNH: 2002\nTHỂ LOẠI: Đua xe, Arcade, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nCrazy Taxi 3: High Roller mang đến lối chơi lái taxi điên cuồng đầy phấn khích qua các thành phố rực rỡ ánh đèn. Nhiệm vụ của bạn là đón khách và phóng hết tốc lực, luồn lách qua dòng xe cộ, bay qua các con dốc để đưa khách đến đích trước khi hết giờ trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Lối chơi arcade tốc độ cao: Thực hiện các pha drift, nhảy cầu và lạng lách để kiếm thêm tiền thưởng từ khách hàng.\n- Nhiều thành phố sôi động: Khám phá West Coast, Glitter Oasis và Small Apple với những tuyến đường riêng biệt.\n- Chế độ Crazy X: Thử thách kỹ năng lái xe qua hàng loạt màn chơi mini-game sáng tạo.\n- Tối ưu cho Nintendo Switch: Dung lượng gọn nhẹ, tải về và giải trí tức thì.",
       "icon_sha256": "cc99a62737e79c9aac907d2576a42bfb41a61f909faabb0e19ff7e4506706a84"
+    },
+    {
+      "game_id": "code-veronica-x-nx",
+      "name": "Resident Evil Code: Veronica X",
+      "version": "1.1",
+      "updated_at": "2026-12-20T12:04:55Z",
+      "zip_size": 1628958631,
+      "uncompressed_size": 1896187916,
+      "chunk_count": 1,
+      "manifest_file_id": "1u8sEgRBHC41qn6y8XVk1zSOf9uqBwzFG",
+      "manifest_sha256": "9ee0301b4756e5ab5036b152bce5d9a6c5486ef7326e80e557ba75c0bd5987e2",
+      "folder_id": "1f-Rrw2t8-B0xEIjyPSRGk_G5l-KPc-wl",
+      "launch_nro": "switch/recvx/recvx.nro",
+      "description": "===========================================================\nTÊN GAME: Resident Evil Code: Veronica X\nNĂM PHÁT HÀNH: 2001\nTHỂ LOẠI: Kinh dị sinh tồn, Hành động, Giải đố\n===========================================================\n\n[GIỚI THIỆU]\nResident Evil Code: Veronica X theo chân Claire Redfield và Chris Redfield trong cuộc chiến sinh tồn thoát khỏi hòn đảo nhà tù Rockfort và căn cứ Nam Cực đầy rẫy thây ma cùng vũ khí sinh học của tập đoàn Umbrella. Trò chơi mang đậm chất kinh dị sinh tồn cổ điển trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Kinh dị sinh tồn cổ điển: Quản lý đạn dược, vật phẩm hồi máu và giải các câu đố hóc búa để mở đường.\n- Hai nhân vật chính: Trải nghiệm cốt truyện qua góc nhìn của cả Claire và Chris Redfield.\n- Bầu không khí rùng rợn: Bối cảnh u ám kết hợp cùng âm thanh căng thẳng đặc trưng của dòng Resident Evil.\n- Tối ưu cho Nintendo Switch: Cài đặt gọn nhẹ với đầy đủ dữ liệu cần thiết để chơi ngay trên máy.",
+      "icon_sha256": "9152f273589bc1bc65da2ee5dbfc0f120ac102830727a502ac33f37dafa18b38"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "ee8d4ea153289a91e9904df4953774b60af6a90e2c1f551ea0e710fcbdcf3568",
-    "size": 1521799,
-    "updated_at": "2026-12-20T12:00:59Z",
-    "cdn_path": "icons/icons_ee8d4ea1.zip"
+    "sha256": "db70bb2c38e42ecddc5e767e6cb2ef3879506b8c496bd2d9ed6e4073229e6f3b",
+    "size": 1563055,
+    "updated_at": "2026-12-20T12:04:59Z",
+    "cdn_path": "icons/icons_db70bb2c.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
