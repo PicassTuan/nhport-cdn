@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T15:10:39Z",
+  "updated_at": "2026-12-20T15:18:43Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1712,14 +1712,14 @@
     {
       "game_id": "nhport-test",
       "name": "NHPort Beta (Test)",
-      "version": "1.7.1",
-      "updated_at": "2026-12-20T15:10:39Z",
-      "zip_size": 922632,
+      "version": "1.7.2",
+      "updated_at": "2026-12-20T15:18:43Z",
+      "zip_size": 922630,
       "uncompressed_size": 1791504,
       "chunk_count": 1,
-      "manifest_file_id": "1VVWAcGCQFyZP1TpcD47YghQcYqmCiGDd",
-      "manifest_sha256": "b293f90611f1d1222b97040fb1e4c2d3777cfffa7aa93e003546c4e18768966c",
-      "folder_id": "1uSsS6QfSapfyOCiVcpsCOGj-yzBUjklw",
+      "manifest_file_id": "1L5OiCFNNdTahJ7ttLI-H1-oPOfYaLLJz",
+      "manifest_sha256": "1f3046760ff4a0939a8a569ad5b9e5e754d884035575c00948870e3305ee033e",
+      "folder_id": "1oF6MLuMKVPw8AD2r2Fkt2shXcVJp9hxw",
       "description": "===========================================================\r\nTÊN GAME: NHPort Beta (Test)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Ứng dụng Homebrew / Thử nghiệm (Store Beta)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNHPort Beta là phiên bản thử nghiệm riêng biệt của kho tải game port NHPort dành cho Nintendo Switch, được cài đặt độc lập tại thư mục /switch/NHPortBeta/NHPortBeta.nro để kiểm thử các cải tiến tốc độ tải, tối ưu giao diện và cơ chế luồng mạng mới mà hoàn toàn không ảnh hưởng hay ghi đè bản NHPort ổn định.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cài đặt song song an toàn: Tách biệt hoàn toàn khỏi NHPort bản chính thức và dùng chung bộ đệm icon/danh sách game đã cài.\r\n- Luồng tải keep-alive thích ứng: Ưu tiên kênh API chính với cửa sổ 16 MiB giữ kết nối và tự hạ bậc khi máy chủ giới hạn băng thông.\r\n- Bộ đếm thời gian đầy đủ: Hiển thị đồng thời thời gian Đã chạy và ước tính Còn lại cùng tốc độ làm mượt 3 giây.\r\n- Tự động cập nhật riêng kênh Beta: Nhận bản thử nghiệm mới liên tục mà không xung đột với nhánh ổn định.",
       "icon_sha256": "a004880bd98579bcdf6772e5f2a39f42adc5ba2204676f534fe6c9be502b2a41",
       "screenshots": [
@@ -1744,7 +1744,7 @@
       ],
       "launch_nro": "switch/NHPortBeta/NHPortBeta.nro",
       "prev_base_folders": [
-        "15enGP9lxy49_KqAqXHyXA84bqc3uMnb5"
+        "1uSsS6QfSapfyOCiVcpsCOGj-yzBUjklw"
       ]
     }
   ],
