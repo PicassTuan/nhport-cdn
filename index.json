@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T11:05:15Z",
+  "updated_at": "2026-12-20T11:31:58Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1431,15 +1431,30 @@
           "cdn_path": "media/tw2de-nx/shot_3_9065baaf.jpg"
         }
       ]
+    },
+    {
+      "game_id": "downhill-revived-nx",
+      "name": "Downhill Domination",
+      "version": "1.0",
+      "updated_at": "2026-12-20T11:31:50Z",
+      "zip_size": 2363963393,
+      "uncompressed_size": 2551174091,
+      "chunk_count": 1,
+      "manifest_file_id": "1kNStJBXluZ9N_xaY01zqmZAPtUxNZeWk",
+      "manifest_sha256": "4d833b4fe923ba4b7325550b09acbefa44278cee7649da3fe69f41800691192e",
+      "folder_id": "1bKweLLcK_G7e_31NywVYqtPKlPFrEBLn",
+      "launch_nro": "switch/downhill-revived/downhill.nro",
+      "description": "===========================================================\nTÊN GAME: Downhill Domination\nNĂM PHÁT HÀNH: 2003\nTHỂ LOẠI: Đua xe đạp địa hình, Thể thao, Arcade\n===========================================================\n\n[GIỚI THIỆU]\nDownhill Domination là tựa game đua xe đạp địa hình đổ đèo tốc độ cao đầy kịch tính. Người chơi sẽ lao xuống những sườn núi hiểm trở, thực hiện các pha nhào lộn trên không đẹp mắt và thậm chí sử dụng đòn đánh để hất văng đối thủ khỏi đường đua trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Tốc độ đổ đèo nghẹt thở: Trải nghiệm cảm giác lao dốc qua rừng rậm, núi tuyết và thành phố với địa hình đa dạng.\n- Nhào lộn và chiến đấu: Thực hiện các kỹ thuật biểu diễn trên không để tích năng lượng và tung đòn tấn công đối thủ.\n- Nhiều chế độ chơi: Tham gia Career, Single Race, Time Trial và các thử thách mở khóa xe mới.\n- Tối ưu cho Nintendo Switch: Cài đặt gọn nhẹ với đầy đủ dữ liệu cần thiết để giải trí mọi lúc mọi nơi.",
+      "icon_sha256": "a352785ff219fe870e7ae870d04e9dee35fb62366a18bb11e8b4e93da4b73569"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "b0d5ebeb7c1964015b0b01edc3adb779fde61522684207dc5ab1c69fe3c6a26a",
-    "size": 1374332,
-    "updated_at": "2026-12-20T02:54:30Z",
-    "cdn_path": "icons/icons_b0d5ebeb.zip"
+    "sha256": "2636f1b99c0636f24c2a63ab27063ed65d1b3a7c1bdeafd4b8c1157ce7cf07b2",
+    "size": 1416635,
+    "updated_at": "2026-12-20T11:31:55Z",
+    "cdn_path": "icons/icons_2636f1b9.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
