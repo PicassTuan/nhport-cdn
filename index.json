@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:14:10Z",
+  "updated_at": "2026-12-20T12:58:54Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1526,7 +1526,7 @@
       "game_id": "code-veronica-x-nx",
       "name": "Resident Evil Code: Veronica X",
       "version": "1.1",
-      "updated_at": "2026-12-20T12:04:55Z",
+      "updated_at": "2026-12-20T12:58:54Z",
       "zip_size": 1628958631,
       "uncompressed_size": 1896187916,
       "chunk_count": 1,
@@ -1535,7 +1535,27 @@
       "folder_id": "1f-Rrw2t8-B0xEIjyPSRGk_G5l-KPc-wl",
       "launch_nro": "switch/recvx/recvx.nro",
       "description": "===========================================================\nTÊN GAME: Resident Evil Code: Veronica X\nNĂM PHÁT HÀNH: 2001\nTHỂ LOẠI: Kinh dị sinh tồn, Hành động, Giải đố\n===========================================================\n\n[GIỚI THIỆU]\nResident Evil Code: Veronica X theo chân Claire Redfield và Chris Redfield trong cuộc chiến sinh tồn thoát khỏi hòn đảo nhà tù Rockfort và căn cứ Nam Cực đầy rẫy thây ma cùng vũ khí sinh học của tập đoàn Umbrella. Trò chơi mang đậm chất kinh dị sinh tồn cổ điển trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Kinh dị sinh tồn cổ điển: Quản lý đạn dược, vật phẩm hồi máu và giải các câu đố hóc búa để mở đường.\n- Hai nhân vật chính: Trải nghiệm cốt truyện qua góc nhìn của cả Claire và Chris Redfield.\n- Bầu không khí rùng rợn: Bối cảnh u ám kết hợp cùng âm thanh căng thẳng đặc trưng của dòng Resident Evil.\n- Tối ưu cho Nintendo Switch: Cài đặt gọn nhẹ với đầy đủ dữ liệu cần thiết để chơi ngay trên máy.",
-      "icon_sha256": "9152f273589bc1bc65da2ee5dbfc0f120ac102830727a502ac33f37dafa18b38"
+      "icon_sha256": "9152f273589bc1bc65da2ee5dbfc0f120ac102830727a502ac33f37dafa18b38",
+      "screenshots": [
+        {
+          "file_id": "1r0pQjnabLztXM912CYFfEQjisfwXyZXL",
+          "sha256": "ae531bea553347d53f905f286afc52931b485e149d13458212f15df644606154",
+          "size": 206233,
+          "cdn_path": "media/code-veronica-x-nx/shot_1_ae531bea.jpg"
+        },
+        {
+          "file_id": "1h0AOhRjasNF2EiaQY_I7OoXwf7RCf32Y",
+          "sha256": "10535e939e2bf042c8e150ecac8c427b7e73654d44bf31c449bbce03dea6d06e",
+          "size": 71851,
+          "cdn_path": "media/code-veronica-x-nx/shot_2_10535e93.jpg"
+        },
+        {
+          "file_id": "1hbIQ2xPY5FIUt78rZW48ylxSOZ8Vr692",
+          "sha256": "6fec296c55e63e8a6623d8e6722af27d86ae2afb374d915f9c85185a1c42c67a",
+          "size": 72177,
+          "cdn_path": "media/code-veronica-x-nx/shot_3_6fec296c.jpg"
+        }
+      ]
     },
     {
       "game_id": "bully-nx",
