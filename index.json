@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T10:41:15Z",
+  "updated_at": "2026-12-20T10:42:38Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1343,7 +1343,7 @@
       "game_id": "specops-nx",
       "name": "Spec Ops: The Line",
       "version": "0.1.0",
-      "updated_at": "2026-12-20T02:39:58Z",
+      "updated_at": "2026-12-20T10:42:38Z",
       "zip_size": 5682552965,
       "uncompressed_size": 5826307337,
       "chunk_count": 2,
@@ -1352,7 +1352,27 @@
       "folder_id": "1Be7nCeMmWC5LCWRCMzdHcGmC_Kcxgt94",
       "launch_nro": "switch/specops/specops.nro",
       "description": "===========================================================\nTÊN GAME: Spec Ops: The Line\nNĂM PHÁT HÀNH: 2012\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ ba\n===========================================================\n\n[GIỚI THIỆU]\nSpec Ops: The Line đưa người chơi vào vai Đại úy Martin Walker dẫn đầu biệt đội Delta Force tiến vào thành phố Dubai bị bão cát vùi lấp để giải cứu những người sống sót. Trò chơi nổi tiếng với cốt truyện tâm lý sâu sắc, những lựa chọn đạo đức khắc nghiệt và các màn đọ súng chiến thuật trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Cốt truyện tâm lý ám ảnh: Khai thác góc tối của chiến tranh với những bước ngoặt bất ngờ và đầy chiều sâu.\n- Bối cảnh Dubai hoang tàn: Chiến đấu giữa những tòa nhà chọc trời đổ nát và bão cát mù mịt.\n- Bắn súng chiến thuật đồng đội: Ra lệnh cho hai đồng đội phối hợp tấn công, ném lựu đạn và bọc sườn kẻ địch.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
-      "icon_sha256": "f2562cf6e761c38a44439ee6bd87ee270c0ae78d993c5f840162fcd2bbacc875"
+      "icon_sha256": "f2562cf6e761c38a44439ee6bd87ee270c0ae78d993c5f840162fcd2bbacc875",
+      "screenshots": [
+        {
+          "file_id": "1myc1G-Nun0kBPwT3AlPK9oRaXw9nRZUF",
+          "sha256": "3bbc67663b9ca6fa251916b8e4677415d6072aa8af4d923c68af3117beff7b18",
+          "size": 259228,
+          "cdn_path": "media/specops-nx/shot_1_3bbc6766.jpg"
+        },
+        {
+          "file_id": "1MgWzYfBdMUZUP9LeSzl1gzU_G0Pvnnnj",
+          "sha256": "5c4fc9ad2ef3f3ddc6b0083d194e486007a084f7d22d07935f1874c9ce1514a5",
+          "size": 230828,
+          "cdn_path": "media/specops-nx/shot_2_5c4fc9ad.jpg"
+        },
+        {
+          "file_id": "1t68qEFwuzwp1XwZMvdyvX-oYDE4GR9bY",
+          "sha256": "4b3b5eb6cd30ed52aec89187ddb37a1b5457e3684e5b2ac06c6e19bf63276e5a",
+          "size": 177981,
+          "cdn_path": "media/specops-nx/shot_3_4b3b5eb6.jpg"
+        }
+      ]
     },
     {
       "game_id": "tw2de-nx",
