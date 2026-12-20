@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T15:49:28Z",
+  "updated_at": "2026-12-20T15:50:45Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1779,5 +1779,14 @@
     "image_cdn_path": "announcement/popup_0a5f33fd.png",
     "text": "mn quét qr để tham gia server discord của app.\nlink: https://discord.gg/sE5ZTdaZ4\n\n🚀 NHPort v1.6.19 — Tải & cài game nhanh hơn gần 50%!\n\n✨ Có gì mới ở bản này:\n• Tốc độ tải cải thiện vượt bậc: trên Switch 1 dùng Wi-Fi 5 GHz nay có thể đạt 10–11+ MB/s (ví dụ tải & cài trọn bộ GTA V hơn 15 GB nay chỉ mất khoảng 23 phút thay vì 34 phút như trước).\n• Giải nén & ghi vào thẻ nhớ nhanh, mượt và ổn định hơn, kể cả với các game nặng trên 4 GB.\n• Gỡ cài đặt game cực nhanh và có thanh tiến độ để theo dõi, không còn bị đứng máy khi xóa game nhiều tệp nhỏ.\n• Hiển thị tốc độ tải mượt mà, dễ nhìn hơn.\n\n📌 Cách cập nhật: Chỉ cần mở NHPort trên Switch, app sẽ tự động cập nhật lên v1.6.19.",
     "updated_at": "2026-12-19T23:30:52Z"
+  },
+  "bgm": {
+    "enabled": true,
+    "file_id": "1uNn01q_wBbq21vnk5CD-StoulQdt7kfv",
+    "sha256": "0e015d766101491f3100be0d8cdfc6d061012fb4132c5339dd6e740bd6a427e3",
+    "filename": "christmas-dream.mp3",
+    "size": 1641695,
+    "cdn_path": "bgm/bgm_0e015d76.mp3",
+    "updated_at": "2026-12-20T15:50:45Z"
   }
 }
