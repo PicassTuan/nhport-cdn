@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T23:58:09Z",
+  "updated_at": "2026-12-20T00:28:29Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1213,6 +1213,20 @@
       "launch_nro": "switch/wfc/wfc.nro",
       "description": "===========================================================\nTÊN GAME: Transformers: War for Cybertron\nNĂM PHÁT HÀNH: 2010\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ ba\n===========================================================\n\n[GIỚI THIỆU]\nTransformers: War for Cybertron đưa bạn trở về hành tinh quê hương Cybertron trong cuộc nội chiến khốc liệt giữa hai phe Autobot và Decepticon. Với khả năng biến hình linh hoạt giữa dạng robot và phương tiện chiến đấu, trò chơi mang đến những màn đọ súng tốc độ cao đầy phấn khích trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Hai chiến dịch song song: Trải nghiệm cốt truyện từ cả góc nhìn của phe Autobot lẫn phe Decepticon.\n- Biến hình tức thì: Chuyển đổi mượt mà giữa dạng robot chiến đấu và xe cơ giới hoặc máy bay ngay trong giao tranh.\n- Dàn nhân vật biểu tượng: Điều khiển Optimus Prime, Bumblebee, Megatron, Starscream với kỹ năng riêng biệt.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
       "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+    },
+    {
+      "game_id": "deadpool-nx",
+      "name": "Deadpool",
+      "version": "1.0.0",
+      "updated_at": "2026-12-20T00:28:29Z",
+      "zip_size": 5376162178,
+      "uncompressed_size": 5815166580,
+      "chunk_count": 2,
+      "manifest_file_id": "11za6CYIYIcvS3DdfeBPI7rz4PtTUelSu",
+      "manifest_sha256": "da6f3145e68228783c5116dae555fdd60ec8b71b397e0af3b6a4241acc0d68f5",
+      "folder_id": "1Ut3OBr5KIPoRf7Ddjwmv-m60dZtbx9XD",
+      "launch_nro": "switch/deadpool-nx/deadpool.nro",
+      "description": "===========================================================\nTÊN GAME: Deadpool\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Hành động, Chặt chém, Hài hước\n===========================================================\n\n[GIỚI THIỆU]\nDeadpool đưa bạn vào vai gã lính đánh thuê lắm mồm nổi tiếng nhất vũ trụ Marvel trong một cuộc phiêu lưu hành động đầy hỗn loạn và hài hước. Với lối chơi chặt chém kết hợp bắn súng tốc độ cao cùng những màn phá vỡ bức tường thứ tư đặc trưng, trò chơi mang đến trải nghiệm giải trí cực kỳ sảng khoái trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Chiến đấu đa dạng: Kết hợp linh hoạt giữa song kiếm katana, súng lục, shotgun và nhiều loại vũ khí nâng cấp độc đáo.\n- Hài hước đặc trưng: Tràn ngập lời thoại dí dỏm, tình huống châm biếm và sự góp mặt của nhiều nhân vật X-Men.\n- Hệ thống nâng cấp phong phú: Thu thập điểm DP để mở khóa chiêu thức mới và tăng sức mạnh cho vũ khí.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
