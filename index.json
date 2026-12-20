@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T11:37:24Z",
+  "updated_at": "2026-12-20T11:37:46Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1461,15 +1461,30 @@
       "launch_nro": "switch/MajulaRecomp/ds2-dk.nro",
       "description": "===========================================================\nTÊN GAME: Dark Souls II\nNĂM PHÁT HÀNH: 2014\nTHỂ LOẠI: Nhập vai, Hành động, Soulslike\n===========================================================\n\n[GIỚI THIỆU]\nDark Souls II đưa người chơi đến với vương quốc Drangleic hoang tàn trong hành trình phá giải lời nguyền Bất Tử. Với hệ thống chiến đấu đòi hỏi sự kiên nhẫn, tính toán từng đòn đánh và những trận đấu trùm đầy thử thách, trò chơi mang đến trải nghiệm nhập vai hành động khắc nghiệt trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Thế giới Drangleic rộng lớn: Khám phá hàng loạt vùng đất tăm tối, pháo đài cổ kính và hầm ngục đầy cạm bẫy.\n- Hệ thống chiến đấu sâu sắc: Đa dạng vũ khí, phép thuật, khiên chắn và phong cách build nhân vật tự do.\n- Đấu trùm đầy thử thách: Đối đầu với những con trùm khổng lồ có bộ chiêu thức đa dạng và đòi hỏi phản xạ chuẩn xác.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
       "icon_sha256": "b392a7894c602d9a4f0fec19148147ab5a103c8a31bacbb88b2dde42dbaf33ba"
+    },
+    {
+      "game_id": "street2-nx",
+      "name": "FIFA Street 2",
+      "version": "0.1.0",
+      "updated_at": "2026-12-20T11:37:38Z",
+      "zip_size": 1558986712,
+      "uncompressed_size": 2048938243,
+      "chunk_count": 1,
+      "manifest_file_id": "15-UVhufzKs0jpY8227ts21Mz2hxQYhUr",
+      "manifest_sha256": "d10a4cd0d21e4551ff645de15866fe1620f3f9f9b93fe8a840b05149cd4b45b8",
+      "folder_id": "18Ket-UPY25IfB6_uez0-DswDQB22l4dD",
+      "launch_nro": "switch/street2-nx/street2.nro",
+      "description": "===========================================================\nTÊN GAME: FIFA Street 2\nNĂM PHÁT HÀNH: 2006\nTHỂ LOẠI: Thể thao, Bóng đá đường phố\n===========================================================\n\n[GIỚI THIỆU]\nFIFA Street 2 mang đến không khí bóng đá đường phố sôi động với những pha xử lý kỹ thuật điêu luyện, tâng bóng nghệ thuật và các trận đấu 4v4 đầy tốc độ. Người chơi sẽ điều khiển các ngôi sao bóng đá thế giới phô diễn kỹ năng qua những sân đấu đường phố đặc trưng trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Kỹ năng đường phố đỉnh cao: Hệ thống Trick Stick cho phép thực hiện hàng loạt pha qua người, xỏ háng và sút bóng đẹp mắt.\n- Cơ chế Gamebreaker: Tích lũy thanh năng lượng để tung ra những cú sút uy lực không thể cản phá.\n- Sân đấu đa dạng: Tranh tài tại các địa điểm nổi tiếng từ Brazil, London đến các khu phố sôi động.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
+      "icon_sha256": "6275aadcc4cac70ea4e86f50dddaef3858bb2891f1151cb5bbdc5d793beac1b5"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "fb1310598a0841b598b53fe7422e39553457d7c8846be5014210b59c28d434f7",
-    "size": 1438047,
-    "updated_at": "2026-12-20T11:37:20Z",
-    "cdn_path": "icons/icons_fb131059.zip"
+    "sha256": "9cddd146462b3b608040f0f0ee3127e43750a0ae8b2f44a346d6936ed6a170cb",
+    "size": 1481307,
+    "updated_at": "2026-12-20T11:37:42Z",
+    "cdn_path": "icons/icons_9cddd146.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
