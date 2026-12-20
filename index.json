@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T13:07:45Z",
+  "updated_at": "2026-12-20T13:08:32Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1436,7 +1436,7 @@
       "game_id": "downhill-revived-nx",
       "name": "Downhill Domination",
       "version": "1.0",
-      "updated_at": "2026-12-20T11:31:50Z",
+      "updated_at": "2026-12-20T13:08:32Z",
       "zip_size": 2363963393,
       "uncompressed_size": 2551174091,
       "chunk_count": 1,
@@ -1445,7 +1445,27 @@
       "folder_id": "1bKweLLcK_G7e_31NywVYqtPKlPFrEBLn",
       "launch_nro": "switch/downhill-revived/downhill.nro",
       "description": "===========================================================\nTÊN GAME: Downhill Domination\nNĂM PHÁT HÀNH: 2003\nTHỂ LOẠI: Đua xe đạp địa hình, Thể thao, Arcade\n===========================================================\n\n[GIỚI THIỆU]\nDownhill Domination là tựa game đua xe đạp địa hình đổ đèo tốc độ cao đầy kịch tính. Người chơi sẽ lao xuống những sườn núi hiểm trở, thực hiện các pha nhào lộn trên không đẹp mắt và thậm chí sử dụng đòn đánh để hất văng đối thủ khỏi đường đua trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Tốc độ đổ đèo nghẹt thở: Trải nghiệm cảm giác lao dốc qua rừng rậm, núi tuyết và thành phố với địa hình đa dạng.\n- Nhào lộn và chiến đấu: Thực hiện các kỹ thuật biểu diễn trên không để tích năng lượng và tung đòn tấn công đối thủ.\n- Nhiều chế độ chơi: Tham gia Career, Single Race, Time Trial và các thử thách mở khóa xe mới.\n- Tối ưu cho Nintendo Switch: Cài đặt gọn nhẹ với đầy đủ dữ liệu cần thiết để giải trí mọi lúc mọi nơi.",
-      "icon_sha256": "a352785ff219fe870e7ae870d04e9dee35fb62366a18bb11e8b4e93da4b73569"
+      "icon_sha256": "a352785ff219fe870e7ae870d04e9dee35fb62366a18bb11e8b4e93da4b73569",
+      "screenshots": [
+        {
+          "file_id": "1pyjDEhoGCJR-MABrBnixCpL4JevK9M9c",
+          "sha256": "2a48767d67300d60e4a8693e277413c9f996fb3e03f6d26a9184867ddba3533d",
+          "size": 257416,
+          "cdn_path": "media/downhill-revived-nx/shot_1_2a48767d.jpg"
+        },
+        {
+          "file_id": "1zsJBFe7ghNzdrIqoPIqY905vTZvHS8_4",
+          "sha256": "42466f839824c7aacf67b20940d6647811412344ea7e4cace93440684c8a65e5",
+          "size": 214275,
+          "cdn_path": "media/downhill-revived-nx/shot_2_42466f83.jpg"
+        },
+        {
+          "file_id": "1ExoGyZjgOeLarrfB_MXJeqVAu1ECfLHK",
+          "sha256": "ff46f12f8f465b25f9c03614c20ba3215efcbef47ad35932e8efa930c14782e7",
+          "size": 234970,
+          "cdn_path": "media/downhill-revived-nx/shot_3_ff46f12f.jpg"
+        }
+      ]
     },
     {
       "game_id": "dark-souls-ii-nx",
