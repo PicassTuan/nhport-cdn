@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T02:07:33Z",
+  "updated_at": "2026-12-20T02:39:21Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1283,15 +1283,30 @@
       "launch_nro": "switch/blur-nx/blur-nx.nro",
       "description": "===========================================================\nTÊN GAME: Blur\nNĂM PHÁT HÀNH: 2010\nTHỂ LOẠI: Đua xe, Arcade, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nBlur là tựa game đua xe arcade tốc độ cao kết hợp cơ chế chiến đấu bằng vật phẩm đầy kịch tính. Người chơi sẽ điều khiển những mẫu xe thật ngoài đời thực, phóng hết tốc lực qua các đường đua đô thị và sử dụng hàng loạt kỹ năng tấn công, phòng thủ để vượt qua đối thủ trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Đua xe kết hợp chiến đấu: Thu thập và sử dụng các power-up như Nitro, Shunt, Shockwave để hạ gục hoặc bứt tốc vượt mặt đối thủ.\n- Dàn xe bản quyền đa dạng: Quy tụ hàng chục mẫu xe thể thao nổi tiếng với cảm giác lái mượt mà và hiệu ứng ánh sáng bắt mắt.\n- Đường đua phong phú: Tranh tài qua nhiều địa điểm nổi tiếng thế giới từ Los Angeles, London đến Tokyo.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
       "icon_sha256": "521e50de895586ccb6d432dfa593f274ebaf2ee7508a0367ca219532a4bdcb90"
+    },
+    {
+      "game_id": "sims3-nx",
+      "name": "The Sims 3",
+      "version": "0.1.0",
+      "updated_at": "2026-12-20T02:39:11Z",
+      "zip_size": 3850283289,
+      "uncompressed_size": 4118366465,
+      "chunk_count": 1,
+      "manifest_file_id": "1hLuEw3iB2wugEFaR8vJHnxC_K43P2Kx1",
+      "manifest_sha256": "f7f92134ff22a545884a8619f1145b57f968e2b6e34ccbeece793052283f5659",
+      "folder_id": "1uTCOULGjFJ_iYh7hZo8tL3IL4WSbVNsX",
+      "launch_nro": "switch/Sims3/sims3.nro",
+      "description": "===========================================================\nTÊN GAME: The Sims 3\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Mô phỏng, Đời sống\n===========================================================\n\n[GIỚI THIỆU]\nThe Sims 3 cho phép bạn tự do tạo dựng nhân vật Sim độc đáo với tính cách, ngoại hình riêng biệt và dẫn dắt họ qua mọi khía cạnh của cuộc sống. Từ việc xây dựng ngôi nhà mơ ước, phát triển sự nghiệp đến kết bạn và lập gia đình, thế giới mô phỏng sống động này nay đã có mặt trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Tạo nhân vật Sim tự do: Tùy chỉnh ngoại hình, trang phục và chọn lựa các nét tính cách ảnh hưởng đến hành vi của Sim.\n- Xây dựng và trang trí nhà cửa: Thiết kế kiến trúc, lựa chọn nội thất và tạo nên không gian sống mang đậm dấu ấn cá nhân.\n- Thế giới mở sống động: Tự do dạo quanh thị trấn, giao lưu với hàng xóm và tham gia các hoạt động cộng đồng.\n- Tối ưu cho Nintendo Switch: Cài đặt gọn nhẹ với đầy đủ dữ liệu cần thiết để giải trí mọi lúc mọi nơi.",
+      "icon_sha256": "5a7c7639f4a4c6995a316b2041658b0e1380d35022c5377a5a1280c509d4bcbc"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "6259246341bb3e7aa0de69c778101731820101463798e0fd1dc1e131f34ff00d",
-    "size": 1291203,
-    "updated_at": "2026-12-20T02:07:29Z",
-    "cdn_path": "icons/icons_62592463.zip"
+    "sha256": "dcff3265443db9e5d0b334101ee4d191c305995aff97e219818a74b61968ec55",
+    "size": 1318424,
+    "updated_at": "2026-12-20T02:39:16Z",
+    "cdn_path": "icons/icons_dcff3265.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
