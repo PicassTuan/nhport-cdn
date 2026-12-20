@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T10:44:27Z",
+  "updated_at": "2026-12-20T10:52:06Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -610,8 +610,8 @@
     {
       "game_id": "pokopia-nx",
       "name": "Pokemon Pokopia (Switch 2) [VH]",
-      "version": "3.0.1",
-      "updated_at": "2026-12-19T14:32:09Z",
+      "version": "3.0.2",
+      "updated_at": "2026-12-20T10:52:06Z",
       "zip_size": 9701979812,
       "uncompressed_size": 12428235952,
       "chunk_count": 3,
@@ -645,15 +645,18 @@
         "1RAVUJKSD-Q2AVsl6tEGePWDhrr_LlyBD"
       ],
       "patch": {
-        "version": "3.0.1",
-        "updated_at": "2026-12-19T14:32:09Z",
-        "zip_size": 756754099,
-        "uncompressed_size": 919157619,
+        "version": "3.0.2",
+        "updated_at": "2026-12-20T10:52:06Z",
+        "zip_size": 756754093,
+        "uncompressed_size": 919157600,
         "chunk_count": 1,
-        "manifest_file_id": "1m1cO3-4WwjIpgVj35VCV35MAG0WtIV6L",
-        "manifest_sha256": "cba0476f92d9adff022412c4a2b05e13d9c9cae7db0e06a7a2be80491691126a",
-        "folder_id": "1UKYnJXuA9BVN1sugRZ7KRJO2QTiRGv-m"
-      }
+        "manifest_file_id": "1AfQCKOswO4Ig1sso0ShEU-gZFDiGsSfZ",
+        "manifest_sha256": "34a766e764538e8eb9d595647f514bf37fd3d348b82f12d17112dc1230cde96b",
+        "folder_id": "1W-1TE7mzYpgdItCCVFND31AjaERR3S0_"
+      },
+      "prev_patch_folders": [
+        "1UKYnJXuA9BVN1sugRZ7KRJO2QTiRGv-m"
+      ]
     },
     {
       "game_id": "xmow-nx",
