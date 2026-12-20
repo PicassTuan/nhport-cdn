@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T01:50:11Z",
+  "updated_at": "2026-12-20T02:00:43Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1253,15 +1253,30 @@
           "cdn_path": "media/deadpool-nx/shot_3_00ffa05b.jpg"
         }
       ]
+    },
+    {
+      "game_id": "usm-nx",
+      "name": "Ultimate Spider-Man",
+      "version": "1.0.0",
+      "updated_at": "2026-12-20T02:00:34Z",
+      "zip_size": 1078366176,
+      "uncompressed_size": 1676452930,
+      "chunk_count": 1,
+      "manifest_file_id": "10_PfHu6nfTJd1mZWINKxsNTH_y6z6Ecr",
+      "manifest_sha256": "d91228078d168296daee333e4e91c094956ca6e7474d14f71cf554995c27c09c",
+      "folder_id": "1-4fqs5GsCNdLl1YWdXOPB673C_utqN_I",
+      "launch_nro": "switch/usm/usm_switch.nro",
+      "description": "===========================================================\nTÊN GAME: Ultimate Spider-Man\nNĂM PHÁT HÀNH: 2005\nTHỂ LOẠI: Hành động, Phiêu lưu, Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nUltimate Spider-Man mang phong cách đồ họa cel-shading đậm chất truyện tranh, đưa người chơi vào cuộc phiêu lưu bảo vệ thành phố New York trong vai Người Nhện và cả Venom. Với cơ chế đu tơ tự do mượt mà và những màn đối đầu kinh điển, trò chơi đem lại trải nghiệm siêu anh hùng đầy hấp dẫn trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa truyện tranh độc đáo: Tái hiện sống động phong cách nghệ thuật của bộ truyện Ultimate Spider-Man.\n- Hai nhân vật đối lập: Tự do đu tơ chiến đấu cùng Spider-Man hoặc càn quét đường phố với sức mạnh khủng khiếp của Venom.\n- Thế giới mở New York: Khám phá thành phố rộng lớn với nhiều nhiệm vụ chính, phụ và các màn đua tốc độ.\n- Tối ưu cho Nintendo Switch: Cài đặt gọn nhẹ với đầy đủ dữ liệu cần thiết để chơi ngay trên máy.",
+      "icon_sha256": "9d9358fb8b6b124a480b47d7bd91c1fb112c6305cfa68aead37923ddde075672"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "faee9865b2f78fa65ecd071ee4bebcc89faeb3c55ad87871fb15b6aaa1e3fb86",
-    "size": 1267021,
-    "updated_at": "2026-12-20T01:33:30Z",
-    "cdn_path": "icons/icons_faee9865.zip"
+    "sha256": "0eb30fa2859514044369d9317519d3d125fff203c9375c58fa3a1db42ba81447",
+    "size": 1261223,
+    "updated_at": "2026-12-20T02:00:39Z",
+    "cdn_path": "icons/icons_0eb30fa2.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
