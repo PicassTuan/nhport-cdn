@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T20:07:02Z",
+  "updated_at": "2026-12-20T20:18:05Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1901,15 +1901,30 @@
       "launch_nro": "switch/black/black.nro",
       "description": "===========================================================\nTÊN GAME: Black (Xbox)\nNĂM PHÁT HÀNH: 2006\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nBlack là tựa game bắn súng góc nhìn thứ nhất nổi tiếng của Criterion Games, được biết đến với hiệu ứng cháy nổ hoành tráng và môi trường có thể phá hủy gần như hoàn toàn. Trong vai đặc vụ Jack Kellar, người chơi thực hiện các nhiệm vụ đột kích khốc liệt tại Đông Âu.\n\n[ĐIỂM NỔI BẬT]\n- Hiệu ứng cháy nổ đỉnh cao: Sức công phá mạnh mẽ, khói bụi và mảnh vỡ bay khắp chiến trường.\n- Môi trường phá hủy: Bắn xuyên tường, phá hủy công trình và vật cản để tạo lợi thế chiến thuật.\n- Kho vũ khí uy lực: Đa dạng súng trường, shotgun, súng phóng lựu với âm thanh cực kỳ đã tai.\n- Nhịp độ hành động dồn dập: Các màn đọ súng liên tục, căng thẳng từ đầu đến cuối.",
       "icon_sha256": "d82ae21261de131c595fd47cd444d568f4cd0bdac6808003e720b5e438c9ca61"
+    },
+    {
+      "game_id": "dantes-inferno-nx",
+      "name": "Dante's Inferno (Xbox 360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-20T20:17:57Z",
+      "zip_size": 5512263948,
+      "uncompressed_size": 5989339486,
+      "chunk_count": 2,
+      "manifest_file_id": "1nat9ig214Jl54CcA-BQS98-iLV8ji1Sl",
+      "manifest_sha256": "72191975d71fedb3cef6824315289678ffce4645835c57845f286e5799244a3d",
+      "folder_id": "1-8UlMt36mpOhMeO4FFKWRfK0jw_ssfnz",
+      "launch_nro": "switch/dantes-inferno-nx/dantes-inferno-nx.nro",
+      "description": "===========================================================\nTÊN GAME: Dante's Inferno (Xbox 360)\nNĂM PHÁT HÀNH: 2010\nTHỂ LOẠI: Hành động, Chặt chém, Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nDante's Inferno đưa người chơi theo chân hiệp sĩ Thập Tự Chinh Dante tiến sâu vào 9 tầng Địa Ngục để giải cứu linh hồn người yêu Beatrice khỏi tay Lucifer. Lấy cảm hứng từ sử thi Thần Khúc, trò chơi sở hữu lối đánh chặt chém tốc độ cao, hình ảnh u ám và những trận đấu trùm đầy kịch tính.\n\n[ĐIỂM NỔI BẬT]\n- Bối cảnh 9 tầng Địa Ngục: Thiết kế rùng rợn, kỳ vĩ với từng tầng mang chủ đề tội lỗi riêng biệt.\n- Vũ khí song hành: Kết hợp lưỡi hái Tử Thần cận chiến và Thánh Giá tấn công tầm xa.\n- Hệ thống Trừng phạt hay Tha thứ: Lựa chọn kết liễu hoặc giải thoát linh hồn để nâng cấp kỹ năng.\n- Đấu trùm hoành tráng: Đối đầu những quái vật khổng lồ và các nhân vật huyền thoại dưới địa ngục.",
+      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "837ed59cfebeeb042c73fc387042f621aa2315947ef68f6f81894f552889844f",
-    "size": 1826232,
-    "updated_at": "2026-12-20T20:06:58Z",
-    "cdn_path": "icons/icons_837ed59c.zip"
+    "sha256": "ff1883791396bd3e115c230007e41a64a581cb8319e5fce50fa37f7fa8d7b89e",
+    "size": 1832996,
+    "updated_at": "2026-12-20T20:18:01Z",
+    "cdn_path": "icons/icons_ff188379.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
