@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T10:39:16Z",
+  "updated_at": "2026-12-20T10:41:15Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1308,7 +1308,7 @@
       "game_id": "sims3-nx",
       "name": "The Sims 3",
       "version": "0.1.0",
-      "updated_at": "2026-12-20T02:39:11Z",
+      "updated_at": "2026-12-20T10:41:15Z",
       "zip_size": 3850283289,
       "uncompressed_size": 4118366465,
       "chunk_count": 1,
@@ -1317,7 +1317,27 @@
       "folder_id": "1uTCOULGjFJ_iYh7hZo8tL3IL4WSbVNsX",
       "launch_nro": "switch/Sims3/sims3.nro",
       "description": "===========================================================\nTÊN GAME: The Sims 3\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Mô phỏng, Đời sống\n===========================================================\n\n[GIỚI THIỆU]\nThe Sims 3 cho phép bạn tự do tạo dựng nhân vật Sim độc đáo với tính cách, ngoại hình riêng biệt và dẫn dắt họ qua mọi khía cạnh của cuộc sống. Từ việc xây dựng ngôi nhà mơ ước, phát triển sự nghiệp đến kết bạn và lập gia đình, thế giới mô phỏng sống động này nay đã có mặt trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Tạo nhân vật Sim tự do: Tùy chỉnh ngoại hình, trang phục và chọn lựa các nét tính cách ảnh hưởng đến hành vi của Sim.\n- Xây dựng và trang trí nhà cửa: Thiết kế kiến trúc, lựa chọn nội thất và tạo nên không gian sống mang đậm dấu ấn cá nhân.\n- Thế giới mở sống động: Tự do dạo quanh thị trấn, giao lưu với hàng xóm và tham gia các hoạt động cộng đồng.\n- Tối ưu cho Nintendo Switch: Cài đặt gọn nhẹ với đầy đủ dữ liệu cần thiết để giải trí mọi lúc mọi nơi.",
-      "icon_sha256": "5a7c7639f4a4c6995a316b2041658b0e1380d35022c5377a5a1280c509d4bcbc"
+      "icon_sha256": "5a7c7639f4a4c6995a316b2041658b0e1380d35022c5377a5a1280c509d4bcbc",
+      "screenshots": [
+        {
+          "file_id": "1kbNIW56TrT_KB-Pt-DjZStajDqsklw9z",
+          "sha256": "388652639e574e2f748b89f9aef4c2f909a03151067c4119e1a6ff360de5d603",
+          "size": 235707,
+          "cdn_path": "media/sims3-nx/shot_1_38865263.jpg"
+        },
+        {
+          "file_id": "1EUEi2PdyYZiXkTVSVAADhcooexVNCO-U",
+          "sha256": "8fa1a3d4d95431e4ecfcf7a3f82e8f247657f9cfec053a6df30c97e18af14ae7",
+          "size": 371817,
+          "cdn_path": "media/sims3-nx/shot_2_8fa1a3d4.jpg"
+        },
+        {
+          "file_id": "1y82V5AuDO58qZjGiDBcO1nfYOBzUf6nz",
+          "sha256": "af6e42ef7315be6601f1d2550fa6c53558c36e9491ed4d62c1fdf8c830593020",
+          "size": 313447,
+          "cdn_path": "media/sims3-nx/shot_3_af6e42ef.jpg"
+        }
+      ]
     },
     {
       "game_id": "specops-nx",
