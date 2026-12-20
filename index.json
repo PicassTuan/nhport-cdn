@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T19:36:46Z",
+  "updated_at": "2026-12-20T20:07:02Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1886,15 +1886,30 @@
           "cdn_path": "media/ds3-nx/shot_3_f2ab94cf.jpg"
         }
       ]
+    },
+    {
+      "game_id": "black-nx",
+      "name": "Black (Xbox)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-20T20:06:52Z",
+      "zip_size": 1251030116,
+      "uncompressed_size": 1715125350,
+      "chunk_count": 1,
+      "manifest_file_id": "167Qnwj4g6-1To_Ina9Oi9HNq5aSKe21f",
+      "manifest_sha256": "6c44c6594a2c7e47642d7df63ed1cd57cc163844db10242479717a5d112ede18",
+      "folder_id": "1BEW965ZfL7J9HhV4wYVJLLaPNfNPXVMG",
+      "launch_nro": "switch/black/black.nro",
+      "description": "===========================================================\nTÊN GAME: Black (Xbox)\nNĂM PHÁT HÀNH: 2006\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nBlack là tựa game bắn súng góc nhìn thứ nhất nổi tiếng của Criterion Games, được biết đến với hiệu ứng cháy nổ hoành tráng và môi trường có thể phá hủy gần như hoàn toàn. Trong vai đặc vụ Jack Kellar, người chơi thực hiện các nhiệm vụ đột kích khốc liệt tại Đông Âu.\n\n[ĐIỂM NỔI BẬT]\n- Hiệu ứng cháy nổ đỉnh cao: Sức công phá mạnh mẽ, khói bụi và mảnh vỡ bay khắp chiến trường.\n- Môi trường phá hủy: Bắn xuyên tường, phá hủy công trình và vật cản để tạo lợi thế chiến thuật.\n- Kho vũ khí uy lực: Đa dạng súng trường, shotgun, súng phóng lựu với âm thanh cực kỳ đã tai.\n- Nhịp độ hành động dồn dập: Các màn đọ súng liên tục, căng thẳng từ đầu đến cuối.",
+      "icon_sha256": "d82ae21261de131c595fd47cd444d568f4cd0bdac6808003e720b5e438c9ca61"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "4ec62ada5f3d63f3bebe9cd7001c257cfe803aaa446160c6d03466a8e9f5c336",
-    "size": 1775512,
-    "updated_at": "2026-12-20T19:36:42Z",
-    "cdn_path": "icons/icons_4ec62ada.zip"
+    "sha256": "837ed59cfebeeb042c73fc387042f621aa2315947ef68f6f81894f552889844f",
+    "size": 1826232,
+    "updated_at": "2026-12-20T20:06:58Z",
+    "cdn_path": "icons/icons_837ed59c.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
