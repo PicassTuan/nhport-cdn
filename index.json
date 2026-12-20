@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T16:52:28Z",
+  "updated_at": "2026-12-20T16:55:50Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1777,8 +1777,8 @@
     "image_file_id": "1wY2pgVEpfO8GUazYyplzct52zJY7C76k",
     "image_sha256": "0a5f33fdcc142fe53952fe375b9e43a0e51c5317fcab248e6db0bf48cd513127",
     "image_cdn_path": "announcement/popup_0a5f33fd.png",
-    "text": "mn quét qr để tham gia server discord của app.\nlink: https://discord.gg/sE5ZTdaZ4\n\n🚀 NHPort v1.6.19 — Tải & cài game nhanh hơn gần 50%!\n\n✨ Có gì mới ở bản này:\n• Tốc độ tải cải thiện vượt bậc: trên Switch 1 dùng Wi-Fi 5 GHz nay có thể đạt 10–11+ MB/s (ví dụ tải & cài trọn bộ GTA V hơn 15 GB nay chỉ mất khoảng 23 phút thay vì 34 phút như trước).\n• Giải nén & ghi vào thẻ nhớ nhanh, mượt và ổn định hơn, kể cả với các game nặng trên 4 GB.\n• Gỡ cài đặt game cực nhanh và có thanh tiến độ để theo dõi, không còn bị đứng máy khi xóa game nhiều tệp nhỏ.\n• Hiển thị tốc độ tải mượt mà, dễ nhìn hơn.\n\n📌 Cách cập nhật: Chỉ cần mở NHPort trên Switch, app sẽ tự động cập nhật lên v1.6.19.",
-    "updated_at": "2026-12-19T23:30:52Z"
+    "text": "mn quét qr để tham gia server discord của app.\nlink: https://discord.gg/sE5ZTdaZ4\n\n📢 CẬP NHẬT NHPORT v1.7.7\n\n✨ Có gì mới:\n• Thêm nhạc nền trong app, bật/tắt nhanh chỉ với 1 nút [X] (hoặc chạm trực tiếp trên thanh menu, tự nhớ lựa chọn).\n• Thêm hiệu ứng âm thanh khi lướt game và bấm chọn mượt mà \n• Mặc định chế độ tải & giải nén trực tiếp (gọn nhẹ, không cần chuyển đổi thủ công).\n• Tối ưu hiệu năng âm thanh & đồng bộ máy chủ nhanh hơn — tự tạm dừng nhạc khi tắt màn hình tải game để giữ tối đa tốc độ mạng.\n\n👉 Mở NHPort trên Switch để app tự động cập nhật!",
+    "updated_at": "2026-12-20T16:55:50Z"
   },
   "bgm": {
     "enabled": true,
