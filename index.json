@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T13:10:47Z",
+  "updated_at": "2026-12-20T13:12:01Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1681,7 +1681,7 @@
       "game_id": "bully-nx",
       "name": "Bully: Anniversary Edition",
       "version": "1.0.1",
-      "updated_at": "2026-12-20T13:10:47Z",
+      "updated_at": "2026-12-20T13:12:01Z",
       "zip_size": 3189160913,
       "uncompressed_size": 3187265517,
       "chunk_count": 1,
@@ -1690,7 +1690,27 @@
       "folder_id": "1KdqYMgsaG79QyxHAC3MH-FDgbHGOgNi3",
       "launch_nro": "switch/bully/bully_nx.nro",
       "description": "===========================================================\nTÊN GAME: Bully: Anniversary Edition\nNĂM PHÁT HÀNH: 2006\nTHỂ LOẠI: Hành động, Phiêu lưu, Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nBully: Anniversary Edition đưa bạn vào vai cậu học sinh cá biệt Jimmy Hopkins tại học viện nội trú Bullworth. Bạn sẽ phải đối đầu với các nhóm học sinh đầu gấu, tham gia các lớp học thú vị, trêu chọc thầy cô và từng bước khẳng định vị thế trong thế giới học đường đầy hài hước trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Thế giới học đường sống động: Tự do khám phá khuôn viên trường Bullworth và thị trấn xung quanh.\n- Lớp học và mini-game đa dạng: Tham gia học hóa, thể dục, nhiếp ảnh, mỹ thuật để mở khóa kỹ năng mới.\n- Cốt truyện hài hước: Tương tác với hàng loạt nhân vật cá tính và hoàn thành các nhiệm vụ dở khóc dở cười.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
-      "icon_sha256": "b160cc9bdcbead0e4a9a3120a73b4ab43cf6cc435036eefcc972f1f96b83169f"
+      "icon_sha256": "eb5bc46cd72c042efceacf7cd2c0f0916f308d125dcc1d958b1c1bd9458c1f8a",
+      "screenshots": [
+        {
+          "file_id": "1P88iZsFYhXdnZFmRv_WF_D0LPHtUCmZc",
+          "sha256": "a66e840432df81c2338552e6a4c9368d849112f3043cb44206b62c73c2855157",
+          "size": 248489,
+          "cdn_path": "media/bully-nx/shot_1_a66e8404.jpg"
+        },
+        {
+          "file_id": "1X2aBXKpZ5hLadkE0MsLTsc6vvHUbZ153",
+          "sha256": "e937a1bc848e4cd09e39aa43084fad0a7c42bef6eaa356b642d50d577b4439ec",
+          "size": 246106,
+          "cdn_path": "media/bully-nx/shot_2_e937a1bc.jpg"
+        },
+        {
+          "file_id": "1BhRAYUUON2bUIU6coY_gupM8d0mZVIE9",
+          "sha256": "b9fcbc729ead485b8c0116016133eb7168110aa05d1b5eb39e41cbf7b63d8b57",
+          "size": 280220,
+          "cdn_path": "media/bully-nx/shot_3_b9fcbc72.jpg"
+        }
+      ]
     },
     {
       "game_id": "bully360recomp-nx",
@@ -1711,10 +1731,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "a7cb2880390e6953a6f1b9e57c1507dbc584f876431863bdece1a0a41f885484",
-    "size": 1642369,
-    "updated_at": "2026-12-20T13:06:54Z",
-    "cdn_path": "icons/icons_a7cb2880.zip"
+    "sha256": "0c05f29c98f179b838eafb38e53267be602e0228d75bcc67d41d0946b042e975",
+    "size": 1650549,
+    "updated_at": "2026-12-20T13:11:57Z",
+    "cdn_path": "icons/icons_0c05f29c.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
