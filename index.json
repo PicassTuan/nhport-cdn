@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T11:38:17Z",
+  "updated_at": "2026-12-20T11:52:45Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1491,15 +1491,30 @@
       "launch_nro": "switch/murdosx.nro",
       "description": "===========================================================\nTÊN GAME: MurdoSX\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Hành động, Bắn súng, Homebrew\n===========================================================\n\n[GIỚI THIỆU]\nMurdoSX là tựa game hành động bắn súng phong cách cổ điển được phát triển dành riêng cho Nintendo Switch. Với lối chơi nhanh, điều khiển trực quan và dung lượng siêu gọn nhẹ, trò chơi mang đến những phút giây giải trí tức thì ngay trên máy.\n\n[ĐIỂM NỔI BẬT]\n- Lối chơi hành động nhanh: Nhịp độ dồn dập, dễ làm quen và phù hợp cho những phiên chơi ngắn.\n- Phong cách đồ họa cổ điển: Mang lại cảm giác hoài niệm của các tựa game arcade kinh điển.\n- Dung lượng siêu nhẹ: Chỉ hơn 20 MB, tải về và cài đặt cực nhanh chóng.\n- Tối ưu cho Nintendo Switch: Chạy trực tiếp qua file .nro mượt mà và ổn định.",
       "icon_sha256": "b019514adc22c742caf196aa97ae0bf82a04b66a11f979fe9d7db44b8a752dc6"
+    },
+    {
+      "game_id": "ffxiii2-nx",
+      "name": "Final Fantasy XIII-2",
+      "version": "0.1.0",
+      "updated_at": "2026-12-20T11:52:37Z",
+      "zip_size": 8505390653,
+      "uncompressed_size": 8836811249,
+      "chunk_count": 3,
+      "manifest_file_id": "1uPE04m6e83ZIROvt4pDHoCSQ6Lp0aQnc",
+      "manifest_sha256": "44f022a0c71b1af7d0e496215799a6ceca0c0039496bd4f8567c94e578a7990f",
+      "folder_id": "1D5zCPo3f822p7UUoLMWRd45UxAyX5Zes",
+      "launch_nro": "switch/ffxiii2-nx/ffxiii2.nro",
+      "description": "===========================================================\nTÊN GAME: Final Fantasy XIII-2\nNĂM PHÁT HÀNH: 2011\nTHỂ LOẠI: Nhập vai, Phiêu lưu, Giả tưởng\n===========================================================\n\n[GIỚI THIỆU]\nFinal Fantasy XIII-2 tiếp nối câu chuyện sau phần XIII, đưa người chơi theo chân Serah Farron và Noel Kreiss du hành xuyên thời gian để tìm kiếm Lightning và thay đổi tương lai. Với hệ thống chiến đấu Paradigm Shift cải tiến và cơ chế thu phục quái vật đồng hành, trò chơi mang đến hành trình nhập vai hấp dẫn trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Du hành thời gian tự do: Khám phá nhiều dòng thời gian và kết thúc khác nhau thông qua hệ thống Historia Crux.\n- Chiến đấu Paradigm Shift: Chuyển đổi linh hoạt giữa các vai trò chiến đấu với nhịp độ nhanh và chiến thuật cao.\n- Thu phục quái vật: Bắt và huấn luyện hơn 150 loại quái vật để chiến đấu cùng đội hình chính.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
+      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "87257df03d9afe3599b76f8ef474b4fe026b88b8c62346e1403ac85c20aac877",
-    "size": 1498380,
-    "updated_at": "2026-12-20T11:38:13Z",
-    "cdn_path": "icons/icons_87257df0.zip"
+    "sha256": "d3e6121e784b65a6755d99491dc61ec255d3f7d964eb1a4551a4e345f9f7e40b",
+    "size": 1505130,
+    "updated_at": "2026-12-20T11:52:41Z",
+    "cdn_path": "icons/icons_d3e6121e.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
