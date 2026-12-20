@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T16:01:03Z",
+  "updated_at": "2026-12-20T16:01:48Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1783,10 +1783,10 @@
   "bgm": {
     "enabled": true,
     "file_id": "1uNn01q_wBbq21vnk5CD-StoulQdt7kfv",
-    "sha256": "189435e876b9e16ab8e1954576cf89ca3f8a18ecf0b9c38792c48dd4634fbe65",
+    "sha256": "a1c6e4d2098bf021817d9b99fbc3286008e23fe713901c73017e8aafb34771d3",
     "filename": "christmas-dream.mp3",
     "size": 2330093,
-    "cdn_path": "bgm/bgm_189435e8.mp3",
-    "updated_at": "2026-12-20T16:01:03Z"
+    "cdn_path": "bgm/bgm_a1c6e4d2.mp3",
+    "updated_at": "2026-12-20T16:01:48Z"
   }
 }
