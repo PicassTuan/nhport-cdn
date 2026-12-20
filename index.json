@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T02:00:43Z",
+  "updated_at": "2026-12-20T02:07:33Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1268,15 +1268,30 @@
       "launch_nro": "switch/usm/usm_switch.nro",
       "description": "===========================================================\nTÊN GAME: Ultimate Spider-Man\nNĂM PHÁT HÀNH: 2005\nTHỂ LOẠI: Hành động, Phiêu lưu, Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nUltimate Spider-Man mang phong cách đồ họa cel-shading đậm chất truyện tranh, đưa người chơi vào cuộc phiêu lưu bảo vệ thành phố New York trong vai Người Nhện và cả Venom. Với cơ chế đu tơ tự do mượt mà và những màn đối đầu kinh điển, trò chơi đem lại trải nghiệm siêu anh hùng đầy hấp dẫn trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa truyện tranh độc đáo: Tái hiện sống động phong cách nghệ thuật của bộ truyện Ultimate Spider-Man.\n- Hai nhân vật đối lập: Tự do đu tơ chiến đấu cùng Spider-Man hoặc càn quét đường phố với sức mạnh khủng khiếp của Venom.\n- Thế giới mở New York: Khám phá thành phố rộng lớn với nhiều nhiệm vụ chính, phụ và các màn đua tốc độ.\n- Tối ưu cho Nintendo Switch: Cài đặt gọn nhẹ với đầy đủ dữ liệu cần thiết để chơi ngay trên máy.",
       "icon_sha256": "9d9358fb8b6b124a480b47d7bd91c1fb112c6305cfa68aead37923ddde075672"
+    },
+    {
+      "game_id": "blur-nx",
+      "name": "Blur",
+      "version": "1.0.0",
+      "updated_at": "2026-12-20T02:07:24Z",
+      "zip_size": 5511930219,
+      "uncompressed_size": 5734060429,
+      "chunk_count": 2,
+      "manifest_file_id": "1b0yT2W-Ara24_n0ZBEbziGE2yxgHiLWJ",
+      "manifest_sha256": "36b56d864e87ef4de0966a91cea9c826a41043f7e3e51a65be093b6dcd0d8582",
+      "folder_id": "1-GLWBuINBvOGwV8fKe0Tws3GTt2ZVPoO",
+      "launch_nro": "switch/blur-nx/blur-nx.nro",
+      "description": "===========================================================\nTÊN GAME: Blur\nNĂM PHÁT HÀNH: 2010\nTHỂ LOẠI: Đua xe, Arcade, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nBlur là tựa game đua xe arcade tốc độ cao kết hợp cơ chế chiến đấu bằng vật phẩm đầy kịch tính. Người chơi sẽ điều khiển những mẫu xe thật ngoài đời thực, phóng hết tốc lực qua các đường đua đô thị và sử dụng hàng loạt kỹ năng tấn công, phòng thủ để vượt qua đối thủ trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Đua xe kết hợp chiến đấu: Thu thập và sử dụng các power-up như Nitro, Shunt, Shockwave để hạ gục hoặc bứt tốc vượt mặt đối thủ.\n- Dàn xe bản quyền đa dạng: Quy tụ hàng chục mẫu xe thể thao nổi tiếng với cảm giác lái mượt mà và hiệu ứng ánh sáng bắt mắt.\n- Đường đua phong phú: Tranh tài qua nhiều địa điểm nổi tiếng thế giới từ Los Angeles, London đến Tokyo.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
+      "icon_sha256": "521e50de895586ccb6d432dfa593f274ebaf2ee7508a0367ca219532a4bdcb90"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "0eb30fa2859514044369d9317519d3d125fff203c9375c58fa3a1db42ba81447",
-    "size": 1261223,
-    "updated_at": "2026-12-20T02:00:39Z",
-    "cdn_path": "icons/icons_0eb30fa2.zip"
+    "sha256": "6259246341bb3e7aa0de69c778101731820101463798e0fd1dc1e131f34ff00d",
+    "size": 1291203,
+    "updated_at": "2026-12-20T02:07:29Z",
+    "cdn_path": "icons/icons_62592463.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
