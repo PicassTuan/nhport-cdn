@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T02:54:34Z",
+  "updated_at": "2026-12-20T10:38:26Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1258,7 +1258,7 @@
       "game_id": "usm-nx",
       "name": "Ultimate Spider-Man",
       "version": "1.0.0",
-      "updated_at": "2026-12-20T02:00:34Z",
+      "updated_at": "2026-12-20T10:38:26Z",
       "zip_size": 1078366176,
       "uncompressed_size": 1676452930,
       "chunk_count": 1,
@@ -1267,7 +1267,27 @@
       "folder_id": "1-4fqs5GsCNdLl1YWdXOPB673C_utqN_I",
       "launch_nro": "switch/usm/usm_switch.nro",
       "description": "===========================================================\nTÊN GAME: Ultimate Spider-Man\nNĂM PHÁT HÀNH: 2005\nTHỂ LOẠI: Hành động, Phiêu lưu, Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nUltimate Spider-Man mang phong cách đồ họa cel-shading đậm chất truyện tranh, đưa người chơi vào cuộc phiêu lưu bảo vệ thành phố New York trong vai Người Nhện và cả Venom. Với cơ chế đu tơ tự do mượt mà và những màn đối đầu kinh điển, trò chơi đem lại trải nghiệm siêu anh hùng đầy hấp dẫn trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa truyện tranh độc đáo: Tái hiện sống động phong cách nghệ thuật của bộ truyện Ultimate Spider-Man.\n- Hai nhân vật đối lập: Tự do đu tơ chiến đấu cùng Spider-Man hoặc càn quét đường phố với sức mạnh khủng khiếp của Venom.\n- Thế giới mở New York: Khám phá thành phố rộng lớn với nhiều nhiệm vụ chính, phụ và các màn đua tốc độ.\n- Tối ưu cho Nintendo Switch: Cài đặt gọn nhẹ với đầy đủ dữ liệu cần thiết để chơi ngay trên máy.",
-      "icon_sha256": "9d9358fb8b6b124a480b47d7bd91c1fb112c6305cfa68aead37923ddde075672"
+      "icon_sha256": "9d9358fb8b6b124a480b47d7bd91c1fb112c6305cfa68aead37923ddde075672",
+      "screenshots": [
+        {
+          "file_id": "1WlhPfOxaoJJOc8OGvSg26LTv4yLtETkq",
+          "sha256": "4a4a03cffcbbb39e93f7ceab5b5a204585a64b10e65f1cd2115a2d871523c575",
+          "size": 250416,
+          "cdn_path": "media/usm-nx/shot_1_4a4a03cf.jpg"
+        },
+        {
+          "file_id": "1Xb3TegP6FGJ3La9OikXz-6Pbhb4tcr8f",
+          "sha256": "362732967f04cf9772243298e00d811bd68c3dbc0268eb742c5f3ff25ce5fffa",
+          "size": 197185,
+          "cdn_path": "media/usm-nx/shot_2_36273296.jpg"
+        },
+        {
+          "file_id": "1nsAlYy4X8QkYLWqWLqy0xK2pSsgFKMJL",
+          "sha256": "a81c8ac372c32a4412df818200cdc7b5c9f104b2def10f630db47b2b695018ea",
+          "size": 215156,
+          "cdn_path": "media/usm-nx/shot_3_a81c8ac3.jpg"
+        }
+      ]
     },
     {
       "game_id": "blur-nx",
