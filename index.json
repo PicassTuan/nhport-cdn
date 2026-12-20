@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T02:39:21Z",
+  "updated_at": "2026-12-20T02:40:08Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1298,15 +1298,30 @@
       "launch_nro": "switch/Sims3/sims3.nro",
       "description": "===========================================================\nTÊN GAME: The Sims 3\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Mô phỏng, Đời sống\n===========================================================\n\n[GIỚI THIỆU]\nThe Sims 3 cho phép bạn tự do tạo dựng nhân vật Sim độc đáo với tính cách, ngoại hình riêng biệt và dẫn dắt họ qua mọi khía cạnh của cuộc sống. Từ việc xây dựng ngôi nhà mơ ước, phát triển sự nghiệp đến kết bạn và lập gia đình, thế giới mô phỏng sống động này nay đã có mặt trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Tạo nhân vật Sim tự do: Tùy chỉnh ngoại hình, trang phục và chọn lựa các nét tính cách ảnh hưởng đến hành vi của Sim.\n- Xây dựng và trang trí nhà cửa: Thiết kế kiến trúc, lựa chọn nội thất và tạo nên không gian sống mang đậm dấu ấn cá nhân.\n- Thế giới mở sống động: Tự do dạo quanh thị trấn, giao lưu với hàng xóm và tham gia các hoạt động cộng đồng.\n- Tối ưu cho Nintendo Switch: Cài đặt gọn nhẹ với đầy đủ dữ liệu cần thiết để giải trí mọi lúc mọi nơi.",
       "icon_sha256": "5a7c7639f4a4c6995a316b2041658b0e1380d35022c5377a5a1280c509d4bcbc"
+    },
+    {
+      "game_id": "specops-nx",
+      "name": "Spec Ops: The Line",
+      "version": "0.1.0",
+      "updated_at": "2026-12-20T02:39:58Z",
+      "zip_size": 5682552965,
+      "uncompressed_size": 5826307337,
+      "chunk_count": 2,
+      "manifest_file_id": "19mSe9kYD6o0hk6KGGxXT24Zmr3pLS-Ae",
+      "manifest_sha256": "24ef5efd80f25b1930aefab2b560b5584e6db387ed50543d04aa384657ebe8b5",
+      "folder_id": "1Be7nCeMmWC5LCWRCMzdHcGmC_Kcxgt94",
+      "launch_nro": "switch/specops/specops.nro",
+      "description": "===========================================================\nTÊN GAME: Spec Ops: The Line\nNĂM PHÁT HÀNH: 2012\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ ba\n===========================================================\n\n[GIỚI THIỆU]\nSpec Ops: The Line đưa người chơi vào vai Đại úy Martin Walker dẫn đầu biệt đội Delta Force tiến vào thành phố Dubai bị bão cát vùi lấp để giải cứu những người sống sót. Trò chơi nổi tiếng với cốt truyện tâm lý sâu sắc, những lựa chọn đạo đức khắc nghiệt và các màn đọ súng chiến thuật trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Cốt truyện tâm lý ám ảnh: Khai thác góc tối của chiến tranh với những bước ngoặt bất ngờ và đầy chiều sâu.\n- Bối cảnh Dubai hoang tàn: Chiến đấu giữa những tòa nhà chọc trời đổ nát và bão cát mù mịt.\n- Bắn súng chiến thuật đồng đội: Ra lệnh cho hai đồng đội phối hợp tấn công, ném lựu đạn và bọc sườn kẻ địch.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
+      "icon_sha256": "f2562cf6e761c38a44439ee6bd87ee270c0ae78d993c5f840162fcd2bbacc875"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "dcff3265443db9e5d0b334101ee4d191c305995aff97e219818a74b61968ec55",
-    "size": 1318424,
-    "updated_at": "2026-12-20T02:39:16Z",
-    "cdn_path": "icons/icons_dcff3265.zip"
+    "sha256": "43e688b34148748c0b010788817841e29b87e4750a4c935e7e334de911d0bec8",
+    "size": 1355514,
+    "updated_at": "2026-12-20T02:40:03Z",
+    "cdn_path": "icons/icons_43e688b3.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
