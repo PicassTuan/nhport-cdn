@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T19:33:03Z",
+  "updated_at": "2026-12-20T19:36:46Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1856,7 +1856,7 @@
       "game_id": "ds3-nx",
       "name": "Dead Space 3 (Xbox 360)",
       "version": "0.0.1",
-      "updated_at": "2026-12-20T19:32:55Z",
+      "updated_at": "2026-12-20T19:36:46Z",
       "zip_size": 15791098839,
       "uncompressed_size": 16313277265,
       "chunk_count": 4,
@@ -1865,16 +1865,36 @@
       "folder_id": "1lB4wA42NhOGkVoweG10P4-1zP3q2PhwW",
       "launch_nro": "switch/ds3-nx/ds3-nx.nro",
       "description": "===========================================================\nTÊN GAME: Dead Space 3 (Xbox 360)\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Hành động, Kinh dị sinh tồn, Bắn súng góc nhìn thứ ba\n===========================================================\n\n[GIỚI THIỆU]\nDead Space 3 đưa kỹ sư Isaac Clarke trở lại cuộc chiến sinh tồn khốc liệt trước đại dịch Necromorph tại hành tinh băng giá Tau Volantis. Với hệ thống chế tạo vũ khí tự do, những màn chiến đấu căng thẳng và bầu không khí kinh dị đặc trưng, trò chơi mang đến trải nghiệm hành động kịch tính từ đầu đến cuối.\n\n[ĐIỂM NỔI BẬT]\n- Cốt truyện căng thẳng: Khám phá bí mật nguồn gốc của Marker trên hành tinh băng giá Tau Volantis.\n- Chế tạo vũ khí tự do: Kết hợp linh kiện để tạo ra hàng loạt vũ khí độc đáo theo phong cách riêng.\n- Chiến đấu chiến thuật: Hệ thống chặt chi (dismemberment) đặc trưng buộc người chơi ngắm bắn chính xác.\n- Không khí u ám: Âm thanh rùng rợn và môi trường khắc nghiệt tạo cảm giác sinh tồn nghẹt thở.",
-      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+      "icon_sha256": "4f1eadf24d8acc02fa54de46154b9c0383aef3712dd5b443a80becd9e491d0a3",
+      "screenshots": [
+        {
+          "file_id": "1b_yBPn8Ql1qDn5GrxEAH-HgWZ1qXXiIh",
+          "sha256": "606cfd10f4fead85028ee67e26fd9c3608ce58301270f55ea24c46a28690e417",
+          "size": 159736,
+          "cdn_path": "media/ds3-nx/shot_1_606cfd10.jpg"
+        },
+        {
+          "file_id": "18qY8JeWG_WIWPyZgDPsINESYANBNK-VZ",
+          "sha256": "b8f4ae146da7dea2fc4458cf8079aae5d47e8cef888662efe79fb9c8e7a4c6ce",
+          "size": 180699,
+          "cdn_path": "media/ds3-nx/shot_2_b8f4ae14.jpg"
+        },
+        {
+          "file_id": "1tYIEPRDR4t6dch6DpG0On-h2Yn3CTGS2",
+          "sha256": "f2ab94cf1c69a8e3e61dfeabbda7e7913054583825d36a1f50c3b22312d40f69",
+          "size": 162304,
+          "cdn_path": "media/ds3-nx/shot_3_f2ab94cf.jpg"
+        }
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "7ac731912591c2aedfe2efa9ce660078c4d859e96c0a1924b59b517b8b615a28",
-    "size": 1752557,
-    "updated_at": "2026-12-20T19:33:00Z",
-    "cdn_path": "icons/icons_7ac73191.zip"
+    "sha256": "4ec62ada5f3d63f3bebe9cd7001c257cfe803aaa446160c6d03466a8e9f5c336",
+    "size": 1775512,
+    "updated_at": "2026-12-20T19:36:42Z",
+    "cdn_path": "icons/icons_4ec62ada.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
