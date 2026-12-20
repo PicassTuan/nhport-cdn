@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T13:12:01Z",
+  "updated_at": "2026-12-20T13:13:23Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1716,7 +1716,7 @@
       "game_id": "bully360recomp-nx",
       "name": "Bully: Scholarship Edition (Xbox 360)",
       "version": "0.9.0",
-      "updated_at": "2026-12-20T12:14:02Z",
+      "updated_at": "2026-12-20T13:13:23Z",
       "zip_size": 2943618531,
       "uncompressed_size": 3300456188,
       "chunk_count": 1,
@@ -1725,16 +1725,36 @@
       "folder_id": "13RYikEvsuHvPkm4Kz9slrBFUOHZ8Hhfs",
       "launch_nro": "switch/Bully360Recomp/Bully360Recomp.nro",
       "description": "===========================================================\nTÊN GAME: Bully: Scholarship Edition (Xbox 360)\nNĂM PHÁT HÀNH: 2008\nTHỂ LOẠI: Hành động, Phiêu lưu, Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nBully: Scholarship Edition (bản Xbox 360) mang đến trải nghiệm học đường đầy nổi loạn của Jimmy Hopkins tại học viện Bullworth với nội dung mở rộng. Người chơi sẽ vừa phải cân bằng việc tham gia các lớp học mới, vừa đối phó với các phe phái học sinh và khám phá thị trấn trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Nội dung mở rộng Scholarship: Bổ sung thêm nhiều nhiệm vụ mới, lớp học sinh học, âm nhạc, toán học và địa lý.\n- Tự do khám phá: Di chuyển bằng ván trượt, xe đạp hoặc đi bộ quanh khuôn viên trường và thị trấn Bullworth.\n- Hệ thống chiến đấu cận chiến: Sử dụng ná cao su, bóng thối và các đòn đánh tay không để hạ gục đối thủ.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
-      "icon_sha256": "81ee1da6b9f1545ed3cfc191f557df496458fd5a5db91db7a4c4ea214b2ad508"
+      "icon_sha256": "830680a95b1f397e0083846e4ecab671bbd7e8cd4b7cee848685067c1b1b6582",
+      "screenshots": [
+        {
+          "file_id": "1vTuwa5yIEmKCSb8VYWobTzI0sapWq2um",
+          "sha256": "92bf4571eb4255ee3c161babfa5f05e9847e995eadb681c814f58b69cf68a5bf",
+          "size": 287730,
+          "cdn_path": "media/bully360recomp-nx/shot_1_92bf4571.jpg"
+        },
+        {
+          "file_id": "1_Z4ca24_ujoCL7YzmPTvfqUNJka4i65u",
+          "sha256": "69b6cc0b6c4b87ff2c0661a327ffbc8fe14c6aa7923bf23c947c3a64bd37d1ff",
+          "size": 235116,
+          "cdn_path": "media/bully360recomp-nx/shot_2_69b6cc0b.jpg"
+        },
+        {
+          "file_id": "1mr8Aveodpkb8o5UelKf74ktKzIBzyUtm",
+          "sha256": "0c2f8d6cac3aeb902c6e037fbb3a9049829fb843e40f4b2a97fde8af19a3d52d",
+          "size": 260182,
+          "cdn_path": "media/bully360recomp-nx/shot_3_0c2f8d6c.jpg"
+        }
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "0c05f29c98f179b838eafb38e53267be602e0228d75bcc67d41d0946b042e975",
-    "size": 1650549,
-    "updated_at": "2026-12-20T13:11:57Z",
-    "cdn_path": "icons/icons_0c05f29c.zip"
+    "sha256": "47046c3ccf1914f1ed3af6f2a437f62df580a66acd706e87269a7b1ebc6fdda7",
+    "size": 1658477,
+    "updated_at": "2026-12-20T13:13:19Z",
+    "cdn_path": "icons/icons_47046c3c.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
