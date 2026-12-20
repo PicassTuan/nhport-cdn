@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T11:04:58Z",
+  "updated_at": "2026-12-20T11:05:15Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -765,9 +765,9 @@
     },
     {
       "game_id": "dmc-devil-may-cry-nx",
-      "name": "DmC Devil May Cry",
+      "name": "DmC: Devil May Cry",
       "version": "1.0.0",
-      "updated_at": "2026-12-20T11:04:58Z",
+      "updated_at": "2026-12-20T11:05:15Z",
       "zip_size": 9253593554,
       "uncompressed_size": 9770589170,
       "chunk_count": 3,
