@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T20:18:05Z",
+  "updated_at": "2026-12-20T20:22:01Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1916,15 +1916,30 @@
       "launch_nro": "switch/dantes-inferno-nx/dantes-inferno-nx.nro",
       "description": "===========================================================\nTÊN GAME: Dante's Inferno (Xbox 360)\nNĂM PHÁT HÀNH: 2010\nTHỂ LOẠI: Hành động, Chặt chém, Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nDante's Inferno đưa người chơi theo chân hiệp sĩ Thập Tự Chinh Dante tiến sâu vào 9 tầng Địa Ngục để giải cứu linh hồn người yêu Beatrice khỏi tay Lucifer. Lấy cảm hứng từ sử thi Thần Khúc, trò chơi sở hữu lối đánh chặt chém tốc độ cao, hình ảnh u ám và những trận đấu trùm đầy kịch tính.\n\n[ĐIỂM NỔI BẬT]\n- Bối cảnh 9 tầng Địa Ngục: Thiết kế rùng rợn, kỳ vĩ với từng tầng mang chủ đề tội lỗi riêng biệt.\n- Vũ khí song hành: Kết hợp lưỡi hái Tử Thần cận chiến và Thánh Giá tấn công tầm xa.\n- Hệ thống Trừng phạt hay Tha thứ: Lựa chọn kết liễu hoặc giải thoát linh hồn để nâng cấp kỹ năng.\n- Đấu trùm hoành tráng: Đối đầu những quái vật khổng lồ và các nhân vật huyền thoại dưới địa ngục.",
       "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+    },
+    {
+      "game_id": "nfsmw2005-nx",
+      "name": "Need For Speed Most Wanted 2005 (Xbox 360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-20T20:21:52Z",
+      "zip_size": 5703689014,
+      "uncompressed_size": 7189682811,
+      "chunk_count": 2,
+      "manifest_file_id": "1Z4JxX8Dvjn4ORxn-QFZYKFpgRktFRlmT",
+      "manifest_sha256": "1d6acd29b0f9a745493bf2f4ac85f1166dc2bc4d8a80b1eda71cd77cfd5d423a",
+      "folder_id": "1wJuj_2rMwAqaxfYpI5ZdHC3tnnEXe9Ri",
+      "launch_nro": "switch/nfsmw-nx/nfsmw-nx.nro",
+      "description": "===========================================================\nTÊN GAME: Need For Speed Most Wanted 2005 (Xbox 360)\nNĂM PHÁT HÀNH: 2005\nTHỂ LOẠI: Đua xe, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nNeed For Speed Most Wanted 2005 là tượng đài đua xe đường phố đưa người chơi vào cuộc đua lật đổ danh sách Blacklist 15 tay đua khét tiếng nhất thành phố Rockport. Kết hợp giữa những màn rượt đuổi nghẹt thở với cảnh sát và độ xe tự do, đây là một trong những phần hay nhất lịch sử dòng game.\n\n[ĐIỂM NỔI BẬT]\n- Danh sách Blacklist 15: Đánh bại từng đối thủ trùm để leo hạng và giành lại chiếc BMW M3 GTR.\n- Rượt đuổi cảnh sát kịch tính: Hệ thống truy nã nhiều cấp độ với hàng rào gai, xe bọc thép và trực thăng.\n- Thành phố thế giới mở: Tự do khám phá Rockport, tìm điểm phá hủy để cắt đuôi cảnh sát.\n- Độ xe chuyên sâu: Tùy chỉnh động cơ, ngoại hình và hiệu năng cho hàng loạt siêu xe danh tiếng.",
+      "icon_sha256": "dcbb182e223b39a33445417df1c8f0e8f2e5e9ab9ca0d10b258f394e594c35d9"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "ff1883791396bd3e115c230007e41a64a581cb8319e5fce50fa37f7fa8d7b89e",
-    "size": 1832996,
-    "updated_at": "2026-12-20T20:18:01Z",
-    "cdn_path": "icons/icons_ff188379.zip"
+    "sha256": "66d6ed73ddc9983df1272bc2a4b10abf739d01b5f992f7238f2108b1f1663126",
+    "size": 1870729,
+    "updated_at": "2026-12-20T20:21:57Z",
+    "cdn_path": "icons/icons_66d6ed73.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
