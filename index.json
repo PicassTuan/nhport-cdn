@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T17:12:35Z",
+  "updated_at": "2026-12-20T17:46:48Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1746,15 +1746,30 @@
       "prev_base_folders": [
         "1AxS_RpcsvcW6NnCpEv1zkN1erInw4hX5"
       ]
+    },
+    {
+      "game_id": "gow-nx",
+      "name": "God of War Collection (PS3)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-20T17:46:40Z",
+      "zip_size": 3640981988,
+      "uncompressed_size": 3640909174,
+      "chunk_count": 1,
+      "manifest_file_id": "1mpiSAnb-OJDJnKi0aUd6MEa-9hJD4b4w",
+      "manifest_sha256": "8631cbd2bfecc0149c75935a5706de929a5eef2a17663ee64d9383d85cbc4ad8",
+      "folder_id": "1aiXabrK-_Mv6Kz9riNPQ0NZTus3IxL0e",
+      "launch_nro": "switch/gow-nx/gow-nx.nro",
+      "description": "===========================================================\nTÊN GAME: God of War Collection (PS3)\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Hành động, Chặt chém, Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nGod of War Collection tổng hợp hai phần đầu tiên huyền thoại của Kratos trên hành trình báo thù các vị thần đỉnh Olympus. Với lối chơi chặt chém đã tay, những trận đấu trùm khổng lồ và cốt truyện bi tráng đậm chất thần thoại Hy Lạp, đây là bộ sưu tập không thể bỏ qua cho fan hành động.\n\n[ĐIỂM NỔI BẬT]\n- Trọn bộ hai phần: Bao gồm cả God of War I và God of War II trong một gói duy nhất.\n- Chiến đấu mãn nhãn: Cặp song đao Blades of Chaos cùng hàng loạt phép thuật thần thánh uy lực.\n- Đấu trùm hoành tráng: Đối đầu các sinh vật và vị thần khổng lồ với các pha QTE kịch tính.\n- Giải đố kinh điển: Đan xen giữa hành động và những màn vượt chướng ngại vật đậm chất phiêu lưu.",
+      "icon_sha256": "e410cb5bb03e1ca83470ee2a5a566da7fd25b72f2afe06ee23061d56bd1814ad"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "47046c3ccf1914f1ed3af6f2a437f62df580a66acd706e87269a7b1ebc6fdda7",
-    "size": 1658477,
-    "updated_at": "2026-12-20T13:13:19Z",
-    "cdn_path": "icons/icons_47046c3c.zip"
+    "sha256": "eeee063d97258b68bccfd99ba3407fcf422e06388a7ef3ad3fc82ebe80b9fea9",
+    "size": 1688991,
+    "updated_at": "2026-12-20T17:46:44Z",
+    "cdn_path": "icons/icons_eeee063d.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
