@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:58:54Z",
+  "updated_at": "2026-12-20T13:00:36Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1481,7 +1481,7 @@
       "game_id": "murdosx-nx",
       "name": "MurdoSX",
       "version": "1.5.8",
-      "updated_at": "2026-12-20T11:38:09Z",
+      "updated_at": "2026-12-20T13:00:36Z",
       "zip_size": 21011634,
       "uncompressed_size": 28911759,
       "chunk_count": 1,
@@ -1490,7 +1490,27 @@
       "folder_id": "1IjX_Hw1R5nsf2aI9Iqk_hBmmA7WODbWA",
       "launch_nro": "switch/murdosx.nro",
       "description": "===========================================================\nTÊN GAME: MurdoSX\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Hành động, Bắn súng, Homebrew\n===========================================================\n\n[GIỚI THIỆU]\nMurdoSX là tựa game hành động bắn súng phong cách cổ điển được phát triển dành riêng cho Nintendo Switch. Với lối chơi nhanh, điều khiển trực quan và dung lượng siêu gọn nhẹ, trò chơi mang đến những phút giây giải trí tức thì ngay trên máy.\n\n[ĐIỂM NỔI BẬT]\n- Lối chơi hành động nhanh: Nhịp độ dồn dập, dễ làm quen và phù hợp cho những phiên chơi ngắn.\n- Phong cách đồ họa cổ điển: Mang lại cảm giác hoài niệm của các tựa game arcade kinh điển.\n- Dung lượng siêu nhẹ: Chỉ hơn 20 MB, tải về và cài đặt cực nhanh chóng.\n- Tối ưu cho Nintendo Switch: Chạy trực tiếp qua file .nro mượt mà và ổn định.",
-      "icon_sha256": "b019514adc22c742caf196aa97ae0bf82a04b66a11f979fe9d7db44b8a752dc6"
+      "icon_sha256": "b019514adc22c742caf196aa97ae0bf82a04b66a11f979fe9d7db44b8a752dc6",
+      "screenshots": [
+        {
+          "file_id": "1L0a2Zvge-7EKIrD_my6rWZFHl_1g4Ax7",
+          "sha256": "ed18b2f6c06e42ea90ce2462f945185f8fee3ab6aee7826744f69365b4e464ed",
+          "size": 218203,
+          "cdn_path": "media/murdosx-nx/shot_1_ed18b2f6.jpg"
+        },
+        {
+          "file_id": "1Poy359ASRx8zTUZQF-cilRo5r3bgmt5l",
+          "sha256": "1afefd66edf3909944aae1570953882d4e6388987fe61c79c9254be0685f6876",
+          "size": 199341,
+          "cdn_path": "media/murdosx-nx/shot_2_1afefd66.jpg"
+        },
+        {
+          "file_id": "1uLlWEYs6vFRDQ_T8g-RHb4pce3m7U-yJ",
+          "sha256": "12eac9739369c0e1b3639630683b0322612aef65866b18353026f1f84328c281",
+          "size": 137424,
+          "cdn_path": "media/murdosx-nx/shot_3_12eac973.jpg"
+        }
+      ]
     },
     {
       "game_id": "ffxiii2-nx",
