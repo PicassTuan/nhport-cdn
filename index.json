@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T16:47:44Z",
+  "updated_at": "2026-12-20T16:52:28Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1783,12 +1783,12 @@
   "bgm": {
     "enabled": true,
     "file_id": "1uNn01q_wBbq21vnk5CD-StoulQdt7kfv",
-    "sha256": "6235f730c8b8533b195f3f9b290e8ca86c3add84755fcbbdd9dfb4543f701958",
-    "filename": "christmas-dream.mp3",
-    "size": 2330093,
-    "cdn_path": "bgm/bgm_6235f730.mp3",
-    "updated_at": "2026-12-20T16:47:44Z",
-    "mean_db": -34.2,
+    "sha256": "56266a20dc01f17b2d446547706d8a95d210888425a26e3fff4fc277cee8f462",
+    "filename": "vidssave.com Melody of Memories 256KBPS.mp3",
+    "size": 6116012,
+    "cdn_path": "bgm/bgm_56266a20.mp3",
+    "updated_at": "2026-12-20T16:52:28Z",
+    "mean_db": -34.3,
     "volume_pct": 10
   }
 }
