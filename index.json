@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T18:16:10Z",
+  "updated_at": "2026-12-20T18:39:47Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1776,15 +1776,30 @@
       "launch_nro": "switch/usf4-nx/usf4.nro",
       "description": "===========================================================\nTÊN GAME: Ultra Street Fighter IV (Xbox 360)\nNĂM PHÁT HÀNH: 2014\nTHỂ LOẠI: Đối kháng, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nUltra Street Fighter IV là phiên bản hoàn thiện nhất của dòng game đối kháng Street Fighter IV với dàn võ sĩ đồ sộ lên tới 44 nhân vật. Trò chơi mang đến hệ thống chiến đấu có chiều sâu, cơ chế Ultra Combo Double, Red Focus và hàng loạt đấu trường kinh điển.\n\n[ĐIỂM NỔI BẬT]\n- Dàn nhân vật đồ sộ: Quy tụ 44 võ sĩ với bộ chiêu thức và phong cách chiến đấu riêng biệt.\n- Cơ chế chiến thuật sâu: Bổ sung Red Focus, Delayed Wakeup và chọn cả hai Ultra Combo.\n- Nhịp độ đối kháng đỉnh cao: Cân bằng giữa dễ tiếp cận cho người mới và kỹ thuật cao cho cao thủ.\n- Đồ họa đặc trưng: Phong cách cel-shaded 3D kết hợp nét mực tàu mạnh mẽ, sống động.",
       "icon_sha256": "24cd7f8c5fd7aa947f6e1e2ba60150fd9bd5b0d77579e3e352ab4e1b2c827a87"
+    },
+    {
+      "game_id": "openblops-nx",
+      "name": "Call of Duty: Black Ops (Xbox 360)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-20T18:39:38Z",
+      "zip_size": 10521928500,
+      "uncompressed_size": 11536539746,
+      "chunk_count": 3,
+      "manifest_file_id": "1i5Mn8wqf-YT-zgsBKnD2dliGBInfclNm",
+      "manifest_sha256": "4daef0ae88f2f485bae8397b01f890d460853150996fa20f4de8e798fce7495c",
+      "folder_id": "1lClWcVwsGRHehkyUh_XlQKp55Qq6s8LU",
+      "launch_nro": "switch/OpenBLOPS-NX/OpenBLOPS-NX.nro",
+      "description": "===========================================================\nTÊN GAME: Call of Duty: Black Ops (Xbox 360)\nNĂM PHÁT HÀNH: 2010\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nCall of Duty: Black Ops đưa người chơi vào những chiến dịch bí mật đầy kịch tính thời Chiến tranh Lạnh qua góc nhìn của đặc vụ Alex Mason. Từ chiến trường Việt Nam, Cuba đến các căn cứ bí mật tại Liên Xô, trò chơi nổi bật với cốt truyện xoắn não, nhịp độ dồn dập và chế độ Zombies kinh điển.\n\n[ĐIỂM NỔI BẬT]\n- Cốt truyện lôi cuốn: Hành trình giải mã ký ức và âm mưu toàn cầu đầy bất ngờ.\n- Kho vũ khí phong phú: Đa dạng súng ống và trang bị đặc trưng của thời kỳ Chiến tranh Lạnh.\n- Chế độ Zombies: Chiến đấu sinh tồn trước từng đợt xác sống cùng nhiều bản đồ huyền thoại.\n- Nhịp độ dồn dập: Các pha hành động điện ảnh, cháy nổ hoành tráng và đậm chất chiến thuật.",
+      "icon_sha256": "cd6062d0ff75cce6d3cbf32fe2cfd94057aa5e71717c7cf6aa8e057c54e92e05"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "5049e774d0ae31d882957738367c190d446abd34f62a9554b8f45ba8cea9d7ea",
-    "size": 1717113,
-    "updated_at": "2026-12-20T18:16:06Z",
-    "cdn_path": "icons/icons_5049e774.zip"
+    "sha256": "137bfcde1d868aabbe573c7d3c773ac24622fa6daa22cf734cb4472d1d8f63e0",
+    "size": 1745815,
+    "updated_at": "2026-12-20T18:39:43Z",
+    "cdn_path": "icons/icons_137bfcde.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
