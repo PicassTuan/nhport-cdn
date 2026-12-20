@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T01:30:05Z",
+  "updated_at": "2026-12-20T01:31:18Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1203,7 +1203,7 @@
       "game_id": "wfc-nx",
       "name": "Transformers: War for Cybertron",
       "version": "0.1.1",
-      "updated_at": "2026-12-20T01:30:05Z",
+      "updated_at": "2026-12-20T01:31:18Z",
       "zip_size": 6389531272,
       "uncompressed_size": 7096742276,
       "chunk_count": 2,
@@ -1212,7 +1212,7 @@
       "folder_id": "1xyjyrBv9mASfkE75OKpfJ6ye-EKpFjWD",
       "launch_nro": "switch/wfc/wfc.nro",
       "description": "===========================================================\nTÊN GAME: Transformers: War for Cybertron\nNĂM PHÁT HÀNH: 2010\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ ba\n===========================================================\n\n[GIỚI THIỆU]\nTransformers: War for Cybertron đưa bạn trở về hành tinh quê hương Cybertron trong cuộc nội chiến khốc liệt giữa hai phe Autobot và Decepticon. Với khả năng biến hình linh hoạt giữa dạng robot và phương tiện chiến đấu, trò chơi mang đến những màn đọ súng tốc độ cao đầy phấn khích trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Hai chiến dịch song song: Trải nghiệm cốt truyện từ cả góc nhìn của phe Autobot lẫn phe Decepticon.\n- Biến hình tức thì: Chuyển đổi mượt mà giữa dạng robot chiến đấu và xe cơ giới hoặc máy bay ngay trong giao tranh.\n- Dàn nhân vật biểu tượng: Điều khiển Optimus Prime, Bumblebee, Megatron, Starscream với kỹ năng riêng biệt.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
-      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7",
+      "icon_sha256": "6ce545a99d07d532e97a1d0ecfcf617d6d7d4d552df693dca1aef887fb80391c",
       "screenshots": [
         {
           "file_id": "1mpHKmzAdugPm-8e0LNFFKiiBu4AAM0ZO",
@@ -1252,10 +1252,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "04c379b601a13143409b30ad2cb5fd1b89d831f3c05148c8246017a987db9fb7",
-    "size": 1184506,
-    "updated_at": "2026-12-19T23:58:06Z",
-    "cdn_path": "icons/icons_04c379b6.zip"
+    "sha256": "08d15dd74c890239b78bb2b94cb47cc78c01d091eff4ba309164e785eb098b1e",
+    "size": 1222734,
+    "updated_at": "2026-12-20T01:31:14Z",
+    "cdn_path": "icons/icons_08d15dd7.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
