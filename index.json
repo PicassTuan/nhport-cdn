@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T10:38:26Z",
+  "updated_at": "2026-12-20T10:39:16Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1338,7 +1338,7 @@
       "game_id": "tw2de-nx",
       "name": "The Witcher 2: Assassins of Kings",
       "version": "0.1.0",
-      "updated_at": "2026-12-20T02:54:25Z",
+      "updated_at": "2026-12-20T10:39:16Z",
       "zip_size": 8895978121,
       "uncompressed_size": 10098865447,
       "chunk_count": 3,
@@ -1347,7 +1347,27 @@
       "folder_id": "1RiYavTpEwfiBSBVEqA9NbcmhNip7B0Rx",
       "launch_nro": "switch/tw2de_nx/tw2de_nx_o3_lto.nro",
       "description": "===========================================================\nTÊN GAME: The Witcher 2: Assassins of Kings\nNĂM PHÁT HÀNH: 2011\nTHỂ LOẠI: Nhập vai, Hành động, Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nThe Witcher 2: Assassins of Kings tiếp tục hành trình của thợ săn quái vật Geralt xứ Rivia khi bị cuốn vào vòng xoáy âm mưu chính trị và cuộc truy lùng sát thủ hoàng gia. Với cốt truyện phân nhánh có chiều sâu, hệ thống chiến đấu chiến thuật và thế giới giả tưởng u ám, trò chơi mang đến trải nghiệm nhập vai đỉnh cao trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Cốt truyện phân nhánh sâu sắc: Mọi quyết định của bạn đều ảnh hưởng trực tiếp đến diễn biến câu chuyện và số phận các nhân vật.\n- Hệ thống chiến đấu chiến thuật: Kết hợp kiếm thuật, phép thuật Sign, bẫy và độc dược để đối đầu với quái vật lẫn con người.\n- Chế tác và nâng cấp trang bị: Thu thập nguyên liệu để rèn vũ khí, giáp trụ và pha chế thuốc hỗ trợ.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
-      "icon_sha256": "6cac439d98e1930a9aedda5438c2fb635fe0f8fd513a9602c86473ea49e3f0c3"
+      "icon_sha256": "6cac439d98e1930a9aedda5438c2fb635fe0f8fd513a9602c86473ea49e3f0c3",
+      "screenshots": [
+        {
+          "file_id": "15o82dhKxHIqpAhh7J2XwZfgobCXSuY_B",
+          "sha256": "2cb7fe671531c628518ee531f75be84fbbf68564aa39513f1f260684e153472d",
+          "size": 279659,
+          "cdn_path": "media/tw2de-nx/shot_1_2cb7fe67.jpg"
+        },
+        {
+          "file_id": "1wx81pwEyDn5PdJQ_fQ_dJvou3xKv-NFM",
+          "sha256": "fadf82de6728e04d00bed3cdcfa6cceef91536f83fdc474804b14f009b3a26bc",
+          "size": 207539,
+          "cdn_path": "media/tw2de-nx/shot_2_fadf82de.jpg"
+        },
+        {
+          "file_id": "1vt46XEfzl_VBmiLhZPPjcnSegf45zZ1o",
+          "sha256": "9065baaf1e3f0fc5efa1132993f574f30fcb2a5dfdfb1a754a3a2d2bd52e3c75",
+          "size": 243507,
+          "cdn_path": "media/tw2de-nx/shot_3_9065baaf.jpg"
+        }
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
