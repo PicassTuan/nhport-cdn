@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T10:42:38Z",
+  "updated_at": "2026-12-20T10:44:27Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1293,7 +1293,7 @@
       "game_id": "blur-nx",
       "name": "Blur",
       "version": "1.0.0",
-      "updated_at": "2026-12-20T02:07:24Z",
+      "updated_at": "2026-12-20T10:44:27Z",
       "zip_size": 5511930219,
       "uncompressed_size": 5734060429,
       "chunk_count": 2,
@@ -1302,7 +1302,27 @@
       "folder_id": "1-GLWBuINBvOGwV8fKe0Tws3GTt2ZVPoO",
       "launch_nro": "switch/blur-nx/blur-nx.nro",
       "description": "===========================================================\nTÊN GAME: Blur\nNĂM PHÁT HÀNH: 2010\nTHỂ LOẠI: Đua xe, Arcade, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nBlur là tựa game đua xe arcade tốc độ cao kết hợp cơ chế chiến đấu bằng vật phẩm đầy kịch tính. Người chơi sẽ điều khiển những mẫu xe thật ngoài đời thực, phóng hết tốc lực qua các đường đua đô thị và sử dụng hàng loạt kỹ năng tấn công, phòng thủ để vượt qua đối thủ trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Đua xe kết hợp chiến đấu: Thu thập và sử dụng các power-up như Nitro, Shunt, Shockwave để hạ gục hoặc bứt tốc vượt mặt đối thủ.\n- Dàn xe bản quyền đa dạng: Quy tụ hàng chục mẫu xe thể thao nổi tiếng với cảm giác lái mượt mà và hiệu ứng ánh sáng bắt mắt.\n- Đường đua phong phú: Tranh tài qua nhiều địa điểm nổi tiếng thế giới từ Los Angeles, London đến Tokyo.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
-      "icon_sha256": "521e50de895586ccb6d432dfa593f274ebaf2ee7508a0367ca219532a4bdcb90"
+      "icon_sha256": "521e50de895586ccb6d432dfa593f274ebaf2ee7508a0367ca219532a4bdcb90",
+      "screenshots": [
+        {
+          "file_id": "1gP6LAry1ax37gb3gbbdqF0ofSpW81MZt",
+          "sha256": "89c05af33ddbcc67305f7fecde42143d4251a402c68bd8db1bcd2dbce238b00b",
+          "size": 282656,
+          "cdn_path": "media/blur-nx/shot_1_89c05af3.jpg"
+        },
+        {
+          "file_id": "1cQtvJi0d0fdSZJqjojmQiAGjuIpFIrFt",
+          "sha256": "ae2642fabb8e23c6a04c279709e81ddac714f31ce340db3c1d69d71225bb9c75",
+          "size": 173000,
+          "cdn_path": "media/blur-nx/shot_2_ae2642fa.jpg"
+        },
+        {
+          "file_id": "1RoGnOg2R3qq-fXiTxEJ4t56WDl-pBrLm",
+          "sha256": "2c61570448e74be887c39fdc3fb98697afcbc7636ec6e54140bf7b141ca4080e",
+          "size": 187446,
+          "cdn_path": "media/blur-nx/shot_3_2c615704.jpg"
+        }
+      ]
     },
     {
       "game_id": "sims3-nx",
