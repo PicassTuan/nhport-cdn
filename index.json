@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T20:22:01Z",
+  "updated_at": "2026-12-20T20:28:02Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1931,15 +1931,30 @@
       "launch_nro": "switch/nfsmw-nx/nfsmw-nx.nro",
       "description": "===========================================================\nTÊN GAME: Need For Speed Most Wanted 2005 (Xbox 360)\nNĂM PHÁT HÀNH: 2005\nTHỂ LOẠI: Đua xe, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nNeed For Speed Most Wanted 2005 là tượng đài đua xe đường phố đưa người chơi vào cuộc đua lật đổ danh sách Blacklist 15 tay đua khét tiếng nhất thành phố Rockport. Kết hợp giữa những màn rượt đuổi nghẹt thở với cảnh sát và độ xe tự do, đây là một trong những phần hay nhất lịch sử dòng game.\n\n[ĐIỂM NỔI BẬT]\n- Danh sách Blacklist 15: Đánh bại từng đối thủ trùm để leo hạng và giành lại chiếc BMW M3 GTR.\n- Rượt đuổi cảnh sát kịch tính: Hệ thống truy nã nhiều cấp độ với hàng rào gai, xe bọc thép và trực thăng.\n- Thành phố thế giới mở: Tự do khám phá Rockport, tìm điểm phá hủy để cắt đuôi cảnh sát.\n- Độ xe chuyên sâu: Tùy chỉnh động cơ, ngoại hình và hiệu năng cho hàng loạt siêu xe danh tiếng.",
       "icon_sha256": "dcbb182e223b39a33445417df1c8f0e8f2e5e9ab9ca0d10b258f394e594c35d9"
+    },
+    {
+      "game_id": "nfscarbon-nx",
+      "name": "Need For Speed Carbon (Xbox 360)",
+      "version": "0.1.0-beta.5",
+      "updated_at": "2026-12-20T20:27:53Z",
+      "zip_size": 4787906583,
+      "uncompressed_size": 5802167051,
+      "chunk_count": 2,
+      "manifest_file_id": "1fnoIdvOcYhVM-6WQtkvR7-2phbbytO-s",
+      "manifest_sha256": "7e09c52591c03f025adedf84052e37fd811c5fd5f108f02c7e6bd2a3e47e9785",
+      "folder_id": "1GNIkoQRMLRpX285hOI4JSL0XPCVFQLUG",
+      "launch_nro": "switch/nfscarbon/nfscarbon.nro",
+      "description": "===========================================================\nTÊN GAME: Need For Speed Carbon (Xbox 360)\nNĂM PHÁT HÀNH: 2006\nTHỂ LOẠI: Đua xe, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nNeed For Speed Carbon tiếp nối câu chuyện của bản Most Wanted, đưa người chơi trở về thành phố Palmont vào ban đêm để tranh giành lãnh thổ với các băng nhóm đua xe đối địch. Trò chơi nổi bật với những màn đua đèo Canyon Duel sinh tử, hệ thống đồng đội hỗ trợ và công nghệ độ xe Autosculpt.\n\n[ĐIỂM NỔI BẬT]\n- Đua đèo Canyon Duel: Những màn so kè nghẹt thở trên vách núi chỉ cần một sai lầm là rơi vực.\n- Tranh giành lãnh thổ: Chia thành phố thành nhiều khu vực do các băng nhóm kiểm soát.\n- Hệ thống đồng đội (Crew): Tuyển chọn thành viên hỗ trợ chắn đường, dẫn tốc hoặc tìm đường tắt.\n- Độ xe Autosculpt: Tùy biến hình dáng bodykit, mâm xe và phụ kiện theo ý thích từng milimet.",
+      "icon_sha256": "ca46315e316015882dc4d6812fd85e7a2c8141c23a8ded65fd387b917b3a5e2a"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "66d6ed73ddc9983df1272bc2a4b10abf739d01b5f992f7238f2108b1f1663126",
-    "size": 1870729,
-    "updated_at": "2026-12-20T20:21:57Z",
-    "cdn_path": "icons/icons_66d6ed73.zip"
+    "sha256": "519bbc75b74c38e11615114ceb1dba8aad0a8a3d144fda3947914c61293af8d8",
+    "size": 1885134,
+    "updated_at": "2026-12-20T20:27:57Z",
+    "cdn_path": "icons/icons_519bbc75.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
