@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T13:09:22Z",
+  "updated_at": "2026-12-20T13:10:14Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1611,7 +1611,7 @@
       "game_id": "ct3-nx",
       "name": "Crazy Taxi 3 (Xbox)",
       "version": "0.5.0",
-      "updated_at": "2026-12-20T12:00:55Z",
+      "updated_at": "2026-12-20T13:10:14Z",
       "zip_size": 263612801,
       "uncompressed_size": 425023946,
       "chunk_count": 1,
@@ -1620,7 +1620,27 @@
       "folder_id": "11cRu9sbzJAGbdBQhT_YiWtt1LiMzIFmH",
       "launch_nro": "switch/ct3/ct3.nro",
       "description": "===========================================================\nTÊN GAME: Crazy Taxi 3: High Roller\nNĂM PHÁT HÀNH: 2002\nTHỂ LOẠI: Đua xe, Arcade, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nCrazy Taxi 3: High Roller mang đến lối chơi lái taxi điên cuồng đầy phấn khích qua các thành phố rực rỡ ánh đèn. Nhiệm vụ của bạn là đón khách và phóng hết tốc lực, luồn lách qua dòng xe cộ, bay qua các con dốc để đưa khách đến đích trước khi hết giờ trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Lối chơi arcade tốc độ cao: Thực hiện các pha drift, nhảy cầu và lạng lách để kiếm thêm tiền thưởng từ khách hàng.\n- Nhiều thành phố sôi động: Khám phá West Coast, Glitter Oasis và Small Apple với những tuyến đường riêng biệt.\n- Chế độ Crazy X: Thử thách kỹ năng lái xe qua hàng loạt màn chơi mini-game sáng tạo.\n- Tối ưu cho Nintendo Switch: Dung lượng gọn nhẹ, tải về và giải trí tức thì.",
-      "icon_sha256": "cc99a62737e79c9aac907d2576a42bfb41a61f909faabb0e19ff7e4506706a84"
+      "icon_sha256": "cc99a62737e79c9aac907d2576a42bfb41a61f909faabb0e19ff7e4506706a84",
+      "screenshots": [
+        {
+          "file_id": "1jjopGdGI2CqoYlutUIF94qVpxZNVVDLD",
+          "sha256": "c50ace7758f5984f365d92103dbf8613e6aab64c53358952f1f7e7bf37144ca2",
+          "size": 412826,
+          "cdn_path": "media/ct3-nx/shot_1_c50ace77.jpg"
+        },
+        {
+          "file_id": "1gkmI-UcDMRNMbc0_9k4HGQQJ5bG3b07T",
+          "sha256": "bf2714eeeeecdfc293dd433a6adfd6b817794b9e6e8878559fcd705215f73889",
+          "size": 270415,
+          "cdn_path": "media/ct3-nx/shot_2_bf2714ee.jpg"
+        },
+        {
+          "file_id": "17IPcywg1f_I-kgEf5M-e0wu2GiswZvCE",
+          "sha256": "c3b5866e7afd990955ecfdf428812e2a818376cf91398a79e335d53d282504a5",
+          "size": 221135,
+          "cdn_path": "media/ct3-nx/shot_3_c3b5866e.jpg"
+        }
+      ]
     },
     {
       "game_id": "code-veronica-x-nx",
