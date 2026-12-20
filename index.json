@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T18:39:47Z",
+  "updated_at": "2026-12-20T18:40:37Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1766,7 +1766,7 @@
       "game_id": "usf4-nx",
       "name": "Ultra Street Fighter IV (Xbox 360)",
       "version": "0.7.5",
-      "updated_at": "2026-12-20T18:16:01Z",
+      "updated_at": "2026-12-20T18:40:37Z",
       "zip_size": 7924876541,
       "uncompressed_size": 8107926197,
       "chunk_count": 2,
@@ -1775,7 +1775,27 @@
       "folder_id": "13y_5-aO79MNRniXV84am8AWaA6ObOR8B",
       "launch_nro": "switch/usf4-nx/usf4.nro",
       "description": "===========================================================\nTÊN GAME: Ultra Street Fighter IV (Xbox 360)\nNĂM PHÁT HÀNH: 2014\nTHỂ LOẠI: Đối kháng, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nUltra Street Fighter IV là phiên bản hoàn thiện nhất của dòng game đối kháng Street Fighter IV với dàn võ sĩ đồ sộ lên tới 44 nhân vật. Trò chơi mang đến hệ thống chiến đấu có chiều sâu, cơ chế Ultra Combo Double, Red Focus và hàng loạt đấu trường kinh điển.\n\n[ĐIỂM NỔI BẬT]\n- Dàn nhân vật đồ sộ: Quy tụ 44 võ sĩ với bộ chiêu thức và phong cách chiến đấu riêng biệt.\n- Cơ chế chiến thuật sâu: Bổ sung Red Focus, Delayed Wakeup và chọn cả hai Ultra Combo.\n- Nhịp độ đối kháng đỉnh cao: Cân bằng giữa dễ tiếp cận cho người mới và kỹ thuật cao cho cao thủ.\n- Đồ họa đặc trưng: Phong cách cel-shaded 3D kết hợp nét mực tàu mạnh mẽ, sống động.",
-      "icon_sha256": "24cd7f8c5fd7aa947f6e1e2ba60150fd9bd5b0d77579e3e352ab4e1b2c827a87"
+      "icon_sha256": "24cd7f8c5fd7aa947f6e1e2ba60150fd9bd5b0d77579e3e352ab4e1b2c827a87",
+      "screenshots": [
+        {
+          "file_id": "1dLK5pQepTG2yZx_GgvEbZXxkLZ9hJcsx",
+          "sha256": "b7f2daa2157a015d4d6166c1e300e0301003b12a3d97c657cd19e37315464f38",
+          "size": 392004,
+          "cdn_path": "media/usf4-nx/shot_1_b7f2daa2.jpg"
+        },
+        {
+          "file_id": "1peY4F2qtkcgp3snfeslon9dpiOuvCbVX",
+          "sha256": "a2f9a93bc664c8690a1d8f2a183b883d9a8ae3dbeec67489bb5cf77bcafe1de1",
+          "size": 591385,
+          "cdn_path": "media/usf4-nx/shot_2_a2f9a93b.jpg"
+        },
+        {
+          "file_id": "1QHIwyq2hCsysg2z_mcu9YK5VHeNlDdnm",
+          "sha256": "2036d084a0e484f53f30b73c4e7fea0d40a87a40fc87cca61ba9568b0a0d3dee",
+          "size": 315132,
+          "cdn_path": "media/usf4-nx/shot_3_2036d084.jpg"
+        }
+      ]
     },
     {
       "game_id": "openblops-nx",
