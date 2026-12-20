@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:10:38Z",
+  "updated_at": "2026-12-20T12:14:10Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1551,15 +1551,30 @@
       "launch_nro": "switch/bully/bully_nx.nro",
       "description": "===========================================================\nTÊN GAME: Bully: Anniversary Edition\nNĂM PHÁT HÀNH: 2016\nTHỂ LOẠI: Hành động, Phiêu lưu, Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nBully: Anniversary Edition đưa bạn vào vai cậu học sinh cá biệt Jimmy Hopkins tại học viện nội trú Bullworth. Bạn sẽ phải đối đầu với các nhóm học sinh đầu gấu, tham gia các lớp học thú vị, trêu chọc thầy cô và từng bước khẳng định vị thế trong thế giới học đường đầy hài hước trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Thế giới học đường sống động: Tự do khám phá khuôn viên trường Bullworth và thị trấn xung quanh.\n- Lớp học và mini-game đa dạng: Tham gia học hóa, thể dục, nhiếp ảnh, mỹ thuật để mở khóa kỹ năng mới.\n- Cốt truyện hài hước: Tương tác với hàng loạt nhân vật cá tính và hoàn thành các nhiệm vụ dở khóc dở cười.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
       "icon_sha256": "b160cc9bdcbead0e4a9a3120a73b4ab43cf6cc435036eefcc972f1f96b83169f"
+    },
+    {
+      "game_id": "bully360recomp-nx",
+      "name": "Bully: Scholarship Edition (Xbox 360)",
+      "version": "0.9.0",
+      "updated_at": "2026-12-20T12:14:02Z",
+      "zip_size": 2943618531,
+      "uncompressed_size": 3300456188,
+      "chunk_count": 1,
+      "manifest_file_id": "1ajIC0uXcGsyKrcGGsceFudp63aL4rV9r",
+      "manifest_sha256": "956faba2009eef4dbf419a3f48c9b13d4ddf33da998eed05e4dd3cf444bf97d2",
+      "folder_id": "13RYikEvsuHvPkm4Kz9slrBFUOHZ8Hhfs",
+      "launch_nro": "switch/Bully360Recomp/Bully360Recomp.nro",
+      "description": "===========================================================\nTÊN GAME: Bully: Scholarship Edition (Xbox 360)\nNĂM PHÁT HÀNH: 2008\nTHỂ LOẠI: Hành động, Phiêu lưu, Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nBully: Scholarship Edition (bản Xbox 360) mang đến trải nghiệm học đường đầy nổi loạn của Jimmy Hopkins tại học viện Bullworth với nội dung mở rộng. Người chơi sẽ vừa phải cân bằng việc tham gia các lớp học mới, vừa đối phó với các phe phái học sinh và khám phá thị trấn trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Nội dung mở rộng Scholarship: Bổ sung thêm nhiều nhiệm vụ mới, lớp học sinh học, âm nhạc, toán học và địa lý.\n- Tự do khám phá: Di chuyển bằng ván trượt, xe đạp hoặc đi bộ quanh khuôn viên trường và thị trấn Bullworth.\n- Hệ thống chiến đấu cận chiến: Sử dụng ná cao su, bóng thối và các đòn đánh tay không để hạ gục đối thủ.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
+      "icon_sha256": "81ee1da6b9f1545ed3cfc191f557df496458fd5a5db91db7a4c4ea214b2ad508"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "2b39d976395453d8763c5fe96a60bad95a607ea5a34ee331c5391353ee9ae8c3",
-    "size": 1595614,
-    "updated_at": "2026-12-20T12:10:34Z",
-    "cdn_path": "icons/icons_2b39d976.zip"
+    "sha256": "2b77171ab74d1940381b6e1b4a8283ee3223bff71272aa54bc96f3a6779bc409",
+    "size": 1623096,
+    "updated_at": "2026-12-20T12:14:06Z",
+    "cdn_path": "icons/icons_2b77171a.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
