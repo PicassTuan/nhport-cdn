@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T13:10:14Z",
+  "updated_at": "2026-12-20T13:10:47Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1681,7 +1681,7 @@
       "game_id": "bully-nx",
       "name": "Bully: Anniversary Edition",
       "version": "1.0.1",
-      "updated_at": "2026-12-20T12:10:30Z",
+      "updated_at": "2026-12-20T13:10:47Z",
       "zip_size": 3189160913,
       "uncompressed_size": 3187265517,
       "chunk_count": 1,
@@ -1689,7 +1689,7 @@
       "manifest_sha256": "62803443d67929ba2f0e837d35d9eeb6478e291c93907c0484e19f72d891e195",
       "folder_id": "1KdqYMgsaG79QyxHAC3MH-FDgbHGOgNi3",
       "launch_nro": "switch/bully/bully_nx.nro",
-      "description": "===========================================================\nTÊN GAME: Bully: Anniversary Edition\nNĂM PHÁT HÀNH: 2016\nTHỂ LOẠI: Hành động, Phiêu lưu, Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nBully: Anniversary Edition đưa bạn vào vai cậu học sinh cá biệt Jimmy Hopkins tại học viện nội trú Bullworth. Bạn sẽ phải đối đầu với các nhóm học sinh đầu gấu, tham gia các lớp học thú vị, trêu chọc thầy cô và từng bước khẳng định vị thế trong thế giới học đường đầy hài hước trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Thế giới học đường sống động: Tự do khám phá khuôn viên trường Bullworth và thị trấn xung quanh.\n- Lớp học và mini-game đa dạng: Tham gia học hóa, thể dục, nhiếp ảnh, mỹ thuật để mở khóa kỹ năng mới.\n- Cốt truyện hài hước: Tương tác với hàng loạt nhân vật cá tính và hoàn thành các nhiệm vụ dở khóc dở cười.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
+      "description": "===========================================================\nTÊN GAME: Bully: Anniversary Edition\nNĂM PHÁT HÀNH: 2006\nTHỂ LOẠI: Hành động, Phiêu lưu, Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nBully: Anniversary Edition đưa bạn vào vai cậu học sinh cá biệt Jimmy Hopkins tại học viện nội trú Bullworth. Bạn sẽ phải đối đầu với các nhóm học sinh đầu gấu, tham gia các lớp học thú vị, trêu chọc thầy cô và từng bước khẳng định vị thế trong thế giới học đường đầy hài hước trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Thế giới học đường sống động: Tự do khám phá khuôn viên trường Bullworth và thị trấn xung quanh.\n- Lớp học và mini-game đa dạng: Tham gia học hóa, thể dục, nhiếp ảnh, mỹ thuật để mở khóa kỹ năng mới.\n- Cốt truyện hài hước: Tương tác với hàng loạt nhân vật cá tính và hoàn thành các nhiệm vụ dở khóc dở cười.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
       "icon_sha256": "b160cc9bdcbead0e4a9a3120a73b4ab43cf6cc435036eefcc972f1f96b83169f"
     },
     {
