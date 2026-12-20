@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T00:28:29Z",
+  "updated_at": "2026-12-20T01:30:05Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1203,7 +1203,7 @@
       "game_id": "wfc-nx",
       "name": "Transformers: War for Cybertron",
       "version": "0.1.1",
-      "updated_at": "2026-12-19T23:58:01Z",
+      "updated_at": "2026-12-20T01:30:05Z",
       "zip_size": 6389531272,
       "uncompressed_size": 7096742276,
       "chunk_count": 2,
@@ -1212,7 +1212,27 @@
       "folder_id": "1xyjyrBv9mASfkE75OKpfJ6ye-EKpFjWD",
       "launch_nro": "switch/wfc/wfc.nro",
       "description": "===========================================================\nTÊN GAME: Transformers: War for Cybertron\nNĂM PHÁT HÀNH: 2010\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ ba\n===========================================================\n\n[GIỚI THIỆU]\nTransformers: War for Cybertron đưa bạn trở về hành tinh quê hương Cybertron trong cuộc nội chiến khốc liệt giữa hai phe Autobot và Decepticon. Với khả năng biến hình linh hoạt giữa dạng robot và phương tiện chiến đấu, trò chơi mang đến những màn đọ súng tốc độ cao đầy phấn khích trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Hai chiến dịch song song: Trải nghiệm cốt truyện từ cả góc nhìn của phe Autobot lẫn phe Decepticon.\n- Biến hình tức thì: Chuyển đổi mượt mà giữa dạng robot chiến đấu và xe cơ giới hoặc máy bay ngay trong giao tranh.\n- Dàn nhân vật biểu tượng: Điều khiển Optimus Prime, Bumblebee, Megatron, Starscream với kỹ năng riêng biệt.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
-      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7",
+      "screenshots": [
+        {
+          "file_id": "1mpHKmzAdugPm-8e0LNFFKiiBu4AAM0ZO",
+          "sha256": "98b74a63facebee38ca93f867b3e3f68c3c3cee44bff07f795998d897ba9cb94",
+          "size": 461914,
+          "cdn_path": "media/wfc-nx/shot_1_98b74a63.jpg"
+        },
+        {
+          "file_id": "1IieELsy_LhtfWKMbO08AUWSATwiYAOEy",
+          "sha256": "8ffb8c49c1cb344040d43fc788a4798e3e977b0d3f7b6759c3c8689fcd7ba5e2",
+          "size": 171107,
+          "cdn_path": "media/wfc-nx/shot_2_8ffb8c49.jpg"
+        },
+        {
+          "file_id": "1ayqXuEVeO6wsBWQp7t6paPgayGgivOxo",
+          "sha256": "4523f576f281e968b2ded8785a101f3ea81373194a91a6431be7fa1f6b021bdb",
+          "size": 313348,
+          "cdn_path": "media/wfc-nx/shot_3_4523f576.jpg"
+        }
+      ]
     },
     {
       "game_id": "deadpool-nx",
