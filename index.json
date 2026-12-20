@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T17:46:48Z",
+  "updated_at": "2026-12-20T18:16:10Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1761,15 +1761,30 @@
       "launch_nro": "switch/gow-nx/gow-nx.nro",
       "description": "===========================================================\nTÊN GAME: God of War Collection (PS3)\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Hành động, Chặt chém, Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nGod of War Collection tổng hợp hai phần đầu tiên huyền thoại của Kratos trên hành trình báo thù các vị thần đỉnh Olympus. Với lối chơi chặt chém đã tay, những trận đấu trùm khổng lồ và cốt truyện bi tráng đậm chất thần thoại Hy Lạp, đây là bộ sưu tập không thể bỏ qua cho fan hành động.\n\n[ĐIỂM NỔI BẬT]\n- Trọn bộ hai phần: Bao gồm cả God of War I và God of War II trong một gói duy nhất.\n- Chiến đấu mãn nhãn: Cặp song đao Blades of Chaos cùng hàng loạt phép thuật thần thánh uy lực.\n- Đấu trùm hoành tráng: Đối đầu các sinh vật và vị thần khổng lồ với các pha QTE kịch tính.\n- Giải đố kinh điển: Đan xen giữa hành động và những màn vượt chướng ngại vật đậm chất phiêu lưu.",
       "icon_sha256": "e410cb5bb03e1ca83470ee2a5a566da7fd25b72f2afe06ee23061d56bd1814ad"
+    },
+    {
+      "game_id": "usf4-nx",
+      "name": "Ultra Street Fighter IV (Xbox 360)",
+      "version": "0.7.5",
+      "updated_at": "2026-12-20T18:16:01Z",
+      "zip_size": 7924876541,
+      "uncompressed_size": 8107926197,
+      "chunk_count": 2,
+      "manifest_file_id": "1KkJdrUd8tNqHNbwNr1AQj9cyDd_szooB",
+      "manifest_sha256": "3ac881c4ea6bbbe3b94789ce46775be30c9d3605b7c87a3921ee0167deb28914",
+      "folder_id": "13y_5-aO79MNRniXV84am8AWaA6ObOR8B",
+      "launch_nro": "switch/usf4-nx/usf4.nro",
+      "description": "===========================================================\nTÊN GAME: Ultra Street Fighter IV (Xbox 360)\nNĂM PHÁT HÀNH: 2014\nTHỂ LOẠI: Đối kháng, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nUltra Street Fighter IV là phiên bản hoàn thiện nhất của dòng game đối kháng Street Fighter IV với dàn võ sĩ đồ sộ lên tới 44 nhân vật. Trò chơi mang đến hệ thống chiến đấu có chiều sâu, cơ chế Ultra Combo Double, Red Focus và hàng loạt đấu trường kinh điển.\n\n[ĐIỂM NỔI BẬT]\n- Dàn nhân vật đồ sộ: Quy tụ 44 võ sĩ với bộ chiêu thức và phong cách chiến đấu riêng biệt.\n- Cơ chế chiến thuật sâu: Bổ sung Red Focus, Delayed Wakeup và chọn cả hai Ultra Combo.\n- Nhịp độ đối kháng đỉnh cao: Cân bằng giữa dễ tiếp cận cho người mới và kỹ thuật cao cho cao thủ.\n- Đồ họa đặc trưng: Phong cách cel-shaded 3D kết hợp nét mực tàu mạnh mẽ, sống động.",
+      "icon_sha256": "24cd7f8c5fd7aa947f6e1e2ba60150fd9bd5b0d77579e3e352ab4e1b2c827a87"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "eeee063d97258b68bccfd99ba3407fcf422e06388a7ef3ad3fc82ebe80b9fea9",
-    "size": 1688991,
-    "updated_at": "2026-12-20T17:46:44Z",
-    "cdn_path": "icons/icons_eeee063d.zip"
+    "sha256": "5049e774d0ae31d882957738367c190d446abd34f62a9554b8f45ba8cea9d7ea",
+    "size": 1717113,
+    "updated_at": "2026-12-20T18:16:06Z",
+    "cdn_path": "icons/icons_5049e774.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
