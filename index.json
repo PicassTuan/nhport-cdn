@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T18:41:51Z",
+  "updated_at": "2026-12-20T18:42:47Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1821,7 +1821,7 @@
       "game_id": "openblops-nx",
       "name": "Call of Duty: Black Ops (Xbox 360)",
       "version": "0.1.0",
-      "updated_at": "2026-12-20T18:39:38Z",
+      "updated_at": "2026-12-20T18:42:47Z",
       "zip_size": 10521928500,
       "uncompressed_size": 11536539746,
       "chunk_count": 3,
@@ -1830,7 +1830,27 @@
       "folder_id": "1lClWcVwsGRHehkyUh_XlQKp55Qq6s8LU",
       "launch_nro": "switch/OpenBLOPS-NX/OpenBLOPS-NX.nro",
       "description": "===========================================================\nTÊN GAME: Call of Duty: Black Ops (Xbox 360)\nNĂM PHÁT HÀNH: 2010\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nCall of Duty: Black Ops đưa người chơi vào những chiến dịch bí mật đầy kịch tính thời Chiến tranh Lạnh qua góc nhìn của đặc vụ Alex Mason. Từ chiến trường Việt Nam, Cuba đến các căn cứ bí mật tại Liên Xô, trò chơi nổi bật với cốt truyện xoắn não, nhịp độ dồn dập và chế độ Zombies kinh điển.\n\n[ĐIỂM NỔI BẬT]\n- Cốt truyện lôi cuốn: Hành trình giải mã ký ức và âm mưu toàn cầu đầy bất ngờ.\n- Kho vũ khí phong phú: Đa dạng súng ống và trang bị đặc trưng của thời kỳ Chiến tranh Lạnh.\n- Chế độ Zombies: Chiến đấu sinh tồn trước từng đợt xác sống cùng nhiều bản đồ huyền thoại.\n- Nhịp độ dồn dập: Các pha hành động điện ảnh, cháy nổ hoành tráng và đậm chất chiến thuật.",
-      "icon_sha256": "cd6062d0ff75cce6d3cbf32fe2cfd94057aa5e71717c7cf6aa8e057c54e92e05"
+      "icon_sha256": "cd6062d0ff75cce6d3cbf32fe2cfd94057aa5e71717c7cf6aa8e057c54e92e05",
+      "screenshots": [
+        {
+          "file_id": "1xB0blkdrRK9Sxkm_Ssrh8rlxwuh0ZrcM",
+          "sha256": "92801cc848df2ef30818da075b4297aea91d37ba53ceb269dd7f4e79399f8d67",
+          "size": 231450,
+          "cdn_path": "media/openblops-nx/shot_1_92801cc8.jpg"
+        },
+        {
+          "file_id": "1OAAndx6VVDC7XxbunN_8i97EcANX6flQ",
+          "sha256": "61d0c3419ae8eb13a0afcb5e8a270619b052377ed720c64b022c67597f8f8d6a",
+          "size": 339118,
+          "cdn_path": "media/openblops-nx/shot_2_61d0c341.jpg"
+        },
+        {
+          "file_id": "1oCzVc0BkCaLSkxRxbgcry_0LarP2R5KG",
+          "sha256": "085b238bbf32eabbf07014416dcd457dbf9614b1da19e31ca6529170f5cffce4",
+          "size": 228351,
+          "cdn_path": "media/openblops-nx/shot_3_085b238b.jpg"
+        }
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
