@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T18:40:37Z",
+  "updated_at": "2026-12-20T18:41:51Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1751,7 +1751,7 @@
       "game_id": "gow-nx",
       "name": "God of War Collection (PS3)",
       "version": "1.0.0",
-      "updated_at": "2026-12-20T17:46:40Z",
+      "updated_at": "2026-12-20T18:41:51Z",
       "zip_size": 3640981988,
       "uncompressed_size": 3640909174,
       "chunk_count": 1,
@@ -1760,7 +1760,27 @@
       "folder_id": "1aiXabrK-_Mv6Kz9riNPQ0NZTus3IxL0e",
       "launch_nro": "switch/gow-nx/gow-nx.nro",
       "description": "===========================================================\nTÊN GAME: God of War Collection (PS3)\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Hành động, Chặt chém, Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nGod of War Collection tổng hợp hai phần đầu tiên huyền thoại của Kratos trên hành trình báo thù các vị thần đỉnh Olympus. Với lối chơi chặt chém đã tay, những trận đấu trùm khổng lồ và cốt truyện bi tráng đậm chất thần thoại Hy Lạp, đây là bộ sưu tập không thể bỏ qua cho fan hành động.\n\n[ĐIỂM NỔI BẬT]\n- Trọn bộ hai phần: Bao gồm cả God of War I và God of War II trong một gói duy nhất.\n- Chiến đấu mãn nhãn: Cặp song đao Blades of Chaos cùng hàng loạt phép thuật thần thánh uy lực.\n- Đấu trùm hoành tráng: Đối đầu các sinh vật và vị thần khổng lồ với các pha QTE kịch tính.\n- Giải đố kinh điển: Đan xen giữa hành động và những màn vượt chướng ngại vật đậm chất phiêu lưu.",
-      "icon_sha256": "e410cb5bb03e1ca83470ee2a5a566da7fd25b72f2afe06ee23061d56bd1814ad"
+      "icon_sha256": "e410cb5bb03e1ca83470ee2a5a566da7fd25b72f2afe06ee23061d56bd1814ad",
+      "screenshots": [
+        {
+          "file_id": "1pSO9LN2NdpmJlYYyqSbJsf9XlhFDKRoO",
+          "sha256": "7881ec6142a2a898a1b07bacd6583211ad05f0bceb8dc99507a37762c213fe4d",
+          "size": 310279,
+          "cdn_path": "media/gow-nx/shot_1_7881ec61.jpg"
+        },
+        {
+          "file_id": "1XtihDGUrKHI5qql9c7Hj7o6JwhaCyy8A",
+          "sha256": "1907239c8ecf549f2d70543f5618da67d9fcaf1f47e55741d879f52c21716f6b",
+          "size": 198513,
+          "cdn_path": "media/gow-nx/shot_2_1907239c.jpg"
+        },
+        {
+          "file_id": "13JN1iOdSo20cY33NaTjHBjJTOM9-qib1",
+          "sha256": "860f080626056a7f736f51c8cc42733794877899b3eb1703eadfed85f843003e",
+          "size": 128490,
+          "cdn_path": "media/gow-nx/shot_3_860f0806.jpg"
+        }
+      ]
     },
     {
       "game_id": "usf4-nx",
