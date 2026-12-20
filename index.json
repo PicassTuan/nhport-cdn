@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T01:31:18Z",
+  "updated_at": "2026-12-20T01:32:39Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1188,7 +1188,7 @@
       "game_id": "shadow-of-the-colossus-nx",
       "name": "Shadow of the Colossus",
       "version": "0.1.0",
-      "updated_at": "2026-12-19T23:37:23Z",
+      "updated_at": "2026-12-20T01:32:39Z",
       "zip_size": 1674182554,
       "uncompressed_size": 3731486108,
       "chunk_count": 1,
@@ -1197,7 +1197,27 @@
       "folder_id": "1luDXt6OwZaJUcbyh5d1qKngd2rHtx8Qy",
       "launch_nro": "switch/celosia_nx/celosia_nx.nro",
       "description": "===========================================================\nTÊN GAME: Shadow of the Colossus\nNĂM PHÁT HÀNH: 2005\nTHỂ LOẠI: Hành động, Phiêu lưu, Giải đố\n===========================================================\n\n[GIỚI THIỆU]\nShadow of the Colossus đưa người chơi theo chân chàng trai trẻ Wander cùng chú ngựa Agro tiến vào vùng đất cấm để hồi sinh người con gái mình yêu. Nhiệm vụ của bạn là tìm kiếm và hạ gục 16 gã khổng lồ Colossus uy nghi trong một thế giới hoang vắng nhưng đầy chất thơ trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- 16 trận đấu trùm khổng lồ: Mỗi Colossus là một câu đố sống động đòi hỏi khả năng quan sát, leo trèo và tìm điểm yếu.\n- Thế giới mở trầm mặc: Khám phá những đồng cỏ bát ngát, tàn tích cổ xưa và sa mạc rộng lớn cùng chú ngựa Agro.\n- Âm nhạc và bầu không khí sâu lắng: Nhạc nền giao hưởng hoành tráng hòa quyện cùng sự tĩnh lặng đầy cảm xúc.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
-      "icon_sha256": "8f3bcb6eca3c3334a128dc41bfbb2d8e636e2eaba8c6473f26311f8202bfb562"
+      "icon_sha256": "8f3bcb6eca3c3334a128dc41bfbb2d8e636e2eaba8c6473f26311f8202bfb562",
+      "screenshots": [
+        {
+          "file_id": "1_4DmpOKJdUmeCuJPybTyMFXE3otWhEzD",
+          "sha256": "2b0ab6b0b681e4a5be2c2214ad8fdbb1382c03420ebce7dddbac88477832ca72",
+          "size": 231074,
+          "cdn_path": "media/shadow-of-the-colossus-nx/shot_1_2b0ab6b0.jpg"
+        },
+        {
+          "file_id": "1Q4sv9MVA19K4Y3dQz2otGFf-yB1BZcMJ",
+          "sha256": "33610ae0a4666a868c8bf264599f3c75c1b5710a3543210c2b59a41bbe0c6f3b",
+          "size": 96462,
+          "cdn_path": "media/shadow-of-the-colossus-nx/shot_2_33610ae0.jpg"
+        },
+        {
+          "file_id": "1CV6rpbHHglAZo7ES87UL4s-B41FyqA-L",
+          "sha256": "03bfb6f238d83af5e2f8ecea4798d0036b531bc53473e6f50f875957bbef10bc",
+          "size": 115705,
+          "cdn_path": "media/shadow-of-the-colossus-nx/shot_3_03bfb6f2.jpg"
+        }
+      ]
     },
     {
       "game_id": "wfc-nx",
