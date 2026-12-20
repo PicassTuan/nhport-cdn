@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T11:31:58Z",
+  "updated_at": "2026-12-20T11:37:24Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1446,15 +1446,30 @@
       "launch_nro": "switch/downhill-revived/downhill.nro",
       "description": "===========================================================\nTÊN GAME: Downhill Domination\nNĂM PHÁT HÀNH: 2003\nTHỂ LOẠI: Đua xe đạp địa hình, Thể thao, Arcade\n===========================================================\n\n[GIỚI THIỆU]\nDownhill Domination là tựa game đua xe đạp địa hình đổ đèo tốc độ cao đầy kịch tính. Người chơi sẽ lao xuống những sườn núi hiểm trở, thực hiện các pha nhào lộn trên không đẹp mắt và thậm chí sử dụng đòn đánh để hất văng đối thủ khỏi đường đua trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Tốc độ đổ đèo nghẹt thở: Trải nghiệm cảm giác lao dốc qua rừng rậm, núi tuyết và thành phố với địa hình đa dạng.\n- Nhào lộn và chiến đấu: Thực hiện các kỹ thuật biểu diễn trên không để tích năng lượng và tung đòn tấn công đối thủ.\n- Nhiều chế độ chơi: Tham gia Career, Single Race, Time Trial và các thử thách mở khóa xe mới.\n- Tối ưu cho Nintendo Switch: Cài đặt gọn nhẹ với đầy đủ dữ liệu cần thiết để giải trí mọi lúc mọi nơi.",
       "icon_sha256": "a352785ff219fe870e7ae870d04e9dee35fb62366a18bb11e8b4e93da4b73569"
+    },
+    {
+      "game_id": "dark-souls-ii-nx",
+      "name": "Dark Souls II",
+      "version": "0.0.2",
+      "updated_at": "2026-12-20T11:37:14Z",
+      "zip_size": 5623909163,
+      "uncompressed_size": 6257385506,
+      "chunk_count": 2,
+      "manifest_file_id": "1Lki4IpFDrdL0fLPoQiyior2gd1Gjc7II",
+      "manifest_sha256": "e5fe598448933b60af391b483770752812a4eafd8922380f4a575b9b7b4e92d0",
+      "folder_id": "1SOM8E7oF-u7hZE_JrxL-CyAY_j0SFA3f",
+      "launch_nro": "switch/MajulaRecomp/ds2-dk.nro",
+      "description": "===========================================================\nTÊN GAME: Dark Souls II\nNĂM PHÁT HÀNH: 2014\nTHỂ LOẠI: Nhập vai, Hành động, Soulslike\n===========================================================\n\n[GIỚI THIỆU]\nDark Souls II đưa người chơi đến với vương quốc Drangleic hoang tàn trong hành trình phá giải lời nguyền Bất Tử. Với hệ thống chiến đấu đòi hỏi sự kiên nhẫn, tính toán từng đòn đánh và những trận đấu trùm đầy thử thách, trò chơi mang đến trải nghiệm nhập vai hành động khắc nghiệt trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Thế giới Drangleic rộng lớn: Khám phá hàng loạt vùng đất tăm tối, pháo đài cổ kính và hầm ngục đầy cạm bẫy.\n- Hệ thống chiến đấu sâu sắc: Đa dạng vũ khí, phép thuật, khiên chắn và phong cách build nhân vật tự do.\n- Đấu trùm đầy thử thách: Đối đầu với những con trùm khổng lồ có bộ chiêu thức đa dạng và đòi hỏi phản xạ chuẩn xác.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng trải nghiệm ngay trên máy.",
+      "icon_sha256": "b392a7894c602d9a4f0fec19148147ab5a103c8a31bacbb88b2dde42dbaf33ba"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "2636f1b99c0636f24c2a63ab27063ed65d1b3a7c1bdeafd4b8c1157ce7cf07b2",
-    "size": 1416635,
-    "updated_at": "2026-12-20T11:31:55Z",
-    "cdn_path": "icons/icons_2636f1b9.zip"
+    "sha256": "fb1310598a0841b598b53fe7422e39553457d7c8846be5014210b59c28d434f7",
+    "size": 1438047,
+    "updated_at": "2026-12-20T11:37:20Z",
+    "cdn_path": "icons/icons_fb131059.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
