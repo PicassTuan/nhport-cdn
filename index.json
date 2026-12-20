@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T17:05:47Z",
+  "updated_at": "2026-12-20T17:10:07Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1783,12 +1783,12 @@
   "bgm": {
     "enabled": true,
     "file_id": "1uNn01q_wBbq21vnk5CD-StoulQdt7kfv",
-    "sha256": "a5316134d635aad00e019d0af6b48ec5739c4fe930341e5f34297d935e3e504d",
+    "sha256": "56f16ee56001d269c7514763d24c47025555c7d5f088efef241d82a906a262ed",
     "filename": "vidssave.com Melody of Memories 256KBPS.mp3",
     "size": 6116012,
-    "cdn_path": "bgm/bgm_a5316134.mp3",
-    "updated_at": "2026-12-20T17:05:47Z",
-    "mean_db": -18.0,
-    "volume_pct": 63
+    "cdn_path": "bgm/bgm_56f16ee5.mp3",
+    "updated_at": "2026-12-20T17:10:07Z",
+    "mean_db": -19.5,
+    "volume_pct": 53
   }
 }
