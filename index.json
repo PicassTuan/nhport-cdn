@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T16:55:50Z",
+  "updated_at": "2026-12-20T16:58:28Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1777,8 +1777,8 @@
     "image_file_id": "1wY2pgVEpfO8GUazYyplzct52zJY7C76k",
     "image_sha256": "0a5f33fdcc142fe53952fe375b9e43a0e51c5317fcab248e6db0bf48cd513127",
     "image_cdn_path": "announcement/popup_0a5f33fd.png",
-    "text": "mn quét qr để tham gia server discord của app.\nlink: https://discord.gg/sE5ZTdaZ4\n\n📢 CẬP NHẬT NHPORT v1.7.7\n\n✨ Có gì mới:\n• Thêm nhạc nền trong app, bật/tắt nhanh chỉ với 1 nút [X] (hoặc chạm trực tiếp trên thanh menu, tự nhớ lựa chọn).\n• Thêm hiệu ứng âm thanh khi lướt game và bấm chọn mượt mà \n• Mặc định chế độ tải & giải nén trực tiếp (gọn nhẹ, không cần chuyển đổi thủ công).\n• Tối ưu hiệu năng âm thanh & đồng bộ máy chủ nhanh hơn — tự tạm dừng nhạc khi tắt màn hình tải game để giữ tối đa tốc độ mạng.\n\n👉 Mở NHPort trên Switch để app tự động cập nhật!",
-    "updated_at": "2026-12-20T16:55:50Z"
+    "text": "trải nhiệm của bạn với app như nào, có lỗi hay vấn đề về tốc độ tải? hãy tham gia server discord để feedback và giúp mình cải thiện app.\nlink: https://discord.gg/sE5ZTdaZ4\n\n📢 CẬP NHẬT NHPORT v1.7.7\n\n✨ Có gì mới:\n• Thêm nhạc nền trong app, bật/tắt nhanh chỉ với 1 nút [X] (hoặc chạm trực tiếp trên thanh menu, tự nhớ lựa chọn).\n• Thêm hiệu ứng âm thanh khi lướt game và bấm chọn mượt mà \n• Mặc định chế độ tải & giải nén trực tiếp (gọn nhẹ, không cần chuyển đổi thủ công).\n• Tối ưu hiệu năng âm thanh & đồng bộ máy chủ nhanh hơn — tự tạm dừng nhạc khi tắt màn hình tải game để giữ tối đa tốc độ mạng.\n\n👉 Mở NHPort trên Switch để app tự động cập nhật!",
+    "updated_at": "2026-12-20T16:58:28Z"
   },
   "bgm": {
     "enabled": true,
