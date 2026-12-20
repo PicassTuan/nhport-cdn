@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T13:00:36Z",
+  "updated_at": "2026-12-20T13:05:41Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1481,7 +1481,7 @@
       "game_id": "murdosx-nx",
       "name": "MurdoSX",
       "version": "1.5.8",
-      "updated_at": "2026-12-20T13:00:36Z",
+      "updated_at": "2026-12-20T13:05:41Z",
       "zip_size": 21011634,
       "uncompressed_size": 28911759,
       "chunk_count": 1,
@@ -1489,7 +1489,7 @@
       "manifest_sha256": "7cc3eeab5b72fc1b4e5e4fb2c1d2be22bf2eb61391591116461b32fe431652df",
       "folder_id": "1IjX_Hw1R5nsf2aI9Iqk_hBmmA7WODbWA",
       "launch_nro": "switch/murdosx.nro",
-      "description": "===========================================================\nTÊN GAME: MurdoSX\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Hành động, Bắn súng, Homebrew\n===========================================================\n\n[GIỚI THIỆU]\nMurdoSX là tựa game hành động bắn súng phong cách cổ điển được phát triển dành riêng cho Nintendo Switch. Với lối chơi nhanh, điều khiển trực quan và dung lượng siêu gọn nhẹ, trò chơi mang đến những phút giây giải trí tức thì ngay trên máy.\n\n[ĐIỂM NỔI BẬT]\n- Lối chơi hành động nhanh: Nhịp độ dồn dập, dễ làm quen và phù hợp cho những phiên chơi ngắn.\n- Phong cách đồ họa cổ điển: Mang lại cảm giác hoài niệm của các tựa game arcade kinh điển.\n- Dung lượng siêu nhẹ: Chỉ hơn 20 MB, tải về và cài đặt cực nhanh chóng.\n- Tối ưu cho Nintendo Switch: Chạy trực tiếp qua file .nro mượt mà và ổn định.",
+      "description": "===========================================================\nTÊN GAME: MurdoSX\nNĂM PHÁT HÀNH: 2026\nTHỂ LOẠI: Giải đố logic (Logic Puzzle), Trinh thám, Indie\n===========================================================\n\n[GIỚI THIỆU]\nĐược phát triển bởi emit2show cho Nintendo Switch và Android, MurdoSX là tựa game giải đố suy luận trinh thám phong cách neon-noir, lấy cảm hứng từ Murdoku. Trò chơi đưa bạn đi qua 7 chương giàu bầu không khí — từ Neon District, The Mansion, Night Express đến City Museum, Winter Garden, Aurora Liner và Orion Moon Base. Trên mỗi hiện trường, mỗi hàng và mỗi cột chỉ chứa đúng một nghi phạm. Bạn phải kết hợp manh mối không gian, bố cục phòng, ánh sáng, cửa sổ và chứng cứ ngoại phạm để tìm ra kẻ ở một mình cùng nạn nhân.\n\n[ĐIỂM NỔI BẬT]\n- Nội dung đa dạng, chơi ngoại tuyến: Gồm 70 vụ án cốt truyện (lưới từ 4x4 đến 8x8), cùng chế độ Daily Challenge và Endless Mode tự sinh bản đồ kèm tùy chọn Hardcore (một nghi phạm nói dối).\n- 28 nghi phạm & 3 độ khó: Mỗi nghi phạm có chân dung, câu thoại và hiệu ứng âm thanh tổng hợp riêng; 3 cấp độ Rookie, Detective và Inspector hỗ trợ săn huy chương vàng.\n- Âm thanh và giao diện tùy biến: Nhạc nền Synthwave gồm 9 bản nhạc gợi nhớ thập niên 80, đi kèm 5 chủ đề hiển thị (Neon, Classic, Noir B&W, Sepia, Detective's Desk) và 6 ngôn ngữ.\n- Miễn phí, gọn nhẹ & tự cập nhật: Hoàn toàn offline, không quảng cáo, tích hợp sẵn tính năng cập nhật trực tiếp từ menu chính.",
       "icon_sha256": "b019514adc22c742caf196aa97ae0bf82a04b66a11f979fe9d7db44b8a752dc6",
       "screenshots": [
         {
