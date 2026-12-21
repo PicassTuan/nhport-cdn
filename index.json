@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T03:17:57Z",
+  "updated_at": "2026-12-21T03:18:36Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2056,15 +2056,30 @@
       "launch_nro": "switch/vcsnx/vcsnx.nro",
       "description": "===========================================================\nTÊN GAME: GTA Vice City Stories (PSP)\nNĂM PHÁT HÀNH: 2006\nTHỂ LOẠI: Hành động, Phiêu lưu, Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nGTA Vice City Stories lấy bối cảnh thành phố Vice City rực rỡ ánh đèn neon vào năm 1984, kể về hành trình của cựu binh Vic Vance từ một người lính bị gài bẫy trở thành ông trùm đế chế tội phạm. Trò chơi mở rộng thế giới mở quen thuộc với hệ thống xây dựng và bảo kê địa bàn độc đáo.\n\n[ĐIỂM NỔI BẬT]\n- Cốt truyện tiền truyện: Khám phá quá khứ của Vice City và những nhân vật quen thuộc.\n- Xây dựng đế chế: Chiếm giữ, nâng cấp và bảo vệ các cơ sở kinh doanh khắp thành phố.\n- Phương tiện đa dạng: Lái xe thể thao, mô tô, trực thăng, thủy phi cơ và cano.\n- Nhạc nền thập niên 80: Hệ thống đài phát thanh sôi động đậm chất retro.",
       "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+    },
+    {
+      "game_id": "b3x-nx",
+      "name": "Burnout 3: Takedown (Xbox)",
+      "version": "0.2.1",
+      "updated_at": "2026-12-21T03:18:27Z",
+      "zip_size": 2018769817,
+      "uncompressed_size": 2526635932,
+      "chunk_count": 1,
+      "manifest_file_id": "1Atytwa9diUG7POJsFJ4nnzVUpn9RJ9Wq",
+      "manifest_sha256": "83244b2e02a0750432a38f90ff936054399754d0ad99e714efa38949bcd98f4d",
+      "folder_id": "1cz5MIwlCmX006-ngbR5rYFPTlt5y2MGf",
+      "launch_nro": "switch/b3x/b3x.nro",
+      "description": "===========================================================\nTÊN GAME: Burnout 3: Takedown (Xbox)\nNĂM PHÁT HÀNH: 2004\nTHỂ LOẠI: Đua xe, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nBurnout 3: Takedown là tượng đài đua xe arcade tốc độ cao, nơi chiến thắng không chỉ đến từ tốc độ mà còn từ những pha húc văng đối thủ ra khỏi đường đua. Với nhịp độ dồn dập, hiệu ứng va chạm mãn nhãn và chế độ Crash Mode kinh điển, trò chơi mang lại cảm giác phấn khích tột độ.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Takedown: Ép và húc văng xe đối thủ vào tường hoặc xe cộ để tích đầy thanh Boost.\n- Tốc độ xé gió: Cảm giác lái siêu nhanh với hiệu ứng rung lắc và âm thanh động cơ bùng nổ.\n- Chế độ Crash Mode: Tạo ra những vụ tai nạn dây chuyền khổng lồ để ghi điểm cao nhất.\n- Đa dạng đường đua: Chinh phục nhiều cung đường trên khắp thế giới cùng hàng loạt mẫu xe.",
+      "icon_sha256": "cdd3a12e8a37cbcf268fe5b9e37419d74f8f51a0a4ca4f058e1ce70959eb7560"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "11e93b16ac38bc02f09a68286074b35aed42576b4599926640a428156b1021a9",
-    "size": 2021445,
-    "updated_at": "2026-12-21T03:17:52Z",
-    "cdn_path": "icons/icons_11e93b16.zip"
+    "sha256": "32a23ecfe1b75d4f179e4cc2f83067720e41d08600bf4ffb3d8fcc90b139fb0e",
+    "size": 2059630,
+    "updated_at": "2026-12-21T03:18:32Z",
+    "cdn_path": "icons/icons_32a23ecf.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
