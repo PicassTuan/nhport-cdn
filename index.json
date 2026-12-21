@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T19:00:07Z",
+  "updated_at": "2026-12-21T19:02:46Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2279,14 +2279,35 @@
       "game_id": "p3r-nx",
       "name": "Persona 3 Reload",
       "version": "3.0.0",
-      "updated_at": "2026-12-21T18:06:28Z",
+      "updated_at": "2026-12-21T19:02:46Z",
       "zip_size": 16342882875,
       "uncompressed_size": 16342856393,
       "chunk_count": 5,
       "manifest_file_id": "18Q3FKtZFwGSIeLaLsn-6w2BTvqX_RD7e",
       "manifest_sha256": "0a62d0f9ceb8b128acaed3b4c86ea48602babb18a33fdfb13be2efd15c6399c0",
       "folder_id": "1zgWX6fBXOq_lvmdYTaMElmM4rDbSXZpd",
-      "launch_nro": "Persona 3 Reload (aa07344b).nsp"
+      "launch_nro": "Persona 3 Reload (aa07344b).nsp",
+      "icon_sha256": "3ecad749b8e8d764522947c912b40d20ccb271cbb066d4eaa6785d99493a91f9",
+      "screenshots": [
+        {
+          "file_id": "155LkHjoxM2-j2UT0Weg-XBcZlBOf2bJ2",
+          "sha256": "4e934b7ad10920141a13a43684355bb4daf49b05894eb9d79dfe2bbb844657d1",
+          "size": 337581,
+          "cdn_path": "media/p3r-nx/shot_1_4e934b7a.jpg"
+        },
+        {
+          "file_id": "1vH8ZrWstoQ0frBp4ex_LytEqmwGRAYP0",
+          "sha256": "df38dd16ea5721c095860b70e2cffa9192a260b25ddd7aa145b4750d5797a911",
+          "size": 301621,
+          "cdn_path": "media/p3r-nx/shot_2_df38dd16.jpg"
+        },
+        {
+          "file_id": "1xdRiYQtuwzpSdxFigUGiEGvnKM9f-vka",
+          "sha256": "913c4ee557555337829d5bd7c2f02ef0966965158e85ce93ff235c1380a0ef06",
+          "size": 254924,
+          "cdn_path": "media/p3r-nx/shot_3_913c4ee5.jpg"
+        }
+      ]
     },
     {
       "game_id": "Ounce2NX_DKB",
@@ -2330,10 +2351,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "4f0c25bb196d9921b79257323813d51acac945c80fd9a800ee73ec69fa83eed1",
-    "size": 2235375,
-    "updated_at": "2026-12-21T17:16:40Z",
-    "cdn_path": "icons/icons_4f0c25bb.zip"
+    "sha256": "1cf7f80f14cb7948fd27bf771a4555ccb272c1f82ae62c2043421f2dc3c80ba3",
+    "size": 2283025,
+    "updated_at": "2026-12-21T19:02:42Z",
+    "cdn_path": "icons/icons_1cf7f80f.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
