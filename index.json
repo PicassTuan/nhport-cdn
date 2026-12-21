@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T19:05:10Z",
+  "updated_at": "2026-12-21T19:07:32Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2377,8 +2377,8 @@
     "image_file_id": "1wY2pgVEpfO8GUazYyplzct52zJY7C76k",
     "image_sha256": "0a5f33fdcc142fe53952fe375b9e43a0e51c5317fcab248e6db0bf48cd513127",
     "image_cdn_path": "announcement/popup_0a5f33fd.png",
-    "text": "trải nhiệm của bạn với app như nào, có lỗi hay vấn đề về tốc độ tải? hãy tham gia server discord để feedback và giúp mình cải thiện app.\nlink: https://discord.gg/sE5ZTdaZ4\n\nmình đã update Donkey Kong Bananza và Persona 3 Reload lên bản mới nhất nhưng vì lý do kỹ thuật bạn nào muốn update lên bản mới (sau 22/12/2026) phải xoá 2 game đó khỏi máy trước rồi mới ấn tải trên app để có bản mới.\n\ncách xoá:",
-    "updated_at": "2026-12-21T19:05:10Z"
+    "text": "trải nhiệm của bạn với app như nào, có lỗi hay vấn đề về tốc độ tải? hãy tham gia server discord để feedback và giúp mình cải thiện app.\nlink: https://discord.gg/sE5ZTdaZ4\n\nmình đã update Donkey Kong Bananza và Persona 3 Reload lên bản mới nhất nhưng vì lý do kỹ thuật bạn nào muốn update lên bản mới (sau 22/12/2026) phải xoá 2 game đó khỏi máy trước rồi mới ấn tải trên app để có bản mới.\n\ncách xoá: \n1. mở DBI chọn \"Browse SD Card\" vào đường dẫn switch/ounce2nx/games\n2. xoá 2 folder tên game",
+    "updated_at": "2026-12-21T19:07:32Z"
   },
   "bgm": {
     "enabled": true,
