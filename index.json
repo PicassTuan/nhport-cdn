@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T17:28:39Z",
+  "updated_at": "2026-12-21T18:06:28Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2309,6 +2309,19 @@
           "cdn_path": "media/sonic-unleashed-nx/shot_3_2b5d70f1.jpg"
         }
       ]
+    },
+    {
+      "game_id": "p3r-nx",
+      "name": "Persona 3 Reload",
+      "version": "3.0.0",
+      "updated_at": "2026-12-21T18:06:28Z",
+      "zip_size": 16342882875,
+      "uncompressed_size": 16342856393,
+      "chunk_count": 5,
+      "manifest_file_id": "18Q3FKtZFwGSIeLaLsn-6w2BTvqX_RD7e",
+      "manifest_sha256": "0a62d0f9ceb8b128acaed3b4c86ea48602babb18a33fdfb13be2efd15c6399c0",
+      "folder_id": "1zgWX6fBXOq_lvmdYTaMElmM4rDbSXZpd",
+      "launch_nro": "Persona 3 Reload (aa07344b).nsp"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
