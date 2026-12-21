@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T16:37:29Z",
+  "updated_at": "2026-12-21T16:37:49Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2239,15 +2239,30 @@
       "prev_base_folders": [
         "1cz5MIwlCmX006-ngbR5rYFPTlt5y2MGf"
       ]
+    },
+    {
+      "game_id": "sk-estival-versus-nx",
+      "name": "Senran Kagura: Estival Versus (PC)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-21T16:37:40Z",
+      "zip_size": 2031567518,
+      "uncompressed_size": 3408249351,
+      "chunk_count": 1,
+      "manifest_file_id": "1CrWfn6B_iXQDYfXlvVMRPJvN9aZb_WZe",
+      "manifest_sha256": "339f055da9923106a3c0d1339e8cec22447e309cbde6f9a3f95a1fb89c379c87",
+      "folder_id": "1cxpdJ4oHE6c_dNfebJqNoKj_1nwSNmXA",
+      "launch_nro": "switch/sk_estival_versus/sk_estival_versus.nro",
+      "description": "===========================================================\r\nTÊN GAME: Senran Kagura: Estival Versus\r\nNĂM PHÁT HÀNH: 2015\r\nTHỂ LOẠI: Hành động, Chặt chém (Hack & Slash)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSenran Kagura: Estival Versus đưa các nữ shinobi đến hòn đảo thiên đường ngập nắng để tham gia lễ hội Kagura Thiên Niên Kỷ đầy kịch tính. Bản port biên dịch lại cho Nintendo Switch mang trọn vẹn lối chơi chặt chém tốc độ cao, chuỗi combo hoa mỹ và dàn nhân vật đông đảo lên máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chiến đấu chặt chém đã tay: Tốc độ hành động dồn dập với hàng loạt chiêu thức Nhẫn Pháp đặc trưng cho từng nhân vật.\r\n- Dàn shinobi đồ sộ: Quy tụ hơn 25 nữ chiến binh với phong cách vũ khí, kỹ năng và tuyến truyện riêng biệt.\r\n- Tùy biến phong phú: Phòng thay đồ đa dạng trang phục, phụ kiện và kiểu tóc để cá nhân hóa theo sở thích.\r\n- Bản port tối ưu cho Switch: Chạy mượt trực tiếp từ thẻ SD kèm điều khiển đầy đủ trên Joy-Con và Pro Controller.",
+      "icon_sha256": "85fb1900d18c2c69b829fd02b786f81bb073bcbd5b1034bda386b56522234330"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "97e84fe2d2a917637af5f41975712edc377b1a18e74508ebe5c2c2b51a259f1c",
-    "size": 2162781,
-    "updated_at": "2026-12-21T11:33:31Z",
-    "cdn_path": "icons/icons_97e84fe2.zip"
+    "sha256": "d23169f92660a78415433eefbb1567edf458a2396cb9ec0a2260e61df9de938c",
+    "size": 2202439,
+    "updated_at": "2026-12-21T16:37:45Z",
+    "cdn_path": "icons/icons_d23169f9.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
