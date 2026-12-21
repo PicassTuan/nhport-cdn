@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T05:40:25Z",
+  "updated_at": "2026-12-21T05:41:14Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2116,7 +2116,7 @@
       "game_id": "shaolin-recomp-nx",
       "name": "Mortal Kombat: Shaolin Monks (Xbox)",
       "version": "0.2.0-arm64",
-      "updated_at": "2026-12-21T03:27:21Z",
+      "updated_at": "2026-12-21T05:41:14Z",
       "zip_size": 2964036837,
       "uncompressed_size": 3967388264,
       "chunk_count": 1,
@@ -2125,7 +2125,27 @@
       "folder_id": "1f-ZzZlPVKbQFSiILQND0st8GarHnKI6q",
       "launch_nro": "switch/shaolin-recomp/ShaolinMonksRecomp.nro",
       "description": "===========================================================\nTÊN GAME: Mortal Kombat: Shaolin Monks (Xbox)\nNĂM PHÁT HÀNH: 2005\nTHỂ LOẠI: Hành động, Chặt chém, Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nMortal Kombat: Shaolin Monks là phần ngoại truyện hành động phiêu lưu xuất sắc của dòng game Mortal Kombat, theo chân hai võ sư Thiếu Lâm Liu Kang và Kung Lao trên hành trình ngăn chặn âm mưu của Shang Tsung tại Outworld. Trò chơi kết hợp mượt mà giữa chiến đấu combo đã tay, giải đố và các pha Fatality đẫm máu.\n\n[ĐIỂM NỔI BẬT]\n- Lối chơi Beat 'em up: Chiến đấu đa hướng với chuỗi combo liên hoàn và đòn kết liễu Fatality.\n- Chơi đơn hoặc Co-op: Lựa chọn Liu Kang hoặc Kung Lao với bộ kỹ năng đặc trưng riêng.\n- Đấu trùm kinh điển: Chạm trán Baraka, Goro, Reptile, Scorpion và Shao Kahn.\n- Môi trường tương tác: Tận dụng bẫy gai, dung nham và vật thể xung quanh để tiêu diệt kẻ thù.",
-      "icon_sha256": "e76ed24a1b7be346a17c449975bc17fecab0dbf1ddc35623b7f84fc156f799aa"
+      "icon_sha256": "e76ed24a1b7be346a17c449975bc17fecab0dbf1ddc35623b7f84fc156f799aa",
+      "screenshots": [
+        {
+          "file_id": "1uXQaKEUWpc1KHjsFPEEgjYdILxS82HZ1",
+          "sha256": "10bec384ddd2d3e18168500790bf13589d53d8fd3b50695109b3cc87d7dd91a8",
+          "size": 405230,
+          "cdn_path": "media/shaolin-recomp-nx/shot_1_10bec384.jpg"
+        },
+        {
+          "file_id": "1kV98UpolatP0ORVcmwJ4omu1wB8ftxVX",
+          "sha256": "27627aaa2c292cb664a631628d6786f9aa43f01f93c1140d95cc6f0063a0abcd",
+          "size": 178040,
+          "cdn_path": "media/shaolin-recomp-nx/shot_2_27627aaa.jpg"
+        },
+        {
+          "file_id": "12W_ukbioJDo4Hs1kQCfNj--3B1DrDdBf",
+          "sha256": "8ebc5eaf6de4908c9dc9591fef5065a62755d847d37a2e2ad240a0eb6363ce6c",
+          "size": 189459,
+          "cdn_path": "media/shaolin-recomp-nx/shot_3_8ebc5eaf.jpg"
+        }
+      ]
     },
     {
       "game_id": "prototype2-nx",
