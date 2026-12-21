@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T20:28:02Z",
+  "updated_at": "2026-12-21T01:59:03Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1906,7 +1906,7 @@
       "game_id": "dantes-inferno-nx",
       "name": "Dante's Inferno (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-20T20:17:57Z",
+      "updated_at": "2026-12-21T01:59:03Z",
       "zip_size": 5512263948,
       "uncompressed_size": 5989339486,
       "chunk_count": 2,
@@ -1915,7 +1915,27 @@
       "folder_id": "1-8UlMt36mpOhMeO4FFKWRfK0jw_ssfnz",
       "launch_nro": "switch/dantes-inferno-nx/dantes-inferno-nx.nro",
       "description": "===========================================================\nTÊN GAME: Dante's Inferno (Xbox 360)\nNĂM PHÁT HÀNH: 2010\nTHỂ LOẠI: Hành động, Chặt chém, Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nDante's Inferno đưa người chơi theo chân hiệp sĩ Thập Tự Chinh Dante tiến sâu vào 9 tầng Địa Ngục để giải cứu linh hồn người yêu Beatrice khỏi tay Lucifer. Lấy cảm hứng từ sử thi Thần Khúc, trò chơi sở hữu lối đánh chặt chém tốc độ cao, hình ảnh u ám và những trận đấu trùm đầy kịch tính.\n\n[ĐIỂM NỔI BẬT]\n- Bối cảnh 9 tầng Địa Ngục: Thiết kế rùng rợn, kỳ vĩ với từng tầng mang chủ đề tội lỗi riêng biệt.\n- Vũ khí song hành: Kết hợp lưỡi hái Tử Thần cận chiến và Thánh Giá tấn công tầm xa.\n- Hệ thống Trừng phạt hay Tha thứ: Lựa chọn kết liễu hoặc giải thoát linh hồn để nâng cấp kỹ năng.\n- Đấu trùm hoành tráng: Đối đầu những quái vật khổng lồ và các nhân vật huyền thoại dưới địa ngục.",
-      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+      "icon_sha256": "d1216977b6c66ab2ef29620d12a71aef5b350c54a915c3d16ec3f29030465568",
+      "screenshots": [
+        {
+          "file_id": "1hlTGghubfnZz7-3r5tTUoGLQqTI_hShR",
+          "sha256": "661732045159d29c9eddd1a4cbe92cf60f432aa14e14307d79d05e33b312b188",
+          "size": 404739,
+          "cdn_path": "media/dantes-inferno-nx/shot_1_66173204.jpg"
+        },
+        {
+          "file_id": "1hbNmvM3NwlmttN8EDN4352WF9lQrtxuy",
+          "sha256": "c5113f561703cb298239747658da4c04e2e63e051408d0de47c8ea21081c41cd",
+          "size": 260362,
+          "cdn_path": "media/dantes-inferno-nx/shot_2_c5113f56.jpg"
+        },
+        {
+          "file_id": "18w7yA5tZ3lbypQX_DDEmvhh_yyqgwi7A",
+          "sha256": "024e78f25e645e66a58720cc947703ce4bcca004748df9c2b9051003fd641e31",
+          "size": 293308,
+          "cdn_path": "media/dantes-inferno-nx/shot_3_024e78f2.jpg"
+        }
+      ]
     },
     {
       "game_id": "nfsmw2005-nx",
@@ -1951,10 +1971,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "519bbc75b74c38e11615114ceb1dba8aad0a8a3d144fda3947914c61293af8d8",
-    "size": 1885134,
-    "updated_at": "2026-12-20T20:27:57Z",
-    "cdn_path": "icons/icons_519bbc75.zip"
+    "sha256": "69989841aa2dbe11cd875e1d2c6cf10124f8c703ddbaae0d100ee72c4c41b334",
+    "size": 1923551,
+    "updated_at": "2026-12-21T01:58:59Z",
+    "cdn_path": "icons/icons_69989841.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
