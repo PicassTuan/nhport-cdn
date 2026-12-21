@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T03:18:36Z",
+  "updated_at": "2026-12-21T03:27:33Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2071,15 +2071,30 @@
       "launch_nro": "switch/b3x/b3x.nro",
       "description": "===========================================================\nTÊN GAME: Burnout 3: Takedown (Xbox)\nNĂM PHÁT HÀNH: 2004\nTHỂ LOẠI: Đua xe, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nBurnout 3: Takedown là tượng đài đua xe arcade tốc độ cao, nơi chiến thắng không chỉ đến từ tốc độ mà còn từ những pha húc văng đối thủ ra khỏi đường đua. Với nhịp độ dồn dập, hiệu ứng va chạm mãn nhãn và chế độ Crash Mode kinh điển, trò chơi mang lại cảm giác phấn khích tột độ.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Takedown: Ép và húc văng xe đối thủ vào tường hoặc xe cộ để tích đầy thanh Boost.\n- Tốc độ xé gió: Cảm giác lái siêu nhanh với hiệu ứng rung lắc và âm thanh động cơ bùng nổ.\n- Chế độ Crash Mode: Tạo ra những vụ tai nạn dây chuyền khổng lồ để ghi điểm cao nhất.\n- Đa dạng đường đua: Chinh phục nhiều cung đường trên khắp thế giới cùng hàng loạt mẫu xe.",
       "icon_sha256": "cdd3a12e8a37cbcf268fe5b9e37419d74f8f51a0a4ca4f058e1ce70959eb7560"
+    },
+    {
+      "game_id": "shaolin-recomp-nx",
+      "name": "Mortal Kombat: Shaolin Monks (Xbox)",
+      "version": "0.2.0-arm64",
+      "updated_at": "2026-12-21T03:27:21Z",
+      "zip_size": 2964036837,
+      "uncompressed_size": 3967388264,
+      "chunk_count": 1,
+      "manifest_file_id": "1-6XctcvneQShEIYTLiyWoqHA8bWJQAEh",
+      "manifest_sha256": "3577c40a74796cf29922f7acfb7e6bdc51e197e94f2143b7b75ddda150052470",
+      "folder_id": "1f-ZzZlPVKbQFSiILQND0st8GarHnKI6q",
+      "launch_nro": "switch/shaolin-recomp/ShaolinMonksRecomp.nro",
+      "description": "===========================================================\nTÊN GAME: Mortal Kombat: Shaolin Monks (Xbox)\nNĂM PHÁT HÀNH: 2005\nTHỂ LOẠI: Hành động, Chặt chém, Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nMortal Kombat: Shaolin Monks là phần ngoại truyện hành động phiêu lưu xuất sắc của dòng game Mortal Kombat, theo chân hai võ sư Thiếu Lâm Liu Kang và Kung Lao trên hành trình ngăn chặn âm mưu của Shang Tsung tại Outworld. Trò chơi kết hợp mượt mà giữa chiến đấu combo đã tay, giải đố và các pha Fatality đẫm máu.\n\n[ĐIỂM NỔI BẬT]\n- Lối chơi Beat 'em up: Chiến đấu đa hướng với chuỗi combo liên hoàn và đòn kết liễu Fatality.\n- Chơi đơn hoặc Co-op: Lựa chọn Liu Kang hoặc Kung Lao với bộ kỹ năng đặc trưng riêng.\n- Đấu trùm kinh điển: Chạm trán Baraka, Goro, Reptile, Scorpion và Shao Kahn.\n- Môi trường tương tác: Tận dụng bẫy gai, dung nham và vật thể xung quanh để tiêu diệt kẻ thù.",
+      "icon_sha256": "e76ed24a1b7be346a17c449975bc17fecab0dbf1ddc35623b7f84fc156f799aa"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "32a23ecfe1b75d4f179e4cc2f83067720e41d08600bf4ffb3d8fcc90b139fb0e",
-    "size": 2059630,
-    "updated_at": "2026-12-21T03:18:32Z",
-    "cdn_path": "icons/icons_32a23ecf.zip"
+    "sha256": "68b1640883c143dffef0f2f3a23c92b45e638173db0af4cf5149706734838c92",
+    "size": 2084017,
+    "updated_at": "2026-12-21T03:27:25Z",
+    "cdn_path": "icons/icons_68b16408.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
