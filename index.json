@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T03:29:52Z",
+  "updated_at": "2026-12-21T05:35:48Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2091,7 +2091,7 @@
       "game_id": "prototype2-nx",
       "name": "Prototype 2 (Xbox 360)",
       "version": "0.1.0",
-      "updated_at": "2026-12-21T03:29:43Z",
+      "updated_at": "2026-12-21T05:35:48Z",
       "zip_size": 7330053381,
       "uncompressed_size": 7979047839,
       "chunk_count": 2,
@@ -2100,16 +2100,36 @@
       "folder_id": "1_tAthshszjOoy8c9THYNADKtBwL4PBJd",
       "launch_nro": "switch/Prototype2/prototype2.nro",
       "description": "===========================================================\nTÊN GAME: Prototype 2 (Xbox 360)\nNĂM PHÁT HÀNH: 2012\nTHỂ LOẠI: Hành động, Thế giới mở, Khoa học viễn tưởng\n===========================================================\n\n[GIỚI THIỆU]\nPrototype 2 đưa người chơi vào vai trung sĩ James Heller mang mối thù sâu sắc với Alex Mercer giữa thành phố New York đang bị dịch bệnh Blacklight tàn phá. Sở hữu sức mạnh biến hình siêu phàm, bạn có thể hóa vũ khí sinh học, bay nhảy trên các tòa nhà chọc trời và càn quét cả đội quân thiết giáp.\n\n[ĐIỂM NỔI BẬT]\n- Sức mạnh biến hình: Biến tay thành lưỡi kiếm, móng vuốt, roi gân hay búa tạ khổng lồ.\n- Di chuyển tự do: Chạy dọc tường nhà cao tầng, lướt trên không trung và tung đòn từ trên cao.\n- Hấp thụ mục tiêu: Thôn tính kẻ địch để hồi máu, cải trang xâm nhập căn cứ quân sự.\n- Chiến trường hỗn loạn: Đối đầu cả quái vật đột biến lẫn lực lượng Blackwatch trang bị tận răng.",
-      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+      "icon_sha256": "7d9f8dee41a833bd0bc8c51e19712a5eae1c596a44a8e09747a455b406ea03fb",
+      "screenshots": [
+        {
+          "file_id": "1IBYvLTCdtitKmdXqejv2FQqO7qZsTm3K",
+          "sha256": "a9de8f932b9f075b41eef4eba781c67a6003882256c4058f1a8ecd4d0f9691e6",
+          "size": 364071,
+          "cdn_path": "media/prototype2-nx/shot_1_a9de8f93.jpg"
+        },
+        {
+          "file_id": "1ihSh1CWxZ-B8ut_TZpzpcPLxv1Ees7v6",
+          "sha256": "98a31556b41e56e7d72bb48bf67e4ab7bb63a3beeb8adbd458f9139ca5842c5d",
+          "size": 312538,
+          "cdn_path": "media/prototype2-nx/shot_2_98a31556.jpg"
+        },
+        {
+          "file_id": "1D-cXkoc8AJzFFnhjHFivBpHIF-_IpBUd",
+          "sha256": "a1e44a5a2fbcd46c472a2a6b7a9fde911d34d89a7b1a239de05bd504ff323f0a",
+          "size": 336633,
+          "cdn_path": "media/prototype2-nx/shot_3_a1e44a5a.jpg"
+        }
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "ccd0993bc66fec2a0e3a6449ed073b962f6b948f2b1def6c93766d20c4e1055f",
-    "size": 2090773,
-    "updated_at": "2026-12-21T03:29:48Z",
-    "cdn_path": "icons/icons_ccd0993b.zip"
+    "sha256": "ac464be5b56213cb68721699f7bbc9970d9388909072ad01b98fb8c2f7a61c17",
+    "size": 2116024,
+    "updated_at": "2026-12-21T05:35:44Z",
+    "cdn_path": "icons/icons_ac464be5.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
