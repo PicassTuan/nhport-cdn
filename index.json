@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T17:18:05Z",
+  "updated_at": "2026-12-21T17:28:39Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2244,7 +2244,7 @@
       "game_id": "fh1-nx",
       "name": "Forza Horizon (Xbox 360)",
       "version": "0.2.0",
-      "updated_at": "2026-12-21T16:56:30Z",
+      "updated_at": "2026-12-21T17:28:39Z",
       "zip_size": 8971824025,
       "uncompressed_size": 8970976393,
       "chunk_count": 3,
@@ -2253,7 +2253,27 @@
       "folder_id": "1eijfYzVh3_y2Ze1p0r7Cqysu8JIDw8j7",
       "launch_nro": "switch/fh1-nx/fh1nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Forza Horizon\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Đua xe thế giới mở (Open-World Racing)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nForza Horizon là phần đầu tiên mở ra series đua xe lễ hội âm nhạc thế giới mở nổi tiếng lấy bối cảnh bang Colorado rực nắng. Bản port biên dịch lại từ Xbox 360 cho Nintendo Switch cho phép bạn tự do rong ruổi qua những cung đường núi, sa mạc và chinh phục hàng loạt giải đấu đỉnh cao.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở Colorado sống động: Tự do khám phá hàng trăm km đường nhựa, đường đất với chu kỳ ngày đêm chân thực.\r\n- Dàn siêu xe phong phú: Hơn trăm mẫu xe từ cổ điển đến siêu xe hiện đại kèm tùy chỉnh ngoại hình và hiệu năng.\r\n- Không khí lễ hội sôi động: Kết hợp đua xe tốc độ cao cùng các kênh radio âm nhạc đặc sắc xuyên suốt hành trình.\r\n- Bản port biên dịch native: Tái biên dịch trực tiếp mã Xbox 360 giúp chạy mượt trên phần cứng Nintendo Switch.",
-      "icon_sha256": "e762415669f35abe4aa9024183fa1a8619c453c8d9b7ed8802ef80304c67757a"
+      "icon_sha256": "e762415669f35abe4aa9024183fa1a8619c453c8d9b7ed8802ef80304c67757a",
+      "screenshots": [
+        {
+          "file_id": "1KafD_igTkmCVUiVQUm1Nyb_DcD-1qlwg",
+          "sha256": "63ba002c3439d724607a2719861db1cf2b0202f36d56fa3f05692001091b3eb7",
+          "size": 318702,
+          "cdn_path": "media/fh1-nx/shot_1_63ba002c.jpg"
+        },
+        {
+          "file_id": "1Ewh5abHpcqT4pWVC9JCjjfZ_RDJ96iX-",
+          "sha256": "270fc9819cc717a1b2df01c12f67c9b8f5cc4cf76a3ad1c59e562336df24260e",
+          "size": 149139,
+          "cdn_path": "media/fh1-nx/shot_2_270fc981.jpg"
+        },
+        {
+          "file_id": "1LzeSDDfFcPZgC32eOKwAdz3LS4ILi6Wl",
+          "sha256": "541b1fb0353a4974c93ff1c2ef5c44b9ec9270e092ad29c5c9ddd8745d2793da",
+          "size": 225241,
+          "cdn_path": "media/fh1-nx/shot_3_541b1fb0.jpg"
+        }
+      ]
     },
     {
       "game_id": "sonic-unleashed-nx",
