@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T17:16:45Z",
+  "updated_at": "2026-12-21T17:18:05Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2209,7 +2209,7 @@
       "game_id": "sk-estival-versus-nx",
       "name": "Senran Kagura: Estival Versus (PC)",
       "version": "1.0.0",
-      "updated_at": "2026-12-21T16:37:40Z",
+      "updated_at": "2026-12-21T17:18:05Z",
       "zip_size": 2031567518,
       "uncompressed_size": 3408249351,
       "chunk_count": 1,
@@ -2218,7 +2218,27 @@
       "folder_id": "1cxpdJ4oHE6c_dNfebJqNoKj_1nwSNmXA",
       "launch_nro": "switch/sk_estival_versus/sk_estival_versus.nro",
       "description": "===========================================================\r\nTÊN GAME: Senran Kagura: Estival Versus\r\nNĂM PHÁT HÀNH: 2015\r\nTHỂ LOẠI: Hành động, Chặt chém (Hack & Slash)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSenran Kagura: Estival Versus đưa các nữ shinobi đến hòn đảo thiên đường ngập nắng để tham gia lễ hội Kagura Thiên Niên Kỷ đầy kịch tính. Bản port biên dịch lại cho Nintendo Switch mang trọn vẹn lối chơi chặt chém tốc độ cao, chuỗi combo hoa mỹ và dàn nhân vật đông đảo lên máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chiến đấu chặt chém đã tay: Tốc độ hành động dồn dập với hàng loạt chiêu thức Nhẫn Pháp đặc trưng cho từng nhân vật.\r\n- Dàn shinobi đồ sộ: Quy tụ hơn 25 nữ chiến binh với phong cách vũ khí, kỹ năng và tuyến truyện riêng biệt.\r\n- Tùy biến phong phú: Phòng thay đồ đa dạng trang phục, phụ kiện và kiểu tóc để cá nhân hóa theo sở thích.\r\n- Bản port tối ưu cho Switch: Chạy mượt trực tiếp từ thẻ SD kèm điều khiển đầy đủ trên Joy-Con và Pro Controller.",
-      "icon_sha256": "85fb1900d18c2c69b829fd02b786f81bb073bcbd5b1034bda386b56522234330"
+      "icon_sha256": "85fb1900d18c2c69b829fd02b786f81bb073bcbd5b1034bda386b56522234330",
+      "screenshots": [
+        {
+          "file_id": "1gax1k8ViY44mAQYNemqjJ2AZksAJHIWZ",
+          "sha256": "37ca9aa2dad11a1e80ad49360d66d7a14a66a45692c35128d295671f845391f2",
+          "size": 267210,
+          "cdn_path": "media/sk-estival-versus-nx/shot_1_37ca9aa2.jpg"
+        },
+        {
+          "file_id": "1VlsyaBYiOhNeUCsOVG7LlhRhN3pXt_KJ",
+          "sha256": "b67e5a2aa9ab8cfe1aa7dbac5b526e2ac4956975c05c92d9dd2057ba272e53a4",
+          "size": 441840,
+          "cdn_path": "media/sk-estival-versus-nx/shot_2_b67e5a2a.jpg"
+        },
+        {
+          "file_id": "1ZNLMeTjJMC2sYuEM9DXPht8gYedv3-4u",
+          "sha256": "1f268fda4703e536ea821350a2221e2d82e72c35376b29f238940d8073ceb307",
+          "size": 377065,
+          "cdn_path": "media/sk-estival-versus-nx/shot_3_1f268fda.jpg"
+        }
+      ]
     },
     {
       "game_id": "fh1-nx",
