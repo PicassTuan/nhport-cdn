@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T16:45:38Z",
+  "updated_at": "2026-12-21T16:56:38Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2219,15 +2219,30 @@
       "launch_nro": "switch/sk_estival_versus/sk_estival_versus.nro",
       "description": "===========================================================\r\nTÊN GAME: Senran Kagura: Estival Versus\r\nNĂM PHÁT HÀNH: 2015\r\nTHỂ LOẠI: Hành động, Chặt chém (Hack & Slash)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSenran Kagura: Estival Versus đưa các nữ shinobi đến hòn đảo thiên đường ngập nắng để tham gia lễ hội Kagura Thiên Niên Kỷ đầy kịch tính. Bản port biên dịch lại cho Nintendo Switch mang trọn vẹn lối chơi chặt chém tốc độ cao, chuỗi combo hoa mỹ và dàn nhân vật đông đảo lên máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chiến đấu chặt chém đã tay: Tốc độ hành động dồn dập với hàng loạt chiêu thức Nhẫn Pháp đặc trưng cho từng nhân vật.\r\n- Dàn shinobi đồ sộ: Quy tụ hơn 25 nữ chiến binh với phong cách vũ khí, kỹ năng và tuyến truyện riêng biệt.\r\n- Tùy biến phong phú: Phòng thay đồ đa dạng trang phục, phụ kiện và kiểu tóc để cá nhân hóa theo sở thích.\r\n- Bản port tối ưu cho Switch: Chạy mượt trực tiếp từ thẻ SD kèm điều khiển đầy đủ trên Joy-Con và Pro Controller.",
       "icon_sha256": "85fb1900d18c2c69b829fd02b786f81bb073bcbd5b1034bda386b56522234330"
+    },
+    {
+      "game_id": "fh1-nx",
+      "name": "Forza Horizon (Xbox 360)",
+      "version": "0.2.0",
+      "updated_at": "2026-12-21T16:56:30Z",
+      "zip_size": 8971824025,
+      "uncompressed_size": 8970976393,
+      "chunk_count": 3,
+      "manifest_file_id": "1VOOHQL-ikudul2I0gMvdgIvMU5Xsjv7x",
+      "manifest_sha256": "510251cf434ec7e4e9816e02d8de96f398b977d2d2756542477eaa2c71feacb0",
+      "folder_id": "1eijfYzVh3_y2Ze1p0r7Cqysu8JIDw8j7",
+      "launch_nro": "switch/fh1-nx/fh1nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Forza Horizon\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Đua xe thế giới mở (Open-World Racing)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nForza Horizon là phần đầu tiên mở ra series đua xe lễ hội âm nhạc thế giới mở nổi tiếng lấy bối cảnh bang Colorado rực nắng. Bản port biên dịch lại từ Xbox 360 cho Nintendo Switch cho phép bạn tự do rong ruổi qua những cung đường núi, sa mạc và chinh phục hàng loạt giải đấu đỉnh cao.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở Colorado sống động: Tự do khám phá hàng trăm km đường nhựa, đường đất với chu kỳ ngày đêm chân thực.\r\n- Dàn siêu xe phong phú: Hơn trăm mẫu xe từ cổ điển đến siêu xe hiện đại kèm tùy chỉnh ngoại hình và hiệu năng.\r\n- Không khí lễ hội sôi động: Kết hợp đua xe tốc độ cao cùng các kênh radio âm nhạc đặc sắc xuyên suốt hành trình.\r\n- Bản port biên dịch native: Tái biên dịch trực tiếp mã Xbox 360 giúp chạy mượt trên phần cứng Nintendo Switch.",
+      "icon_sha256": "e762415669f35abe4aa9024183fa1a8619c453c8d9b7ed8802ef80304c67757a"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "d23169f92660a78415433eefbb1567edf458a2396cb9ec0a2260e61df9de938c",
-    "size": 2202439,
-    "updated_at": "2026-12-21T16:37:45Z",
-    "cdn_path": "icons/icons_d23169f9.zip"
+    "sha256": "70942ed0894cf23654a6439cc9c24995e35387fd11e83ea9cfb04ecfede44824",
+    "size": 2191300,
+    "updated_at": "2026-12-21T16:56:34Z",
+    "cdn_path": "icons/icons_70942ed0.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
