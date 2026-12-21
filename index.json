@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T18:06:28Z",
+  "updated_at": "2026-12-21T19:00:07Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -256,41 +256,6 @@
         }
       ],
       "description": "===========================================================\nTÊN GAME: Need for Speed: Most Wanted\nNĂM PHÁT HÀNH: 2012\nTHỂ LOẠI: Đua xe (Racing), Thế giới mở, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nĐược phát triển bởi Criterion Games – cha đẻ dòng game Burnout trứ danh, Need for Speed: Most Wanted (2012) mang đến trải nghiệm đua xe đường phố đầy tự do tại thành phố mở Fairhaven. Trò chơi lược bỏ cốt truyện truyền thống để tập trung hoàn toàn vào tốc độ, những pha va chạm nảy lửa và các màn truy đuổi cảnh sát nghẹt thở. Trên Xbox 360, tựa game ghi điểm nhờ nền đồ họa sắc nét cùng âm thanh động cơ gầm rú chân thực.\n\n[ĐIỂM NỔI BẬT]\n- Sở hữu siêu xe tự do: Hầu hết các mẫu xe đều đỗ sẵn khắp thành phố tại các điểm Jack Spots; chỉ cần tìm thấy là bạn có thể lái ngay mà không cần cày tiền mua.\n- Chinh phục danh sách Most Wanted: Tích lũy điểm Speed Points qua các cuộc đua và thử thách để khiêu chiến, đánh bại 10 tay đua sừng sỏ nhất và chiếm đoạt xe của họ.\n- Lối chơi arcade tốc độ cao: Kết hợp kỹ thuật drift mượt mà, những pha tông hạ đối thủ (Takedown) kịch tính và các cuộc vây bắt quyết liệt từ cảnh sát.\n- Hệ thống cạnh tranh Autolog 2.0: Hiển thị trực tiếp kỷ lục của bạn bè lên bản đồ và biển quảng cáo trong game, tạo động lực phá kỷ lục liên tục."
-    },
-    {
-      "game_id": "Ounce2NX_DKB",
-      "name": "Donkey Kong Bananza (Switch 2)",
-      "version": "0.1.5",
-      "updated_at": "2026-12-16T18:56:03Z",
-      "zip_size": 8629633291,
-      "uncompressed_size": 9615608130,
-      "chunk_count": 3,
-      "manifest_file_id": "19o05_XFo7sziT5Nyw-p-k6xY5W4FdElg",
-      "manifest_sha256": "1b1acfaa9431d0f62f7c7626b0aefa96ce0f7bc4a56ce801f6e847651a0cb95f",
-      "folder_id": "1-jiHVfk8BAGzI584kSKFZt8tXoSVPNSJ",
-      "launch_nro": "switch/ounce2nx/install/Donkey Kong Bananza.nsp",
-      "icon_sha256": "81d4f749f14875d4e28c71418a03991f32d7155a6a20779247ba94d0df1fd92e",
-      "screenshots": [
-        {
-          "file_id": "1KqjpUGSrkzfASKHmiOPVPor7HHwAqxuR",
-          "sha256": "5d6f0351ba70a91e5590cf3d2275ca0981c16feaf0ab9f0c4a87c039eecf0880",
-          "size": 264216,
-          "cdn_path": "media/Ounce2NX_DKB/shot_1_5d6f0351.jpg"
-        },
-        {
-          "file_id": "1Tarns6LegWitl5skhcBnUAhYsX06szfy",
-          "sha256": "7d0257b943847c28b47bbb063caac7bd75195eac539069dca55401a8fa52bf35",
-          "size": 155554,
-          "cdn_path": "media/Ounce2NX_DKB/shot_2_7d0257b9.jpg"
-        },
-        {
-          "file_id": "18PgbfCnexJZWNEWVHg0zlxVBN5QpqZNe",
-          "sha256": "999ba00aa36a88034be14fb5ef6ce523fb013d615755f58451aedb0da100506b",
-          "size": 185883,
-          "cdn_path": "media/Ounce2NX_DKB/shot_3_999ba00a.jpg"
-        }
-      ],
-      "description": "===========================================================\nTÊN GAME: Donkey Kong Bananza\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Đi cảnh 3D (3D Platformer), Hành động phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nDonkey Kong Bananza đánh dấu sự trở lại ngoạn mục của chú khỉ đột huyền thoại trong một tựa game đi cảnh 3D thế giới mở hoàn toàn mới của Nintendo. Đồng hành cùng người bạn bí ẩn, Donkey Kong dấn thân vào cuộc hành trình khám phá những tầng địa chất ngầm rộng lớn để giành lại kho báu Chuối Vàng (Banandium Gems) từ tay băng nhóm VoidCo. Với sức mạnh cơ bắp phi thường, người chơi có thể đấm xuyên qua gần như mọi bề mặt địa hình, tự do tạo lối đi riêng và khám phá vô số bí mật ẩn giấu dưới lòng đất.\n\n[ĐIỂM NỔI BẬT]\n- Môi trường phá hủy toàn diện: Đấm vỡ tường đá, đào hầm xuyên lòng đất, xé mảng địa hình để ném vào kẻ địch hoặc trượt lướt tốc độ cao qua các chướng ngại vật.\n- Thế giới ngầm đa tầng sắc màu: Khám phá hàng loạt khu vực địa chất rộng lớn với thiết kế màn chơi mở sáng tạo, nhiều câu đố và thử thách ẩn.\n- Lối chơi hành động phóng khoáng: Kết hợp nhuần nhuyễn giữa leo trèo, đập phá, lăn nhào và các đòn đánh uy lực mang lại cảm giác điều khiển cực kỳ sảng khoái.\n- Trải nghiệm trên Switch: Bản port Ounce2NX mang tựa game thế hệ mới lên máy Nintendo Switch với quy trình cài đặt trực tiếp gọn nhẹ."
     },
     {
       "game_id": "GT4-revisited",
@@ -2322,6 +2287,44 @@
       "manifest_sha256": "0a62d0f9ceb8b128acaed3b4c86ea48602babb18a33fdfb13be2efd15c6399c0",
       "folder_id": "1zgWX6fBXOq_lvmdYTaMElmM4rDbSXZpd",
       "launch_nro": "Persona 3 Reload (aa07344b).nsp"
+    },
+    {
+      "game_id": "Ounce2NX_DKB",
+      "name": "Donkey Kong Bananza (Switch 2)",
+      "version": "3.0.0",
+      "updated_at": "2026-12-21T19:00:07Z",
+      "zip_size": 9868921194,
+      "uncompressed_size": 10584486239,
+      "chunk_count": 3,
+      "manifest_file_id": "17wzxqMFAsLp9DVvgsMrXYp2N6FdjNZZA",
+      "manifest_sha256": "f87ef288e3bb37404477f528e4bd752dcd4361e41e23b7263d46e9aadd1c7e15",
+      "folder_id": "16VvErD627TXqjxGSWR1olq-LJZtEO2BO",
+      "description": "===========================================================\nTÊN GAME: Donkey Kong Bananza\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Đi cảnh 3D (3D Platformer), Hành động phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nDonkey Kong Bananza đánh dấu sự trở lại ngoạn mục của chú khỉ đột huyền thoại trong một tựa game đi cảnh 3D thế giới mở hoàn toàn mới của Nintendo. Đồng hành cùng người bạn bí ẩn, Donkey Kong dấn thân vào cuộc hành trình khám phá những tầng địa chất ngầm rộng lớn để giành lại kho báu Chuối Vàng (Banandium Gems) từ tay băng nhóm VoidCo. Với sức mạnh cơ bắp phi thường, người chơi có thể đấm xuyên qua gần như mọi bề mặt địa hình, tự do tạo lối đi riêng và khám phá vô số bí mật ẩn giấu dưới lòng đất.\n\n[ĐIỂM NỔI BẬT]\n- Môi trường phá hủy toàn diện: Đấm vỡ tường đá, đào hầm xuyên lòng đất, xé mảng địa hình để ném vào kẻ địch hoặc trượt lướt tốc độ cao qua các chướng ngại vật.\n- Thế giới ngầm đa tầng sắc màu: Khám phá hàng loạt khu vực địa chất rộng lớn với thiết kế màn chơi mở sáng tạo, nhiều câu đố và thử thách ẩn.\n- Lối chơi hành động phóng khoáng: Kết hợp nhuần nhuyễn giữa leo trèo, đập phá, lăn nhào và các đòn đánh uy lực mang lại cảm giác điều khiển cực kỳ sảng khoái.\n- Trải nghiệm trên Switch: Bản port Ounce2NX mang tựa game thế hệ mới lên máy Nintendo Switch với quy trình cài đặt trực tiếp gọn nhẹ.",
+      "icon_sha256": "81d4f749f14875d4e28c71418a03991f32d7155a6a20779247ba94d0df1fd92e",
+      "screenshots": [
+        {
+          "file_id": "1KqjpUGSrkzfASKHmiOPVPor7HHwAqxuR",
+          "sha256": "5d6f0351ba70a91e5590cf3d2275ca0981c16feaf0ab9f0c4a87c039eecf0880",
+          "size": 264216,
+          "cdn_path": "media/Ounce2NX_DKB/shot_1_5d6f0351.jpg"
+        },
+        {
+          "file_id": "1Tarns6LegWitl5skhcBnUAhYsX06szfy",
+          "sha256": "7d0257b943847c28b47bbb063caac7bd75195eac539069dca55401a8fa52bf35",
+          "size": 155554,
+          "cdn_path": "media/Ounce2NX_DKB/shot_2_7d0257b9.jpg"
+        },
+        {
+          "file_id": "18PgbfCnexJZWNEWVHg0zlxVBN5QpqZNe",
+          "sha256": "999ba00aa36a88034be14fb5ef6ce523fb013d615755f58451aedb0da100506b",
+          "size": 185883,
+          "cdn_path": "media/Ounce2NX_DKB/shot_3_999ba00a.jpg"
+        }
+      ],
+      "launch_nro": "switch/ounce2nx/install/Donkey Kong Bananza.nsp",
+      "prev_base_folders": [
+        "1-jiHVfk8BAGzI584kSKFZt8tXoSVPNSJ"
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
