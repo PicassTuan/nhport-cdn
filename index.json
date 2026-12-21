@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T05:39:11Z",
+  "updated_at": "2026-12-21T05:39:55Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2029,9 +2029,9 @@
     },
     {
       "game_id": "dw3-nx",
-      "name": "Dynasty Warriors 3 (PS2)",
+      "name": "Digimon World 3 (PS1)",
       "version": "0.6.5-p.28",
-      "updated_at": "2026-12-21T05:37:59Z",
+      "updated_at": "2026-12-21T05:39:55Z",
       "zip_size": 450062298,
       "uncompressed_size": 656673395,
       "chunk_count": 1,
