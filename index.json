@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T16:56:38Z",
+  "updated_at": "2026-12-21T16:57:29Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2234,15 +2234,30 @@
       "launch_nro": "switch/fh1-nx/fh1nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Forza Horizon\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Đua xe thế giới mở (Open-World Racing)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nForza Horizon là phần đầu tiên mở ra series đua xe lễ hội âm nhạc thế giới mở nổi tiếng lấy bối cảnh bang Colorado rực nắng. Bản port biên dịch lại từ Xbox 360 cho Nintendo Switch cho phép bạn tự do rong ruổi qua những cung đường núi, sa mạc và chinh phục hàng loạt giải đấu đỉnh cao.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở Colorado sống động: Tự do khám phá hàng trăm km đường nhựa, đường đất với chu kỳ ngày đêm chân thực.\r\n- Dàn siêu xe phong phú: Hơn trăm mẫu xe từ cổ điển đến siêu xe hiện đại kèm tùy chỉnh ngoại hình và hiệu năng.\r\n- Không khí lễ hội sôi động: Kết hợp đua xe tốc độ cao cùng các kênh radio âm nhạc đặc sắc xuyên suốt hành trình.\r\n- Bản port biên dịch native: Tái biên dịch trực tiếp mã Xbox 360 giúp chạy mượt trên phần cứng Nintendo Switch.",
       "icon_sha256": "e762415669f35abe4aa9024183fa1a8619c453c8d9b7ed8802ef80304c67757a"
+    },
+    {
+      "game_id": "sonic-unleashed-nx",
+      "name": "Sonic Unleashed (Xbox 360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-21T16:57:20Z",
+      "zip_size": 9273122835,
+      "uncompressed_size": 9988052304,
+      "chunk_count": 3,
+      "manifest_file_id": "163-Nt3MR5BuZW8uCdxDrfUMmDH2qKl0x",
+      "manifest_sha256": "b67f199f0e3c7264cedafc92b4fbc8050947dbb1525e474e181f1f981e1dba08",
+      "folder_id": "19FfWNYajv1yg_twQrBxk3THAfPGp21_7",
+      "launch_nro": "switch/UnleashedRecomp-Windows/UnleashedRecomp.nro",
+      "description": "===========================================================\r\nTÊN GAME: Sonic Unleashed\r\nNĂM PHÁT HÀNH: 2008\r\nTHỂ LOẠI: Hành động, Phiêu lưu, Tốc độ (Platformer)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSonic Unleashed (UnleashedRecomp) là bản tái biên dịch native đình đám từ phiên bản Xbox 360, đưa chú nhím xanh Sonic vào chuyến phiêu lưu vòng quanh thế giới để hàn gắn hành tinh bị chia cắt. Game nổi bật với sự kết hợp độc đáo giữa các màn chạy siêu tốc ban ngày và những trận cận chiến mạnh mẽ dưới dạng Werehog ban đêm.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hai phong cách chơi đối lập: Bứt tốc ngoạn mục qua màn chơi ban ngày và chiến đấu giải đố bằng sức mạnh Werehog vào ban đêm.\r\n- Bản tái biên dịch chất lượng cao: Xây dựng từ dự án UnleashedRecomp, mang trọn đồ họa sắc nét và đầy đủ DLC lên Switch.\r\n- Thiết kế màn chơi vòng quanh thế giới: Lấy cảm hứng từ nhiều nền văn hóa nổi tiếng với âm nhạc dàn giao hưởng cực kỳ cuốn hút.\r\n- Cài đặt gọn một chạm: Đã chuẩn hóa sẵn thư mục Switch SD và tự động tạo icon ngoài Home Menu qua NHPort.",
+      "icon_sha256": "448f8a14fc3143bba5a888c68251ebb3eb6d361ad2be69b9b636c86d35f55d9c"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "70942ed0894cf23654a6439cc9c24995e35387fd11e83ea9cfb04ecfede44824",
-    "size": 2191300,
-    "updated_at": "2026-12-21T16:56:34Z",
-    "cdn_path": "icons/icons_70942ed0.zip"
+    "sha256": "c12fd5bdf941fb5615b990596bf3ed9148c031c8da25307a1b790f6d7214ccbc",
+    "size": 2243338,
+    "updated_at": "2026-12-21T16:57:25Z",
+    "cdn_path": "icons/icons_c12fd5bd.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
