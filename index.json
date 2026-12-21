@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T05:41:14Z",
+  "updated_at": "2026-12-21T05:42:05Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2101,7 +2101,7 @@
       "game_id": "b3x-nx",
       "name": "Burnout 3: Takedown (Xbox)",
       "version": "0.2.1",
-      "updated_at": "2026-12-21T03:18:27Z",
+      "updated_at": "2026-12-21T05:42:05Z",
       "zip_size": 2018769817,
       "uncompressed_size": 2526635932,
       "chunk_count": 1,
@@ -2110,7 +2110,27 @@
       "folder_id": "1cz5MIwlCmX006-ngbR5rYFPTlt5y2MGf",
       "launch_nro": "switch/b3x/b3x.nro",
       "description": "===========================================================\nTÊN GAME: Burnout 3: Takedown (Xbox)\nNĂM PHÁT HÀNH: 2004\nTHỂ LOẠI: Đua xe, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nBurnout 3: Takedown là tượng đài đua xe arcade tốc độ cao, nơi chiến thắng không chỉ đến từ tốc độ mà còn từ những pha húc văng đối thủ ra khỏi đường đua. Với nhịp độ dồn dập, hiệu ứng va chạm mãn nhãn và chế độ Crash Mode kinh điển, trò chơi mang lại cảm giác phấn khích tột độ.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Takedown: Ép và húc văng xe đối thủ vào tường hoặc xe cộ để tích đầy thanh Boost.\n- Tốc độ xé gió: Cảm giác lái siêu nhanh với hiệu ứng rung lắc và âm thanh động cơ bùng nổ.\n- Chế độ Crash Mode: Tạo ra những vụ tai nạn dây chuyền khổng lồ để ghi điểm cao nhất.\n- Đa dạng đường đua: Chinh phục nhiều cung đường trên khắp thế giới cùng hàng loạt mẫu xe.",
-      "icon_sha256": "cdd3a12e8a37cbcf268fe5b9e37419d74f8f51a0a4ca4f058e1ce70959eb7560"
+      "icon_sha256": "cdd3a12e8a37cbcf268fe5b9e37419d74f8f51a0a4ca4f058e1ce70959eb7560",
+      "screenshots": [
+        {
+          "file_id": "19RJtDZju50RfU0f-Uv8m5wBPY96eq2RU",
+          "sha256": "2f7ca9d1575bfb079010d50fe9beab02547d73570f18f379192aa6b009bc3c21",
+          "size": 306331,
+          "cdn_path": "media/b3x-nx/shot_1_2f7ca9d1.jpg"
+        },
+        {
+          "file_id": "17q23UEztg9yxM9eB9ummB8S3VtOn2vfO",
+          "sha256": "176e39128fee5a1115b9d4fc3c6a5b631629937ff2c7b071447c4061bcc17d2e",
+          "size": 230012,
+          "cdn_path": "media/b3x-nx/shot_2_176e3912.jpg"
+        },
+        {
+          "file_id": "1n4GeEy0p0cUSNE-3t604WeLlMnaL_tgT",
+          "sha256": "1d0bee35fa6938c97f80485e307c8a86d519d34fd80d519b5a9da712032d86e7",
+          "size": 223083,
+          "cdn_path": "media/b3x-nx/shot_3_1d0bee35.jpg"
+        }
+      ]
     },
     {
       "game_id": "shaolin-recomp-nx",
