@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:10:32Z",
+  "updated_at": "2026-12-21T02:13:02Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1891,7 +1891,7 @@
       "game_id": "black-nx",
       "name": "Black (Xbox)",
       "version": "0.1.0",
-      "updated_at": "2026-12-20T20:06:52Z",
+      "updated_at": "2026-12-21T02:13:02Z",
       "zip_size": 1251030116,
       "uncompressed_size": 1715125350,
       "chunk_count": 1,
@@ -1900,7 +1900,27 @@
       "folder_id": "1BEW965ZfL7J9HhV4wYVJLLaPNfNPXVMG",
       "launch_nro": "switch/black/black.nro",
       "description": "===========================================================\nTÊN GAME: Black (Xbox)\nNĂM PHÁT HÀNH: 2006\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nBlack là tựa game bắn súng góc nhìn thứ nhất nổi tiếng của Criterion Games, được biết đến với hiệu ứng cháy nổ hoành tráng và môi trường có thể phá hủy gần như hoàn toàn. Trong vai đặc vụ Jack Kellar, người chơi thực hiện các nhiệm vụ đột kích khốc liệt tại Đông Âu.\n\n[ĐIỂM NỔI BẬT]\n- Hiệu ứng cháy nổ đỉnh cao: Sức công phá mạnh mẽ, khói bụi và mảnh vỡ bay khắp chiến trường.\n- Môi trường phá hủy: Bắn xuyên tường, phá hủy công trình và vật cản để tạo lợi thế chiến thuật.\n- Kho vũ khí uy lực: Đa dạng súng trường, shotgun, súng phóng lựu với âm thanh cực kỳ đã tai.\n- Nhịp độ hành động dồn dập: Các màn đọ súng liên tục, căng thẳng từ đầu đến cuối.",
-      "icon_sha256": "d82ae21261de131c595fd47cd444d568f4cd0bdac6808003e720b5e438c9ca61"
+      "icon_sha256": "d82ae21261de131c595fd47cd444d568f4cd0bdac6808003e720b5e438c9ca61",
+      "screenshots": [
+        {
+          "file_id": "1TF5yQeNSXntN5jpo976fTCJjIaeoPhZ8",
+          "sha256": "018e800c62752fbe797900cedfb03939a2b83074063d3ca1fd8f4772cee5291b",
+          "size": 408418,
+          "cdn_path": "media/black-nx/shot_1_018e800c.jpg"
+        },
+        {
+          "file_id": "1BfFcVhvAVwBgHLw4rnI1Q_CcmNJAZep4",
+          "sha256": "d7bbdd870bd4b6c82123ddef5030baa6a4efc432ffd29c879661fba6c8d8e528",
+          "size": 205938,
+          "cdn_path": "media/black-nx/shot_2_d7bbdd87.jpg"
+        },
+        {
+          "file_id": "1wAlrmPoC8RrGQ-4WGm4I77ALjNutvXbx",
+          "sha256": "e8948dde30ccf65d93564a537eff0cf876301eb72371680550c63b27ad6f5287",
+          "size": 135527,
+          "cdn_path": "media/black-nx/shot_3_e8948dde.jpg"
+        }
+      ]
     },
     {
       "game_id": "dantes-inferno-nx",
