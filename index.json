@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T01:59:59Z",
+  "updated_at": "2026-12-21T02:10:32Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1941,7 +1941,7 @@
       "game_id": "nfsmw2005-nx",
       "name": "Need For Speed Most Wanted 2005 (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-20T20:21:52Z",
+      "updated_at": "2026-12-21T02:10:32Z",
       "zip_size": 5703689014,
       "uncompressed_size": 7189682811,
       "chunk_count": 2,
@@ -1950,7 +1950,27 @@
       "folder_id": "1wJuj_2rMwAqaxfYpI5ZdHC3tnnEXe9Ri",
       "launch_nro": "switch/nfsmw-nx/nfsmw-nx.nro",
       "description": "===========================================================\nTÊN GAME: Need For Speed Most Wanted 2005 (Xbox 360)\nNĂM PHÁT HÀNH: 2005\nTHỂ LOẠI: Đua xe, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nNeed For Speed Most Wanted 2005 là tượng đài đua xe đường phố đưa người chơi vào cuộc đua lật đổ danh sách Blacklist 15 tay đua khét tiếng nhất thành phố Rockport. Kết hợp giữa những màn rượt đuổi nghẹt thở với cảnh sát và độ xe tự do, đây là một trong những phần hay nhất lịch sử dòng game.\n\n[ĐIỂM NỔI BẬT]\n- Danh sách Blacklist 15: Đánh bại từng đối thủ trùm để leo hạng và giành lại chiếc BMW M3 GTR.\n- Rượt đuổi cảnh sát kịch tính: Hệ thống truy nã nhiều cấp độ với hàng rào gai, xe bọc thép và trực thăng.\n- Thành phố thế giới mở: Tự do khám phá Rockport, tìm điểm phá hủy để cắt đuôi cảnh sát.\n- Độ xe chuyên sâu: Tùy chỉnh động cơ, ngoại hình và hiệu năng cho hàng loạt siêu xe danh tiếng.",
-      "icon_sha256": "dcbb182e223b39a33445417df1c8f0e8f2e5e9ab9ca0d10b258f394e594c35d9"
+      "icon_sha256": "dcbb182e223b39a33445417df1c8f0e8f2e5e9ab9ca0d10b258f394e594c35d9",
+      "screenshots": [
+        {
+          "file_id": "1PrAEsqfDb0jNVjn0w4lqie04oCPuk9qc",
+          "sha256": "5b517bea08252702437d28110a27097fe6e33fbecddee927100e7a6d3ce47f9b",
+          "size": 324077,
+          "cdn_path": "media/nfsmw2005-nx/shot_1_5b517bea.jpg"
+        },
+        {
+          "file_id": "1DC3JTQkoCVUJpoSeymFIS7oxI4o4ytGv",
+          "sha256": "b43beb32215c229a7f45d0f5ade699b61cfbe28363c2230a2f8dec53b6cd9b73",
+          "size": 204155,
+          "cdn_path": "media/nfsmw2005-nx/shot_2_b43beb32.jpg"
+        },
+        {
+          "file_id": "1UkpVBk2LwXLOkZWvefYRwxffW8IlnyOp",
+          "sha256": "4e61533cbfc679d5cfc34ed9545681831ba56ebb39638a1c0e28a32e6da4c738",
+          "size": 208201,
+          "cdn_path": "media/nfsmw2005-nx/shot_3_4e61533c.jpg"
+        }
+      ]
     },
     {
       "game_id": "nfscarbon-nx",
