@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T03:27:33Z",
+  "updated_at": "2026-12-21T03:29:52Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2086,15 +2086,30 @@
       "launch_nro": "switch/shaolin-recomp/ShaolinMonksRecomp.nro",
       "description": "===========================================================\nTÊN GAME: Mortal Kombat: Shaolin Monks (Xbox)\nNĂM PHÁT HÀNH: 2005\nTHỂ LOẠI: Hành động, Chặt chém, Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nMortal Kombat: Shaolin Monks là phần ngoại truyện hành động phiêu lưu xuất sắc của dòng game Mortal Kombat, theo chân hai võ sư Thiếu Lâm Liu Kang và Kung Lao trên hành trình ngăn chặn âm mưu của Shang Tsung tại Outworld. Trò chơi kết hợp mượt mà giữa chiến đấu combo đã tay, giải đố và các pha Fatality đẫm máu.\n\n[ĐIỂM NỔI BẬT]\n- Lối chơi Beat 'em up: Chiến đấu đa hướng với chuỗi combo liên hoàn và đòn kết liễu Fatality.\n- Chơi đơn hoặc Co-op: Lựa chọn Liu Kang hoặc Kung Lao với bộ kỹ năng đặc trưng riêng.\n- Đấu trùm kinh điển: Chạm trán Baraka, Goro, Reptile, Scorpion và Shao Kahn.\n- Môi trường tương tác: Tận dụng bẫy gai, dung nham và vật thể xung quanh để tiêu diệt kẻ thù.",
       "icon_sha256": "e76ed24a1b7be346a17c449975bc17fecab0dbf1ddc35623b7f84fc156f799aa"
+    },
+    {
+      "game_id": "prototype2-nx",
+      "name": "Prototype 2 (Xbox 360)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-21T03:29:43Z",
+      "zip_size": 7330053381,
+      "uncompressed_size": 7979047839,
+      "chunk_count": 2,
+      "manifest_file_id": "1kRJ9EtgdfOAOpOQE8M9hEIDkpCPrjl0c",
+      "manifest_sha256": "148259c8324fb32c81a6892b4b57b849adee6371dbecbe27ce4b5a9b998a8b22",
+      "folder_id": "1_tAthshszjOoy8c9THYNADKtBwL4PBJd",
+      "launch_nro": "switch/Prototype2/prototype2.nro",
+      "description": "===========================================================\nTÊN GAME: Prototype 2 (Xbox 360)\nNĂM PHÁT HÀNH: 2012\nTHỂ LOẠI: Hành động, Thế giới mở, Khoa học viễn tưởng\n===========================================================\n\n[GIỚI THIỆU]\nPrototype 2 đưa người chơi vào vai trung sĩ James Heller mang mối thù sâu sắc với Alex Mercer giữa thành phố New York đang bị dịch bệnh Blacklight tàn phá. Sở hữu sức mạnh biến hình siêu phàm, bạn có thể hóa vũ khí sinh học, bay nhảy trên các tòa nhà chọc trời và càn quét cả đội quân thiết giáp.\n\n[ĐIỂM NỔI BẬT]\n- Sức mạnh biến hình: Biến tay thành lưỡi kiếm, móng vuốt, roi gân hay búa tạ khổng lồ.\n- Di chuyển tự do: Chạy dọc tường nhà cao tầng, lướt trên không trung và tung đòn từ trên cao.\n- Hấp thụ mục tiêu: Thôn tính kẻ địch để hồi máu, cải trang xâm nhập căn cứ quân sự.\n- Chiến trường hỗn loạn: Đối đầu cả quái vật đột biến lẫn lực lượng Blackwatch trang bị tận răng.",
+      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "68b1640883c143dffef0f2f3a23c92b45e638173db0af4cf5149706734838c92",
-    "size": 2084017,
-    "updated_at": "2026-12-21T03:27:25Z",
-    "cdn_path": "icons/icons_68b16408.zip"
+    "sha256": "ccd0993bc66fec2a0e3a6449ed073b962f6b948f2b1def6c93766d20c4e1055f",
+    "size": 2090773,
+    "updated_at": "2026-12-21T03:29:48Z",
+    "cdn_path": "icons/icons_ccd0993b.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
