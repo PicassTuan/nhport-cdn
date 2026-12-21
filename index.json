@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T01:59:03Z",
+  "updated_at": "2026-12-21T01:59:59Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1956,7 +1956,7 @@
       "game_id": "nfscarbon-nx",
       "name": "Need For Speed Carbon (Xbox 360)",
       "version": "0.1.0-beta.5",
-      "updated_at": "2026-12-20T20:27:53Z",
+      "updated_at": "2026-12-21T01:59:59Z",
       "zip_size": 4787906583,
       "uncompressed_size": 5802167051,
       "chunk_count": 2,
@@ -1965,16 +1965,36 @@
       "folder_id": "1GNIkoQRMLRpX285hOI4JSL0XPCVFQLUG",
       "launch_nro": "switch/nfscarbon/nfscarbon.nro",
       "description": "===========================================================\nTÊN GAME: Need For Speed Carbon (Xbox 360)\nNĂM PHÁT HÀNH: 2006\nTHỂ LOẠI: Đua xe, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nNeed For Speed Carbon tiếp nối câu chuyện của bản Most Wanted, đưa người chơi trở về thành phố Palmont vào ban đêm để tranh giành lãnh thổ với các băng nhóm đua xe đối địch. Trò chơi nổi bật với những màn đua đèo Canyon Duel sinh tử, hệ thống đồng đội hỗ trợ và công nghệ độ xe Autosculpt.\n\n[ĐIỂM NỔI BẬT]\n- Đua đèo Canyon Duel: Những màn so kè nghẹt thở trên vách núi chỉ cần một sai lầm là rơi vực.\n- Tranh giành lãnh thổ: Chia thành phố thành nhiều khu vực do các băng nhóm kiểm soát.\n- Hệ thống đồng đội (Crew): Tuyển chọn thành viên hỗ trợ chắn đường, dẫn tốc hoặc tìm đường tắt.\n- Độ xe Autosculpt: Tùy biến hình dáng bodykit, mâm xe và phụ kiện theo ý thích từng milimet.",
-      "icon_sha256": "ca46315e316015882dc4d6812fd85e7a2c8141c23a8ded65fd387b917b3a5e2a"
+      "icon_sha256": "4badd8cbf491619f32839bd620fc2c1d337a34dd56a71c83d2be2f89ad4f0b41",
+      "screenshots": [
+        {
+          "file_id": "1JtP67pTGMU4yvVgsM-fJfzDOh_FKw-LX",
+          "sha256": "381f9cd7d8c131f0d314414153f3c2937e061d0a23418938134df9ea461531d7",
+          "size": 368191,
+          "cdn_path": "media/nfscarbon-nx/shot_1_381f9cd7.jpg"
+        },
+        {
+          "file_id": "1wSMpX9rBdFsGawV3pn-x6JDDFgLlonVO",
+          "sha256": "68893d8534e2c3cf2c6677f32ad4894a009b306c2cc5e92ef2afc074986523dc",
+          "size": 208439,
+          "cdn_path": "media/nfscarbon-nx/shot_2_68893d85.jpg"
+        },
+        {
+          "file_id": "1XJW-5coCczaUtelCieV9D7GOsUmBRd8m",
+          "sha256": "b0a8bb2f1a8d2f3b3f187674095e74c23e73aacf96fb1cc3aa08f5b0f49fea69",
+          "size": 178417,
+          "cdn_path": "media/nfscarbon-nx/shot_3_b0a8bb2f.jpg"
+        }
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "69989841aa2dbe11cd875e1d2c6cf10124f8c703ddbaae0d100ee72c4c41b334",
-    "size": 1923551,
-    "updated_at": "2026-12-21T01:58:59Z",
-    "cdn_path": "icons/icons_69989841.zip"
+    "sha256": "db6195f195617cc21ad99c0871415d8be455a34c7f3088170f4596e72efd6ea9",
+    "size": 1955184,
+    "updated_at": "2026-12-21T01:59:56Z",
+    "cdn_path": "icons/icons_db6195f1.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
