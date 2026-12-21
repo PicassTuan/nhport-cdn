@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T16:57:29Z",
+  "updated_at": "2026-12-21T17:16:45Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2239,7 +2239,7 @@
       "game_id": "sonic-unleashed-nx",
       "name": "Sonic Unleashed (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-21T16:57:20Z",
+      "updated_at": "2026-12-21T17:16:45Z",
       "zip_size": 9273122835,
       "uncompressed_size": 9988052304,
       "chunk_count": 3,
@@ -2248,16 +2248,36 @@
       "folder_id": "19FfWNYajv1yg_twQrBxk3THAfPGp21_7",
       "launch_nro": "switch/UnleashedRecomp-Windows/UnleashedRecomp.nro",
       "description": "===========================================================\r\nTÊN GAME: Sonic Unleashed\r\nNĂM PHÁT HÀNH: 2008\r\nTHỂ LOẠI: Hành động, Phiêu lưu, Tốc độ (Platformer)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSonic Unleashed (UnleashedRecomp) là bản tái biên dịch native đình đám từ phiên bản Xbox 360, đưa chú nhím xanh Sonic vào chuyến phiêu lưu vòng quanh thế giới để hàn gắn hành tinh bị chia cắt. Game nổi bật với sự kết hợp độc đáo giữa các màn chạy siêu tốc ban ngày và những trận cận chiến mạnh mẽ dưới dạng Werehog ban đêm.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hai phong cách chơi đối lập: Bứt tốc ngoạn mục qua màn chơi ban ngày và chiến đấu giải đố bằng sức mạnh Werehog vào ban đêm.\r\n- Bản tái biên dịch chất lượng cao: Xây dựng từ dự án UnleashedRecomp, mang trọn đồ họa sắc nét và đầy đủ DLC lên Switch.\r\n- Thiết kế màn chơi vòng quanh thế giới: Lấy cảm hứng từ nhiều nền văn hóa nổi tiếng với âm nhạc dàn giao hưởng cực kỳ cuốn hút.\r\n- Cài đặt gọn một chạm: Đã chuẩn hóa sẵn thư mục Switch SD và tự động tạo icon ngoài Home Menu qua NHPort.",
-      "icon_sha256": "448f8a14fc3143bba5a888c68251ebb3eb6d361ad2be69b9b636c86d35f55d9c"
+      "icon_sha256": "6316f719454fae68023f253a4f2b3109f6ad11addc14e942bd94ed6d0f371946",
+      "screenshots": [
+        {
+          "file_id": "1mbX1mcVuRNoTR6r3uivJTDa6s0ukRhKo",
+          "sha256": "3c4366371918e30cc7d968edfc1d3740bb7e4dc25a10a4c4839edbb600223257",
+          "size": 284365,
+          "cdn_path": "media/sonic-unleashed-nx/shot_1_3c436637.jpg"
+        },
+        {
+          "file_id": "18CFa-Z6wL0iT3zZQrRjUZ8yw3KyOD_A4",
+          "sha256": "8678aefe831de57e72f3f52f0d40277c0f81fad66dd16eba33f1ada007856ae9",
+          "size": 219321,
+          "cdn_path": "media/sonic-unleashed-nx/shot_2_8678aefe.jpg"
+        },
+        {
+          "file_id": "16V4TiwFJnrVPF3FXGvLc5bpiQNydE-Qw",
+          "sha256": "2b5d70f1244a363f4979c603e04323db32f2295e08dbe3df7c4b2400d06d18e8",
+          "size": 240887,
+          "cdn_path": "media/sonic-unleashed-nx/shot_3_2b5d70f1.jpg"
+        }
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "c12fd5bdf941fb5615b990596bf3ed9148c031c8da25307a1b790f6d7214ccbc",
-    "size": 2243338,
-    "updated_at": "2026-12-21T16:57:25Z",
-    "cdn_path": "icons/icons_c12fd5bd.zip"
+    "sha256": "4f0c25bb196d9921b79257323813d51acac945c80fd9a800ee73ec69fa83eed1",
+    "size": 2235375,
+    "updated_at": "2026-12-21T17:16:40Z",
+    "cdn_path": "icons/icons_4f0c25bb.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
