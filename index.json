@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T05:42:05Z",
+  "updated_at": "2026-12-21T05:58:43Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2201,15 +2201,30 @@
           "cdn_path": "media/prototype2-nx/shot_3_a1e44a5a.jpg"
         }
       ]
+    },
+    {
+      "game_id": "devilmc-nx",
+      "name": "Devil May Cry 4 (Xbox 360)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-21T05:58:33Z",
+      "zip_size": 6926336603,
+      "uncompressed_size": 7102511925,
+      "chunk_count": 2,
+      "manifest_file_id": "1fzpWBDEMh4JLRZRyrLKulP6WHBySphVR",
+      "manifest_sha256": "5aff67c0d89f5876843a24185a568493125936cb137ecb8249d9f73334ea58a0",
+      "folder_id": "1vYutd1M_9vpi_CTdf4v5CjEKOs7JSDLX",
+      "launch_nro": "switch/devilmc-nx/devilmc-nx.nro",
+      "description": "===========================================================\nTÊN GAME: Devil May Cry 4 (Xbox 360)\nNĂM PHÁT HÀNH: 2008\nTHỂ LOẠI: Hành động, Chặt chém\n===========================================================\n\n[GIỚI THIỆU]\nDevil May Cry 4 đưa người chơi theo chân thợ săn quỷ trẻ tuổi Nero với cánh tay quỷ Devil Bringer đầy uy lực cùng huyền thoại Dante trong cuộc chiến chống lại giáo đoàn Order of the Sword. Trò chơi nổi bật với hệ thống combo tốc độ cao, những màn đấu trùm hoành tráng và phong cách hành động sành điệu đặc trưng.\n\n[ĐIỂM NỔI BẬT]\n- Hai nhân vật điều khiển: Trải nghiệm lối chơi mạnh mẽ của Nero và phong cách đa dạng của Dante.\n- Cánh tay Devil Bringer: Kéo kẻ địch từ xa, quật ngã và tung chiêu kết liễu đẹp mắt.\n- Hệ thống chấm điểm Style: Khuyến khích kết hợp đòn đánh liên hoàn không lặp lại để đạt hạng SSS.\n- Đấu trùm mãn nhãn: Đối đầu những con quỷ khổng lồ với thiết kế ấn tượng và nhịp độ dồn dập.",
+      "icon_sha256": "0c20b8339de46165051365fede79dde5cc19bf1bec074af1141a94f0d0db5b59"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "4267fc7b87d06c9f9223335e6ccf28665b5c4d52883c7b619c0976bfec7df683",
-    "size": 2125035,
-    "updated_at": "2026-12-21T05:39:07Z",
-    "cdn_path": "icons/icons_4267fc7b.zip"
+    "sha256": "2ea97670977d743e2839b624c64f7a2ce0623ec06d2d4a56e6e391173f5eacb4",
+    "size": 2137631,
+    "updated_at": "2026-12-21T05:58:38Z",
+    "cdn_path": "icons/icons_2ea97670.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
