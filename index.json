@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T15:51:09Z",
+  "updated_at": "2026-12-21T16:37:29Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2098,41 +2098,6 @@
       ]
     },
     {
-      "game_id": "b3x-nx",
-      "name": "Burnout 3: Takedown (Xbox)",
-      "version": "0.2.1",
-      "updated_at": "2026-12-21T05:42:05Z",
-      "zip_size": 2018769817,
-      "uncompressed_size": 2526635932,
-      "chunk_count": 1,
-      "manifest_file_id": "1Atytwa9diUG7POJsFJ4nnzVUpn9RJ9Wq",
-      "manifest_sha256": "83244b2e02a0750432a38f90ff936054399754d0ad99e714efa38949bcd98f4d",
-      "folder_id": "1cz5MIwlCmX006-ngbR5rYFPTlt5y2MGf",
-      "launch_nro": "switch/b3x/b3x.nro",
-      "description": "===========================================================\nTÊN GAME: Burnout 3: Takedown (Xbox)\nNĂM PHÁT HÀNH: 2004\nTHỂ LOẠI: Đua xe, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nBurnout 3: Takedown là tượng đài đua xe arcade tốc độ cao, nơi chiến thắng không chỉ đến từ tốc độ mà còn từ những pha húc văng đối thủ ra khỏi đường đua. Với nhịp độ dồn dập, hiệu ứng va chạm mãn nhãn và chế độ Crash Mode kinh điển, trò chơi mang lại cảm giác phấn khích tột độ.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Takedown: Ép và húc văng xe đối thủ vào tường hoặc xe cộ để tích đầy thanh Boost.\n- Tốc độ xé gió: Cảm giác lái siêu nhanh với hiệu ứng rung lắc và âm thanh động cơ bùng nổ.\n- Chế độ Crash Mode: Tạo ra những vụ tai nạn dây chuyền khổng lồ để ghi điểm cao nhất.\n- Đa dạng đường đua: Chinh phục nhiều cung đường trên khắp thế giới cùng hàng loạt mẫu xe.",
-      "icon_sha256": "cdd3a12e8a37cbcf268fe5b9e37419d74f8f51a0a4ca4f058e1ce70959eb7560",
-      "screenshots": [
-        {
-          "file_id": "19RJtDZju50RfU0f-Uv8m5wBPY96eq2RU",
-          "sha256": "2f7ca9d1575bfb079010d50fe9beab02547d73570f18f379192aa6b009bc3c21",
-          "size": 306331,
-          "cdn_path": "media/b3x-nx/shot_1_2f7ca9d1.jpg"
-        },
-        {
-          "file_id": "17q23UEztg9yxM9eB9ummB8S3VtOn2vfO",
-          "sha256": "176e39128fee5a1115b9d4fc3c6a5b631629937ff2c7b071447c4061bcc17d2e",
-          "size": 230012,
-          "cdn_path": "media/b3x-nx/shot_2_176e3912.jpg"
-        },
-        {
-          "file_id": "1n4GeEy0p0cUSNE-3t604WeLlMnaL_tgT",
-          "sha256": "1d0bee35fa6938c97f80485e307c8a86d519d34fd80d519b5a9da712032d86e7",
-          "size": 223083,
-          "cdn_path": "media/b3x-nx/shot_3_1d0bee35.jpg"
-        }
-      ]
-    },
-    {
       "game_id": "shaolin-recomp-nx",
       "name": "Mortal Kombat: Shaolin Monks (Xbox)",
       "version": "0.2.0-arm64",
@@ -2235,6 +2200,44 @@
           "size": 365234,
           "cdn_path": "media/devilmc-nx/shot_3_9ac11ead.jpg"
         }
+      ]
+    },
+    {
+      "game_id": "b3x-nx",
+      "name": "Burnout 3: Takedown (Xbox)",
+      "version": "0.2.2",
+      "updated_at": "2026-12-21T16:37:29Z",
+      "zip_size": 2018769817,
+      "uncompressed_size": 2526635932,
+      "chunk_count": 1,
+      "manifest_file_id": "1WCS6HCgrExhYCOkhozj-Ef8R0M9F79dx",
+      "manifest_sha256": "764378630366a7791d672139a0b729d05861597c384a105919ef1c288b72f8e8",
+      "folder_id": "10iUG6AzuO9f6hEgyVqYh3G0mO_j9rg44",
+      "description": "===========================================================\r\nTÊN GAME: Burnout 3: Takedown\r\nNĂM PHÁT HÀNH: 2004\r\nTHỂ LOẠI: Đua xe hành động (Arcade Racing)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nBurnout 3: Takedown là huyền thoại đua xe đường phố tốc độ cao nơi chiến thắng không chỉ đến từ tốc độ mà còn từ những pha va chạm nảy lửa hất văng đối thủ. Phiên bản biên dịch lại từ Xbox gốc mang cảm giác lái phấn khích cùng chế độ Crash kinh điển lên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cơ chế Takedown kịch tính: Đẩy đối thủ vào tường chắn hoặc xe lưu thông để nạp đầy thanh Boost tăng tốc tức thì.\r\n- Chế độ Crash gây nghiện: Lao thẳng vào các giao lộ đông đúc tạo chuỗi va chạm liên hoàn đạt điểm phá hủy tối đa.\r\n- Bản đồ đa dạng toàn cầu: Đường đua trải dài từ Mỹ, Châu Âu đến Châu Á với mật độ giao thông dày đặc.\r\n- Cập nhật v0.2.2: Cải thiện độ ổn định và hiệu năng khung hình mượt mà hơn trên Nintendo Switch.",
+      "icon_sha256": "cdd3a12e8a37cbcf268fe5b9e37419d74f8f51a0a4ca4f058e1ce70959eb7560",
+      "screenshots": [
+        {
+          "file_id": "19RJtDZju50RfU0f-Uv8m5wBPY96eq2RU",
+          "sha256": "2f7ca9d1575bfb079010d50fe9beab02547d73570f18f379192aa6b009bc3c21",
+          "size": 306331,
+          "cdn_path": "media/b3x-nx/shot_1_2f7ca9d1.jpg"
+        },
+        {
+          "file_id": "17q23UEztg9yxM9eB9ummB8S3VtOn2vfO",
+          "sha256": "176e39128fee5a1115b9d4fc3c6a5b631629937ff2c7b071447c4061bcc17d2e",
+          "size": 230012,
+          "cdn_path": "media/b3x-nx/shot_2_176e3912.jpg"
+        },
+        {
+          "file_id": "1n4GeEy0p0cUSNE-3t604WeLlMnaL_tgT",
+          "sha256": "1d0bee35fa6938c97f80485e307c8a86d519d34fd80d519b5a9da712032d86e7",
+          "size": 223083,
+          "cdn_path": "media/b3x-nx/shot_3_1d0bee35.jpg"
+        }
+      ],
+      "launch_nro": "switch/b3x/b3x.nro",
+      "prev_base_folders": [
+        "1cz5MIwlCmX006-ngbR5rYFPTlt5y2MGf"
       ]
     }
   ],
