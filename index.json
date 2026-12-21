@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T05:39:55Z",
+  "updated_at": "2026-12-21T05:40:25Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2031,7 +2031,7 @@
       "game_id": "dw3-nx",
       "name": "Digimon World 3 (PS1)",
       "version": "0.6.5-p.28",
-      "updated_at": "2026-12-21T05:39:55Z",
+      "updated_at": "2026-12-21T05:40:25Z",
       "zip_size": 450062298,
       "uncompressed_size": 656673395,
       "chunk_count": 1,
@@ -2039,7 +2039,7 @@
       "manifest_sha256": "627c1422c8e0c6be44fe733e945a8e3af3870bf946e80ead498302c9ae58313c",
       "folder_id": "1m9JZ269quisQcCokyt2x6W-b6o6L1GDD",
       "launch_nro": "switch/dw3-switch.nro",
-      "description": "===========================================================\nTÊN GAME: Dynasty Warriors 3 (PS2)\nNĂM PHÁT HÀNH: 2001\nTHỂ LOẠI: Hành động, Chặt chém, Chiến thuật\n===========================================================\n\n[GIỚI THIỆU]\nDynasty Warriors 3 (Tam Quốc Chí 3) đưa người chơi vào những chiến trường rộng lớn thời Tam Quốc với lối chơi chặt chém \"một chọi một ngàn\" kinh điển. Hóa thân thành các danh tướng lừng danh như Triệu Vân, Quan Vũ, Lữ Bố, bạn sẽ tung hoành giữa hàng vạn binh lính để xoay chuyển cục diện trận đánh.\n\n[ĐIỂM NỔI BẬT]\n- Chiến trường Tam Quốc: Tái hiện các trận đánh lịch sử như Quan Độ, Xích Bích, Hợp Phì.\n- Dàn danh tướng đồ sộ: Hơn 40 nhân vật thuộc 3 phe Ngụy - Thục - Ngô với bộ chiêu thức riêng.\n- Tuyệt kỹ Musou: Tung đòn tấn công uy lực càn quét hàng loạt kẻ địch cùng lúc.\n- Nâng cấp vũ khí: Sưu tầm vũ khí cấp cao và trang bị ngọc bổ trợ sức mạnh.",
+      "description": "===========================================================\nDIGIMON WORLD 3\nNăm phát hành: 2002\nThể loại: Nhập vai (JRPG), Thuần hóa quái vật\n===========================================================\n\n[GIỚI THIỆU]\nDigimon World 3 (còn được biết đến với tên gọi Digimon World 2003 tại thị trường châu Âu) là tựa game nhập vai theo lượt kinh điển trên hệ máy PlayStation 1. Trò chơi theo chân Junior cùng nhóm bạn khi họ đăng nhập vào tựa game thực tế ảo \"Digimon Online\". Một sự cố tấn công mạng bất ngờ đã nhốt toàn bộ người chơi bên trong thế giới số, buộc Junior phải đồng hành cùng bộ ba Digimon khởi đầu để chiến đấu, giải cứu bạn bè và lật tẩy âm mưu của tổ chức khủng bố A.o.A. Khác với lối chơi mô phỏng nuôi thú của phần đầu tiên, game chuyển hẳn sang phong cách JRPG truyền thống với góc nhìn isometric, khám phá bản đồ rộng lớn và hệ thống chiến đấu 1 chọi 1 đầy chiến thuật.\n\n[ĐIỂM NỔI BẬT]\n• Hệ thống tiến hóa đa nhánh: Mỗi Digimon có thể mở khóa và chuyển đổi linh hoạt giữa nhiều hình thái tiến hóa (Champion, Ultimate, Mega) ngay trong trận đấu, kết hợp cùng cơ chế DNA Digivolution và Blast Evolution uy lực.\n• Tổ đội 3 Digimon chiến thuật: Người chơi huấn luyện tối đa 3 Digimon chính, tự do hoán đổi vị trí trong giao tranh để khắc chế hệ nguyên tố và tối ưu hóa kỹ năng kế thừa.\n• Mini-game đấu bài hấp dẫn: Tích hợp chế độ Card Battle với hơn 300 lá bài sưu tầm, cho phép thách đấu các NPC trên khắp thế giới số để giành danh hiệu và phần thưởng hiếm.",
       "icon_sha256": "7b7ded3611caf0522a9a8e0c3ca78fe8df0ade0edd4a2c146081f6b36bf101e0",
       "screenshots": [
         {
