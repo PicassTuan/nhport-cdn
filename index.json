@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:13:02Z",
+  "updated_at": "2026-12-21T03:15:07Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2026,15 +2026,30 @@
           "cdn_path": "media/nfscarbon-nx/shot_3_b0a8bb2f.jpg"
         }
       ]
+    },
+    {
+      "game_id": "dw3-nx",
+      "name": "Dynasty Warriors 3 (PS2)",
+      "version": "0.6.5-p.28",
+      "updated_at": "2026-12-21T03:14:58Z",
+      "zip_size": 450062298,
+      "uncompressed_size": 656673395,
+      "chunk_count": 1,
+      "manifest_file_id": "10lmHu1LOeRxBNmHDXTW1-Lxr0JlxRubv",
+      "manifest_sha256": "627c1422c8e0c6be44fe733e945a8e3af3870bf946e80ead498302c9ae58313c",
+      "folder_id": "1m9JZ269quisQcCokyt2x6W-b6o6L1GDD",
+      "launch_nro": "switch/dw3-switch.nro",
+      "description": "===========================================================\nTÊN GAME: Dynasty Warriors 3 (PS2)\nNĂM PHÁT HÀNH: 2001\nTHỂ LOẠI: Hành động, Chặt chém, Chiến thuật\n===========================================================\n\n[GIỚI THIỆU]\nDynasty Warriors 3 (Tam Quốc Chí 3) đưa người chơi vào những chiến trường rộng lớn thời Tam Quốc với lối chơi chặt chém \"một chọi một ngàn\" kinh điển. Hóa thân thành các danh tướng lừng danh như Triệu Vân, Quan Vũ, Lữ Bố, bạn sẽ tung hoành giữa hàng vạn binh lính để xoay chuyển cục diện trận đánh.\n\n[ĐIỂM NỔI BẬT]\n- Chiến trường Tam Quốc: Tái hiện các trận đánh lịch sử như Quan Độ, Xích Bích, Hợp Phì.\n- Dàn danh tướng đồ sộ: Hơn 40 nhân vật thuộc 3 phe Ngụy - Thục - Ngô với bộ chiêu thức riêng.\n- Tuyệt kỹ Musou: Tung đòn tấn công uy lực càn quét hàng loạt kẻ địch cùng lúc.\n- Nâng cấp vũ khí: Sưu tầm vũ khí cấp cao và trang bị ngọc bổ trợ sức mạnh.",
+      "icon_sha256": "a6a43243c38dfc2f00ff03b785fa0220d28f8643ad2453c691fff24eccedf223"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "db6195f195617cc21ad99c0871415d8be455a34c7f3088170f4596e72efd6ea9",
-    "size": 1955184,
-    "updated_at": "2026-12-21T01:59:56Z",
-    "cdn_path": "icons/icons_db6195f1.zip"
+    "sha256": "fb2ea0579a22ee873e38643616e09581026953379abd53abb0c339aebc56aef8",
+    "size": 2014699,
+    "updated_at": "2026-12-21T03:15:02Z",
+    "cdn_path": "icons/icons_fb2ea057.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
