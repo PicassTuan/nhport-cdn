@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T05:35:48Z",
+  "updated_at": "2026-12-21T05:37:59Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2031,7 +2031,7 @@
       "game_id": "dw3-nx",
       "name": "Dynasty Warriors 3 (PS2)",
       "version": "0.6.5-p.28",
-      "updated_at": "2026-12-21T03:14:58Z",
+      "updated_at": "2026-12-21T05:37:59Z",
       "zip_size": 450062298,
       "uncompressed_size": 656673395,
       "chunk_count": 1,
@@ -2040,7 +2040,27 @@
       "folder_id": "1m9JZ269quisQcCokyt2x6W-b6o6L1GDD",
       "launch_nro": "switch/dw3-switch.nro",
       "description": "===========================================================\nTÊN GAME: Dynasty Warriors 3 (PS2)\nNĂM PHÁT HÀNH: 2001\nTHỂ LOẠI: Hành động, Chặt chém, Chiến thuật\n===========================================================\n\n[GIỚI THIỆU]\nDynasty Warriors 3 (Tam Quốc Chí 3) đưa người chơi vào những chiến trường rộng lớn thời Tam Quốc với lối chơi chặt chém \"một chọi một ngàn\" kinh điển. Hóa thân thành các danh tướng lừng danh như Triệu Vân, Quan Vũ, Lữ Bố, bạn sẽ tung hoành giữa hàng vạn binh lính để xoay chuyển cục diện trận đánh.\n\n[ĐIỂM NỔI BẬT]\n- Chiến trường Tam Quốc: Tái hiện các trận đánh lịch sử như Quan Độ, Xích Bích, Hợp Phì.\n- Dàn danh tướng đồ sộ: Hơn 40 nhân vật thuộc 3 phe Ngụy - Thục - Ngô với bộ chiêu thức riêng.\n- Tuyệt kỹ Musou: Tung đòn tấn công uy lực càn quét hàng loạt kẻ địch cùng lúc.\n- Nâng cấp vũ khí: Sưu tầm vũ khí cấp cao và trang bị ngọc bổ trợ sức mạnh.",
-      "icon_sha256": "a6a43243c38dfc2f00ff03b785fa0220d28f8643ad2453c691fff24eccedf223"
+      "icon_sha256": "7b7ded3611caf0522a9a8e0c3ca78fe8df0ade0edd4a2c146081f6b36bf101e0",
+      "screenshots": [
+        {
+          "file_id": "1zQ5VoIhjFeP9j7LXk69eMA4TlHHJVBAo",
+          "sha256": "a246be9638f07802a25a3f7a3b0ab3b741b76dd858e050fe0361f7dfe80824c4",
+          "size": 366117,
+          "cdn_path": "media/dw3-nx/shot_1_a246be96.jpg"
+        },
+        {
+          "file_id": "19g3Fltoe_RvsvdNZ3rleSVXwiLnK-uwo",
+          "sha256": "c6da111d2188818c6375e546f25de0574ae1aa9755044de69bb41578ed984e0e",
+          "size": 256770,
+          "cdn_path": "media/dw3-nx/shot_2_c6da111d.jpg"
+        },
+        {
+          "file_id": "1mUbGVj7UZoEsnMsD4MrnxrcPu2Huzrem",
+          "sha256": "fa8bee405ed1e56ecb26fae3675cab0b06bc49b2068ca188c74e25b541c6d51c",
+          "size": 301497,
+          "cdn_path": "media/dw3-nx/shot_3_fa8bee40.jpg"
+        }
+      ]
     },
     {
       "game_id": "vcsnx-nx",
@@ -2126,10 +2146,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "ac464be5b56213cb68721699f7bbc9970d9388909072ad01b98fb8c2f7a61c17",
-    "size": 2116024,
-    "updated_at": "2026-12-21T05:35:44Z",
-    "cdn_path": "icons/icons_ac464be5.zip"
+    "sha256": "45e3f44413c6438c772c743acdf7cdc2916153cd1a198dce2afe1b20b5479030",
+    "size": 2099322,
+    "updated_at": "2026-12-21T05:37:55Z",
+    "cdn_path": "icons/icons_45e3f444.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
