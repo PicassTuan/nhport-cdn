@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:05:48Z",
+  "updated_at": "2026-12-22T17:06:02Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2445,7 +2445,7 @@
       "game_id": "spongebob-nx",
       "name": "SpongeBob SquarePants: Plankton's Robotic Revenge (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-22T17:05:48Z",
+      "updated_at": "2026-12-22T17:06:02Z",
       "zip_size": 573531225,
       "uncompressed_size": 661493703,
       "chunk_count": 1,
@@ -2453,7 +2453,7 @@
       "manifest_sha256": "383f7bc107b71a660cf3bed3efb459364d85496010af46d05600e2d85a8ad781",
       "folder_id": "19ZsxhmVcQiZRh0ohzyWaAuXDnFArbYef",
       "launch_nro": "switch/spongebob-nx/spongebob-nx.nro",
-      "description": "===========================================================\nTÊN GAME: SpongeBob SquarePants: Plankton's Robotic Revenge (3DS)\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Hành động, Phiêu lưu, Platformer\n===========================================================\n\n[GIỚI THIỆU]\nSpongeBob SquarePants: Plankton's Robotic Revenge đưa SpongeBob cùng nhóm bạn Bikini Bottom vào cuộc phiêu lưu ngăn chặn âm mưu đánh cắp công thức bánh Krabby Patty của Plankton và đội quân robot. Trò chơi kết hợp mượt mà giữa nhảy vượt chướng ngại vật, giải đố nhẹ nhàng và chiến đấu vui nhộn.\n\n[ĐIỂM NỔI BẬT]\n- Dàn nhân vật quen thuộc: Điều khiển SpongeBob, Patrick, Squidward, Sandy và Mr. Krabs.\n- Vũ khí Gizmo độc đáo: Nâng cấp nhiều loại súng bắn bong bóng, tia laser vui nhộn.\n- Đấu trùm hài hước: Đối đầu các cỗ máy robot khổng lồ do Plankton chế tạo.\n- Đồ họa tươi sáng: Tái hiện sống động thế giới dưới đáy biển Bikini Bottom.",
+      "description": "===========================================================\nTÊN GAME: SpongeBob SquarePants: Plankton's Robotic Revenge (Xbox 360)\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Hành động, Phiêu lưu, Platformer\n===========================================================\n\n[GIỚI THIỆU]\nSpongeBob SquarePants: Plankton's Robotic Revenge đưa SpongeBob cùng nhóm bạn Bikini Bottom vào cuộc phiêu lưu ngăn chặn âm mưu đánh cắp công thức bánh Krabby Patty của Plankton và đội quân robot. Trò chơi kết hợp mượt mà giữa nhảy vượt chướng ngại vật, giải đố nhẹ nhàng và chiến đấu vui nhộn.\n\n[ĐIỂM NỔI BẬT]\n- Dàn nhân vật quen thuộc: Điều khiển SpongeBob, Patrick, Squidward, Sandy và Mr. Krabs.\n- Vũ khí Gizmo độc đáo: Nâng cấp nhiều loại súng bắn bong bóng, tia laser vui nhộn.\n- Đấu trùm hài hước: Đối đầu các cỗ máy robot khổng lồ do Plankton chế tạo.\n- Đồ họa tươi sáng: Tái hiện sống động thế giới dưới đáy biển Bikini Bottom.",
       "icon_sha256": "18bec94f10ce3bbe6a01608853f25c21a69fcb63421d1178093a6a8fdf5ef813"
     },
     {
