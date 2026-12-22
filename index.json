@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:07:18Z",
+  "updated_at": "2026-12-22T17:08:17Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2430,7 +2430,7 @@
       "game_id": "rrj-nx",
       "name": "Road Rash Jailbreak (PS1)",
       "version": "0.6.1-beta",
-      "updated_at": "2026-12-22T10:03:07Z",
+      "updated_at": "2026-12-22T17:08:17Z",
       "zip_size": 405147407,
       "uncompressed_size": 593712188,
       "chunk_count": 1,
@@ -2439,7 +2439,27 @@
       "folder_id": "1Iz-cqs10LngVNG6rShsVUnPMwupKNuJm",
       "launch_nro": "switch/rrj/rrj.nro",
       "description": "===========================================================\nTÊN GAME: Road Rash Jailbreak (PS1)\nNĂM PHÁT HÀNH: 2000\nTHỂ LOẠI: Đua xe, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nRoad Rash Jailbreak là phần game đua xe đường phố nổi tiếng trên PS1, nơi các tay đua không chỉ so kè tốc độ mà còn dùng gậy, xích sắt và cú đấm để hạ gục đối thủ trên đường. Trò chơi mang đến những màn rượt đuổi hỗn loạn với cảnh sát và âm nhạc rock sôi động.\n\n[ĐIỂM NỔI BẬT]\n- Đua xe kết hợp đánh nhau: Tấn công đối thủ bằng vũ khí cận chiến ngay khi đang phóng tốc độ cao.\n- Rượt đuổi cảnh sát: Né tránh xe tuần tra và bẫy đường trên những cung đường dài.\n- Nhiều chế độ chơi: Tham gia chiến dịch Jailbreak hoặc đua tự do với nhiều mẫu mô tô phân khối lớn.\n- Nhạc nền bùng nổ: Phong cách âm thanh thập niên 90 đầy năng lượng.",
-      "icon_sha256": "d80e660d073e69be15b53c27bccf0bd7fead7f9be4633d53a8dad722a6a9b4c6"
+      "icon_sha256": "d80e660d073e69be15b53c27bccf0bd7fead7f9be4633d53a8dad722a6a9b4c6",
+      "screenshots": [
+        {
+          "file_id": "1wLIUDxqcW_JGGF5UvRjSms8P1n5TLsYh",
+          "sha256": "54e193de1506db0a77693f173564eeb9732acdc9469c0f113a2cb71a7a1be090",
+          "size": 361468,
+          "cdn_path": "media/rrj-nx/shot_1_54e193de.jpg"
+        },
+        {
+          "file_id": "1Hr9q9hRJGESjx07PXqjHyWqEKw9II3ah",
+          "sha256": "f3bdde975b71c0cec68c6a13311cb290bf4aa877b23ac30287f416042bc723e7",
+          "size": 170175,
+          "cdn_path": "media/rrj-nx/shot_2_f3bdde97.jpg"
+        },
+        {
+          "file_id": "1CcwmPhp5oXlNAgOY8f3wTzJACkhPXHZY",
+          "sha256": "e3057fa2d8f6e9b9a953cc4ee05bfa0f20f3c5561c4ca29d80a001ae5f021c88",
+          "size": 178292,
+          "cdn_path": "media/rrj-nx/shot_3_e3057fa2.jpg"
+        }
+      ]
     },
     {
       "game_id": "spongebob-nx",
