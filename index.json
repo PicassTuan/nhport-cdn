@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:10:29Z",
+  "updated_at": "2026-12-22T17:11:43Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2415,7 +2415,7 @@
       "game_id": "fused240-nx",
       "name": "Fused 240 (PC)",
       "version": "1.0.0",
-      "updated_at": "2026-12-22T10:02:34Z",
+      "updated_at": "2026-12-22T17:11:43Z",
       "zip_size": 269053572,
       "uncompressed_size": 467699547,
       "chunk_count": 1,
@@ -2424,7 +2424,27 @@
       "folder_id": "15h7p84177llDbWuvkHuN-7ZpTnD9neFU",
       "launch_nro": "switch/fused_240/Fused240.nro",
       "description": "===========================================================\nTÊN GAME: Fused 240 (PC)\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Kinh dị tâm lý, Giải đố\n===========================================================\n\n[GIỚI THIỆU]\nFused 240 là tựa game kinh dị tâm lý ngắn gọn nhưng đầy ám ảnh đến từ tác giả của Buckshot Roulette. Người chơi bị mắc kẹt trong không gian công nghiệp u ám, phải tương tác với các thiết bị điện tử cũ kỹ và đối mặt với bầu không khí căng thẳng đến nghẹt thở.\n\n[ĐIỂM NỔI BẬT]\n- Không khí ngột ngạt: Đồ họa tối giản đậm chất retro tạo cảm giác bất an liên tục.\n- Âm thanh rùng rợn: Tiếng máy móc, nhiễu sóng và hiệu ứng âm thanh tăng độ kịch tính.\n- Tương tác trực tiếp: Giải mã cơ chế hoạt động của hệ thống máy móc để tìm đường thoát.\n- Trải nghiệm cô đọng: Nhịp độ nhanh, phù hợp cho những ai yêu thích kinh dị độc lập.",
-      "icon_sha256": "76e3693366fbe2943574e3438eaf87944471e3bbee8d6a7e74535edc72826a08"
+      "icon_sha256": "76e3693366fbe2943574e3438eaf87944471e3bbee8d6a7e74535edc72826a08",
+      "screenshots": [
+        {
+          "file_id": "1euM44WWEjpOMRKO1YykOFAfHrNpi15wF",
+          "sha256": "9b945cece28fd7269baf04b7f2df36052059e9451d58c0b349c5d6995697e0b8",
+          "size": 270714,
+          "cdn_path": "media/fused240-nx/shot_1_9b945cec.jpg"
+        },
+        {
+          "file_id": "1aRK7T02OYCTaI8VuKcUsYwmsbRYgnvRV",
+          "sha256": "488059db5c51b12f8e226bd9e426290521f96792f01da546ef62a7c7e1f35298",
+          "size": 245649,
+          "cdn_path": "media/fused240-nx/shot_2_488059db.jpg"
+        },
+        {
+          "file_id": "1cbQXbgw_A5D2qZb65Xr2yf1e2-Pjyo0_",
+          "sha256": "c1bbf57395b56c1654e831e8c0a26aeceb155c98664c4e888fcb5406b9be2f8e",
+          "size": 138987,
+          "cdn_path": "media/fused240-nx/shot_3_c1bbf573.jpg"
+        }
+      ]
     },
     {
       "game_id": "rrj-nx",
