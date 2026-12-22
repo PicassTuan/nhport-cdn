@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T10:02:34Z",
+  "updated_at": "2026-12-22T10:03:07Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2407,7 +2407,7 @@
       "game_id": "rrj-nx",
       "name": "Road Rash Jailbreak (PS1)",
       "version": "0.6.1-beta",
-      "updated_at": "2026-12-22T09:49:14Z",
+      "updated_at": "2026-12-22T10:03:07Z",
       "zip_size": 405147407,
       "uncompressed_size": 593712188,
       "chunk_count": 1,
@@ -2416,7 +2416,7 @@
       "folder_id": "1Iz-cqs10LngVNG6rShsVUnPMwupKNuJm",
       "launch_nro": "switch/rrj/rrj.nro",
       "description": "===========================================================\nTÊN GAME: Road Rash Jailbreak (PS1)\nNĂM PHÁT HÀNH: 2000\nTHỂ LOẠI: Đua xe, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nRoad Rash Jailbreak là phần game đua xe đường phố nổi tiếng trên PS1, nơi các tay đua không chỉ so kè tốc độ mà còn dùng gậy, xích sắt và cú đấm để hạ gục đối thủ trên đường. Trò chơi mang đến những màn rượt đuổi hỗn loạn với cảnh sát và âm nhạc rock sôi động.\n\n[ĐIỂM NỔI BẬT]\n- Đua xe kết hợp đánh nhau: Tấn công đối thủ bằng vũ khí cận chiến ngay khi đang phóng tốc độ cao.\n- Rượt đuổi cảnh sát: Né tránh xe tuần tra và bẫy đường trên những cung đường dài.\n- Nhiều chế độ chơi: Tham gia chiến dịch Jailbreak hoặc đua tự do với nhiều mẫu mô tô phân khối lớn.\n- Nhạc nền bùng nổ: Phong cách âm thanh thập niên 90 đầy năng lượng.",
-      "icon_sha256": "fa5d827fa347ffc69db438f91f4a238b7614982352d251211f69008b449ebb67"
+      "icon_sha256": "d80e660d073e69be15b53c27bccf0bd7fead7f9be4633d53a8dad722a6a9b4c6"
     },
     {
       "game_id": "spongebob-nx",
@@ -2452,10 +2452,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "b184373a5b4c516a4d61d4a2682c8b349d1ea13749bcdf64d30c3e45e2e00bf6",
-    "size": 2479712,
-    "updated_at": "2026-12-22T10:02:29Z",
-    "cdn_path": "icons/icons_b184373a.zip"
+    "sha256": "4a6d4a564f4b2fea8e5db12c5e55852dab47cdd6166cb054919fc0bdfd22637d",
+    "size": 2498644,
+    "updated_at": "2026-12-22T10:03:02Z",
+    "cdn_path": "icons/icons_4a6d4a56.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
