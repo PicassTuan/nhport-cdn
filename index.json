@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T10:00:57Z",
+  "updated_at": "2026-12-22T10:02:34Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2392,7 +2392,7 @@
       "game_id": "fused240-nx",
       "name": "Fused 240 (PC)",
       "version": "1.0.0",
-      "updated_at": "2026-12-22T09:46:37Z",
+      "updated_at": "2026-12-22T10:02:34Z",
       "zip_size": 269053572,
       "uncompressed_size": 467699547,
       "chunk_count": 1,
@@ -2401,7 +2401,7 @@
       "folder_id": "15h7p84177llDbWuvkHuN-7ZpTnD9neFU",
       "launch_nro": "switch/fused_240/Fused240.nro",
       "description": "===========================================================\nTÊN GAME: Fused 240 (PC)\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Kinh dị tâm lý, Giải đố\n===========================================================\n\n[GIỚI THIỆU]\nFused 240 là tựa game kinh dị tâm lý ngắn gọn nhưng đầy ám ảnh đến từ tác giả của Buckshot Roulette. Người chơi bị mắc kẹt trong không gian công nghiệp u ám, phải tương tác với các thiết bị điện tử cũ kỹ và đối mặt với bầu không khí căng thẳng đến nghẹt thở.\n\n[ĐIỂM NỔI BẬT]\n- Không khí ngột ngạt: Đồ họa tối giản đậm chất retro tạo cảm giác bất an liên tục.\n- Âm thanh rùng rợn: Tiếng máy móc, nhiễu sóng và hiệu ứng âm thanh tăng độ kịch tính.\n- Tương tác trực tiếp: Giải mã cơ chế hoạt động của hệ thống máy móc để tìm đường thoát.\n- Trải nghiệm cô đọng: Nhịp độ nhanh, phù hợp cho những ai yêu thích kinh dị độc lập.",
-      "icon_sha256": "80c08a31f9873dd06ad077bc6d22500b6e51535c4c9996b15e9397fb7f566b9e"
+      "icon_sha256": "76e3693366fbe2943574e3438eaf87944471e3bbee8d6a7e74535edc72826a08"
     },
     {
       "game_id": "rrj-nx",
@@ -2452,10 +2452,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "0f444437cfbf357fea708ac431d9b671049a2c035eaac0b7e65c714b8d2f957b",
-    "size": 2474150,
-    "updated_at": "2026-12-22T10:00:52Z",
-    "cdn_path": "icons/icons_0f444437.zip"
+    "sha256": "b184373a5b4c516a4d61d4a2682c8b349d1ea13749bcdf64d30c3e45e2e00bf6",
+    "size": 2479712,
+    "updated_at": "2026-12-22T10:02:29Z",
+    "cdn_path": "icons/icons_b184373a.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
