@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:14:13Z",
+  "updated_at": "2026-12-22T17:15:14Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2400,7 +2400,7 @@
       "game_id": "bt3-switch-data-nx",
       "name": "Dragon Ball Z Budokai Tenkaichi 3 (PS2)",
       "version": "0.2",
-      "updated_at": "2026-12-22T09:44:44Z",
+      "updated_at": "2026-12-22T17:15:14Z",
       "zip_size": 1921555495,
       "uncompressed_size": 3025686209,
       "chunk_count": 1,
@@ -2409,7 +2409,27 @@
       "folder_id": "1KTniLoOu0GkaXZAyj0XTyJmeGkWN2G00",
       "launch_nro": "switch/tenkaichi-NX.nro",
       "description": "===========================================================\nTÊN GAME: Dragon Ball Z Budokai Tenkaichi 3 (PS2)\nNĂM PHÁT HÀNH: 2007\nTHỂ LOẠI: Đối kháng, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nDragon Ball Z Budokai Tenkaichi 3 là tựa game đối kháng 3D kinh điển quy tụ hơn 160 nhân vật từ vũ trụ Dragon Ball. Người chơi có thể bay lượn tự do trên đấu trường rộng lớn, biến hình qua nhiều cấp độ và tung ra những đòn Kamehameha hủy diệt đặc trưng.\n\n[ĐIỂM NỔI BẬT]\n- Dàn nhân vật khổng lồ: Hơn 160 chiến binh từ Dragon Ball, Z, GT đến các phần phim điện ảnh.\n- Đấu trường 3D rộng lớn: Tự do bay nhảy, né đòn tốc độ cao và phá hủy địa hình xung quanh.\n- Biến hình ngay trong trận: Chuyển đổi trạng thái Super Saiyan, hợp thể Fusion đầy uy lực.\n- Chế độ Dragon History: Tái hiện trọn vẹn các trận chiến kinh điển theo cốt truyện nguyên tác.",
-      "icon_sha256": "f66972eee0fc0deb9adc3acb28e9c5ebba96e3c17edcc42c9e6c027a6be52a9c"
+      "icon_sha256": "f66972eee0fc0deb9adc3acb28e9c5ebba96e3c17edcc42c9e6c027a6be52a9c",
+      "screenshots": [
+        {
+          "file_id": "1zL4Teg7meSaaGMEh6a1vy8MUrACO-QaE",
+          "sha256": "03060a012d1c3454fa7bd589a9defa7a1c4ce2857fb58a1672e76910404c79ea",
+          "size": 330421,
+          "cdn_path": "media/bt3-switch-data-nx/shot_1_03060a01.jpg"
+        },
+        {
+          "file_id": "1hTaZOD0Fa1wF-hQYTu-HT3pZpz4FubkJ",
+          "sha256": "5364d8ee873ebed51731b2b87cafde13540b3c5f3c0e34e592cbb70d3d96d05a",
+          "size": 223381,
+          "cdn_path": "media/bt3-switch-data-nx/shot_2_5364d8ee.jpg"
+        },
+        {
+          "file_id": "1kkVzh844cx9Jjp_96dlhPijJEKrurHLN",
+          "sha256": "92d639d5edda5b05bbcc61988c85d11988ac875d95e312ca5e87f9030b112c9d",
+          "size": 379688,
+          "cdn_path": "media/bt3-switch-data-nx/shot_3_92d639d5.jpg"
+        }
+      ]
     },
     {
       "game_id": "fused240-nx",
