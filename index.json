@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:06:02Z",
+  "updated_at": "2026-12-22T17:06:49Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2445,7 +2445,7 @@
       "game_id": "spongebob-nx",
       "name": "SpongeBob SquarePants: Plankton's Robotic Revenge (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-22T17:06:02Z",
+      "updated_at": "2026-12-22T17:06:49Z",
       "zip_size": 573531225,
       "uncompressed_size": 661493703,
       "chunk_count": 1,
@@ -2454,7 +2454,27 @@
       "folder_id": "19ZsxhmVcQiZRh0ohzyWaAuXDnFArbYef",
       "launch_nro": "switch/spongebob-nx/spongebob-nx.nro",
       "description": "===========================================================\nTÊN GAME: SpongeBob SquarePants: Plankton's Robotic Revenge (Xbox 360)\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Hành động, Phiêu lưu, Platformer\n===========================================================\n\n[GIỚI THIỆU]\nSpongeBob SquarePants: Plankton's Robotic Revenge đưa SpongeBob cùng nhóm bạn Bikini Bottom vào cuộc phiêu lưu ngăn chặn âm mưu đánh cắp công thức bánh Krabby Patty của Plankton và đội quân robot. Trò chơi kết hợp mượt mà giữa nhảy vượt chướng ngại vật, giải đố nhẹ nhàng và chiến đấu vui nhộn.\n\n[ĐIỂM NỔI BẬT]\n- Dàn nhân vật quen thuộc: Điều khiển SpongeBob, Patrick, Squidward, Sandy và Mr. Krabs.\n- Vũ khí Gizmo độc đáo: Nâng cấp nhiều loại súng bắn bong bóng, tia laser vui nhộn.\n- Đấu trùm hài hước: Đối đầu các cỗ máy robot khổng lồ do Plankton chế tạo.\n- Đồ họa tươi sáng: Tái hiện sống động thế giới dưới đáy biển Bikini Bottom.",
-      "icon_sha256": "18bec94f10ce3bbe6a01608853f25c21a69fcb63421d1178093a6a8fdf5ef813"
+      "icon_sha256": "18bec94f10ce3bbe6a01608853f25c21a69fcb63421d1178093a6a8fdf5ef813",
+      "screenshots": [
+        {
+          "file_id": "1xbO9FgSDm4tb0FQPDsjhKgDHv7Od2lsa",
+          "sha256": "b6230cde514090b7a1fa6884b5c7b835d8cbab5befae06d7ee5425f5c35a025c",
+          "size": 253291,
+          "cdn_path": "media/spongebob-nx/shot_1_b6230cde.jpg"
+        },
+        {
+          "file_id": "1bHW3xxrcwwI1rLMjcqwRU2qjTtnuDuTG",
+          "sha256": "3d10373be2c134ca872861fd115be9cb5746cb9ab350ea21771715c3b669d10d",
+          "size": 212095,
+          "cdn_path": "media/spongebob-nx/shot_2_3d10373b.jpg"
+        },
+        {
+          "file_id": "1rWoKW7VPtsuYLvrybcWJdJ2P0zSvpXy9",
+          "sha256": "5517f0a9466158f8a1c95b19aadf6a7b827a5eba00001fbc901ce961da54c485",
+          "size": 219135,
+          "cdn_path": "media/spongebob-nx/shot_3_5517f0a9.jpg"
+        }
+      ]
     },
     {
       "game_id": "carlnx-nx",
