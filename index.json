@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T09:33:56Z",
+  "updated_at": "2026-12-22T09:44:56Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2372,15 +2372,30 @@
       "launch_nro": "switch/alien_shooter-nx/alien_shooter-nx.nro",
       "description": "===========================================================\nTÊN GAME: Alien Shooter (PC)\nNĂM PHÁT HÀNH: 2003\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn từ trên xuống\n===========================================================\n\n[GIỚI THIỆU]\nAlien Shooter là tựa game bắn súng sinh tồn kinh điển góc nhìn từ trên xuống, đưa người chơi vào khu căn cứ quân sự tối tăm bị hàng ngàn quái vật ngoài hành tinh tràn ngập. Với nhịp độ dồn dập, kho vũ khí hạng nặng và máu me đặc trưng, trò chơi mang lại cảm giác xả súng cực kỳ đã tay.\n\n[ĐIỂM NỔI BẬT]\n- Làn sóng quái vật dày đặc: Đối đầu hàng trăm quái vật lao tới cùng lúc trên màn hình.\n- Kho vũ khí đa dạng: Từ súng lục, shotgun đến súng máy, súng plasma và súng phóng tên lửa.\n- Nâng cấp nhân vật: Tích lũy tiền thưởng để mua trang bị, giáp và tăng chỉ số chiến đấu.\n- Hai chế độ chơi: Hoàn thành chiến dịch cốt truyện hoặc thử sức sinh tồn vô tận.",
       "icon_sha256": "2cf090ca148a5f5fd05c12c8fb2f4aecf9fc3ab57350bf788879d55d24156863"
+    },
+    {
+      "game_id": "bt3-switch-data-nx",
+      "name": "Dragon Ball Z Budokai Tenkaichi 3 (PS2)",
+      "version": "0.2",
+      "updated_at": "2026-12-22T09:44:44Z",
+      "zip_size": 1921555495,
+      "uncompressed_size": 3025686209,
+      "chunk_count": 1,
+      "manifest_file_id": "1aGo9eIS2OfCyBrvl8gpo3ahU3OgHPZ_8",
+      "manifest_sha256": "6fd3e823d78d758e125a87d896e2c695f0fad9850526e4b325241977d739445b",
+      "folder_id": "1KTniLoOu0GkaXZAyj0XTyJmeGkWN2G00",
+      "launch_nro": "switch/tenkaichi-NX.nro",
+      "description": "===========================================================\nTÊN GAME: Dragon Ball Z Budokai Tenkaichi 3 (PS2)\nNĂM PHÁT HÀNH: 2007\nTHỂ LOẠI: Đối kháng, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nDragon Ball Z Budokai Tenkaichi 3 là tựa game đối kháng 3D kinh điển quy tụ hơn 160 nhân vật từ vũ trụ Dragon Ball. Người chơi có thể bay lượn tự do trên đấu trường rộng lớn, biến hình qua nhiều cấp độ và tung ra những đòn Kamehameha hủy diệt đặc trưng.\n\n[ĐIỂM NỔI BẬT]\n- Dàn nhân vật khổng lồ: Hơn 160 chiến binh từ Dragon Ball, Z, GT đến các phần phim điện ảnh.\n- Đấu trường 3D rộng lớn: Tự do bay nhảy, né đòn tốc độ cao và phá hủy địa hình xung quanh.\n- Biến hình ngay trong trận: Chuyển đổi trạng thái Super Saiyan, hợp thể Fusion đầy uy lực.\n- Chế độ Dragon History: Tái hiện trọn vẹn các trận chiến kinh điển theo cốt truyện nguyên tác.",
+      "icon_sha256": "f66972eee0fc0deb9adc3acb28e9c5ebba96e3c17edcc42c9e6c027a6be52a9c"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "4abb5bc96f13d304de06e7e032dd65069cc07ba65a2aa2dbe249ad0e43ff7d96",
-    "size": 2319913,
-    "updated_at": "2026-12-22T09:33:51Z",
-    "cdn_path": "icons/icons_4abb5bc9.zip"
+    "sha256": "19652f23eded80c8a17741681c69f87aaa03aa5d658ca6dcfad9ed1dcd5e1784",
+    "size": 2362161,
+    "updated_at": "2026-12-22T09:44:51Z",
+    "cdn_path": "icons/icons_19652f23.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
