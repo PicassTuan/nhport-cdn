@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:04:08Z",
+  "updated_at": "2026-12-22T17:05:03Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2490,7 +2490,7 @@
       "game_id": "di-nx",
       "name": "Dead Island (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-22T11:06:09Z",
+      "updated_at": "2026-12-22T17:05:03Z",
       "zip_size": 6090467303,
       "uncompressed_size": 6253185328,
       "chunk_count": 2,
@@ -2499,7 +2499,27 @@
       "folder_id": "1x06HaF8cObd6IMpCdiXMrGe0r6iiTE6b",
       "launch_nro": "switch/di-nx/di-nx.nro",
       "description": "===========================================================\nTÊN GAME: Dead Island (Xbox 360)\nNĂM PHÁT HÀNH: 2011\nTHỂ LOẠI: Hành động, Kinh dị sinh tồn, Nhập vai\n===========================================================\n\n[GIỚI THIỆU]\nDead Island đưa người chơi đến hòn đảo nghỉ dưỡng nhiệt đới Banoi bỗng chốc biến thành địa ngục khi đại dịch zombie bùng phát. Với lối chơi góc nhìn thứ nhất tập trung vào cận chiến, chế tạo vũ khí tự chế và khám phá thế giới mở, trò chơi mang đến trải nghiệm sinh tồn khốc liệt nhưng đầy lôi cuốn.\n\n[ĐIỂM NỔI BẬT]\n- Cận chiến sinh tồn: Sử dụng dao rựa, gậy bóng chày, rìu và vũ khí tự chế để hạ gục zombie.\n- Chế tạo & nâng cấp: Kết hợp vật liệu nhặt được để gắn điện, lửa hoặc độc lên vũ khí.\n- Bốn nhân vật riêng biệt: Mỗi nhân vật sở hữu cây kỹ năng và phong cách chiến đấu khác nhau.\n- Hòn đảo thế giới mở: Khám phá khu nghỉ dưỡng, thành phố Moresby và rừng rậm đầy rẫy hiểm nguy.",
-      "icon_sha256": "52307eb7bb7a7c5fa66be805a776e83e8f7b04699ac22cae8cfdab8a272e4d62"
+      "icon_sha256": "52307eb7bb7a7c5fa66be805a776e83e8f7b04699ac22cae8cfdab8a272e4d62",
+      "screenshots": [
+        {
+          "file_id": "1NX2egBxywFCZv3q_3aEAKxugQi0kxOMv",
+          "sha256": "12145ae2e1aeacdc19a9ba65a7a1b002f674cd4de08d2de1f3cb9358940f39fc",
+          "size": 477853,
+          "cdn_path": "media/di-nx/shot_1_12145ae2.jpg"
+        },
+        {
+          "file_id": "18ZgmkhVa_CK5GaC9kFy_6dq7WSVlf8A4",
+          "sha256": "306789401f1ef71362351246b5589c4463074b179dedbee5088d04ce99286ba2",
+          "size": 303773,
+          "cdn_path": "media/di-nx/shot_2_30678940.jpg"
+        },
+        {
+          "file_id": "18HPWEPZwo11OTt9mG7YyjqX9CA8DaBLs",
+          "sha256": "af04d0940f4addc1c2ea40a3cbbe2a05056c8d3858b18e079e2aee7dfae2c941",
+          "size": 457907,
+          "cdn_path": "media/di-nx/shot_3_af04d094.jpg"
+        }
+      ]
     },
     {
       "game_id": "fear2-nx",
