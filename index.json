@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:11:43Z",
+  "updated_at": "2026-12-22T17:12:41Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2605,7 +2605,7 @@
       "game_id": "fear2-nx",
       "name": "F.E.A.R. 2: Project Origin (Xbox 360)",
       "version": "0.13.8",
-      "updated_at": "2026-12-22T12:20:01Z",
+      "updated_at": "2026-12-22T17:12:41Z",
       "zip_size": 4310089299,
       "uncompressed_size": 4580166358,
       "chunk_count": 2,
@@ -2614,7 +2614,27 @@
       "folder_id": "1UVHYp2BxVCHC02tMnM8Aur-jXym6dhPh",
       "launch_nro": "switch/fear2-nx/fear2-nx.nro",
       "description": "===========================================================\nTÊN GAME: F.E.A.R. 2: Project Origin (Xbox 360)\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Kinh dị\n===========================================================\n\n[GIỚI THIỆU]\nF.E.A.R. 2: Project Origin tiếp nối câu chuyện kinh dị siêu nhiên xung quanh Alma Wade, đưa người chơi vào vai đặc vụ Michael Becket giữa thành phố bị tàn phá bởi vụ nổ hạt nhân và thế lực tâm linh. Trò chơi kết hợp hoàn hảo giữa những màn đọ súng chậm thời gian (Slow-Mo) và yếu tố hù dọa rùng rợn.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Slow-Mo: Làm chậm thời gian để né đạn và hạ gục lính đặc nhiệm AI thông minh.\n- Kinh dị tâm linh: Đối mặt những ảo giác ghê rợn và sự truy đuổi của Alma Wade.\n- Vũ khí & giáp Powered Armor: Điều khiển robot chiến đấu hạng nặng càn quét chiến trường.\n- Môi trường tương tác: Đẩy bàn ghế làm vật chắn, chiến đấu trong trường học, bệnh viện bỏ hoang.",
-      "icon_sha256": "5c47f71ec04d2c2f7462a396060051bb1e0d5110b898879fb5081ce560f02e4c"
+      "icon_sha256": "5c47f71ec04d2c2f7462a396060051bb1e0d5110b898879fb5081ce560f02e4c",
+      "screenshots": [
+        {
+          "file_id": "14pMJS6UouxDmGzv_57PN-hxXLBD1LEhv",
+          "sha256": "88b3f4a89c0e2c4a46ed53dd54d94774c19ca587e9bbc7903fe423d96517a462",
+          "size": 239987,
+          "cdn_path": "media/fear2-nx/shot_1_88b3f4a8.jpg"
+        },
+        {
+          "file_id": "15fxsrs8iSSyJte3oWVtyR4AMsVPBXTkO",
+          "sha256": "88c1317d0bc5bf1ae9ca184fefe22521ee49c7439bd3dca11bd3d0edcdc763e4",
+          "size": 134833,
+          "cdn_path": "media/fear2-nx/shot_2_88c1317d.jpg"
+        },
+        {
+          "file_id": "1Nqy3A1FGrkEfrNd94ZpWJKoZCXf-YlaA",
+          "sha256": "ed3ba8742f748b45ec4093545f3324323079a3278a7ae1018d8ff56e28cf0eb7",
+          "size": 208781,
+          "cdn_path": "media/fear2-nx/shot_3_ed3ba874.jpg"
+        }
+      ]
     },
     {
       "game_id": "lp2-nx",
