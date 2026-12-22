@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:09:20Z",
+  "updated_at": "2026-12-22T17:10:29Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2500,7 +2500,7 @@
       "game_id": "carlnx-nx",
       "name": "GTA San Andreas (PC)",
       "version": "0.7.0",
-      "updated_at": "2026-12-22T10:04:43Z",
+      "updated_at": "2026-12-22T17:10:29Z",
       "zip_size": 4070146790,
       "uncompressed_size": 4925220517,
       "chunk_count": 2,
@@ -2509,7 +2509,27 @@
       "folder_id": "1Qb5Q-bMTwF113wYHFbcjgb4c8p4_AxjE",
       "launch_nro": "switch/CarlNX/gta_sa.nro",
       "description": "===========================================================\nTÊN GAME: GTA San Andreas (PC)\nNĂM PHÁT HÀNH: 2004\nTHỂ LOẠI: Hành động, Phiêu lưu, Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nGTA San Andreas kể về hành trình của Carl \"CJ\" Johnson trở về thành phố Los Santos sau cái chết của mẹ, từng bước vực dậy băng nhóm Grove Street Families và khám phá toàn bộ bang San Andreas. Trò chơi sở hữu thế giới mở rộng lớn bậc nhất cùng tự do hành động không giới hạn.\n\n[ĐIỂM NỔI BẬT]\n- Ba thành phố rộng lớn: Tự do khám phá Los Santos, San Fierro, Las Venturas và vùng nông thôn.\n- Tùy biến nhân vật sâu: Thay đổi thể hình, kiểu tóc, trang phục và kỹ năng lái xe, bắn súng.\n- Cốt truyện cuốn hút: Hàng trăm nhiệm vụ đa dạng từ cướp nhà băng, đua xe đến chiến tranh băng đảng.\n- Phương tiện phong phú: Điều khiển xe hơi, mô tô, máy bay, trực thăng và xe tăng.",
-      "icon_sha256": "0e09d6021e767be0f53882294a8aed3291354c2151f763e26c6db2ec48d1a849"
+      "icon_sha256": "0e09d6021e767be0f53882294a8aed3291354c2151f763e26c6db2ec48d1a849",
+      "screenshots": [
+        {
+          "file_id": "18sxihZU33nrZcH3B9OVEOSU7t6wuxSaS",
+          "sha256": "9491e8c5488bda8bba2147d5e3b86faecde2e8de197f830c93d945c30528c456",
+          "size": 188528,
+          "cdn_path": "media/carlnx-nx/shot_1_9491e8c5.jpg"
+        },
+        {
+          "file_id": "1jRqIcljCO4PNHqtI3rEdBVDDijfX8PEp",
+          "sha256": "bc198b3add291f3de66896c0744bd27f145186a153f68d43f072fd27fb0d48b9",
+          "size": 288621,
+          "cdn_path": "media/carlnx-nx/shot_2_bc198b3a.jpg"
+        },
+        {
+          "file_id": "1Pg41dSGNM2Nsj4JvYQF6mz1qkXegiqUG",
+          "sha256": "3fd25e01026a4ae16aa12f176c1504cea8d391e1fd05cb836de014c3a59a40f4",
+          "size": 286211,
+          "cdn_path": "media/carlnx-nx/shot_3_3fd25e01.jpg"
+        }
+      ]
     },
     {
       "game_id": "dbzbl-nx",
