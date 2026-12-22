@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:08:17Z",
+  "updated_at": "2026-12-22T17:09:20Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2580,7 +2580,7 @@
       "game_id": "lp2-nx",
       "name": "Lost Planet 2 (Xbox 360)",
       "version": "1.0.2",
-      "updated_at": "2026-12-22T12:20:22Z",
+      "updated_at": "2026-12-22T17:09:20Z",
       "zip_size": 7256530182,
       "uncompressed_size": 7358002033,
       "chunk_count": 2,
@@ -2589,7 +2589,27 @@
       "folder_id": "1mTCHH5VO2G0QgKMRQWWA5c5mTn6DPsFg",
       "launch_nro": "switch/lp2-nx/lp2-nx.nro",
       "description": "===========================================================\nTÊN GAME: Lost Planet 2 (Xbox 360)\nNĂM PHÁT HÀNH: 2010\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ ba\n===========================================================\n\n[GIỚI THIỆU]\nLost Planet 2 đưa người chơi trở lại hành tinh E.D.N III sau khi băng tuyết tan chảy, nhường chỗ cho rừng rậm nhiệt đới và sa mạc khắc nghiệt. Bạn sẽ chiến đấu chống lại những sinh vật khổng lồ Akrid bằng kho vũ khí đa dạng cùng các cỗ máy Vital Suit (VS) uy lực.\n\n[ĐIỂM NỔI BẬT]\n- Đấu trùm khổng lồ: Chạm trán những con quái vật Akrid to lớn với điểm yếu riêng cần phối hợp tiêu diệt.\n- Cỗ máy Vital Suit: Điều khiển robot chiến đấu trang bị súng máy, pháo laser và tên lửa.\n- Môi trường đa dạng: Chiến đấu qua rừng rậm, sa mạc, căn cứ quân sự và trên tàu hỏa khổng lồ.\n- Hành động kịch tính: Dây móc (grappling hook) giúp di chuyển linh hoạt và leo lên người trùm.",
-      "icon_sha256": "23be6f523b279b57e1414d1de77197ffae75545a76811e4fa42ce2cb704842fc"
+      "icon_sha256": "23be6f523b279b57e1414d1de77197ffae75545a76811e4fa42ce2cb704842fc",
+      "screenshots": [
+        {
+          "file_id": "1PgNCVie5QOhrBPz7kjB-VTGEHNYw_my-",
+          "sha256": "6f975c03107d1dfa52bcd8a163e6ec366c06a2dc4fbe1fae284f0339d0efd6e8",
+          "size": 249293,
+          "cdn_path": "media/lp2-nx/shot_1_6f975c03.jpg"
+        },
+        {
+          "file_id": "1NhhcW5YS0suFX6aXGzSyivuZ3Yin_5cp",
+          "sha256": "b43a027987e3e6d2bcfdae30f5022d90179e0ecc2e6b17aa5fc2d597ecfc1469",
+          "size": 265735,
+          "cdn_path": "media/lp2-nx/shot_2_b43a0279.jpg"
+        },
+        {
+          "file_id": "1yqAiW0gUs85Mo2r49stozGGxDD2NfG0Q",
+          "sha256": "9090fa053ca91a712e983d1b81d1ab32e064a5b7b08384ab48ebe47f255af517",
+          "size": 471367,
+          "cdn_path": "media/lp2-nx/shot_3_9090fa05.jpg"
+        }
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
