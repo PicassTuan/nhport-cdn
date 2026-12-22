@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T10:03:07Z",
+  "updated_at": "2026-12-22T10:04:43Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2437,7 +2437,7 @@
       "game_id": "carlnx-nx",
       "name": "GTA San Andreas (PC)",
       "version": "0.7.0",
-      "updated_at": "2026-12-22T10:00:46Z",
+      "updated_at": "2026-12-22T10:04:43Z",
       "zip_size": 4070146790,
       "uncompressed_size": 4925220517,
       "chunk_count": 2,
@@ -2446,16 +2446,16 @@
       "folder_id": "1Qb5Q-bMTwF113wYHFbcjgb4c8p4_AxjE",
       "launch_nro": "switch/CarlNX/gta_sa.nro",
       "description": "===========================================================\nTÊN GAME: GTA San Andreas (PC)\nNĂM PHÁT HÀNH: 2004\nTHỂ LOẠI: Hành động, Phiêu lưu, Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nGTA San Andreas kể về hành trình của Carl \"CJ\" Johnson trở về thành phố Los Santos sau cái chết của mẹ, từng bước vực dậy băng nhóm Grove Street Families và khám phá toàn bộ bang San Andreas. Trò chơi sở hữu thế giới mở rộng lớn bậc nhất cùng tự do hành động không giới hạn.\n\n[ĐIỂM NỔI BẬT]\n- Ba thành phố rộng lớn: Tự do khám phá Los Santos, San Fierro, Las Venturas và vùng nông thôn.\n- Tùy biến nhân vật sâu: Thay đổi thể hình, kiểu tóc, trang phục và kỹ năng lái xe, bắn súng.\n- Cốt truyện cuốn hút: Hàng trăm nhiệm vụ đa dạng từ cướp nhà băng, đua xe đến chiến tranh băng đảng.\n- Phương tiện phong phú: Điều khiển xe hơi, mô tô, máy bay, trực thăng và xe tăng.",
-      "icon_sha256": "c962df46a50ead6957e1b17ca282bc98a3c211d918b68b512a8b048a157b2482"
+      "icon_sha256": "0e09d6021e767be0f53882294a8aed3291354c2151f763e26c6db2ec48d1a849"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "4a6d4a564f4b2fea8e5db12c5e55852dab47cdd6166cb054919fc0bdfd22637d",
-    "size": 2498644,
-    "updated_at": "2026-12-22T10:03:02Z",
-    "cdn_path": "icons/icons_4a6d4a56.zip"
+    "sha256": "160ceb5bde5bf8bc2364b1462a2accec9457075c016d304141b9cf48d9d20381",
+    "size": 2511620,
+    "updated_at": "2026-12-22T10:04:38Z",
+    "cdn_path": "icons/icons_160ceb5b.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
