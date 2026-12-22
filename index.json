@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:20:12Z",
+  "updated_at": "2026-12-22T12:20:34Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2495,15 +2495,30 @@
       "launch_nro": "switch/fear2-nx/fear2-nx.nro",
       "description": "===========================================================\nTÊN GAME: F.E.A.R. 2: Project Origin (Xbox 360)\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Kinh dị\n===========================================================\n\n[GIỚI THIỆU]\nF.E.A.R. 2: Project Origin tiếp nối câu chuyện kinh dị siêu nhiên xung quanh Alma Wade, đưa người chơi vào vai đặc vụ Michael Becket giữa thành phố bị tàn phá bởi vụ nổ hạt nhân và thế lực tâm linh. Trò chơi kết hợp hoàn hảo giữa những màn đọ súng chậm thời gian (Slow-Mo) và yếu tố hù dọa rùng rợn.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Slow-Mo: Làm chậm thời gian để né đạn và hạ gục lính đặc nhiệm AI thông minh.\n- Kinh dị tâm linh: Đối mặt những ảo giác ghê rợn và sự truy đuổi của Alma Wade.\n- Vũ khí & giáp Powered Armor: Điều khiển robot chiến đấu hạng nặng càn quét chiến trường.\n- Môi trường tương tác: Đẩy bàn ghế làm vật chắn, chiến đấu trong trường học, bệnh viện bỏ hoang.",
       "icon_sha256": "5c47f71ec04d2c2f7462a396060051bb1e0d5110b898879fb5081ce560f02e4c"
+    },
+    {
+      "game_id": "lp2-nx",
+      "name": "Lost Planet 2 (Xbox 360)",
+      "version": "1.0.2",
+      "updated_at": "2026-12-22T12:20:22Z",
+      "zip_size": 7256530182,
+      "uncompressed_size": 7358002033,
+      "chunk_count": 2,
+      "manifest_file_id": "1AUEG4WE3L1UYqcXS9OwAREwrM-geB4W_",
+      "manifest_sha256": "ad6242359f3f18c9cbe44b0a983b1c9a3c6fc016e6d8b26278dbd89c0762bf84",
+      "folder_id": "1mTCHH5VO2G0QgKMRQWWA5c5mTn6DPsFg",
+      "launch_nro": "switch/lp2-nx/lp2-nx.nro",
+      "description": "===========================================================\nTÊN GAME: Lost Planet 2 (Xbox 360)\nNĂM PHÁT HÀNH: 2010\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ ba\n===========================================================\n\n[GIỚI THIỆU]\nLost Planet 2 đưa người chơi trở lại hành tinh E.D.N III sau khi băng tuyết tan chảy, nhường chỗ cho rừng rậm nhiệt đới và sa mạc khắc nghiệt. Bạn sẽ chiến đấu chống lại những sinh vật khổng lồ Akrid bằng kho vũ khí đa dạng cùng các cỗ máy Vital Suit (VS) uy lực.\n\n[ĐIỂM NỔI BẬT]\n- Đấu trùm khổng lồ: Chạm trán những con quái vật Akrid to lớn với điểm yếu riêng cần phối hợp tiêu diệt.\n- Cỗ máy Vital Suit: Điều khiển robot chiến đấu trang bị súng máy, pháo laser và tên lửa.\n- Môi trường đa dạng: Chiến đấu qua rừng rậm, sa mạc, căn cứ quân sự và trên tàu hỏa khổng lồ.\n- Hành động kịch tính: Dây móc (grappling hook) giúp di chuyển linh hoạt và leo lên người trùm.",
+      "icon_sha256": "23be6f523b279b57e1414d1de77197ffae75545a76811e4fa42ce2cb704842fc"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "884e260670a9cce49bc1a38a8b260c237097065094d5705c9e14ffc44d782507",
-    "size": 2632497,
-    "updated_at": "2026-12-22T12:20:07Z",
-    "cdn_path": "icons/icons_884e2606.zip"
+    "sha256": "6c61e15f6fb31539a57013b6dea390aeb951b49f0e3550820b23d3e631b79bdc",
+    "size": 2673750,
+    "updated_at": "2026-12-22T12:20:29Z",
+    "cdn_path": "icons/icons_6c61e15f.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
