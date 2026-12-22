@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T09:53:57Z",
+  "updated_at": "2026-12-22T10:00:57Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2432,15 +2432,30 @@
       "launch_nro": "switch/spongebob-nx/spongebob-nx.nro",
       "description": "===========================================================\nTÊN GAME: SpongeBob SquarePants: Plankton's Robotic Revenge (3DS)\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Hành động, Phiêu lưu, Platformer\n===========================================================\n\n[GIỚI THIỆU]\nSpongeBob SquarePants: Plankton's Robotic Revenge đưa SpongeBob cùng nhóm bạn Bikini Bottom vào cuộc phiêu lưu ngăn chặn âm mưu đánh cắp công thức bánh Krabby Patty của Plankton và đội quân robot. Trò chơi kết hợp mượt mà giữa nhảy vượt chướng ngại vật, giải đố nhẹ nhàng và chiến đấu vui nhộn.\n\n[ĐIỂM NỔI BẬT]\n- Dàn nhân vật quen thuộc: Điều khiển SpongeBob, Patrick, Squidward, Sandy và Mr. Krabs.\n- Vũ khí Gizmo độc đáo: Nâng cấp nhiều loại súng bắn bong bóng, tia laser vui nhộn.\n- Đấu trùm hài hước: Đối đầu các cỗ máy robot khổng lồ do Plankton chế tạo.\n- Đồ họa tươi sáng: Tái hiện sống động thế giới dưới đáy biển Bikini Bottom.",
       "icon_sha256": "18bec94f10ce3bbe6a01608853f25c21a69fcb63421d1178093a6a8fdf5ef813"
+    },
+    {
+      "game_id": "carlnx-nx",
+      "name": "GTA San Andreas (PC)",
+      "version": "0.7.0",
+      "updated_at": "2026-12-22T10:00:46Z",
+      "zip_size": 4070146790,
+      "uncompressed_size": 4925220517,
+      "chunk_count": 2,
+      "manifest_file_id": "1B5I6ApSPejqp35UJ5lXVnp4-jTRtr9IY",
+      "manifest_sha256": "3ba7ba03fe6312d9e4d3399508743e9668d818b23c2618f420f450ddf86de082",
+      "folder_id": "1Qb5Q-bMTwF113wYHFbcjgb4c8p4_AxjE",
+      "launch_nro": "switch/CarlNX/gta_sa.nro",
+      "description": "===========================================================\nTÊN GAME: GTA San Andreas (PC)\nNĂM PHÁT HÀNH: 2004\nTHỂ LOẠI: Hành động, Phiêu lưu, Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nGTA San Andreas kể về hành trình của Carl \"CJ\" Johnson trở về thành phố Los Santos sau cái chết của mẹ, từng bước vực dậy băng nhóm Grove Street Families và khám phá toàn bộ bang San Andreas. Trò chơi sở hữu thế giới mở rộng lớn bậc nhất cùng tự do hành động không giới hạn.\n\n[ĐIỂM NỔI BẬT]\n- Ba thành phố rộng lớn: Tự do khám phá Los Santos, San Fierro, Las Venturas và vùng nông thôn.\n- Tùy biến nhân vật sâu: Thay đổi thể hình, kiểu tóc, trang phục và kỹ năng lái xe, bắn súng.\n- Cốt truyện cuốn hút: Hàng trăm nhiệm vụ đa dạng từ cướp nhà băng, đua xe đến chiến tranh băng đảng.\n- Phương tiện phong phú: Điều khiển xe hơi, mô tô, máy bay, trực thăng và xe tăng.",
+      "icon_sha256": "c962df46a50ead6957e1b17ca282bc98a3c211d918b68b512a8b048a157b2482"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "f3cc18b4d6def1e9d5399104ea67fedf57a3185399edd342da395328f83a9f30",
-    "size": 2442998,
-    "updated_at": "2026-12-22T09:53:52Z",
-    "cdn_path": "icons/icons_f3cc18b4.zip"
+    "sha256": "0f444437cfbf357fea708ac431d9b671049a2c035eaac0b7e65c714b8d2f957b",
+    "size": 2474150,
+    "updated_at": "2026-12-22T10:00:52Z",
+    "cdn_path": "icons/icons_0f444437.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
