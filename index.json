@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T10:41:02Z",
+  "updated_at": "2026-12-22T10:41:32Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -39,9 +39,9 @@
     },
     {
       "game_id": "gtav-nx",
-      "name": "GTA V (Xbox 360)",
+      "name": "GTA V (Xbox 360) [VH]",
       "version": "0.2.1",
-      "updated_at": "2026-12-22T10:41:02Z",
+      "updated_at": "2026-12-22T10:41:32Z",
       "zip_size": 15612206878,
       "uncompressed_size": 16584004865,
       "chunk_count": 4,
