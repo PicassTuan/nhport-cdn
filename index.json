@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T09:49:27Z",
+  "updated_at": "2026-12-22T09:53:57Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2417,15 +2417,30 @@
       "launch_nro": "switch/rrj/rrj.nro",
       "description": "===========================================================\nTÊN GAME: Road Rash Jailbreak (PS1)\nNĂM PHÁT HÀNH: 2000\nTHỂ LOẠI: Đua xe, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nRoad Rash Jailbreak là phần game đua xe đường phố nổi tiếng trên PS1, nơi các tay đua không chỉ so kè tốc độ mà còn dùng gậy, xích sắt và cú đấm để hạ gục đối thủ trên đường. Trò chơi mang đến những màn rượt đuổi hỗn loạn với cảnh sát và âm nhạc rock sôi động.\n\n[ĐIỂM NỔI BẬT]\n- Đua xe kết hợp đánh nhau: Tấn công đối thủ bằng vũ khí cận chiến ngay khi đang phóng tốc độ cao.\n- Rượt đuổi cảnh sát: Né tránh xe tuần tra và bẫy đường trên những cung đường dài.\n- Nhiều chế độ chơi: Tham gia chiến dịch Jailbreak hoặc đua tự do với nhiều mẫu mô tô phân khối lớn.\n- Nhạc nền bùng nổ: Phong cách âm thanh thập niên 90 đầy năng lượng.",
       "icon_sha256": "fa5d827fa347ffc69db438f91f4a238b7614982352d251211f69008b449ebb67"
+    },
+    {
+      "game_id": "spongebob-nx",
+      "name": "SpongeBob SquarePants: Plankton's Robotic Revenge (3DS)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-22T09:53:45Z",
+      "zip_size": 573531225,
+      "uncompressed_size": 661493703,
+      "chunk_count": 1,
+      "manifest_file_id": "1rYubQ1BO_zZw0cu-c2mN5axSTzsNugO0",
+      "manifest_sha256": "383f7bc107b71a660cf3bed3efb459364d85496010af46d05600e2d85a8ad781",
+      "folder_id": "19ZsxhmVcQiZRh0ohzyWaAuXDnFArbYef",
+      "launch_nro": "switch/spongebob-nx/spongebob-nx.nro",
+      "description": "===========================================================\nTÊN GAME: SpongeBob SquarePants: Plankton's Robotic Revenge (3DS)\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Hành động, Phiêu lưu, Platformer\n===========================================================\n\n[GIỚI THIỆU]\nSpongeBob SquarePants: Plankton's Robotic Revenge đưa SpongeBob cùng nhóm bạn Bikini Bottom vào cuộc phiêu lưu ngăn chặn âm mưu đánh cắp công thức bánh Krabby Patty của Plankton và đội quân robot. Trò chơi kết hợp mượt mà giữa nhảy vượt chướng ngại vật, giải đố nhẹ nhàng và chiến đấu vui nhộn.\n\n[ĐIỂM NỔI BẬT]\n- Dàn nhân vật quen thuộc: Điều khiển SpongeBob, Patrick, Squidward, Sandy và Mr. Krabs.\n- Vũ khí Gizmo độc đáo: Nâng cấp nhiều loại súng bắn bong bóng, tia laser vui nhộn.\n- Đấu trùm hài hước: Đối đầu các cỗ máy robot khổng lồ do Plankton chế tạo.\n- Đồ họa tươi sáng: Tái hiện sống động thế giới dưới đáy biển Bikini Bottom.",
+      "icon_sha256": "18bec94f10ce3bbe6a01608853f25c21a69fcb63421d1178093a6a8fdf5ef813"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "b9711836a5c5bcec2547ca75ad54cf03d26202189c140147e1bdcff5ab8d9820",
-    "size": 2393953,
-    "updated_at": "2026-12-22T09:49:21Z",
-    "cdn_path": "icons/icons_b9711836.zip"
+    "sha256": "f3cc18b4d6def1e9d5399104ea67fedf57a3185399edd342da395328f83a9f30",
+    "size": 2442998,
+    "updated_at": "2026-12-22T09:53:52Z",
+    "cdn_path": "icons/icons_f3cc18b4.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
