@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T10:41:32Z",
+  "updated_at": "2026-12-22T11:01:20Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2450,15 +2450,30 @@
       "launch_nro": "switch/CarlNX/gta_sa.nro",
       "description": "===========================================================\nTÊN GAME: GTA San Andreas (PC)\nNĂM PHÁT HÀNH: 2004\nTHỂ LOẠI: Hành động, Phiêu lưu, Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nGTA San Andreas kể về hành trình của Carl \"CJ\" Johnson trở về thành phố Los Santos sau cái chết của mẹ, từng bước vực dậy băng nhóm Grove Street Families và khám phá toàn bộ bang San Andreas. Trò chơi sở hữu thế giới mở rộng lớn bậc nhất cùng tự do hành động không giới hạn.\n\n[ĐIỂM NỔI BẬT]\n- Ba thành phố rộng lớn: Tự do khám phá Los Santos, San Fierro, Las Venturas và vùng nông thôn.\n- Tùy biến nhân vật sâu: Thay đổi thể hình, kiểu tóc, trang phục và kỹ năng lái xe, bắn súng.\n- Cốt truyện cuốn hút: Hàng trăm nhiệm vụ đa dạng từ cướp nhà băng, đua xe đến chiến tranh băng đảng.\n- Phương tiện phong phú: Điều khiển xe hơi, mô tô, máy bay, trực thăng và xe tăng.",
       "icon_sha256": "0e09d6021e767be0f53882294a8aed3291354c2151f763e26c6db2ec48d1a849"
+    },
+    {
+      "game_id": "dbzbl-nx",
+      "name": "Dragon Ball Z Burst Limit (Xbox 360)",
+      "version": "1.0",
+      "updated_at": "2026-12-22T11:01:07Z",
+      "zip_size": 3099580330,
+      "uncompressed_size": 3453632870,
+      "chunk_count": 1,
+      "manifest_file_id": "11QdlhQVMGkmCMvnFMGsTwZQpOAllAqUl",
+      "manifest_sha256": "5bba979fb20a76dd7167c2e866de0b86259d3e9c580dc91354321116b469268a",
+      "folder_id": "1gb3GiRhev7MNjLjpVfvJunBnPLA3YbDY",
+      "launch_nro": "switch/dbzbl-nx/dbzbl-nx.nro",
+      "description": "===========================================================\nTÊN GAME: Dragon Ball Z Burst Limit (Xbox 360)\nNĂM PHÁT HÀNH: 2008\nTHỂ LOẠI: Đối kháng, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nDragon Ball Z Burst Limit là tựa game đối kháng 3D mang phong cách đồ họa cel-shaded sắc nét, tái hiện các trận chiến từ Saiyan Saga đến Cell Saga. Với nhịp độ nhanh, hiệu ứng chiêu thức mãn nhãn và hệ thống Drama Pieces độc đáo, trò chơi mang đến cảm giác như đang xem một tập anime thực thụ.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa anime sống động: Hiệu ứng ánh sáng, khói bụi và biểu cảm nhân vật cực kỳ chân thực.\n- Hệ thống Drama Pieces: Kích hoạt các đoạn cắt cảnh hỗ trợ tăng sức mạnh ngay giữa trận đấu.\n- Chiến đấu tốc độ cao: Kết hợp chuỗi đòn cận chiến, dịch chuyển tức thời và tuyệt kỹ tối thượng.\n- Chế độ Z Chronicles: Trải nghiệm lại những trận đánh kinh điển theo cốt truyện Dragon Ball Z.",
+      "icon_sha256": "dc1882751cb61048c52f68eb479dd3a3bf1d8a06417293fa0a7b8897bbe88f46"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "160ceb5bde5bf8bc2364b1462a2accec9457075c016d304141b9cf48d9d20381",
-    "size": 2511620,
-    "updated_at": "2026-12-22T10:04:38Z",
-    "cdn_path": "icons/icons_160ceb5b.zip"
+    "sha256": "6bd26446caf75d44cbb734017bd6ea6d3d60abcecebe59c424609370759e306e",
+    "size": 2570335,
+    "updated_at": "2026-12-22T11:01:15Z",
+    "cdn_path": "icons/icons_6bd26446.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
