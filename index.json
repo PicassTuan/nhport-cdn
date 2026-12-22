@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:05:03Z",
+  "updated_at": "2026-12-22T17:05:48Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2443,9 +2443,9 @@
     },
     {
       "game_id": "spongebob-nx",
-      "name": "SpongeBob SquarePants: Plankton's Robotic Revenge (3DS)",
+      "name": "SpongeBob SquarePants: Plankton's Robotic Revenge (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-22T09:53:45Z",
+      "updated_at": "2026-12-22T17:05:48Z",
       "zip_size": 573531225,
       "uncompressed_size": 661493703,
       "chunk_count": 1,
