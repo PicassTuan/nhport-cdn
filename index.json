@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T11:01:20Z",
+  "updated_at": "2026-12-22T11:06:21Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2465,15 +2465,30 @@
       "launch_nro": "switch/dbzbl-nx/dbzbl-nx.nro",
       "description": "===========================================================\nTÊN GAME: Dragon Ball Z Burst Limit (Xbox 360)\nNĂM PHÁT HÀNH: 2008\nTHỂ LOẠI: Đối kháng, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nDragon Ball Z Burst Limit là tựa game đối kháng 3D mang phong cách đồ họa cel-shaded sắc nét, tái hiện các trận chiến từ Saiyan Saga đến Cell Saga. Với nhịp độ nhanh, hiệu ứng chiêu thức mãn nhãn và hệ thống Drama Pieces độc đáo, trò chơi mang đến cảm giác như đang xem một tập anime thực thụ.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa anime sống động: Hiệu ứng ánh sáng, khói bụi và biểu cảm nhân vật cực kỳ chân thực.\n- Hệ thống Drama Pieces: Kích hoạt các đoạn cắt cảnh hỗ trợ tăng sức mạnh ngay giữa trận đấu.\n- Chiến đấu tốc độ cao: Kết hợp chuỗi đòn cận chiến, dịch chuyển tức thời và tuyệt kỹ tối thượng.\n- Chế độ Z Chronicles: Trải nghiệm lại những trận đánh kinh điển theo cốt truyện Dragon Ball Z.",
       "icon_sha256": "dc1882751cb61048c52f68eb479dd3a3bf1d8a06417293fa0a7b8897bbe88f46"
+    },
+    {
+      "game_id": "di-nx",
+      "name": "Dead Island (Xbox 360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-22T11:06:09Z",
+      "zip_size": 6090467303,
+      "uncompressed_size": 6253185328,
+      "chunk_count": 2,
+      "manifest_file_id": "1EQi7a0G5OgI8czKGVCUkdXaEQouULfRs",
+      "manifest_sha256": "c31d73cc1799233c2f6e480479092f6f1ea101238ab546e88c6a9fafc0180f27",
+      "folder_id": "1x06HaF8cObd6IMpCdiXMrGe0r6iiTE6b",
+      "launch_nro": "switch/di-nx/di-nx.nro",
+      "description": "===========================================================\nTÊN GAME: Dead Island (Xbox 360)\nNĂM PHÁT HÀNH: 2011\nTHỂ LOẠI: Hành động, Kinh dị sinh tồn, Nhập vai\n===========================================================\n\n[GIỚI THIỆU]\nDead Island đưa người chơi đến hòn đảo nghỉ dưỡng nhiệt đới Banoi bỗng chốc biến thành địa ngục khi đại dịch zombie bùng phát. Với lối chơi góc nhìn thứ nhất tập trung vào cận chiến, chế tạo vũ khí tự chế và khám phá thế giới mở, trò chơi mang đến trải nghiệm sinh tồn khốc liệt nhưng đầy lôi cuốn.\n\n[ĐIỂM NỔI BẬT]\n- Cận chiến sinh tồn: Sử dụng dao rựa, gậy bóng chày, rìu và vũ khí tự chế để hạ gục zombie.\n- Chế tạo & nâng cấp: Kết hợp vật liệu nhặt được để gắn điện, lửa hoặc độc lên vũ khí.\n- Bốn nhân vật riêng biệt: Mỗi nhân vật sở hữu cây kỹ năng và phong cách chiến đấu khác nhau.\n- Hòn đảo thế giới mở: Khám phá khu nghỉ dưỡng, thành phố Moresby và rừng rậm đầy rẫy hiểm nguy.",
+      "icon_sha256": "52307eb7bb7a7c5fa66be805a776e83e8f7b04699ac22cae8cfdab8a272e4d62"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "6bd26446caf75d44cbb734017bd6ea6d3d60abcecebe59c424609370759e306e",
-    "size": 2570335,
-    "updated_at": "2026-12-22T11:01:15Z",
-    "cdn_path": "icons/icons_6bd26446.zip"
+    "sha256": "779bba06cf68c2260aed42f26ffcc9286cab307239319be8ffd3473f5ce3148f",
+    "size": 2616804,
+    "updated_at": "2026-12-22T11:06:16Z",
+    "cdn_path": "icons/icons_779bba06.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
