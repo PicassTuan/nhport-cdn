@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T04:49:22Z",
+  "updated_at": "2026-12-22T04:49:58Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -364,9 +364,9 @@
     },
     {
       "game_id": "SVPC-NX",
-      "name": "Stardew Valley SMAPI (PC)",
+      "name": "Stardew Valley SMAPI (PC) [VH]",
       "version": "1.0.1",
-      "updated_at": "2026-12-22T04:49:22Z",
+      "updated_at": "2026-12-22T04:49:58Z",
       "zip_size": 466679823,
       "uncompressed_size": 670921504,
       "chunk_count": 1,
