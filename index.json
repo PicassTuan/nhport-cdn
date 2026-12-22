@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T11:06:21Z",
+  "updated_at": "2026-12-22T12:20:12Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2480,15 +2480,30 @@
       "launch_nro": "switch/di-nx/di-nx.nro",
       "description": "===========================================================\nTÊN GAME: Dead Island (Xbox 360)\nNĂM PHÁT HÀNH: 2011\nTHỂ LOẠI: Hành động, Kinh dị sinh tồn, Nhập vai\n===========================================================\n\n[GIỚI THIỆU]\nDead Island đưa người chơi đến hòn đảo nghỉ dưỡng nhiệt đới Banoi bỗng chốc biến thành địa ngục khi đại dịch zombie bùng phát. Với lối chơi góc nhìn thứ nhất tập trung vào cận chiến, chế tạo vũ khí tự chế và khám phá thế giới mở, trò chơi mang đến trải nghiệm sinh tồn khốc liệt nhưng đầy lôi cuốn.\n\n[ĐIỂM NỔI BẬT]\n- Cận chiến sinh tồn: Sử dụng dao rựa, gậy bóng chày, rìu và vũ khí tự chế để hạ gục zombie.\n- Chế tạo & nâng cấp: Kết hợp vật liệu nhặt được để gắn điện, lửa hoặc độc lên vũ khí.\n- Bốn nhân vật riêng biệt: Mỗi nhân vật sở hữu cây kỹ năng và phong cách chiến đấu khác nhau.\n- Hòn đảo thế giới mở: Khám phá khu nghỉ dưỡng, thành phố Moresby và rừng rậm đầy rẫy hiểm nguy.",
       "icon_sha256": "52307eb7bb7a7c5fa66be805a776e83e8f7b04699ac22cae8cfdab8a272e4d62"
+    },
+    {
+      "game_id": "fear2-nx",
+      "name": "F.E.A.R. 2: Project Origin (Xbox 360)",
+      "version": "0.13.8",
+      "updated_at": "2026-12-22T12:20:01Z",
+      "zip_size": 4310089299,
+      "uncompressed_size": 4580166358,
+      "chunk_count": 2,
+      "manifest_file_id": "1K6wMqPrs_BWHH1u_ISWF_hjl6QG58OP-",
+      "manifest_sha256": "c39cc148929470eea3c578d5a5c1cc730c486326a0c6ff98c003a55e1d28704e",
+      "folder_id": "1UVHYp2BxVCHC02tMnM8Aur-jXym6dhPh",
+      "launch_nro": "switch/fear2-nx/fear2-nx.nro",
+      "description": "===========================================================\nTÊN GAME: F.E.A.R. 2: Project Origin (Xbox 360)\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Kinh dị\n===========================================================\n\n[GIỚI THIỆU]\nF.E.A.R. 2: Project Origin tiếp nối câu chuyện kinh dị siêu nhiên xung quanh Alma Wade, đưa người chơi vào vai đặc vụ Michael Becket giữa thành phố bị tàn phá bởi vụ nổ hạt nhân và thế lực tâm linh. Trò chơi kết hợp hoàn hảo giữa những màn đọ súng chậm thời gian (Slow-Mo) và yếu tố hù dọa rùng rợn.\n\n[ĐIỂM NỔI BẬT]\n- Cơ chế Slow-Mo: Làm chậm thời gian để né đạn và hạ gục lính đặc nhiệm AI thông minh.\n- Kinh dị tâm linh: Đối mặt những ảo giác ghê rợn và sự truy đuổi của Alma Wade.\n- Vũ khí & giáp Powered Armor: Điều khiển robot chiến đấu hạng nặng càn quét chiến trường.\n- Môi trường tương tác: Đẩy bàn ghế làm vật chắn, chiến đấu trong trường học, bệnh viện bỏ hoang.",
+      "icon_sha256": "5c47f71ec04d2c2f7462a396060051bb1e0d5110b898879fb5081ce560f02e4c"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "779bba06cf68c2260aed42f26ffcc9286cab307239319be8ffd3473f5ce3148f",
-    "size": 2616804,
-    "updated_at": "2026-12-22T11:06:16Z",
-    "cdn_path": "icons/icons_779bba06.zip"
+    "sha256": "884e260670a9cce49bc1a38a8b260c237097065094d5705c9e14ffc44d782507",
+    "size": 2632497,
+    "updated_at": "2026-12-22T12:20:07Z",
+    "cdn_path": "icons/icons_884e2606.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
