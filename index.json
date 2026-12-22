@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T04:19:49Z",
+  "updated_at": "2026-12-22T04:20:05Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2279,7 +2279,7 @@
       "game_id": "p3r-nx",
       "name": "Persona 3 Reload (Switch 2)",
       "version": "3.0.0",
-      "updated_at": "2026-12-22T04:19:49Z",
+      "updated_at": "2026-12-22T04:20:05Z",
       "zip_size": 16342882875,
       "uncompressed_size": 16342856393,
       "chunk_count": 5,
@@ -2307,7 +2307,8 @@
           "size": 254924,
           "cdn_path": "media/p3r-nx/shot_3_913c4ee5.jpg"
         }
-      ]
+      ],
+      "description": "===========================================================\nTÊN GAME: Persona 3 Reload\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Nhập vai (JRPG), Chiến thuật theo lượt, Mô phỏng đời sống\n===========================================================\n\n[GIỚI THIỆU]\nLà phiên bản làm lại toàn diện của kiệt tác kinh điển Persona 3, Persona 3 Reload đưa người chơi đến thành phố cảng Tatsumi Port Island trong vai một nam sinh chuyển trường. Sau khi phát hiện ra \"Dark Hour\" – khung giờ bí ẩn ẩn giấu giữa hai ngày, cậu gia nhập biệt đội S.E.E.S. để đối đầu với sinh vật bóng tối Shadows. Trò chơi kết hợp hài hòa giữa nhịp sống học đường ban ngày và hành trình khám phá tòa tháp bí ẩn Tartarus vào ban đêm.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa và giao diện lột xác: Tái hiện thế giới game bằng đồ họa hiện đại sắc nét, hiệu ứng ánh sáng ấn tượng cùng giao diện UI thời thượng.\n- Chiến đấu theo lượt nâng cấp: Bổ sung cơ chế chuyển lượt Shift linh hoạt, tuyệt kỹ Theurgy mãn nhãn và quyền điều khiển trực tiếp mọi đồng đội.\n- Cân bằng đời sống học đường: Tự do lên lịch học tập, làm thêm và gắn kết Social Links để mở khóa sức mạnh hợp thể Persona mới.\n- Nội dung & âm nhạc mở rộng: Bổ sung nhiều phân cảnh tương tác nhân vật mới, lồng tiếng đầy đủ cùng loạt bản nhạc nền phối lại đầy cuốn hút."
     },
     {
       "game_id": "Ounce2NX_DKB",
