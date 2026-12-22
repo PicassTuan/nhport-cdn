@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:12:41Z",
+  "updated_at": "2026-12-22T17:14:13Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2555,7 +2555,7 @@
       "game_id": "dbzbl-nx",
       "name": "Dragon Ball Z Burst Limit (Xbox 360)",
       "version": "1.0",
-      "updated_at": "2026-12-22T11:01:07Z",
+      "updated_at": "2026-12-22T17:14:13Z",
       "zip_size": 3099580330,
       "uncompressed_size": 3453632870,
       "chunk_count": 1,
@@ -2564,7 +2564,27 @@
       "folder_id": "1gb3GiRhev7MNjLjpVfvJunBnPLA3YbDY",
       "launch_nro": "switch/dbzbl-nx/dbzbl-nx.nro",
       "description": "===========================================================\nTÊN GAME: Dragon Ball Z Burst Limit (Xbox 360)\nNĂM PHÁT HÀNH: 2008\nTHỂ LOẠI: Đối kháng, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nDragon Ball Z Burst Limit là tựa game đối kháng 3D mang phong cách đồ họa cel-shaded sắc nét, tái hiện các trận chiến từ Saiyan Saga đến Cell Saga. Với nhịp độ nhanh, hiệu ứng chiêu thức mãn nhãn và hệ thống Drama Pieces độc đáo, trò chơi mang đến cảm giác như đang xem một tập anime thực thụ.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa anime sống động: Hiệu ứng ánh sáng, khói bụi và biểu cảm nhân vật cực kỳ chân thực.\n- Hệ thống Drama Pieces: Kích hoạt các đoạn cắt cảnh hỗ trợ tăng sức mạnh ngay giữa trận đấu.\n- Chiến đấu tốc độ cao: Kết hợp chuỗi đòn cận chiến, dịch chuyển tức thời và tuyệt kỹ tối thượng.\n- Chế độ Z Chronicles: Trải nghiệm lại những trận đánh kinh điển theo cốt truyện Dragon Ball Z.",
-      "icon_sha256": "dc1882751cb61048c52f68eb479dd3a3bf1d8a06417293fa0a7b8897bbe88f46"
+      "icon_sha256": "dc1882751cb61048c52f68eb479dd3a3bf1d8a06417293fa0a7b8897bbe88f46",
+      "screenshots": [
+        {
+          "file_id": "12BUnZPT_XJYVh0C9eI_00raIdjpBiKBC",
+          "sha256": "7e9cda23aa26643981fa183effccbe949999cc2dddbf2203077399812766222d",
+          "size": 190038,
+          "cdn_path": "media/dbzbl-nx/shot_1_7e9cda23.jpg"
+        },
+        {
+          "file_id": "1tTwn16NI65hXKhjJ6tUrCXdokasbYt40",
+          "sha256": "be48ef26dc7aa1e2c457984bd48775d2d189ec197eaa1215f149d3283e8b5e5e",
+          "size": 220928,
+          "cdn_path": "media/dbzbl-nx/shot_2_be48ef26.jpg"
+        },
+        {
+          "file_id": "1T8oYuPWBCNGmGd643Uo0-RV4p1O9XTsx",
+          "sha256": "36dfaaf30d15fd14bee446c9efdab11de518d763c0c2299f8d22c55709e8cc4c",
+          "size": 201505,
+          "cdn_path": "media/dbzbl-nx/shot_3_36dfaaf3.jpg"
+        }
+      ]
     },
     {
       "game_id": "di-nx",
