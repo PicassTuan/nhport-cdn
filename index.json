@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T15:12:49Z",
+  "updated_at": "2026-12-23T15:15:15Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2771,23 +2771,24 @@
       "game_id": "remember-me-nx",
       "name": "Remember Me (Xbox 360)",
       "version": "0.3.0",
-      "updated_at": "2026-12-23T15:12:49Z",
+      "updated_at": "2026-12-23T15:15:15Z",
       "zip_size": 6789041986,
       "uncompressed_size": 7219204766,
       "chunk_count": 2,
       "manifest_file_id": "1M_dbS8AMeF3xYLHOXQwETpdjxTly89pj",
       "manifest_sha256": "18e3f163ff4e3e14d7c6de13fa3c7d4bb5b8f235f7847904e04c887ec6270903",
       "folder_id": "1XOYlWt7DwwPnYhbF4716NRQLzwZ70G-v",
-      "launch_nro": "Remember Me [05272CC77B980000][v0].nsp"
+      "launch_nro": "Remember Me [05272CC77B980000][v0].nsp",
+      "icon_sha256": "ce0c907f6b3c523645154ed5469f983419e8c6a8b20abcffb39e3f07ed026d9d"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "91f81d969bd54e980688efaa3b294c34259dd78ed5130f3e521dcd206aed2c61",
-    "size": 2808877,
-    "updated_at": "2026-12-23T11:39:02Z",
-    "cdn_path": "icons/icons_91f81d96.zip"
+    "sha256": "a0f184e01e19974c4578475c5c557df15b3afd9ca8d78d83bc80d72af7637034",
+    "size": 2846553,
+    "updated_at": "2026-12-23T15:15:11Z",
+    "cdn_path": "icons/icons_a0f184e0.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
