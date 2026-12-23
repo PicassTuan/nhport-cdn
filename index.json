@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T15:29:02Z",
+  "updated_at": "2026-12-23T15:48:40Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2362,41 +2362,6 @@
       ]
     },
     {
-      "game_id": "alien-shooter-nx",
-      "name": "Alien Shooter (PC)",
-      "version": "1.0",
-      "updated_at": "2026-12-22T17:04:08Z",
-      "zip_size": 56091000,
-      "uncompressed_size": 108547635,
-      "chunk_count": 1,
-      "manifest_file_id": "1Ill5IssTnpkUa5mgWu_2aF601PQTfXH3",
-      "manifest_sha256": "8d975740be7ba319764e2907661190c3a3075593970c47e79146a3afda7173ce",
-      "folder_id": "1hUaX6E7FrASShhbx4OTUDS_coJqUvQUy",
-      "launch_nro": "switch/alien_shooter-nx/alien_shooter-nx.nro",
-      "description": "===========================================================\nTÊN GAME: Alien Shooter (PC)\nNĂM PHÁT HÀNH: 2003\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn từ trên xuống\n===========================================================\n\n[GIỚI THIỆU]\nAlien Shooter là tựa game bắn súng sinh tồn kinh điển góc nhìn từ trên xuống, đưa người chơi vào khu căn cứ quân sự tối tăm bị hàng ngàn quái vật ngoài hành tinh tràn ngập. Với nhịp độ dồn dập, kho vũ khí hạng nặng và máu me đặc trưng, trò chơi mang lại cảm giác xả súng cực kỳ đã tay.\n\n[ĐIỂM NỔI BẬT]\n- Làn sóng quái vật dày đặc: Đối đầu hàng trăm quái vật lao tới cùng lúc trên màn hình.\n- Kho vũ khí đa dạng: Từ súng lục, shotgun đến súng máy, súng plasma và súng phóng tên lửa.\n- Nâng cấp nhân vật: Tích lũy tiền thưởng để mua trang bị, giáp và tăng chỉ số chiến đấu.\n- Hai chế độ chơi: Hoàn thành chiến dịch cốt truyện hoặc thử sức sinh tồn vô tận.",
-      "icon_sha256": "2cf090ca148a5f5fd05c12c8fb2f4aecf9fc3ab57350bf788879d55d24156863",
-      "screenshots": [
-        {
-          "file_id": "1JnIcGaUGQ6avhlb1XuSYebgbJdxtvTgU",
-          "sha256": "012f0e219323ffd0ba192540392282ee6ce37661075ed62e4389c3fb2e5e55ef",
-          "size": 236312,
-          "cdn_path": "media/alien-shooter-nx/shot_1_012f0e21.jpg"
-        },
-        {
-          "file_id": "1Az4ljmmohKiNhCj7qbT01mqLzH32wthw",
-          "sha256": "0d0c388c388a2e211d3d15d1ee85c72aefeb7ae1da26ab67e7aab2cb8f3b28d8",
-          "size": 432790,
-          "cdn_path": "media/alien-shooter-nx/shot_2_0d0c388c.jpg"
-        },
-        {
-          "file_id": "1o3sEMWsG0YWJkPcpNrlXbvmvsgWD9Mlk",
-          "sha256": "7fb2b614c9c099e450fccf8512204d4573baaf376de6be874a1e4c7541b6c7b8",
-          "size": 400710,
-          "cdn_path": "media/alien-shooter-nx/shot_3_7fb2b614.jpg"
-        }
-      ]
-    },
-    {
       "game_id": "bt3-switch-data-nx",
       "name": "Dragon Ball Z Budokai Tenkaichi 3 (PS2)",
       "version": "0.2",
@@ -2794,6 +2759,44 @@
       "folder_id": "1eSRr-utUYEhPLYA59wChzr1iETWDi7q-",
       "launch_nro": "SpiderMan Edge of Time NX [052F53D2A09B3000][v0].nsp",
       "icon_sha256": "f202c3ea03403e0eb92c19422b2c6364e8c8b3ec7fca064961b71ab331dbd18a"
+    },
+    {
+      "game_id": "alien-shooter-nx",
+      "name": "Alien Shooter (PC)",
+      "version": "1.1",
+      "updated_at": "2026-12-23T15:48:40Z",
+      "zip_size": 64162328,
+      "uncompressed_size": 121740046,
+      "chunk_count": 1,
+      "manifest_file_id": "16yRrlcWwlsciwc-kuxZ4KSyiHxACuoZB",
+      "manifest_sha256": "aae5cb04b3d9ed3e237cbd952b5b4b12290514b7d5928d41bf7207b7a09a3a42",
+      "folder_id": "1ErSbgyHRhkboFxmjbOPdcrI51d4UC9xz",
+      "description": "===========================================================\nTÊN GAME: Alien Shooter (PC)\nNĂM PHÁT HÀNH: 2003\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn từ trên xuống\n===========================================================\n\n[GIỚI THIỆU]\nAlien Shooter là tựa game bắn súng sinh tồn kinh điển góc nhìn từ trên xuống, đưa người chơi vào khu căn cứ quân sự tối tăm bị hàng ngàn quái vật ngoài hành tinh tràn ngập. Với nhịp độ dồn dập, kho vũ khí hạng nặng và máu me đặc trưng, trò chơi mang lại cảm giác xả súng cực kỳ đã tay.\n\n[ĐIỂM NỔI BẬT]\n- Làn sóng quái vật dày đặc: Đối đầu hàng trăm quái vật lao tới cùng lúc trên màn hình.\n- Kho vũ khí đa dạng: Từ súng lục, shotgun đến súng máy, súng plasma và súng phóng tên lửa.\n- Nâng cấp nhân vật: Tích lũy tiền thưởng để mua trang bị, giáp và tăng chỉ số chiến đấu.\n- Hai chế độ chơi: Hoàn thành chiến dịch cốt truyện hoặc thử sức sinh tồn vô tận.",
+      "icon_sha256": "2cf090ca148a5f5fd05c12c8fb2f4aecf9fc3ab57350bf788879d55d24156863",
+      "screenshots": [
+        {
+          "file_id": "1JnIcGaUGQ6avhlb1XuSYebgbJdxtvTgU",
+          "sha256": "012f0e219323ffd0ba192540392282ee6ce37661075ed62e4389c3fb2e5e55ef",
+          "size": 236312,
+          "cdn_path": "media/alien-shooter-nx/shot_1_012f0e21.jpg"
+        },
+        {
+          "file_id": "1Az4ljmmohKiNhCj7qbT01mqLzH32wthw",
+          "sha256": "0d0c388c388a2e211d3d15d1ee85c72aefeb7ae1da26ab67e7aab2cb8f3b28d8",
+          "size": 432790,
+          "cdn_path": "media/alien-shooter-nx/shot_2_0d0c388c.jpg"
+        },
+        {
+          "file_id": "1o3sEMWsG0YWJkPcpNrlXbvmvsgWD9Mlk",
+          "sha256": "7fb2b614c9c099e450fccf8512204d4573baaf376de6be874a1e4c7541b6c7b8",
+          "size": 400710,
+          "cdn_path": "media/alien-shooter-nx/shot_3_7fb2b614.jpg"
+        }
+      ],
+      "launch_nro": "SD_CARD/AlienShooter_Bonano.nsp",
+      "prev_base_folders": [
+        "1hUaX6E7FrASShhbx4OTUDS_coJqUvQUy"
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
