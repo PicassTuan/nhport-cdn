@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T11:39:06Z",
+  "updated_at": "2026-12-23T15:12:49Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2766,6 +2766,19 @@
       "folder_id": "1xbuadob2_K3kVTofexuGSmwJQDUpYmA2",
       "launch_nro": "Warhammer 40000 Space Marine [05E1282CD20B5000][v0].nsp",
       "icon_sha256": "8561c81d28321ad1d94d45dc5da6035d3e6e371ce1e96f883b524d23437535f3"
+    },
+    {
+      "game_id": "remember-me-nx",
+      "name": "Remember Me (Xbox 360)",
+      "version": "0.3.0",
+      "updated_at": "2026-12-23T15:12:49Z",
+      "zip_size": 6789041986,
+      "uncompressed_size": 7219204766,
+      "chunk_count": 2,
+      "manifest_file_id": "1M_dbS8AMeF3xYLHOXQwETpdjxTly89pj",
+      "manifest_sha256": "18e3f163ff4e3e14d7c6de13fa3c7d4bb5b8f235f7847904e04c887ec6270903",
+      "folder_id": "1XOYlWt7DwwPnYhbF4716NRQLzwZ70G-v",
+      "launch_nro": "Remember Me [05272CC77B980000][v0].nsp"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
