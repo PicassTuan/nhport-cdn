@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T08:40:14Z",
+  "updated_at": "2026-12-23T09:38:07Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2738,15 +2738,29 @@
       "folder_id": "1EIv9eUPVsaBbeFs2n9dv-SZ5E6ZCc75r",
       "launch_nro": "Tenchu Z [05367F194371A000][v0].nsp",
       "icon_sha256": "49a61f00085dd8607ecb29ed09e826670a1863a4202e692f368ba267bf2e35a2"
+    },
+    {
+      "game_id": "evil_within-nx",
+      "name": "The Evil Within (Xbox 360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-23T09:37:56Z",
+      "zip_size": 11020654285,
+      "uncompressed_size": 12153659848,
+      "chunk_count": 3,
+      "manifest_file_id": "1fxHxW7t9WRkjD-pXgezPlfoig620tAr3",
+      "manifest_sha256": "32b4e525a5e4e8856272ff1d79bab6581eea5c05874a85cf0540ec3ffcb188cd",
+      "folder_id": "1PAOvyuegzIeFFEo-DnkBK4K6CCDAUdF-",
+      "launch_nro": "The Evil Within [05787AAC7B27E000][v0].nsp",
+      "icon_sha256": "17bf3366227a9069121d60d178b717cc7d3be60b6273bb806e6a78ae472eb725"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "b3b1cfc1da6b1c36f403e8743f8f09bcec0472e9609ad7d8b98f6586d4d8d6ff",
-    "size": 2740716,
-    "updated_at": "2026-12-23T08:40:09Z",
-    "cdn_path": "icons/icons_b3b1cfc1.zip"
+    "sha256": "2f1ea5e81f7f0e4d8cef5006d25a3a8ab46a6d0eb0b3b1eea6c6a0fc8ec9b886",
+    "size": 2769799,
+    "updated_at": "2026-12-23T09:38:02Z",
+    "cdn_path": "icons/icons_2f1ea5e8.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
