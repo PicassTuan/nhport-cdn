@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T09:38:07Z",
+  "updated_at": "2026-12-23T11:39:06Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2752,15 +2752,29 @@
       "folder_id": "1PAOvyuegzIeFFEo-DnkBK4K6CCDAUdF-",
       "launch_nro": "The Evil Within [05787AAC7B27E000][v0].nsp",
       "icon_sha256": "17bf3366227a9069121d60d178b717cc7d3be60b6273bb806e6a78ae472eb725"
+    },
+    {
+      "game_id": "spacemarine-nx",
+      "name": "Warhammer 40,000: Space Marine (Xbox 360)",
+      "version": "1.0.1",
+      "updated_at": "2026-12-23T11:38:55Z",
+      "zip_size": 6278081772,
+      "uncompressed_size": 6418473002,
+      "chunk_count": 2,
+      "manifest_file_id": "1fx8WVnxqoW8QhOiiV3a4ZPMah4EGoOpv",
+      "manifest_sha256": "dbecb46565e6a6fd2f1260cd86fe8de0420039e1c892fdcdcace07bfeb3a033a",
+      "folder_id": "1xbuadob2_K3kVTofexuGSmwJQDUpYmA2",
+      "launch_nro": "Warhammer 40000 Space Marine [05E1282CD20B5000][v0].nsp",
+      "icon_sha256": "8561c81d28321ad1d94d45dc5da6035d3e6e371ce1e96f883b524d23437535f3"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "2f1ea5e81f7f0e4d8cef5006d25a3a8ab46a6d0eb0b3b1eea6c6a0fc8ec9b886",
-    "size": 2769799,
-    "updated_at": "2026-12-23T09:38:02Z",
-    "cdn_path": "icons/icons_2f1ea5e8.zip"
+    "sha256": "91f81d969bd54e980688efaa3b294c34259dd78ed5130f3e521dcd206aed2c61",
+    "size": 2808877,
+    "updated_at": "2026-12-23T11:39:02Z",
+    "cdn_path": "icons/icons_91f81d96.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
