@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T08:27:45Z",
+  "updated_at": "2026-12-23T08:40:14Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2724,15 +2724,29 @@
       "folder_id": "1SndDi1asYfQtSJOCmrUpib0wXIhzt8lm",
       "launch_nro": "switch/megabonk_nx/megabonk_nx.nro",
       "icon_sha256": "1b1eef257e0a83a709076ab9d48c0f30eb8e058bf297dbee64e17dbf4c7ee699"
+    },
+    {
+      "game_id": "tenchuZx360-Port-Switch",
+      "name": "Tenchu Z (Xbox260)",
+      "version": "0.5.2",
+      "updated_at": "2026-12-23T08:40:04Z",
+      "zip_size": 2303499005,
+      "uncompressed_size": 4742367310,
+      "chunk_count": 1,
+      "manifest_file_id": "130wqFGngzi3rC7jKceOZ2zP1kunB6xcP",
+      "manifest_sha256": "4ea748bb18823fe9491601f6d851cc812dd898aa9a1e8b6e1d3e4871ad928c2a",
+      "folder_id": "1EIv9eUPVsaBbeFs2n9dv-SZ5E6ZCc75r",
+      "launch_nro": "Tenchu Z [05367F194371A000][v0].nsp",
+      "icon_sha256": "49a61f00085dd8607ecb29ed09e826670a1863a4202e692f368ba267bf2e35a2"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "be82cf7b2675c0f6b8a0ad60b2f4794f2010db3ac5f720f790f09df3677a1cb8",
-    "size": 2727411,
-    "updated_at": "2026-12-23T08:27:41Z",
-    "cdn_path": "icons/icons_be82cf7b.zip"
+    "sha256": "b3b1cfc1da6b1c36f403e8743f8f09bcec0472e9609ad7d8b98f6586d4d8d6ff",
+    "size": 2740716,
+    "updated_at": "2026-12-23T08:40:09Z",
+    "cdn_path": "icons/icons_b3b1cfc1.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
