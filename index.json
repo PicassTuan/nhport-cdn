@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:15:14Z",
+  "updated_at": "2026-12-23T08:27:45Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2710,15 +2710,29 @@
           "cdn_path": "media/lp2-nx/shot_3_9090fa05.jpg"
         }
       ]
+    },
+    {
+      "game_id": "megabonk-nx",
+      "name": "Megabonk",
+      "version": "1.0.0",
+      "updated_at": "2026-12-23T08:27:37Z",
+      "zip_size": 181949230,
+      "uncompressed_size": 507706174,
+      "chunk_count": 1,
+      "manifest_file_id": "1xRHGiNbGzYJ4nSSknTrmwBGhosq568CT",
+      "manifest_sha256": "0d68200d74b92cf3284844c8e03c7910cda5c57a282da6ada756b8856f32c374",
+      "folder_id": "1SndDi1asYfQtSJOCmrUpib0wXIhzt8lm",
+      "launch_nro": "switch/megabonk_nx/megabonk_nx.nro",
+      "icon_sha256": "1b1eef257e0a83a709076ab9d48c0f30eb8e058bf297dbee64e17dbf4c7ee699"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "6c61e15f6fb31539a57013b6dea390aeb951b49f0e3550820b23d3e631b79bdc",
-    "size": 2673750,
-    "updated_at": "2026-12-22T12:20:29Z",
-    "cdn_path": "icons/icons_6c61e15f.zip"
+    "sha256": "be82cf7b2675c0f6b8a0ad60b2f4794f2010db3ac5f720f790f09df3677a1cb8",
+    "size": 2727411,
+    "updated_at": "2026-12-23T08:27:41Z",
+    "cdn_path": "icons/icons_be82cf7b.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
