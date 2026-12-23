@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T15:15:15Z",
+  "updated_at": "2026-12-23T15:29:02Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2780,15 +2780,29 @@
       "folder_id": "1XOYlWt7DwwPnYhbF4716NRQLzwZ70G-v",
       "launch_nro": "Remember Me [05272CC77B980000][v0].nsp",
       "icon_sha256": "ce0c907f6b3c523645154ed5469f983419e8c6a8b20abcffb39e3f07ed026d9d"
+    },
+    {
+      "game_id": "edge_of_time_nx",
+      "name": "Spider-Man: Edge of Time (Xbox 360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-23T15:28:52Z",
+      "zip_size": 5542224356,
+      "uncompressed_size": 6040538403,
+      "chunk_count": 2,
+      "manifest_file_id": "1DJ4tcfrH3BQuFv7xD32sKFqofJkiMqVe",
+      "manifest_sha256": "ed37e4cfbe714ae6144fba78ef6140b92004665997e7edd110926e72587a8d98",
+      "folder_id": "1eSRr-utUYEhPLYA59wChzr1iETWDi7q-",
+      "launch_nro": "SpiderMan Edge of Time NX [052F53D2A09B3000][v0].nsp",
+      "icon_sha256": "f202c3ea03403e0eb92c19422b2c6364e8c8b3ec7fca064961b71ab331dbd18a"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "a0f184e01e19974c4578475c5c557df15b3afd9ca8d78d83bc80d72af7637034",
-    "size": 2846553,
-    "updated_at": "2026-12-23T15:15:11Z",
-    "cdn_path": "icons/icons_a0f184e0.zip"
+    "sha256": "830d62def0dd9275e23d1a75a62266b3c22bfbf67e8d017eadb08f5a18d2f046",
+    "size": 2889506,
+    "updated_at": "2026-12-23T15:28:57Z",
+    "cdn_path": "icons/icons_830d62de.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
