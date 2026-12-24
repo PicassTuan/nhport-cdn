@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T05:46:13Z",
+  "updated_at": "2026-12-24T05:59:21Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2811,14 +2811,29 @@
       "folder_id": "1zGrMl9dd07kWrqHyVsdmfIcum_Pxlcxa",
       "launch_nro": "Injustice [052B2B2545373000][v0].nsp",
       "icon_sha256": "7002acd2960bbb1c3cb75cfb7ddb2038aa23634ae40030c47d37b30c61ec1745"
+    },
+    {
+      "game_id": "prostreet-nx",
+      "name": "Need For Speed: Pro Street (Xbox 360)",
+      "version": "1.1.0",
+      "updated_at": "2026-12-24T05:59:11Z",
+      "zip_size": 4603297607,
+      "uncompressed_size": 5567482193,
+      "chunk_count": 2,
+      "manifest_file_id": "1mntQGaOxXzTx7PZFUj4xs6pls4yfUCte",
+      "manifest_sha256": "d025b268a08a5c096feab6163de0bd62714408a2740f15d680afa8663cddc5b6",
+      "folder_id": "1UYd7sh44nRyhCqv4RtJgKqv9G8tKebFj",
+      "launch_nro": "ProStreetNX [NSP]/ProStreetNX [053DF654AC256000][v0].nsp",
+      "icon_sha256": "00c996294602cc76179cf60f27f0446f3d1b20c8be764e78f21d70856f55f722"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "a04f5a6a419cba43128cd42892db6e793d2309e1409208a220de7b7c1a57a91e",
-    "size": 2933602,
-    "updated_at": "2026-12-24T05:46:02Z"
+    "sha256": "042c8295d6dbd2da8bfc16b09bd565719439216f8380158844750da0eeb63293",
+    "size": 2963377,
+    "updated_at": "2026-12-24T05:59:16Z",
+    "cdn_path": "icons/icons_042c8295.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
