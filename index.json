@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T15:36:38Z",
+  "updated_at": "2026-12-24T15:50:25Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2843,15 +2843,29 @@
       "folder_id": "1IYMEtZWAQkuiK4YRC46EfCfP4GdcEFVe",
       "launch_nro": "MiSide [053403D285930000][v0][Base].nsp",
       "icon_sha256": "1b4a22505d9fa5c394e7a170e08be06a7c0b9d24c86c3f1c766dabb8df08255a"
+    },
+    {
+      "game_id": "CRPG-NX",
+      "name": "Chef RPG",
+      "version": "0.0.1",
+      "updated_at": "2026-12-24T15:50:15Z",
+      "zip_size": 367276332,
+      "uncompressed_size": 3459416882,
+      "chunk_count": 1,
+      "manifest_file_id": "1niL6pNJHs70lYnvZR4-0gCzEScWNvweX",
+      "manifest_sha256": "4c4048917c61d41abfa3da424bcdbde328926b9b4a04617aa35f3498a38bd37e",
+      "folder_id": "10EsX9hwRiIc6jSHgpZ6FJ23J3pSMyYTI",
+      "launch_nro": "Chef RPG [054D123AE739F000][v0].nsp",
+      "icon_sha256": "bda4fd7716d8a3dbf8b595af5f7ba4e30b865224378d2d687feeb641deea5e13"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "eddb8059adcc958517f5f8d1db29a2455e30e20df0d7a85a1a0821b7bd39eaa2",
-    "size": 3119982,
-    "updated_at": "2026-12-24T15:36:33Z",
-    "cdn_path": "icons/icons_eddb8059.zip"
+    "sha256": "fd70119a4ecf993db69c864ffd2b84fc96a9fb84e3730ad07ead226e2f6e2631",
+    "size": 3150900,
+    "updated_at": "2026-12-24T15:50:21Z",
+    "cdn_path": "icons/icons_fd70119a.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
