@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T11:57:00Z",
+  "updated_at": "2026-12-24T12:02:18Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2828,15 +2828,29 @@
       "manifest_sha256": "a9acf40e838abf6eb095223c7ab79ac0d5a1d51c93bb52779b1e01b7ef31d893",
       "folder_id": "13kaV2S0_S_cjMbxX2DVl53RVyBWsmJmi",
       "launch_nro": "The Legend of Zelda Ocarina of Time 3D Recompiled [05C455CAB2357000][v0][Base].nsp"
+    },
+    {
+      "game_id": "MS-NX",
+      "name": "MiSide (PC) [VH]",
+      "version": "1.0.0",
+      "updated_at": "2026-12-24T12:02:09Z",
+      "zip_size": 1760403078,
+      "uncompressed_size": 2010144529,
+      "chunk_count": 1,
+      "manifest_file_id": "1wXiKudw8VOFh4c7OtCl1H6IbNE4Cg3KI",
+      "manifest_sha256": "81b86c4296e6c4f8de13bf3dd069ddd4fbe872c4ca853a3cc79e5f0d28ee879c",
+      "folder_id": "1IYMEtZWAQkuiK4YRC46EfCfP4GdcEFVe",
+      "launch_nro": "MiSide [053403D285930000][v0][Base].nsp",
+      "icon_sha256": "4021f6c0975516b56c98cfc62020f1963b5ee73de08adbc6b3c33689a4c890f2"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "9ebc72c125e74e627df5e0e1f89db5b75af01cb9559f5a84ea9817c35e0defde",
-    "size": 3072716,
-    "updated_at": "2026-12-24T06:28:06Z",
-    "cdn_path": "icons/icons_9ebc72c1.zip"
+    "sha256": "867346328d47bd10a6517816dd2489b97e8cac48ed3a2f31e61c9a8b97eb0f02",
+    "size": 3082957,
+    "updated_at": "2026-12-24T12:02:14Z",
+    "cdn_path": "icons/icons_86734632.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
