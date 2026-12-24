@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T15:50:25Z",
+  "updated_at": "2026-12-24T15:53:24Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2711,15 +2711,16 @@
       "game_id": "remember-me-nx",
       "name": "Remember Me (Xbox 360)",
       "version": "0.3.0",
-      "updated_at": "2026-12-23T15:15:15Z",
+      "updated_at": "2026-12-24T15:53:24Z",
       "zip_size": 6789041986,
       "uncompressed_size": 7219204766,
       "chunk_count": 2,
       "manifest_file_id": "1M_dbS8AMeF3xYLHOXQwETpdjxTly89pj",
       "manifest_sha256": "18e3f163ff4e3e14d7c6de13fa3c7d4bb5b8f235f7847904e04c887ec6270903",
       "folder_id": "1XOYlWt7DwwPnYhbF4716NRQLzwZ70G-v",
-      "launch_nro": "Remember Me [05272CC77B980000][v0].nsp",
-      "icon_sha256": "ce0c907f6b3c523645154ed5469f983419e8c6a8b20abcffb39e3f07ed026d9d"
+      "launch_nro": "switch/remember-me-nx/remember-me-nx.nro",
+      "icon_sha256": "ce0c907f6b3c523645154ed5469f983419e8c6a8b20abcffb39e3f07ed026d9d",
+      "description": ""
     },
     {
       "game_id": "edge_of_time_nx",
