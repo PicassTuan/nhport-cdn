@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T03:53:02Z",
+  "updated_at": "2026-12-24T05:45:08Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2802,23 +2802,24 @@
       "game_id": "injustice-nx",
       "name": "Injustice: Gods Among Us",
       "version": "0.0.1",
-      "updated_at": "2026-12-24T03:53:02Z",
+      "updated_at": "2026-12-24T05:45:08Z",
       "zip_size": 7732575184,
       "uncompressed_size": 8494936744,
       "chunk_count": 2,
       "manifest_file_id": "1McKEmAOHDr_rnkUaPQ8OlBzmF6YP9aed",
       "manifest_sha256": "532fd16f29edf488ad5895bed48dd7a618520a627741379fb4273828a5f2585d",
       "folder_id": "1zGrMl9dd07kWrqHyVsdmfIcum_Pxlcxa",
-      "launch_nro": "Injustice [052B2B2545373000][v0].nsp"
+      "launch_nro": "Injustice [052B2B2545373000][v0].nsp",
+      "icon_sha256": "7002acd2960bbb1c3cb75cfb7ddb2038aa23634ae40030c47d37b30c61ec1745"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "830d62def0dd9275e23d1a75a62266b3c22bfbf67e8d017eadb08f5a18d2f046",
-    "size": 2889506,
-    "updated_at": "2026-12-23T15:28:57Z",
-    "cdn_path": "icons/icons_830d62de.zip"
+    "sha256": "dc0559c737761859915006451f5582c12266ed54aa4147370066738255046b40",
+    "size": 2927731,
+    "updated_at": "2026-12-24T05:45:03Z",
+    "cdn_path": "icons/icons_dc0559c7.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
