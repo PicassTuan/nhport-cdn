@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T11:15:41Z",
+  "updated_at": "2026-12-24T11:36:41Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1447,54 +1447,6 @@
           "size": 137424,
           "cdn_path": "media/murdosx-nx/shot_3_12eac973.jpg"
         }
-      ]
-    },
-    {
-      "game_id": "ffxiii2-nx",
-      "name": "Final Fantasy XIII-2 (Xbox 360) [VH]",
-      "version": "0.1.3",
-      "updated_at": "2026-12-24T11:15:41Z",
-      "zip_size": 8505390653,
-      "uncompressed_size": 8836811249,
-      "chunk_count": 3,
-      "manifest_file_id": "1uPE04m6e83ZIROvt4pDHoCSQ6Lp0aQnc",
-      "manifest_sha256": "44f022a0c71b1af7d0e496215799a6ceca0c0039496bd4f8567c94e578a7990f",
-      "folder_id": "1D5zCPo3f822p7UUoLMWRd45UxAyX5Zes",
-      "launch_nro": "switch/ffxiii2-nx/ffxiii2.nro",
-      "description": "===========================================================\nTÊN GAME: Final Fantasy XIII-2\nNĂM PHÁT HÀNH: 2011\nTHỂ LOẠI: Nhập vai, Phiêu lưu, Giả tưởng\n===========================================================\n\n[GIỚI THIỆU]\nFinal Fantasy XIII-2 tiếp nối câu chuyện sau phần XIII, đưa người chơi theo chân Serah Farron và Noel Kreiss du hành xuyên thời gian để tìm kiếm Lightning và thay đổi tương lai. Với hệ thống chiến đấu Paradigm Shift cải tiến và cơ chế thu phục quái vật đồng hành, trò chơi mang đến hành trình nhập vai hấp dẫn trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Du hành thời gian tự do: Khám phá nhiều dòng thời gian và kết thúc khác nhau thông qua hệ thống Historia Crux.\n- Chiến đấu Paradigm Shift: Chuyển đổi linh hoạt giữa các vai trò chiến đấu với nhịp độ nhanh và chiến thuật cao.\n- Thu phục quái vật: Bắt và huấn luyện hơn 150 loại quái vật để chiến đấu cùng đội hình chính.\n- Tối ưu cho Nintendo Switch: Đóng gói đầy đủ file cài đặt và dữ liệu, sẵn sàng giải trí mọi lúc mọi nơi.",
-      "icon_sha256": "cf96da31aaa0c49a6babcb5b872eee2cdf6a44a6cdbdafcfd747779219348565",
-      "screenshots": [
-        {
-          "file_id": "1NPqija3w5mOxDfK6S1eGYPzAH7NAu0bi",
-          "sha256": "7816f46e20fc533df9cba3f94a0b0ed6f24fc5e50e17b83751fbe5277b2dd981",
-          "size": 166100,
-          "cdn_path": "media/ffxiii2-nx/shot_1_7816f46e.jpg"
-        },
-        {
-          "file_id": "1FxnI1FP9h4HZWqBp2QOdyftPXOnCVvxR",
-          "sha256": "a9643672ef711d6140933799dbc3f89cc24bb025c5e8e3a30b48de6a83ba6986",
-          "size": 425599,
-          "cdn_path": "media/ffxiii2-nx/shot_2_a9643672.jpg"
-        },
-        {
-          "file_id": "1bYAXNejNvhmuDVvFfZLrrVR2UVi3jQxq",
-          "sha256": "21a793be6ac28b578835d9c82eac12f6cfe5965d5c3cd4fc184421e21e0e38b6",
-          "size": 442871,
-          "cdn_path": "media/ffxiii2-nx/shot_3_21a793be.jpg"
-        }
-      ],
-      "patch": {
-        "version": "0.1.3",
-        "updated_at": "2026-12-24T11:15:41Z",
-        "zip_size": 892671,
-        "uncompressed_size": 955356,
-        "chunk_count": 1,
-        "manifest_file_id": "147Li28GAEZwDO2IXRlG8K5yBo6Unissu",
-        "manifest_sha256": "7042d9e819e7a02eb885486d91e97c6d1524be8465613b857e1c1910aedf5e03",
-        "folder_id": "1tNLMQ1WGTqaSKlDBv46WwOk7_O2so-dr"
-      },
-      "prev_patch_folders": [
-        "1Ppf77rpbQothbqJ2QYl3Mc2AvzwQVmyt"
       ]
     },
     {
