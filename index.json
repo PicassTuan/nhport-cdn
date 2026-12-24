@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T18:18:59Z",
+  "updated_at": "2026-12-24T18:21:14Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2878,14 +2878,16 @@
       "game_id": "Fizeau",
       "name": "Fizeau Custom",
       "version": "2.8.3",
-      "updated_at": "2026-12-24T18:18:50Z",
+      "updated_at": "2026-12-24T18:21:14Z",
       "zip_size": 1517522,
       "uncompressed_size": 2170414,
       "chunk_count": 1,
       "manifest_file_id": "1fK4Ghky_ptvVhfgAhLcxu7DuZzKaBQHq",
       "manifest_sha256": "05f29ba7f813634e5f2d52708ddd924edee21abf28bd9c0f4600895edd8ade80",
       "folder_id": "1sBwNNOQUkFQI6TzBwG-kojlX1nq8aTBL",
-      "icon_sha256": "27b1ada4076b89ba9b007474be64bcbb99e8a2923c19dea6a27fbc07c2e83e5d"
+      "icon_sha256": "27b1ada4076b89ba9b007474be64bcbb99e8a2923c19dea6a27fbc07c2e83e5d",
+      "description": "",
+      "launch_nro": "atmosphere/contents/0100000000000F12/exefs.nsp"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
