@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T06:23:41Z",
+  "updated_at": "2026-12-24T06:25:17Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2845,15 +2845,29 @@
       "folder_id": "1UYd7sh44nRyhCqv4RtJgKqv9G8tKebFj",
       "launch_nro": "ProStreetNX [NSP]/ProStreetNX [053DF654AC256000][v0].nsp",
       "icon_sha256": "00c996294602cc76179cf60f27f0446f3d1b20c8be764e78f21d70856f55f722"
+    },
+    {
+      "game_id": "CLTB-BM",
+      "name": "Cửu Long Tranh Bá Offline (PC) [VH]",
+      "version": "1.0.5",
+      "updated_at": "2026-12-24T06:25:08Z",
+      "zip_size": 2759609485,
+      "uncompressed_size": 3386181587,
+      "chunk_count": 1,
+      "manifest_file_id": "1iiJxhXrwL2z1pME8VrIveBmO2RJue93u",
+      "manifest_sha256": "a799802f4602bc004d2b746248bc861f7a74c502b4513b7db23d61995fb5c5f9",
+      "folder_id": "1ZA9K7B8xWapshoP9R02SwB_LDrYGo-xg",
+      "launch_nro": "9Dragons Admin Tool [05AE010264692000][v0][Base].nsp",
+      "icon_sha256": "654c8119696fa7d84e07915b237fee7228d8f785dc9f069942f14f6e4684c6cc"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "6aafc78d09ecd27d01fcfed59a35bf41d2f212c15abfc66e34dfd5173a32f2ae",
-    "size": 3022177,
-    "updated_at": "2026-12-24T06:23:38Z",
-    "cdn_path": "icons/icons_6aafc78d.zip"
+    "sha256": "2bf980ff765900eb68ad24db2075c8230e564e384bd8276bca4ebb66fae48ac6",
+    "size": 3069342,
+    "updated_at": "2026-12-24T06:25:13Z",
+    "cdn_path": "icons/icons_2bf980ff.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
