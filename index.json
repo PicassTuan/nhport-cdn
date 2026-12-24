@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T18:18:16Z",
+  "updated_at": "2026-12-24T18:18:59Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2873,15 +2873,28 @@
       "folder_id": "1zoENKQxTKGSB4IWSVJzgPEIoiUPhr8Aq",
       "launch_nro": "Batman Arkham Origins [055655CFA6B92000][v0]/Batman Arkham Origins [055655CFA6B92000][v0].nsp",
       "icon_sha256": "0d7430caf0eef97d1bc1cd90c2f90ce15fe86ef6f8bd6f0494113f26aa1b1cf3"
+    },
+    {
+      "game_id": "Fizeau",
+      "name": "Fizeau Custom",
+      "version": "2.8.3",
+      "updated_at": "2026-12-24T18:18:50Z",
+      "zip_size": 1517522,
+      "uncompressed_size": 2170414,
+      "chunk_count": 1,
+      "manifest_file_id": "1fK4Ghky_ptvVhfgAhLcxu7DuZzKaBQHq",
+      "manifest_sha256": "05f29ba7f813634e5f2d52708ddd924edee21abf28bd9c0f4600895edd8ade80",
+      "folder_id": "1sBwNNOQUkFQI6TzBwG-kojlX1nq8aTBL",
+      "icon_sha256": "27b1ada4076b89ba9b007474be64bcbb99e8a2923c19dea6a27fbc07c2e83e5d"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "d416b4b882a57a3d822925139c1056a36e8d2a0046784b79e1bfa9ebf68c22fc",
-    "size": 3190608,
-    "updated_at": "2026-12-24T18:15:49Z",
-    "cdn_path": "icons/icons_d416b4b8.zip"
+    "sha256": "5cc32c8d6d1b85e08ab55b8c000e5e191f0551590e31356165148016465188eb",
+    "size": 3187432,
+    "updated_at": "2026-12-24T18:18:55Z",
+    "cdn_path": "icons/icons_5cc32c8d.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
