@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T11:48:54Z",
+  "updated_at": "2026-12-24T11:57:00Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2815,6 +2815,19 @@
       "launch_nro": "9Dragons NX [052044A37154D000][v0][Base].nsp",
       "icon_sha256": "e61d74ddc2336d00f8d803ccdc57f2fdba6a629c33df496a5cc1d1291da4cca8",
       "description": ""
+    },
+    {
+      "game_id": "zoot-nx",
+      "name": "The Legend of Zelda Ocarina of Time (3DS) [VH]",
+      "version": "1.0.0",
+      "updated_at": "2026-12-24T11:57:00Z",
+      "zip_size": 729208343,
+      "uncompressed_size": 1001232649,
+      "chunk_count": 1,
+      "manifest_file_id": "1koxwqRsuFJVzvIUoRCAO6E77a6soAyXh",
+      "manifest_sha256": "a9acf40e838abf6eb095223c7ab79ac0d5a1d51c93bb52779b1e01b7ef31d893",
+      "folder_id": "13kaV2S0_S_cjMbxX2DVl53RVyBWsmJmi",
+      "launch_nro": "The Legend of Zelda Ocarina of Time 3D Recompiled [05C455CAB2357000][v0][Base].nsp"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
