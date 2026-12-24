@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T06:16:30Z",
+  "updated_at": "2026-12-24T06:16:58Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1451,9 +1451,9 @@
     },
     {
       "game_id": "ffxiii2-nx",
-      "name": "Final Fantasy XIII-2 (Xbox 360)",
+      "name": "Final Fantasy XIII-2 (Xbox 360) [VH]",
       "version": "0.1.1",
-      "updated_at": "2026-12-24T06:16:30Z",
+      "updated_at": "2026-12-24T06:16:58Z",
       "zip_size": 8505390653,
       "uncompressed_size": 8836811249,
       "chunk_count": 3,
