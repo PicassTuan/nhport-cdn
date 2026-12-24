@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T11:09:02Z",
+  "updated_at": "2026-12-24T11:15:41Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1452,8 +1452,8 @@
     {
       "game_id": "ffxiii2-nx",
       "name": "Final Fantasy XIII-2 (Xbox 360) [VH]",
-      "version": "0.1.2",
-      "updated_at": "2026-12-24T11:09:02Z",
+      "version": "0.1.3",
+      "updated_at": "2026-12-24T11:15:41Z",
       "zip_size": 8505390653,
       "uncompressed_size": 8836811249,
       "chunk_count": 3,
@@ -1484,17 +1484,17 @@
         }
       ],
       "patch": {
-        "version": "0.1.2",
-        "updated_at": "2026-12-24T11:09:02Z",
-        "zip_size": 892875,
+        "version": "0.1.3",
+        "updated_at": "2026-12-24T11:15:41Z",
+        "zip_size": 892671,
         "uncompressed_size": 955356,
         "chunk_count": 1,
-        "manifest_file_id": "1mmntr0ycdwATvn3bTih2VOyd5vY3YDnz",
-        "manifest_sha256": "2b696973c298afa87ed0ec60d38820e9958e698884cc9728a23acee3c041e6fb",
-        "folder_id": "1Ppf77rpbQothbqJ2QYl3Mc2AvzwQVmyt"
+        "manifest_file_id": "147Li28GAEZwDO2IXRlG8K5yBo6Unissu",
+        "manifest_sha256": "7042d9e819e7a02eb885486d91e97c6d1524be8465613b857e1c1910aedf5e03",
+        "folder_id": "1tNLMQ1WGTqaSKlDBv46WwOk7_O2so-dr"
       },
       "prev_patch_folders": [
-        "1pYPxGikcqjV7AhDHMxWjKDIyFlB-LAGl"
+        "1Ppf77rpbQothbqJ2QYl3Mc2AvzwQVmyt"
       ]
     },
     {
