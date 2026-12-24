@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T15:53:24Z",
+  "updated_at": "2026-12-24T15:54:56Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2835,15 +2835,16 @@
       "game_id": "MS-NX",
       "name": "MiSide (PC) [VH]",
       "version": "1.0.0",
-      "updated_at": "2026-12-24T15:35:44Z",
+      "updated_at": "2026-12-24T15:54:56Z",
       "zip_size": 1760403078,
       "uncompressed_size": 2010144529,
       "chunk_count": 1,
       "manifest_file_id": "1wXiKudw8VOFh4c7OtCl1H6IbNE4Cg3KI",
       "manifest_sha256": "81b86c4296e6c4f8de13bf3dd069ddd4fbe872c4ca853a3cc79e5f0d28ee879c",
       "folder_id": "1IYMEtZWAQkuiK4YRC46EfCfP4GdcEFVe",
-      "launch_nro": "MiSide [053403D285930000][v0][Base].nsp",
-      "icon_sha256": "1b4a22505d9fa5c394e7a170e08be06a7c0b9d24c86c3f1c766dabb8df08255a"
+      "launch_nro": "switch/miside_nx/miside_nx.nro",
+      "icon_sha256": "1b4a22505d9fa5c394e7a170e08be06a7c0b9d24c86c3f1c766dabb8df08255a",
+      "description": ""
     },
     {
       "game_id": "CRPG-NX",
