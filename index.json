@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T05:45:08Z",
+  "updated_at": "2026-12-24T05:46:13Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2750,7 +2750,7 @@
       "game_id": "edge_of_time_nx",
       "name": "Spider-Man: Edge of Time (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-23T15:28:52Z",
+      "updated_at": "2026-12-24T05:46:13Z",
       "zip_size": 5542224356,
       "uncompressed_size": 6040538403,
       "chunk_count": 2,
@@ -2758,7 +2758,7 @@
       "manifest_sha256": "ed37e4cfbe714ae6144fba78ef6140b92004665997e7edd110926e72587a8d98",
       "folder_id": "1eSRr-utUYEhPLYA59wChzr1iETWDi7q-",
       "launch_nro": "SpiderMan Edge of Time NX [052F53D2A09B3000][v0].nsp",
-      "icon_sha256": "f202c3ea03403e0eb92c19422b2c6364e8c8b3ec7fca064961b71ab331dbd18a"
+      "icon_sha256": "bdd0d57a53d2b48f33d7d088f4568edd0e13216f4f369b8a0a302825daf001fb"
     },
     {
       "game_id": "alien-shooter-nx",
@@ -2816,10 +2816,9 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "dc0559c737761859915006451f5582c12266ed54aa4147370066738255046b40",
-    "size": 2927731,
-    "updated_at": "2026-12-24T05:45:03Z",
-    "cdn_path": "icons/icons_dc0559c7.zip"
+    "sha256": "a04f5a6a419cba43128cd42892db6e793d2309e1409208a220de7b7c1a57a91e",
+    "size": 2933602,
+    "updated_at": "2026-12-24T05:46:02Z"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
