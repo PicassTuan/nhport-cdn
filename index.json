@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T11:36:41Z",
+  "updated_at": "2026-12-24T11:48:54Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2844,10 +2844,10 @@
   "announcement": {
     "enabled": true,
     "image_file_id": "1wY2pgVEpfO8GUazYyplzct52zJY7C76k",
-    "image_sha256": "0a5f33fdcc142fe53952fe375b9e43a0e51c5317fcab248e6db0bf48cd513127",
-    "image_cdn_path": "announcement/popup_0a5f33fd.png",
-    "text": "trải nhiệm của bạn với app như nào, có lỗi hay vấn đề về tốc độ tải? hãy tham gia server discord để feedback và giúp mình cải thiện app.\nlink: https://discord.gg/sE5ZTdaZ4\n\nmình đã update Donkey Kong Bananza và Persona 3 Reload lên bản mới nhất nhưng vì lý do kỹ thuật bạn nào muốn update lên bản mới (sau 22/12/2026) phải xoá 2 game đó khỏi máy trước rồi mới ấn tải trên app để có bản mới.\n\ncách xoá: \n1. mở DBI chọn \"Browse SD Card\" vào đường dẫn switch/ounce2nx/games\n2.1. xoá folder tên \"bananza\" cho game Donkey Kong Bananza\n2.2. xoá folder tên \"persona-3-reload\" cho game Persona 3 Reload\n3. vào app cài lại\n\ncác bạn gặp khó khăn gì trong quá trình tải hoặc cài game có thể lh mình qua nhóm discord trên.",
-    "updated_at": "2026-12-22T17:01:45Z"
+    "image_sha256": "e2f620b1c617907e5785b960883e199eebc502d4e7e31e6b37eb0c93b12abe73",
+    "image_cdn_path": "announcement/popup_e2f620b1.png",
+    "text": "trải nhiệm của bạn với app như nào, có lỗi hay vấn đề về tốc độ tải? hãy tham gia server discord để feedback và giúp mình cải thiện app.\nlink: https://discord.gg/sE5ZTdaZ4\n\nđể cài bản việt hoá cho Final Fantasy XIII các bạn giúp mình xoá bản game cũ đi rồi tải lại từ đầu nhé vì 2 bản thuộc 2 người port khác nhau @@\n\ncách xoá: \n1. mở DBI chọn \"Browse SD Card\" vào folder \"switch\"\n2. xoá folder tên \"ffxiii2-nx\"\n2. vào app cài lại\n\ncác bạn gặp khó khăn gì trong quá trình tải hoặc cài game có thể lh mình qua nhóm discord trên.",
+    "updated_at": "2026-12-24T11:48:54Z"
   },
   "bgm": {
     "enabled": true,
