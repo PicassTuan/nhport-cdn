@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T15:54:56Z",
+  "updated_at": "2026-12-24T16:04:00Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2859,15 +2859,29 @@
       "folder_id": "10EsX9hwRiIc6jSHgpZ6FJ23J3pSMyYTI",
       "launch_nro": "Chef RPG [054D123AE739F000][v0].nsp",
       "icon_sha256": "bda4fd7716d8a3dbf8b595af5f7ba4e30b865224378d2d687feeb641deea5e13"
+    },
+    {
+      "game_id": "BAO-NX",
+      "name": "Batman: Arkham Origins",
+      "version": "0.0.1",
+      "updated_at": "2026-12-24T16:03:39Z",
+      "zip_size": 8737798080,
+      "uncompressed_size": 8897887246,
+      "chunk_count": 3,
+      "manifest_file_id": "1XgFZW9hlZJasv3PqXLdAxQwwEDJvKx3q",
+      "manifest_sha256": "a0bea79ce82a18aa88c8c115b285fc5bb194bfd3fad318ec73f34f5e633aff73",
+      "folder_id": "1zoENKQxTKGSB4IWSVJzgPEIoiUPhr8Aq",
+      "launch_nro": "Batman Arkham Origins [055655CFA6B92000][v0]/Batman Arkham Origins [055655CFA6B92000][v0].nsp",
+      "icon_sha256": "0d7430caf0eef97d1bc1cd90c2f90ce15fe86ef6f8bd6f0494113f26aa1b1cf3"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "fd70119a4ecf993db69c864ffd2b84fc96a9fb84e3730ad07ead226e2f6e2631",
-    "size": 3150900,
-    "updated_at": "2026-12-24T15:50:21Z",
-    "cdn_path": "icons/icons_fd70119a.zip"
+    "sha256": "f438676ede865b6c57046135748fe10801553d6ad2d7f4e99a1a6ad8cb24fb00",
+    "size": 3178659,
+    "updated_at": "2026-12-24T16:03:55Z",
+    "cdn_path": "icons/icons_f438676e.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
