@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T06:06:12Z",
+  "updated_at": "2026-12-24T06:14:39Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -518,8 +518,8 @@
     {
       "game_id": "ff13-nx",
       "name": "Final Fantasy XIII (Xbox 360)",
-      "version": "1.0.0",
-      "updated_at": "2026-12-17T02:51:10Z",
+      "version": "1.0.1",
+      "updated_at": "2026-12-24T06:14:39Z",
       "zip_size": 15724373848,
       "uncompressed_size": 16012455616,
       "chunk_count": 4,
@@ -548,7 +548,17 @@
           "size": 289477,
           "cdn_path": "media/ff13-nx/shot_3_3a2d3e19.jpg"
         }
-      ]
+      ],
+      "patch": {
+        "version": "1.0.1",
+        "updated_at": "2026-12-24T06:14:39Z",
+        "zip_size": 466623,
+        "uncompressed_size": 542553,
+        "chunk_count": 1,
+        "manifest_file_id": "1k38J_e0G8m3uyxjqBm6lLK0rXQfauFKJ",
+        "manifest_sha256": "fc2c548a4f57a35e88f538e3fa2b0d5894e056c9facfbf70a33ec71c827bd145",
+        "folder_id": "19kIE7c_p5fCohmgWUMGSEB0YpX7znsOn"
+      }
     },
     {
       "game_id": "mario-tennis-fever-nx",
