@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T06:20:42Z",
+  "updated_at": "2026-12-24T06:23:41Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -1498,7 +1498,7 @@
       "game_id": "ct3-nx",
       "name": "Crazy Taxi 3 (Xbox)",
       "version": "0.5.0",
-      "updated_at": "2026-12-20T13:10:14Z",
+      "updated_at": "2026-12-24T06:23:41Z",
       "zip_size": 263612801,
       "uncompressed_size": 425023946,
       "chunk_count": 1,
@@ -1507,7 +1507,7 @@
       "folder_id": "11cRu9sbzJAGbdBQhT_YiWtt1LiMzIFmH",
       "launch_nro": "switch/ct3/ct3.nro",
       "description": "===========================================================\nTÊN GAME: Crazy Taxi 3: High Roller\nNĂM PHÁT HÀNH: 2002\nTHỂ LOẠI: Đua xe, Arcade, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nCrazy Taxi 3: High Roller mang đến lối chơi lái taxi điên cuồng đầy phấn khích qua các thành phố rực rỡ ánh đèn. Nhiệm vụ của bạn là đón khách và phóng hết tốc lực, luồn lách qua dòng xe cộ, bay qua các con dốc để đưa khách đến đích trước khi hết giờ trên Nintendo Switch.\n\n[ĐIỂM NỔI BẬT]\n- Lối chơi arcade tốc độ cao: Thực hiện các pha drift, nhảy cầu và lạng lách để kiếm thêm tiền thưởng từ khách hàng.\n- Nhiều thành phố sôi động: Khám phá West Coast, Glitter Oasis và Small Apple với những tuyến đường riêng biệt.\n- Chế độ Crazy X: Thử thách kỹ năng lái xe qua hàng loạt màn chơi mini-game sáng tạo.\n- Tối ưu cho Nintendo Switch: Dung lượng gọn nhẹ, tải về và giải trí tức thì.",
-      "icon_sha256": "cc99a62737e79c9aac907d2576a42bfb41a61f909faabb0e19ff7e4506706a84",
+      "icon_sha256": "6e67e343365377b57d45792937216cc80fbcf6d6efc06d9107773908eb33c50d",
       "screenshots": [
         {
           "file_id": "1jjopGdGI2CqoYlutUIF94qVpxZNVVDLD",
@@ -2850,10 +2850,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "5bdbe8233770aea6154cef2db27e850ee8c6c63685dbaaf4976588fd3e58825d",
-    "size": 2988772,
-    "updated_at": "2026-12-24T06:06:07Z",
-    "cdn_path": "icons/icons_5bdbe823.zip"
+    "sha256": "6aafc78d09ecd27d01fcfed59a35bf41d2f212c15abfc66e34dfd5173a32f2ae",
+    "size": 3022177,
+    "updated_at": "2026-12-24T06:23:38Z",
+    "cdn_path": "icons/icons_6aafc78d.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
