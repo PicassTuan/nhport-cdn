@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T06:25:17Z",
+  "updated_at": "2026-12-24T06:28:10Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2850,7 +2850,7 @@
       "game_id": "CLTB-BM",
       "name": "Cửu Long Tranh Bá Offline (PC) [VH]",
       "version": "1.0.5",
-      "updated_at": "2026-12-24T06:25:08Z",
+      "updated_at": "2026-12-24T06:28:10Z",
       "zip_size": 2759609485,
       "uncompressed_size": 3386181587,
       "chunk_count": 1,
@@ -2858,16 +2858,16 @@
       "manifest_sha256": "a799802f4602bc004d2b746248bc861f7a74c502b4513b7db23d61995fb5c5f9",
       "folder_id": "1ZA9K7B8xWapshoP9R02SwB_LDrYGo-xg",
       "launch_nro": "9Dragons Admin Tool [05AE010264692000][v0][Base].nsp",
-      "icon_sha256": "654c8119696fa7d84e07915b237fee7228d8f785dc9f069942f14f6e4684c6cc"
+      "icon_sha256": "e61d74ddc2336d00f8d803ccdc57f2fdba6a629c33df496a5cc1d1291da4cca8"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "2bf980ff765900eb68ad24db2075c8230e564e384bd8276bca4ebb66fae48ac6",
-    "size": 3069342,
-    "updated_at": "2026-12-24T06:25:13Z",
-    "cdn_path": "icons/icons_2bf980ff.zip"
+    "sha256": "9ebc72c125e74e627df5e0e1f89db5b75af01cb9559f5a84ea9817c35e0defde",
+    "size": 3072716,
+    "updated_at": "2026-12-24T06:28:06Z",
+    "cdn_path": "icons/icons_9ebc72c1.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
