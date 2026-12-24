@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T06:28:10Z",
+  "updated_at": "2026-12-24T11:06:32Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2850,15 +2850,16 @@
       "game_id": "CLTB-BM",
       "name": "Cửu Long Tranh Bá Offline (PC) [VH]",
       "version": "1.0.5",
-      "updated_at": "2026-12-24T06:28:10Z",
+      "updated_at": "2026-12-24T11:06:32Z",
       "zip_size": 2759609485,
       "uncompressed_size": 3386181587,
       "chunk_count": 1,
       "manifest_file_id": "1iiJxhXrwL2z1pME8VrIveBmO2RJue93u",
       "manifest_sha256": "a799802f4602bc004d2b746248bc861f7a74c502b4513b7db23d61995fb5c5f9",
       "folder_id": "1ZA9K7B8xWapshoP9R02SwB_LDrYGo-xg",
-      "launch_nro": "9Dragons Admin Tool [05AE010264692000][v0][Base].nsp",
-      "icon_sha256": "e61d74ddc2336d00f8d803ccdc57f2fdba6a629c33df496a5cc1d1291da4cca8"
+      "launch_nro": "9Dragons NX [052044A37154D000][v0][Base].nsp",
+      "icon_sha256": "e61d74ddc2336d00f8d803ccdc57f2fdba6a629c33df496a5cc1d1291da4cca8",
+      "description": ""
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
