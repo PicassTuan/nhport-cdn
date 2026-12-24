@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T15:35:44Z",
+  "updated_at": "2026-12-24T15:36:38Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2820,14 +2820,15 @@
       "game_id": "zoot-nx",
       "name": "The Legend of Zelda Ocarina of Time (3DS) [VH]",
       "version": "1.0.0",
-      "updated_at": "2026-12-24T11:57:00Z",
+      "updated_at": "2026-12-24T15:36:38Z",
       "zip_size": 729208343,
       "uncompressed_size": 1001232649,
       "chunk_count": 1,
       "manifest_file_id": "1koxwqRsuFJVzvIUoRCAO6E77a6soAyXh",
       "manifest_sha256": "a9acf40e838abf6eb095223c7ab79ac0d5a1d51c93bb52779b1e01b7ef31d893",
       "folder_id": "13kaV2S0_S_cjMbxX2DVl53RVyBWsmJmi",
-      "launch_nro": "The Legend of Zelda Ocarina of Time 3D Recompiled [05C455CAB2357000][v0][Base].nsp"
+      "launch_nro": "The Legend of Zelda Ocarina of Time 3D Recompiled [05C455CAB2357000][v0][Base].nsp",
+      "icon_sha256": "9c351563589e1d8d553eba9642e7f470e194746541b09d2d84e76d8b5d41a38c"
     },
     {
       "game_id": "MS-NX",
@@ -2847,10 +2848,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "b7154c58ca906000ac484fba52d2333f656a0be6559842178dba18ca2802dc15",
-    "size": 3081946,
-    "updated_at": "2026-12-24T15:35:39Z",
-    "cdn_path": "icons/icons_b7154c58.zip"
+    "sha256": "eddb8059adcc958517f5f8d1db29a2455e30e20df0d7a85a1a0821b7bd39eaa2",
+    "size": 3119982,
+    "updated_at": "2026-12-24T15:36:33Z",
+    "cdn_path": "icons/icons_eddb8059.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
