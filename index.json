@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T19:38:26Z",
+  "updated_at": "2026-12-25T19:45:37Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2865,7 +2865,7 @@
       "game_id": "half-life-2-nx",
       "name": "Half-Life 2 (PC)",
       "version": "1.0.0",
-      "updated_at": "2026-12-25T16:51:48Z",
+      "updated_at": "2026-12-25T19:45:37Z",
       "zip_size": 12121419302,
       "uncompressed_size": 12121418464,
       "chunk_count": 4,
@@ -2873,7 +2873,16 @@
       "manifest_sha256": "7ad0f5b4fb53162e92d9d7b12804348d62e9af02095c60373c92cf235427b1b0",
       "folder_id": "1VBgCESCyk1ib89lMJjbPZzH3CQkwxmhh",
       "launch_nro": "switch/half-life-2-nx/install/Half-Life 2 NX [0100B1F2E2000000].nsp",
-      "description": "===========================================================\r\nTÊN GAME: Half-Life 2 (PC)\r\nNĂM PHÁT HÀNH: 2004\r\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất (FPS), Khoa học viễn tưởng, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nHalf-Life 2 là kiệt tác bắn súng góc nhìn thứ nhất của Valve, đưa người chơi trở lại vai nhà vật lý Gordon Freeman tại City 17 dưới ách thống trị của đế chế ngoài hành tinh Combine. Được port từ nền tảng PC sang Nintendo Switch, trò chơi kết hợp hoàn hảo giữa chiến đấu căng thẳng, giải đố vật lý và cách kể chuyện liền mạch không cắt cảnh.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cơ chế vật lý đột phá với Gravity Gun: Nhấc, ném và biến mọi vật thể xung quanh thành vũ khí chiến đấu hoặc công cụ giải đố sáng tạo.\r\n- Kể chuyện nhập vai liền mạch: Toàn bộ diễn biến cốt truyện diễn ra trực tiếp qua góc nhìn nhân vật với biểu cảm khuôn mặt và tương tác sống động.\r\n- Nhịp độ màn chơi đa dạng: Kết hợp bắn súng chiến thuật, điều khiển phương tiện airboat/buggy, dẫn dắt quân kháng chiến và sinh tồn tại Ravenholm.\r\n- Giá trị kinh điển vượt thời gian: Thiết kế màn chơi mẫu mực, kho vũ khí đặc trưng và bầu không khí phản địa đàng đầy cuốn hút."
+      "description": "===========================================================\r\nTÊN GAME: Half-Life 2 (PC)\r\nNĂM PHÁT HÀNH: 2004\r\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất (FPS), Khoa học viễn tưởng, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nHalf-Life 2 là kiệt tác bắn súng góc nhìn thứ nhất của Valve, đưa người chơi trở lại vai nhà vật lý Gordon Freeman tại City 17 dưới ách thống trị của đế chế ngoài hành tinh Combine. Được port từ nền tảng PC sang Nintendo Switch, trò chơi kết hợp hoàn hảo giữa chiến đấu căng thẳng, giải đố vật lý và cách kể chuyện liền mạch không cắt cảnh.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cơ chế vật lý đột phá với Gravity Gun: Nhấc, ném và biến mọi vật thể xung quanh thành vũ khí chiến đấu hoặc công cụ giải đố sáng tạo.\r\n- Kể chuyện nhập vai liền mạch: Toàn bộ diễn biến cốt truyện diễn ra trực tiếp qua góc nhìn nhân vật với biểu cảm khuôn mặt và tương tác sống động.\r\n- Nhịp độ màn chơi đa dạng: Kết hợp bắn súng chiến thuật, điều khiển phương tiện airboat/buggy, dẫn dắt quân kháng chiến và sinh tồn tại Ravenholm.\r\n- Giá trị kinh điển vượt thời gian: Thiết kế màn chơi mẫu mực, kho vũ khí đặc trưng và bầu không khí phản địa đàng đầy cuốn hút.",
+      "icon_sha256": "e9dbf9d1de78975d040673fcf43a4c0cebabe472d163577a09928fd5dbb96a9a",
+      "screenshots": [
+        {
+          "file_id": "11UjAsguLNgz8WOue_tidQ1pWiEYOZhFy",
+          "sha256": "ad57e45776766999d0f4b75ef9039071bf01bc3bdf5804f0f0099298ba819246",
+          "size": 205603,
+          "cdn_path": "media/half-life-2-nx/shot_1_ad57e457.jpg"
+        }
+      ]
     },
     {
       "game_id": "fizeau-nx",
@@ -2946,10 +2955,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "fe8d1d706e29f3318efce124fd73cc4fca34f9ba9c5260a00e8d1f20bea1ddc0",
-    "size": 3249202,
-    "updated_at": "2026-12-25T19:22:37Z",
-    "cdn_path": "icons/icons_fe8d1d70.zip"
+    "sha256": "494a243cb2169d9e1ce7ef661874a7d4f75395d6184f68097a016f6309b38b10",
+    "size": 3267612,
+    "updated_at": "2026-12-25T19:45:32Z",
+    "cdn_path": "icons/icons_494a243c.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
