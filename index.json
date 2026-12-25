@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T12:49:39Z",
+  "updated_at": "2026-12-25T13:03:58Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2873,15 +2873,29 @@
       "folder_id": "1Q9-0SUC4gCZnD4np3Xu-XiVrzi7-uhTV",
       "launch_nro": "NinjaSchool1 [05E39DB8E71FC000][v0][Base].nsp",
       "icon_sha256": "8385a556711081b8d78668327e9f40763538ce1383a482e28ab711da14fc468d"
+    },
+    {
+      "game_id": "DHLTT-NX",
+      "name": "Đại Hiệp Lập Chí Truyện",
+      "version": "0.0.1",
+      "updated_at": "2026-12-25T13:03:50Z",
+      "zip_size": 983913776,
+      "uncompressed_size": 1281794019,
+      "chunk_count": 1,
+      "manifest_file_id": "1lDfO3wC1pdX7UdikViTywAw8PQ7Ekuje",
+      "manifest_sha256": "94f538863110406fb796c9285578238ddf05570299e3fff4a8a2375ebd378703",
+      "folder_id": "1hZXbxO-tAszq9KSENS6kGeoYIsct2rMT",
+      "launch_nro": "switch/heros_adventure_nx/heros_adventure_nx.nro",
+      "icon_sha256": "5aeeb7d20cfe74419bcc3c54ab45c51415b42d9c3c305aab8cfeea177d9a21a2"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "18563ab8ba0ac0631382a35522b67ba4c39e49481eb8081736e985509eae07da",
-    "size": 3171936,
-    "updated_at": "2026-12-25T12:49:35Z",
-    "cdn_path": "icons/icons_18563ab8.zip"
+    "sha256": "1ed5df4682e98b81aa0e880f66ef54bb4992ca0a517816473e647db0893bff3a",
+    "size": 3207657,
+    "updated_at": "2026-12-25T13:03:54Z",
+    "cdn_path": "icons/icons_1ed5df46.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
