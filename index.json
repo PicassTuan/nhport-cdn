@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T14:52:48Z",
+  "updated_at": "2026-12-25T16:38:47Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2898,15 +2898,30 @@
       "prev_base_folders": [
         "1ZTNZ7LhkyzfXlObAucbM8dXiEgsc9Kbt"
       ]
+    },
+    {
+      "game_id": "ff13-2-nx",
+      "name": "Final Fantasy XIII-2 (Xbox 360)",
+      "version": "1.0.1",
+      "updated_at": "2026-12-25T16:38:34Z",
+      "zip_size": 9435404060,
+      "uncompressed_size": 9743384141,
+      "chunk_count": 3,
+      "manifest_file_id": "1DTwvA2ySYEG4Ai3jyBEimEANVNwYsKfb",
+      "manifest_sha256": "6d46cd9eb71b980ed76a9e10298c0ec206cb8b52569d88b1e7d11a43b0b554e2",
+      "folder_id": "12CNKek8nOLFRDwowPDJdMq2jw5XMeIvX",
+      "launch_nro": "switch/fnxf_xiii-2/fnxf_xiii-2_o3_lto.nro",
+      "description": "===========================================================\r\nTÊN GAME: Final Fantasy XIII-2 (Xbox 360)\r\nNĂM PHÁT HÀNH: 2011\r\nTHỂ LOẠI: Nhập vai (JRPG), Phiêu lưu, Du hành thời gian\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFinal Fantasy XIII-2 là hậu bản trực tiếp của Final Fantasy XIII, theo chân Serah Farron và chàng trai đến từ tương lai Noel Kreiss trong hành trình du hành xuyên các dòng thời gian để tìm lại Lightning và sửa chữa những nghịch lý đe dọa sự tồn vong của thế giới. Phiên bản port từ Xbox 360 mang đến hệ thống chiến đấu Paradigm Shift cải tiến cùng lối chơi phi tuyến tính tự do hơn trên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Du hành thời gian đa nhánh: Khám phá nhiều kỷ nguyên khác nhau qua hệ thống Historia Crux, mở khóa kết thúc ẩn và thay đổi tiến trình lịch sử.\r\n- Thu phục và huấn luyện quái vật: Bắt hơn 150 loài quái vật tham gia tổ đội làm thành viên thứ ba với kỹ năng Feral Link độc đáo.\r\n- Chiến đấu Paradigm Shift mượt mà: Chuyển đổi đội hình tức thì, chuyển nhân vật điều khiển linh hoạt giữa trận và tương tác Cinematic Action kịch tính.\r\n- Cải tiến trải nghiệm khám phá: Bản đồ rộng mở hơn, nhiều nhiệm vụ phụ, câu đố thời gian và kho nội dung hậu cốt truyện phong phú.",
+      "icon_sha256": "69c74f217ac69141d71fb60a11d01e95242558addcfca16d5a4454d61aa8966e"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "1ed5df4682e98b81aa0e880f66ef54bb4992ca0a517816473e647db0893bff3a",
-    "size": 3207657,
-    "updated_at": "2026-12-25T13:03:54Z",
-    "cdn_path": "icons/icons_1ed5df46.zip"
+    "sha256": "8d6e46e91c6db813035a0953ae37a7f873af4361575ed3b8d01cfa10063d5a96",
+    "size": 3240423,
+    "updated_at": "2026-12-25T16:38:41Z",
+    "cdn_path": "icons/icons_8d6e46e9.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
