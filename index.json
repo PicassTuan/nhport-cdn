@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T19:35:48Z",
+  "updated_at": "2026-12-25T19:38:26Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2876,16 +2876,45 @@
       "description": "===========================================================\r\nTÊN GAME: Half-Life 2 (PC)\r\nNĂM PHÁT HÀNH: 2004\r\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất (FPS), Khoa học viễn tưởng, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nHalf-Life 2 là kiệt tác bắn súng góc nhìn thứ nhất của Valve, đưa người chơi trở lại vai nhà vật lý Gordon Freeman tại City 17 dưới ách thống trị của đế chế ngoài hành tinh Combine. Được port từ nền tảng PC sang Nintendo Switch, trò chơi kết hợp hoàn hảo giữa chiến đấu căng thẳng, giải đố vật lý và cách kể chuyện liền mạch không cắt cảnh.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cơ chế vật lý đột phá với Gravity Gun: Nhấc, ném và biến mọi vật thể xung quanh thành vũ khí chiến đấu hoặc công cụ giải đố sáng tạo.\r\n- Kể chuyện nhập vai liền mạch: Toàn bộ diễn biến cốt truyện diễn ra trực tiếp qua góc nhìn nhân vật với biểu cảm khuôn mặt và tương tác sống động.\r\n- Nhịp độ màn chơi đa dạng: Kết hợp bắn súng chiến thuật, điều khiển phương tiện airboat/buggy, dẫn dắt quân kháng chiến và sinh tồn tại Ravenholm.\r\n- Giá trị kinh điển vượt thời gian: Thiết kế màn chơi mẫu mực, kho vũ khí đặc trưng và bầu không khí phản địa đàng đầy cuốn hút."
     },
     {
+      "game_id": "fizeau-nx",
+      "name": "Fizeau (Homebrew)",
+      "version": "2.8.3-custom.1",
+      "updated_at": "2026-12-25T19:22:32Z",
+      "zip_size": 1504198,
+      "uncompressed_size": 2170414,
+      "chunk_count": 1,
+      "manifest_file_id": "1DmfVAvvFhjro2cC8Xb2lMwWECBdKZKYy",
+      "manifest_sha256": "06d8402fa266255f8b6fb7c0c6e99ea762d8db0239b53a5c13ca6f2530970ad1",
+      "folder_id": "1R2X1p_XU7a52l-5Hxfo3OqXJWjwjWjPt",
+      "no_forwarder": true,
+      "description": "===========================================================\r\nTÊN GAME: Fizeau (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Homebrew, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFizeau (Homebrew) là công cụ homebrew cho Nintendo Switch (Color management on the Nintendo Switch). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản Fizeau 2.8.3 Custom 1 — Fake HDR & Shadow Gamma.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
+      "icon_sha256": "27b1ada4076b89ba9b007474be64bcbb99e8a2923c19dea6a27fbc07c2e83e5d"
+    },
+    {
+      "game_id": "sys-clk-nx",
+      "name": "sys-clk (Homebrew)",
+      "version": "2.0.2",
+      "updated_at": "2026-12-25T19:36:35Z",
+      "zip_size": 3395890,
+      "uncompressed_size": 8158707,
+      "chunk_count": 1,
+      "manifest_file_id": "12AsgjxndrHmCKyIkyzCkoOqquaE4h4NW",
+      "manifest_sha256": "81bf3225d26a41ed4edf74021fc2d25df3990915e86f95fc4343b4328dc94f54",
+      "folder_id": "13NK_3XQj23bLI7RWKpKgKxKf_mAtfkyr",
+      "no_forwarder": true,
+      "description": "===========================================================\r\nTÊN GAME: sys-clk (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Overlay / Sysmodule, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nsys-clk (Homebrew) là công cụ homebrew cho Nintendo Switch (Nintendo Switch homebrew overclocking/underclocking system module and frontend). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản 2.0.2.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho."
+    },
+    {
       "game_id": "NHPort",
       "name": "NHPort",
-      "version": "1.8.2",
-      "updated_at": "2026-12-25T19:19:29Z",
-      "zip_size": 993510,
-      "uncompressed_size": 1918480,
+      "version": "1.8.3",
+      "updated_at": "2026-12-25T19:38:26Z",
+      "zip_size": 997790,
+      "uncompressed_size": 1926672,
       "chunk_count": 1,
-      "manifest_file_id": "1n-VGE3t1vyuauI-9qMIwFQuMXnsn611_",
-      "manifest_sha256": "466f7b9b60d27b580b749abde79ce7a06e87caeec5ad85f056be8107b918772c",
-      "folder_id": "1bvxIqvAY3EMSD6Ev59Dw1asG4a1cGCZT",
+      "manifest_file_id": "13_NnHCrIhy1YIRO91NXHPN1Kxu8JZWT2",
+      "manifest_sha256": "517f36c3e5b8135b8f377c9f20f177e10acb52cc4ea77cf2d921a9d0c6e7eae3",
+      "folder_id": "1sNj8W1lADooqExtWrxsJEeCDQnwD6cWD",
       "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
       "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
       "screenshots": [
@@ -2910,23 +2939,8 @@
       ],
       "launch_nro": "switch/NHPortNX/NHPort.nro",
       "prev_base_folders": [
-        "10m8K4dqbogdQLUXQwkUh-nWL8Vj3Kn1V"
+        "1bvxIqvAY3EMSD6Ev59Dw1asG4a1cGCZT"
       ]
-    },
-    {
-      "game_id": "fizeau-nx",
-      "name": "Fizeau (Homebrew)",
-      "version": "2.8.3-custom.1",
-      "updated_at": "2026-12-25T19:22:32Z",
-      "zip_size": 1504198,
-      "uncompressed_size": 2170414,
-      "chunk_count": 1,
-      "manifest_file_id": "1DmfVAvvFhjro2cC8Xb2lMwWECBdKZKYy",
-      "manifest_sha256": "06d8402fa266255f8b6fb7c0c6e99ea762d8db0239b53a5c13ca6f2530970ad1",
-      "folder_id": "1R2X1p_XU7a52l-5Hxfo3OqXJWjwjWjPt",
-      "no_forwarder": true,
-      "description": "===========================================================\r\nTÊN GAME: Fizeau (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Homebrew, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFizeau (Homebrew) là công cụ homebrew cho Nintendo Switch (Color management on the Nintendo Switch). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản Fizeau 2.8.3 Custom 1 — Fake HDR & Shadow Gamma.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
-      "icon_sha256": "27b1ada4076b89ba9b007474be64bcbb99e8a2923c19dea6a27fbc07c2e83e5d"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
