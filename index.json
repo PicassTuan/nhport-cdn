@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T19:19:29Z",
+  "updated_at": "2026-12-25T19:22:41Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2927,15 +2927,30 @@
       "prev_base_folders": [
         "10m8K4dqbogdQLUXQwkUh-nWL8Vj3Kn1V"
       ]
+    },
+    {
+      "game_id": "fizeau-nx",
+      "name": "Fizeau (Homebrew)",
+      "version": "2.8.3-custom.1",
+      "updated_at": "2026-12-25T19:22:32Z",
+      "zip_size": 1504198,
+      "uncompressed_size": 2170414,
+      "chunk_count": 1,
+      "manifest_file_id": "1DmfVAvvFhjro2cC8Xb2lMwWECBdKZKYy",
+      "manifest_sha256": "06d8402fa266255f8b6fb7c0c6e99ea762d8db0239b53a5c13ca6f2530970ad1",
+      "folder_id": "1R2X1p_XU7a52l-5Hxfo3OqXJWjwjWjPt",
+      "no_forwarder": true,
+      "description": "===========================================================\r\nTÊN GAME: Fizeau (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Homebrew, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFizeau (Homebrew) là công cụ homebrew cho Nintendo Switch (Color management on the Nintendo Switch). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản Fizeau 2.8.3 Custom 1 — Fake HDR & Shadow Gamma.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
+      "icon_sha256": "27b1ada4076b89ba9b007474be64bcbb99e8a2923c19dea6a27fbc07c2e83e5d"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "8d6e46e91c6db813035a0953ae37a7f873af4361575ed3b8d01cfa10063d5a96",
-    "size": 3240423,
-    "updated_at": "2026-12-25T16:38:41Z",
-    "cdn_path": "icons/icons_8d6e46e9.zip"
+    "sha256": "fe8d1d706e29f3318efce124fd73cc4fca34f9ba9c5260a00e8d1f20bea1ddc0",
+    "size": 3249202,
+    "updated_at": "2026-12-25T19:22:37Z",
+    "cdn_path": "icons/icons_fe8d1d70.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
