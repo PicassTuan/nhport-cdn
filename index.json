@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T19:23:44Z",
+  "updated_at": "2026-12-25T19:35:48Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -822,9 +822,9 @@
     },
     {
       "game_id": "wifi5g-fw23-nx",
-      "name": "5GhzPrefer (fw 23)",
+      "name": "5GhzPrefer (Homebrew)",
       "version": "23.5.0",
-      "updated_at": "2026-12-20T01:50:11Z",
+      "updated_at": "2026-12-25T19:35:48Z",
       "zip_size": 778,
       "uncompressed_size": 300,
       "chunk_count": 1,
@@ -2630,9 +2630,9 @@
     },
     {
       "game_id": "tenchuZx360-Port-Switch",
-      "name": "Tenchu Z (Xbox260)",
+      "name": "Tenchu Z (Xbox 360)",
       "version": "0.5.2",
-      "updated_at": "2026-12-25T14:52:48Z",
+      "updated_at": "2026-12-25T19:35:48Z",
       "zip_size": 2303499005,
       "uncompressed_size": 4742367310,
       "chunk_count": 1,
@@ -2743,9 +2743,9 @@
     },
     {
       "game_id": "injustice-nx",
-      "name": "Injustice: Gods Among Us",
+      "name": "Injustice: Gods Among Us (Xbox 360)",
       "version": "0.0.1",
-      "updated_at": "2026-12-25T14:52:48Z",
+      "updated_at": "2026-12-25T19:35:48Z",
       "zip_size": 7732575184,
       "uncompressed_size": 8494936744,
       "chunk_count": 2,
@@ -2803,9 +2803,9 @@
     },
     {
       "game_id": "CRPG-NX",
-      "name": "Chef RPG",
+      "name": "Chef RPG (PC)",
       "version": "0.0.1",
-      "updated_at": "2026-12-25T14:52:48Z",
+      "updated_at": "2026-12-25T19:35:48Z",
       "zip_size": 367276332,
       "uncompressed_size": 3459416882,
       "chunk_count": 1,
@@ -2818,9 +2818,9 @@
     },
     {
       "game_id": "NS1-NX",
-      "name": "Ninja School 1",
+      "name": "Ninja School 1 (Mobile)",
       "version": "1.0.0",
-      "updated_at": "2026-12-25T14:52:48Z",
+      "updated_at": "2026-12-25T19:35:48Z",
       "zip_size": 4174864,
       "uncompressed_size": 9508482,
       "chunk_count": 1,
@@ -2833,9 +2833,9 @@
     },
     {
       "game_id": "DHLTT-NX",
-      "name": "Đại Hiệp Lập Chí Truyện",
+      "name": "Đại Hiệp Lập Chí Truyện (Mobile)",
       "version": "0.0.1",
-      "updated_at": "2026-12-25T14:52:48Z",
+      "updated_at": "2026-12-25T19:35:48Z",
       "zip_size": 983913776,
       "uncompressed_size": 1281794019,
       "chunk_count": 1,
