@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T12:47:03Z",
+  "updated_at": "2026-12-25T12:49:39Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2859,15 +2859,29 @@
       "icon_sha256": "27b1ada4076b89ba9b007474be64bcbb99e8a2923c19dea6a27fbc07c2e83e5d",
       "description": "",
       "launch_nro": "switch/Fizeau/Fizeau.nro"
+    },
+    {
+      "game_id": "NS1-NX",
+      "name": "Ninja School 1",
+      "version": "1.0.0",
+      "updated_at": "2026-12-25T12:49:30Z",
+      "zip_size": 4174864,
+      "uncompressed_size": 9508482,
+      "chunk_count": 1,
+      "manifest_file_id": "17PJppubnUqMjkcw7zv_OxJIXP5edgf7Q",
+      "manifest_sha256": "343f341008de514d2f87a97ac3276709761f16ba15bb45139d14be11a06fef99",
+      "folder_id": "1Q9-0SUC4gCZnD4np3Xu-XiVrzi7-uhTV",
+      "launch_nro": "NinjaSchool1 [05E39DB8E71FC000][v0][Base].nsp",
+      "icon_sha256": "8385a556711081b8d78668327e9f40763538ce1383a482e28ab711da14fc468d"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "5cc32c8d6d1b85e08ab55b8c000e5e191f0551590e31356165148016465188eb",
-    "size": 3187432,
-    "updated_at": "2026-12-24T18:18:55Z",
-    "cdn_path": "icons/icons_5cc32c8d.zip"
+    "sha256": "18563ab8ba0ac0631382a35522b67ba4c39e49481eb8081736e985509eae07da",
+    "size": 3171936,
+    "updated_at": "2026-12-25T12:49:35Z",
+    "cdn_path": "icons/icons_18563ab8.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
