@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T20:21:37Z",
+  "updated_at": "2026-12-25T23:21:37Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2954,8 +2954,8 @@
     {
       "game_id": "l4d2-nx",
       "name": "Left 4 Dead 2 (PC)",
-      "version": "1.0.0",
-      "updated_at": "2026-12-25T20:21:28Z",
+      "version": "1.0.1",
+      "updated_at": "2026-12-25T23:21:37Z",
       "zip_size": 7221472758,
       "uncompressed_size": 13531840593,
       "chunk_count": 2,
@@ -2963,7 +2963,17 @@
       "manifest_sha256": "38c9df7be0aa402c3c9349642d648d0acdd3cb6db3b33af70e06ff4aebe68a14",
       "folder_id": "1SDfuWunxPjmv0k_lFeh2tm7-1drGXyNE",
       "launch_nro": "Left 4 Dead 2 [056FD5B922971000][v0].nsp",
-      "icon_sha256": "3c5e7d8ea8db9673297d2744964e1e144071c6f8c079a4c339c8a7b2b5ba4f37"
+      "icon_sha256": "3c5e7d8ea8db9673297d2744964e1e144071c6f8c079a4c339c8a7b2b5ba4f37",
+      "patch": {
+        "version": "1.0.1",
+        "updated_at": "2026-12-25T23:21:37Z",
+        "zip_size": 3098345,
+        "uncompressed_size": 5971043,
+        "chunk_count": 1,
+        "manifest_file_id": "1TNPIX_SPMPj8o77qmywIZZsOHYBrIi1N",
+        "manifest_sha256": "e5533ba6bc4c5655092a49a048e8a42bf689b25d1e0f8b54a5f76db0197bcec1",
+        "folder_id": "1PkkFMr7_9CiudzqWXHfH-ySdTNYP9NQ8"
+      }
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
