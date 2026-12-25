@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T19:56:54Z",
+  "updated_at": "2026-12-25T20:21:37Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2950,15 +2950,29 @@
       "prev_base_folders": [
         "1sNj8W1lADooqExtWrxsJEeCDQnwD6cWD"
       ]
+    },
+    {
+      "game_id": "l4d2-nx",
+      "name": "Left 4 Dead 2 (PC)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-25T20:21:28Z",
+      "zip_size": 7221472758,
+      "uncompressed_size": 13531840593,
+      "chunk_count": 2,
+      "manifest_file_id": "1bYj5geNrTk9QVp6QsFbo8YnAUhaCZKWy",
+      "manifest_sha256": "38c9df7be0aa402c3c9349642d648d0acdd3cb6db3b33af70e06ff4aebe68a14",
+      "folder_id": "1SDfuWunxPjmv0k_lFeh2tm7-1drGXyNE",
+      "launch_nro": "Left 4 Dead 2 [056FD5B922971000][v0].nsp",
+      "icon_sha256": "3c5e7d8ea8db9673297d2744964e1e144071c6f8c079a4c339c8a7b2b5ba4f37"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "494a243cb2169d9e1ce7ef661874a7d4f75395d6184f68097a016f6309b38b10",
-    "size": 3267612,
-    "updated_at": "2026-12-25T19:45:32Z",
-    "cdn_path": "icons/icons_494a243c.zip"
+    "sha256": "457e90f1abfe6ee168ba8b9e4d66300bb5a2e2049db6f9ac321a54b95c9e5b03",
+    "size": 3300931,
+    "updated_at": "2026-12-25T20:21:33Z",
+    "cdn_path": "icons/icons_457e90f1.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
