@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T14:48:33Z",
+  "updated_at": "2026-12-25T14:52:48Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2617,7 +2617,7 @@
       "game_id": "megabonk-nx",
       "name": "Megabonk (PC)",
       "version": "1.0.0",
-      "updated_at": "2026-12-24T06:20:42Z",
+      "updated_at": "2026-12-25T14:52:48Z",
       "zip_size": 181949230,
       "uncompressed_size": 507706174,
       "chunk_count": 1,
@@ -2625,13 +2625,14 @@
       "manifest_sha256": "0d68200d74b92cf3284844c8e03c7910cda5c57a282da6ada756b8856f32c374",
       "folder_id": "1SndDi1asYfQtSJOCmrUpib0wXIhzt8lm",
       "launch_nro": "switch/megabonk_nx/megabonk_nx.nro",
-      "icon_sha256": "1b1eef257e0a83a709076ab9d48c0f30eb8e058bf297dbee64e17dbf4c7ee699"
+      "icon_sha256": "1b1eef257e0a83a709076ab9d48c0f30eb8e058bf297dbee64e17dbf4c7ee699",
+      "description": "===========================================================\nTÊN GAME: Megabonk (PC)\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Hành động Roguelike / Survivors 3D\n===========================================================\n\n[GIỚI THIỆU]\nMegabonk là tựa game hành động sinh tồn 3D nhịp độ cao theo phong cách \"survivors-like\", nơi bạn tung hoành qua những bản đồ rộng lớn đầy quái vật và trùm khổng lồ. Với lối chơi gây nghiện xoay quanh việc thu thập vật phẩm, nâng cấp vũ khí tự động và kết hợp hàng loạt chỉ số điên rồ, mỗi ván chơi đều mang lại cảm giác bùng nổ và mới mẻ.\n\n[ĐIỂM NỔI BẬT]\n- Chiến đấu 3D sôi động: Di chuyển linh hoạt, nhảy và trượt né đòn giữa hàng trăm quái vật vây quanh.\n- Xây dựng build đa dạng: Kết hợp vũ khí, bùa chú và nâng cấp ngẫu nhiên để tạo ra sức mạnh hủy diệt.\n- Nhịp độ nhanh, dễ làm quen: Phù hợp chơi giải trí ngắn nhưng có giá trị chơi lại rất cao.\n- Chạy gọn nhẹ trên Switch: Phiên bản port tối ưu trực tiếp từ bản PC."
     },
     {
       "game_id": "tenchuZx360-Port-Switch",
       "name": "Tenchu Z (Xbox260)",
       "version": "0.5.2",
-      "updated_at": "2026-12-24T06:06:12Z",
+      "updated_at": "2026-12-25T14:52:48Z",
       "zip_size": 2303499005,
       "uncompressed_size": 4742367310,
       "chunk_count": 1,
@@ -2639,13 +2640,14 @@
       "manifest_sha256": "4ea748bb18823fe9491601f6d851cc812dd898aa9a1e8b6e1d3e4871ad928c2a",
       "folder_id": "1EIv9eUPVsaBbeFs2n9dv-SZ5E6ZCc75r",
       "launch_nro": "Tenchu Z [05367F194371A000][v0].nsp",
-      "icon_sha256": "bc5eb08bfb8a0486861d3172153de4cc56975236057814bef0d0b6a66cb783ba"
+      "icon_sha256": "bc5eb08bfb8a0486861d3172153de4cc56975236057814bef0d0b6a66cb783ba",
+      "description": "===========================================================\nTÊN GAME: Tenchu Z (Xbox 360)\nNĂM PHÁT HÀNH: 2006\nTHỂ LOẠI: Hành động lén lút / Ninja Stealth\n===========================================================\n\n[GIỚI THIỆU]\nTenchu Z đưa bạn trở về thời kỳ Chiến Quốc Nhật Bản trong vai một ninja thực thụ thực hiện hơn 50 nhiệm vụ ám sát, do thám và giải cứu đầy căng thẳng. Game đề cao tính ẩn nấp, tận dụng bóng tối, mái nhà và các công cụ ninja để hạ gục mục tiêu trong im lặng thay vì giao chiến trực diện.\n\n[ĐIỂM NỔI BẬT]\n- Tùy biến ninja tự do: Tự tạo ngoại hình, trang phục và chọn bộ kỹ năng, chiêu thức riêng biệt.\n- Lối chơi ám sát đặc trưng: Theo dõi hướng gió, âm thanh và tầm nhìn kẻ địch để tung đòn kết liễu chớp nhoáng.\n- Kho nhẫn cụ phong phú: Phi tiêu, bom khói, móc kéo, thuốc độc và nhiều món đồ hỗ trợ chiến thuật.\n- Hơn 50 nhiệm vụ đa dạng: Bản đồ rộng với nhiều tuyến đường tiếp cận khác nhau."
     },
     {
       "game_id": "evil_within-nx",
       "name": "The Evil Within (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-23T09:37:56Z",
+      "updated_at": "2026-12-25T14:52:48Z",
       "zip_size": 11020654285,
       "uncompressed_size": 12153659848,
       "chunk_count": 3,
@@ -2653,13 +2655,14 @@
       "manifest_sha256": "32b4e525a5e4e8856272ff1d79bab6581eea5c05874a85cf0540ec3ffcb188cd",
       "folder_id": "1PAOvyuegzIeFFEo-DnkBK4K6CCDAUdF-",
       "launch_nro": "The Evil Within [05787AAC7B27E000][v0].nsp",
-      "icon_sha256": "17bf3366227a9069121d60d178b717cc7d3be60b6273bb806e6a78ae472eb725"
+      "icon_sha256": "17bf3366227a9069121d60d178b717cc7d3be60b6273bb806e6a78ae472eb725",
+      "description": "===========================================================\nTÊN GAME: The Evil Within (Xbox 360)\nNĂM PHÁT HÀNH: 2014\nTHỂ LOẠI: Kinh dị sinh tồn / Hành động\n===========================================================\n\n[GIỚI THIỆU]\nĐược chỉ đạo bởi Shinji Mikami (cha đẻ dòng Resident Evil), The Evil Within đưa thám tử Sebastian Castellanos lạc vào thế giới ác mộng méo mó tại bệnh viện tâm thần Beacon. Người chơi phải cân nhắc từng viên đạn, tận dụng bẫy và ẩn nấp để sống sót trước những sinh vật kinh dị khó lường.\n\n[ĐIỂM NỔI BẬT]\n- Bầu không khí kinh dị nghẹt thở: Thiết kế màn chơi u ám, luôn biến đổi bất ngờ đánh vào tâm lý người chơi.\n- Sinh tồn thực thụ: Đạn dược khan hiếm, buộc phải kết hợp bắn súng, lén lút và gài bẫy.\n- Nỏ Agony độc đáo: Nhiều loại mũi tên đặc biệt như điện giật, đóng băng, mìn nổ và mũi tên chớp.\n- Dàn quái vật và trùm đáng nhớ: Đòi hỏi chiến thuật xử lý riêng thay vì chỉ xả đạn."
     },
     {
       "game_id": "spacemarine-nx",
       "name": "Warhammer 40,000: Space Marine (Xbox 360)",
       "version": "1.0.1",
-      "updated_at": "2026-12-23T11:38:55Z",
+      "updated_at": "2026-12-25T14:52:48Z",
       "zip_size": 6278081772,
       "uncompressed_size": 6418473002,
       "chunk_count": 2,
@@ -2667,13 +2670,14 @@
       "manifest_sha256": "dbecb46565e6a6fd2f1260cd86fe8de0420039e1c892fdcdcace07bfeb3a033a",
       "folder_id": "1xbuadob2_K3kVTofexuGSmwJQDUpYmA2",
       "launch_nro": "Warhammer 40000 Space Marine [05E1282CD20B5000][v0].nsp",
-      "icon_sha256": "8561c81d28321ad1d94d45dc5da6035d3e6e371ce1e96f883b524d23437535f3"
+      "icon_sha256": "8561c81d28321ad1d94d45dc5da6035d3e6e371ce1e96f883b524d23437535f3",
+      "description": "===========================================================\nTÊN GAME: Warhammer 40,000: Space Marine (Xbox 360)\nNĂM PHÁT HÀNH: 2011\nTHỂ LOẠI: Hành động bắn súng góc nhìn thứ ba / Chặt chém\n===========================================================\n\n[GIỚI THIỆU]\nTrong Warhammer 40,000: Space Marine, bạn vào vai Đại úy Titus thuộc quân đoàn Ultramarines được triển khai đến hành tinh công xưởng Forge World để đẩy lùi binh đoàn Ork khát máu và thế lực Chaos. Game kết hợp mượt mà giữa xả đạn hạng nặng và cận chiến đẫm máu không ngừng nghỉ.\n\n[ĐIỂM NỔI BẬT]\n- Kết hợp bắn súng và cận chiến: Chuyển đổi liền mạch giữa Bolter, Melta, Plasma và kiếm xích Chainsword.\n- Cơ chế hồi máu chủ động: Thực hiện đòn kết liễu trực diện để hồi phục giáp, khuyến khích lối đánh táo bạo.\n- Cảm giác chiến binh siêu hạng: Từng bước chân, nhát chém và vụ nổ đều mang lực tác động mạnh mẽ.\n- Bối cảnh Warhammer 40K hoành tráng: Tái hiện sống động các pháo đài thép và chiến trường khốc liệt."
     },
     {
       "game_id": "remember-me-nx",
       "name": "Remember Me (Xbox 360)",
       "version": "0.3.0",
-      "updated_at": "2026-12-24T15:53:24Z",
+      "updated_at": "2026-12-25T14:52:48Z",
       "zip_size": 6789041986,
       "uncompressed_size": 7219204766,
       "chunk_count": 2,
@@ -2682,13 +2686,13 @@
       "folder_id": "1XOYlWt7DwwPnYhbF4716NRQLzwZ70G-v",
       "launch_nro": "switch/remember-me-nx/remember-me-nx.nro",
       "icon_sha256": "ce0c907f6b3c523645154ed5469f983419e8c6a8b20abcffb39e3f07ed026d9d",
-      "description": ""
+      "description": "===========================================================\nTÊN GAME: Remember Me (Xbox 360)\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Hành động phiêu lưu / Cyberpunk\n===========================================================\n\n[GIỚI THIỆU]\nLấy bối cảnh Paris tương lai năm 2084 nơi ký ức con người bị số hóa và mua bán như hàng hóa, Remember Me theo chân Nilin — một thợ săn ký ức bị xóa sạch trí nhớ đang chiến đấu chống lại tập đoàn Memorize. Game gây ấn tượng nhờ thế giới Neo-Paris tuyệt đẹp và hệ thống tự tạo đòn đánh độc đáo.\n\n[ĐIỂM NỔI BẬT]\n- Hệ thống Combo Lab sáng tạo: Tự lắp ghép các đòn đánh để ưu tiên sát thương, hồi máu hoặc hồi kỹ năng.\n- Phân cảnh \"Memory Remix\": Tua ngược và chỉnh sửa trực tiếp ký ức nhân vật để thay đổi cốt truyện.\n- Thế giới Cyberpunk ấn tượng: Sự giao thoa giữa kiến trúc Paris cổ kính và công nghệ tương lai.\n- Nhạc nền điện tử giao hưởng: Kết hợp ăn ý với bầu không khí phiêu lưu và các trận đấu trùm."
     },
     {
       "game_id": "edge_of_time_nx",
       "name": "Spider-Man: Edge of Time (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-24T05:46:13Z",
+      "updated_at": "2026-12-25T14:52:48Z",
       "zip_size": 5542224356,
       "uncompressed_size": 6040538403,
       "chunk_count": 2,
@@ -2696,7 +2700,8 @@
       "manifest_sha256": "ed37e4cfbe714ae6144fba78ef6140b92004665997e7edd110926e72587a8d98",
       "folder_id": "1eSRr-utUYEhPLYA59wChzr1iETWDi7q-",
       "launch_nro": "SpiderMan Edge of Time NX [052F53D2A09B3000][v0].nsp",
-      "icon_sha256": "bdd0d57a53d2b48f33d7d088f4568edd0e13216f4f369b8a0a302825daf001fb"
+      "icon_sha256": "bdd0d57a53d2b48f33d7d088f4568edd0e13216f4f369b8a0a302825daf001fb",
+      "description": "===========================================================\nTÊN GAME: Spider-Man: Edge of Time (Xbox 360)\nNĂM PHÁT HÀNH: 2011\nTHỂ LOẠI: Hành động phiêu lưu / Siêu anh hùng\n===========================================================\n\n[GIỚI THIỆU]\nSpider-Man: Edge of Time kết nối hai thế giới của Amazing Spider-Man (hiện tại) và Spider-Man 2099 (tương lai) trong một cuộc chạy đua với thời gian nhằm ngăn chặn thảm họa hủy diệt Peter Parker. Mọi hành động ở dòng thời gian hiện tại đều trực tiếp làm biến đổi sự kiện ở năm 2099.\n\n[ĐIỂM NỔI BẬT]\n- Hai Người Nhện, hai phong cách: Kết hợp đòn đánh linh hoạt của bản gốc với tốc độ cao của Spider-Man 2099.\n- Cơ chế nhân quả xuyên thời gian: Quyết định và nhiệm vụ ở hiện tại tác động ngay lập tức tới tương lai.\n- Cốt truyện kịch tính, nhịp độ dồn dập: Được chắp bút bởi biên kịch kỳ cựu Peter David của Marvel.\n- Combat đã tay: Chuỗi đòn liên hoàn, né tránh phản công và các màn rượt đuổi trên không tốc độ cao."
     },
     {
       "game_id": "alien-shooter-nx",
@@ -2740,7 +2745,7 @@
       "game_id": "injustice-nx",
       "name": "Injustice: Gods Among Us",
       "version": "0.0.1",
-      "updated_at": "2026-12-24T05:45:08Z",
+      "updated_at": "2026-12-25T14:52:48Z",
       "zip_size": 7732575184,
       "uncompressed_size": 8494936744,
       "chunk_count": 2,
@@ -2748,13 +2753,14 @@
       "manifest_sha256": "532fd16f29edf488ad5895bed48dd7a618520a627741379fb4273828a5f2585d",
       "folder_id": "1zGrMl9dd07kWrqHyVsdmfIcum_Pxlcxa",
       "launch_nro": "Injustice [052B2B2545373000][v0].nsp",
-      "icon_sha256": "7002acd2960bbb1c3cb75cfb7ddb2038aa23634ae40030c47d37b30c61ec1745"
+      "icon_sha256": "7002acd2960bbb1c3cb75cfb7ddb2038aa23634ae40030c47d37b30c61ec1745",
+      "description": "===========================================================\nTÊN GAME: Injustice: Gods Among Us (Ultimate Edition)\nNĂM PHÁT HÀNH: 2013\nTHỂ LOẠI: Đối kháng / Siêu anh hùng DC\n===========================================================\n\n[GIỚI THIỆU]\nDo NetherRealm Studios (đội ngũ đứng sau Mortal Kombat) phát triển, Injustice: Gods Among Us quy tụ dàn siêu anh hùng và ác nhân đình đám của vũ trụ DC như Batman, Superman, Wonder Woman, Flash và Joker trong cuộc nội chiến đầy kịch tính. Bản Ultimate Edition bao gồm trọn bộ nhân vật DLC và trang phục bổ sung.\n\n[ĐIỂM NỔI BẬT]\n- Dàn nhân vật DC đông đảo: Đầy đủ các anh hùng, phản diện biểu tượng kèm bộ chiêu thức đặc trưng.\n- Tương tác môi trường hoành tráng: Đập đối thủ xuyên tường, chuyển tầng sàn đấu và tận dụng vật thể xung quanh.\n- Tuyệt chiêu Super Move điện ảnh: Từng nhân vật sở hữu màn trình diễn kỹ năng mãn nhãn.\n- Chế độ cốt truyện hấp dẫn: Nhiều màn chơi, thử thách S.T.A.R. Labs và hỗ trợ đấu 2 người."
     },
     {
       "game_id": "prostreet-nx",
       "name": "Need For Speed: Pro Street (Xbox 360)",
       "version": "1.1.0",
-      "updated_at": "2026-12-24T05:59:11Z",
+      "updated_at": "2026-12-25T14:52:48Z",
       "zip_size": 4603297607,
       "uncompressed_size": 5567482193,
       "chunk_count": 2,
@@ -2762,13 +2768,14 @@
       "manifest_sha256": "d025b268a08a5c096feab6163de0bd62714408a2740f15d680afa8663cddc5b6",
       "folder_id": "1UYd7sh44nRyhCqv4RtJgKqv9G8tKebFj",
       "launch_nro": "ProStreetNX [NSP]/ProStreetNX [053DF654AC256000][v0].nsp",
-      "icon_sha256": "00c996294602cc76179cf60f27f0446f3d1b20c8be764e78f21d70856f55f722"
+      "icon_sha256": "00c996294602cc76179cf60f27f0446f3d1b20c8be764e78f21d70856f55f722",
+      "description": "===========================================================\nTÊN GAME: Need For Speed: ProStreet (Xbox 360)\nNĂM PHÁT HÀNH: 2007\nTHỂ LOẠI: Đua xe thể thao / Mô phỏng đường đua\n===========================================================\n\n[GIỚI THIỆU]\nKhác với phong cách đường phố ban đêm, Need For Speed: ProStreet đưa người chơi đến các giải đua chuyên nghiệp hợp pháp trên toàn cầu với hệ thống vật lý chân thực và cơ chế hư hỏng xe chi tiết. Bạn sẽ chinh phục đủ thể thức từ Grip, Drift, Drag đến Speed Challenge để giành ngôi vị Showdown King.\n\n[ĐIỂM NỔI BẬT]\n- 4 thể thức đua đa dạng: Grip, Drift, Drag và Speed Challenge mang lại cảm giác lái hoàn toàn khác nhau.\n- Hư hỏng vật lý chân thực: Va chạm ảnh hưởng trực tiếp tới ngoại hình lẫn hiệu suất vận hành của xe.\n- Độ xe cực sâu (Autosculpt): Tự tinh chỉnh động cơ, hộp số, khí động học và thiết kế tem xe cá tính.\n- Dàn siêu xe huyền thoại: Từ JDM, cơ bắp Mỹ cho tới các dòng siêu xe châu Âu nổi tiếng."
     },
     {
       "game_id": "CLTB-BM",
       "name": "Cửu Long Tranh Bá Offline (PC) [VH]",
       "version": "1.0.5",
-      "updated_at": "2026-12-24T11:06:32Z",
+      "updated_at": "2026-12-25T14:52:48Z",
       "zip_size": 2759609485,
       "uncompressed_size": 3386181587,
       "chunk_count": 1,
@@ -2777,13 +2784,13 @@
       "folder_id": "1ZA9K7B8xWapshoP9R02SwB_LDrYGo-xg",
       "launch_nro": "9Dragons NX [052044A37154D000][v0][Base].nsp",
       "icon_sha256": "e61d74ddc2336d00f8d803ccdc57f2fdba6a629c33df496a5cc1d1291da4cca8",
-      "description": ""
+      "description": "===========================================================\nTÊN GAME: Cửu Long Tranh Bá Offline (PC) [VH]\nNĂM PHÁT HÀNH: 2006\nTHỂ LOẠI: Nhập vai kiếm hiệp / Hành động Offline Việt Hóa\n===========================================================\n\n[GIỚI THIỆU]\nCửu Long Tranh Bá (9Dragons) là tượng đài kiếm hiệp từng gắn liền với tuổi thơ của rất nhiều game thủ Việt. Phiên bản Offline Việt Hóa này cho phép bạn tự do gia nhập các đại môn phái, tu luyện võ công, khám phá bản đồ giang hồ rộng lớn và cày cấp mọi lúc mọi nơi ngay trên Nintendo Switch không cần mạng.\n\n[ĐIỂM NỔI BẬT]\n- Việt hóa hoàn chỉnh: Giao diện, nhiệm vụ, vật phẩm và hệ thống chiêu thức dễ đọc, dễ làm quen.\n- Hệ thống môn phái đặc sắc: Trải nghiệm đủ Hắc Đạo, Bạch Đạo với bộ tuyệt học và khinh công riêng.\n- Chơi Offline 100%: Không lo đóng cửa server hay mất kết nối, lưu tiến trình trực tiếp trên thẻ SD.\n- Hoài niệm chuẩn PC: Tái hiện trọn vẹn âm nhạc, bối cảnh và cảm giác luyện công kinh điển."
     },
     {
       "game_id": "zoot-nx",
       "name": "The Legend of Zelda Ocarina of Time (3DS) [VH]",
       "version": "1.0.0",
-      "updated_at": "2026-12-24T15:36:38Z",
+      "updated_at": "2026-12-25T14:52:48Z",
       "zip_size": 729208343,
       "uncompressed_size": 1001232649,
       "chunk_count": 1,
@@ -2791,13 +2798,14 @@
       "manifest_sha256": "a9acf40e838abf6eb095223c7ab79ac0d5a1d51c93bb52779b1e01b7ef31d893",
       "folder_id": "13kaV2S0_S_cjMbxX2DVl53RVyBWsmJmi",
       "launch_nro": "The Legend of Zelda Ocarina of Time 3D Recompiled [05C455CAB2357000][v0][Base].nsp",
-      "icon_sha256": "9c351563589e1d8d553eba9642e7f470e194746541b09d2d84e76d8b5d41a38c"
+      "icon_sha256": "9c351563589e1d8d553eba9642e7f470e194746541b09d2d84e76d8b5d41a38c",
+      "description": "===========================================================\nTÊN GAME: The Legend of Zelda: Ocarina of Time (3DS) [VH]\nNĂM PHÁT HÀNH: 2011\nTHỂ LOẠI: Hành động phiêu lưu / Nhập vai Việt Hóa\n===========================================================\n\n[GIỚI THIỆU]\nĐược đánh giá là một trong những tựa game vĩ đại nhất lịch sử, The Legend of Zelda: Ocarina of Time bản làm lại 3DS nay đã có mặt trên Switch với bản dịch tiếng Việt trọn vẹn. Theo chân Link trên hành trình xuyên thời gian giữa tuổi thơ và trưởng thành để bảo vệ vương quốc Hyrule khỏi chúa tể bóng tối Ganondorf.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa 3DS nâng cấp sắc nét: Mô hình nhân vật, ánh sáng và môi trường sống động hơn hẳn bản N64.\n- Hỗ trợ Việt hóa đầy đủ: Dễ dàng theo dõi cốt truyện, lời thoại và giải đố các hầm ngục phức tạp.\n- Thiết kế dungeon đỉnh cao: Hàng loạt mê cung, trùm độc đáo và cây sáo Ocarina huyền thoại.\n- Điều khiển tối ưu trên Switch: Bản port mượt mà, giữ nguyên tinh hoa phiêu lưu giải đố kinh điển."
     },
     {
       "game_id": "CRPG-NX",
       "name": "Chef RPG",
       "version": "0.0.1",
-      "updated_at": "2026-12-24T15:50:15Z",
+      "updated_at": "2026-12-25T14:52:48Z",
       "zip_size": 367276332,
       "uncompressed_size": 3459416882,
       "chunk_count": 1,
@@ -2805,13 +2813,14 @@
       "manifest_sha256": "4c4048917c61d41abfa3da424bcdbde328926b9b4a04617aa35f3498a38bd37e",
       "folder_id": "10EsX9hwRiIc6jSHgpZ6FJ23J3pSMyYTI",
       "launch_nro": "Chef RPG [054D123AE739F000][v0].nsp",
-      "icon_sha256": "bda4fd7716d8a3dbf8b595af5f7ba4e30b865224378d2d687feeb641deea5e13"
+      "icon_sha256": "bda4fd7716d8a3dbf8b595af5f7ba4e30b865224378d2d687feeb641deea5e13",
+      "description": "===========================================================\nTÊN GAME: Chef RPG\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Nhập vai mô phỏng nhà hàng / Pixel Art\n===========================================================\n\n[GIỚI THIỆU]\nChef RPG đưa bạn tới thị trấn ven biển White Ash Harbor để khôi phục nhà hàng Le Sequoia từng một thời lừng lẫy. Kết hợp giữa lối chơi nhập vai săn bắn, hái lượm nguyên liệu, câu cá và trực tiếp đứng bếp quản lý nhà hàng, game mang lại trải nghiệm thư giãn nhưng đầy chiều sâu.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa Pixel Art tuyệt đẹp: Tông màu ấm áp, hiệu ứng ánh sáng và hoạt ảnh món ăn cực kỳ bắt mắt.\n- Vừa săn tìm vừa nấu nướng: Khám phá nhiều vùng sinh thái để kiếm nguyên liệu tươi sống cho thực đơn.\n- Quản lý nhà hàng theo ý thích: Trang trí nội thất, tuyển nhân viên và nâng cấp công thức nấu ăn.\n- Kết bạn với cư dân thị trấn: Tham gia lễ hội, xây dựng mối quan hệ và khám phá câu chuyện riêng của từng NPC."
     },
     {
       "game_id": "Fizeau",
       "name": "Fizeau Custom",
       "version": "2.8.3",
-      "updated_at": "2026-12-25T14:17:40Z",
+      "updated_at": "2026-12-25T14:52:48Z",
       "zip_size": 1517522,
       "uncompressed_size": 2170414,
       "chunk_count": 1,
@@ -2819,14 +2828,14 @@
       "manifest_sha256": "05f29ba7f813634e5f2d52708ddd924edee21abf28bd9c0f4600895edd8ade80",
       "folder_id": "1sBwNNOQUkFQI6TzBwG-kojlX1nq8aTBL",
       "icon_sha256": "27b1ada4076b89ba9b007474be64bcbb99e8a2923c19dea6a27fbc07c2e83e5d",
-      "description": "",
+      "description": "===========================================================\nTÊN GAME: Fizeau Custom\nNĂM PHÁT HÀNH: 2020\nTHỂ LOẠI: Công cụ hệ thống / Tinh chỉnh màu màn hình Switch\n===========================================================\n\n[GIỚI THIỆU]\nFizeau là công cụ mã nguồn mở nổi tiếng cho Nintendo Switch, cho phép tùy chỉnh trực tiếp nhiệt độ màu, độ tương phản, độ bão hòa và độ sáng/gamma màn hình (kể cả chế độ bảo vệ mắt ban đêm). Phiên bản Custom này được đóng gói sẵn để dễ dàng cài đặt và kích hoạt nhanh trên máy.\n\n[ĐIỂM NỔI BẬT]\n- Tinh chỉnh màu sắc chuyên sâu: Làm màn hình V1/V2/Lite rực rỡ hơn hoặc giảm sắc xanh dịu mắt khi chơi đêm.\n- Hỗ trợ đặt lịch tự động: Tự chuyển đổi cấu hình màu theo khung giờ sáng/tối tùy chọn.\n- Chạy nền siêu nhẹ: Không làm tụt FPS trong game và hầu như không tốn pin.\n- Quản lý dễ dàng qua Tesla Menu: Điều chỉnh nhanh ngay trong lúc đang chơi game.",
       "no_forwarder": true
     },
     {
       "game_id": "NS1-NX",
       "name": "Ninja School 1",
       "version": "1.0.0",
-      "updated_at": "2026-12-25T12:49:30Z",
+      "updated_at": "2026-12-25T14:52:48Z",
       "zip_size": 4174864,
       "uncompressed_size": 9508482,
       "chunk_count": 1,
@@ -2834,13 +2843,14 @@
       "manifest_sha256": "343f341008de514d2f87a97ac3276709761f16ba15bb45139d14be11a06fef99",
       "folder_id": "1Q9-0SUC4gCZnD4np3Xu-XiVrzi7-uhTV",
       "launch_nro": "NinjaSchool1 [05E39DB8E71FC000][v0][Base].nsp",
-      "icon_sha256": "8385a556711081b8d78668327e9f40763538ce1383a482e28ab711da14fc468d"
+      "icon_sha256": "8385a556711081b8d78668327e9f40763538ce1383a482e28ab711da14fc468d",
+      "description": "===========================================================\nTÊN GAME: Ninja School 1\nNĂM PHÁT HÀNH: 2011\nTHỂ LOẠI: Nhập vai hành động 2D / Cổ điển\n===========================================================\n\n[GIỚI THIỆU]\nNinja School 1 là tựa game nhập vai hành động 2D huyền thoại trên điện thoại Java từng in sâu vào ký ức của thế hệ học sinh Việt Nam. Trong vai Hiroya Onda — cậu học trò tại trường ninja Hirosaki, bạn sẽ rèn luyện võ nghệ, làm nhiệm vụ và chiến đấu chống lại thế lực quỷ dữ đe dọa ngôi trường.\n\n[ĐIỂM NỔI BẬT]\n- Chuẩn ký ức Java tuổi thơ: Giữ trọn đồ họa pixel, hiệu ứng chém và nhạc nền quen thuộc.\n- Chơi cực mượt bằng tay cầm Switch: Điều khiển di chuyển, nhảy, chém và dùng kỹ năng thoải mái hơn hẳn phím bấm cũ.\n- Cốt truyện đơn giản, cuốn hút: Vượt ải, thu thập trang bị, nâng cấp chiêu thức và đối đầu trùm cuối.\n- Gọn nhẹ, giải trí tức thì: Dung lượng nhỏ, vào game ngay không cần kết nối mạng."
     },
     {
       "game_id": "DHLTT-NX",
       "name": "Đại Hiệp Lập Chí Truyện",
       "version": "0.0.1",
-      "updated_at": "2026-12-25T13:03:50Z",
+      "updated_at": "2026-12-25T14:52:48Z",
       "zip_size": 983913776,
       "uncompressed_size": 1281794019,
       "chunk_count": 1,
@@ -2848,7 +2858,8 @@
       "manifest_sha256": "94f538863110406fb796c9285578238ddf05570299e3fff4a8a2375ebd378703",
       "folder_id": "1hZXbxO-tAszq9KSENS6kGeoYIsct2rMT",
       "launch_nro": "switch/heros_adventure_nx/heros_adventure_nx.nro",
-      "icon_sha256": "5aeeb7d20cfe74419bcc3c54ab45c51415b42d9c3c305aab8cfeea177d9a21a2"
+      "icon_sha256": "5aeeb7d20cfe74419bcc3c54ab45c51415b42d9c3c305aab8cfeea177d9a21a2",
+      "description": "===========================================================\nTÊN GAME: Đại Hiệp Lập Chí Truyện (Hero's Adventure)\nNĂM PHÁT HÀNH: 2023\nTHỂ LOẠI: Nhập vai võ hiệp Pixel / Chiến thuật theo lượt\n===========================================================\n\n[GIỚI THIỆU]\nĐại Hiệp Lập Chí Truyện là tựa game nhập vai võ hiệp thế giới mở theo phong cách Pixel Art, nơi bạn khởi đầu từ một kẻ vô danh giữa giang hồ rộng lớn. Với tự do lựa chọn cực cao, bạn có thể bái sư các môn phái, kết giao bằng hữu, thu phục thú cưng hay thậm chí sống đời ẩn sĩ để viết nên huyền thoại võ lâm của riêng mình.\n\n[ĐIỂM NỔI BẬT]\n- Tự do lựa chọn lối chơi: Chính đạo, tà đạo, thương nhân hay lãng khách — mọi quyết định đều mở ra nhánh truyện mới.\n- Hơn 100 môn võ công: Kết hợp tâm pháp, tuyệt kỹ vũ khí và thuộc tính nhân vật tạo nên phong cách chiến đấu riêng.\n- Đồ họa Pixel kiếm hiệp tinh xảo: Hàng loạt thành trấn, sơn trang và NPC sống động theo chu kỳ ngày đêm.\n- Hỗ trợ Việt hóa: Dễ dàng nắm bắt cốt truyện đồ sộ và hệ thống nhiệm vụ phong phú."
     },
     {
       "game_id": "NHPort",
