@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T14:13:05Z",
+  "updated_at": "2026-12-25T14:17:40Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2811,7 +2811,7 @@
       "game_id": "Fizeau",
       "name": "Fizeau Custom",
       "version": "2.8.3",
-      "updated_at": "2026-12-24T18:23:14Z",
+      "updated_at": "2026-12-25T14:17:40Z",
       "zip_size": 1517522,
       "uncompressed_size": 2170414,
       "chunk_count": 1,
@@ -2820,7 +2820,7 @@
       "folder_id": "1sBwNNOQUkFQI6TzBwG-kojlX1nq8aTBL",
       "icon_sha256": "27b1ada4076b89ba9b007474be64bcbb99e8a2923c19dea6a27fbc07c2e83e5d",
       "description": "",
-      "launch_nro": "switch/Fizeau/Fizeau.nro"
+      "no_forwarder": true
     },
     {
       "game_id": "NS1-NX",
