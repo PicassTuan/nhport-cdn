@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T16:38:47Z",
+  "updated_at": "2026-12-25T16:51:48Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2913,6 +2913,20 @@
       "launch_nro": "switch/fnxf_xiii-2/fnxf_xiii-2_o3_lto.nro",
       "description": "===========================================================\r\nTÊN GAME: Final Fantasy XIII-2 (Xbox 360)\r\nNĂM PHÁT HÀNH: 2011\r\nTHỂ LOẠI: Nhập vai (JRPG), Phiêu lưu, Du hành thời gian\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFinal Fantasy XIII-2 là hậu bản trực tiếp của Final Fantasy XIII, theo chân Serah Farron và chàng trai đến từ tương lai Noel Kreiss trong hành trình du hành xuyên các dòng thời gian để tìm lại Lightning và sửa chữa những nghịch lý đe dọa sự tồn vong của thế giới. Phiên bản port từ Xbox 360 mang đến hệ thống chiến đấu Paradigm Shift cải tiến cùng lối chơi phi tuyến tính tự do hơn trên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Du hành thời gian đa nhánh: Khám phá nhiều kỷ nguyên khác nhau qua hệ thống Historia Crux, mở khóa kết thúc ẩn và thay đổi tiến trình lịch sử.\r\n- Thu phục và huấn luyện quái vật: Bắt hơn 150 loài quái vật tham gia tổ đội làm thành viên thứ ba với kỹ năng Feral Link độc đáo.\r\n- Chiến đấu Paradigm Shift mượt mà: Chuyển đổi đội hình tức thì, chuyển nhân vật điều khiển linh hoạt giữa trận và tương tác Cinematic Action kịch tính.\r\n- Cải tiến trải nghiệm khám phá: Bản đồ rộng mở hơn, nhiều nhiệm vụ phụ, câu đố thời gian và kho nội dung hậu cốt truyện phong phú.",
       "icon_sha256": "69c74f217ac69141d71fb60a11d01e95242558addcfca16d5a4454d61aa8966e"
+    },
+    {
+      "game_id": "half-life-2-nx",
+      "name": "Half-Life 2 (PC)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-25T16:51:48Z",
+      "zip_size": 12121419302,
+      "uncompressed_size": 12121418464,
+      "chunk_count": 4,
+      "manifest_file_id": "1w4-L0zkLMNDbYUyqX50oa1uJST6T4KYt",
+      "manifest_sha256": "7ad0f5b4fb53162e92d9d7b12804348d62e9af02095c60373c92cf235427b1b0",
+      "folder_id": "1VBgCESCyk1ib89lMJjbPZzH3CQkwxmhh",
+      "launch_nro": "switch/half-life-2-nx/install/Half-Life 2 NX [0100B1F2E2000000].nsp",
+      "description": "===========================================================\r\nTÊN GAME: Half-Life 2 (PC)\r\nNĂM PHÁT HÀNH: 2004\r\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất (FPS), Khoa học viễn tưởng, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nHalf-Life 2 là kiệt tác bắn súng góc nhìn thứ nhất của Valve, đưa người chơi trở lại vai nhà vật lý Gordon Freeman tại City 17 dưới ách thống trị của đế chế ngoài hành tinh Combine. Được port từ nền tảng PC sang Nintendo Switch, trò chơi kết hợp hoàn hảo giữa chiến đấu căng thẳng, giải đố vật lý và cách kể chuyện liền mạch không cắt cảnh.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cơ chế vật lý đột phá với Gravity Gun: Nhấc, ném và biến mọi vật thể xung quanh thành vũ khí chiến đấu hoặc công cụ giải đố sáng tạo.\r\n- Kể chuyện nhập vai liền mạch: Toàn bộ diễn biến cốt truyện diễn ra trực tiếp qua góc nhìn nhân vật với biểu cảm khuôn mặt và tương tác sống động.\r\n- Nhịp độ màn chơi đa dạng: Kết hợp bắn súng chiến thuật, điều khiển phương tiện airboat/buggy, dẫn dắt quân kháng chiến và sinh tồn tại Ravenholm.\r\n- Giá trị kinh điển vượt thời gian: Thiết kế màn chơi mẫu mực, kho vũ khí đặc trưng và bầu không khí phản địa đàng đầy cuốn hút."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
