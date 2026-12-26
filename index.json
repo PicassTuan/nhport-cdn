@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:07:19Z",
+  "updated_at": "2026-12-26T00:14:10Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2917,7 +2917,7 @@
       "game_id": "l4d2-nx",
       "name": "Left 4 Dead 2 (PC)",
       "version": "1.0.1",
-      "updated_at": "2026-12-25T23:21:37Z",
+      "updated_at": "2026-12-26T00:14:10Z",
       "zip_size": 7221472758,
       "uncompressed_size": 13531840593,
       "chunk_count": 2,
@@ -2935,7 +2935,8 @@
         "manifest_file_id": "1TNPIX_SPMPj8o77qmywIZZsOHYBrIi1N",
         "manifest_sha256": "e5533ba6bc4c5655092a49a048e8a42bf689b25d1e0f8b54a5f76db0197bcec1",
         "folder_id": "1PkkFMr7_9CiudzqWXHfH-ySdTNYP9NQ8"
-      }
+      },
+      "description": "===========================================================\nTÊN GAME: Left 4 Dead 2\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Bắn súng, Kinh dị sinh tồn, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nLeft 4 Dead 2 là tựa game bắn súng góc nhìn thứ nhất hợp tác kinh điển, đưa người chơi vào hành trình sinh tồn đầy nghẹt thở giữa đại dịch thây ma toàn cầu. Bản port lên Nintendo Switch mang lại trải nghiệm hành động kịch tính tương tự như trên PC, nơi bạn cùng đồng đội phải chiến đấu qua các chiến dịch đẫm máu. Game đòi hỏi sự phối hợp chiến thuật cao độ để chống lại các đợt tấn công điên cuồng từ lũ Infected và các chủng đặc biệt nguy hiểm.\n\n[ĐIỂM NỔI BẬT]\n- Lối chơi hợp tác: Trải nghiệm chiến dịch cốt truyện tối đa 4 người chơi với sự phối hợp chặt chẽ.\n- Kho vũ khí đa dạng: Sử dụng hàng loạt vũ khí cận chiến độc đáo cùng súng ống hạng nặng để tiêu diệt thây ma.\n- Đạo diễn AI thông minh: Hệ thống AI Director tự động thay đổi nhịp độ, số lượng kẻ thù và vật phẩm theo kỹ năng người chơi.\n- Đồ họa tối ưu: Mang lại trải nghiệm hành động mượt mà và ổn định ngay trên hệ máy cầm tay Nintendo Switch."
     },
     {
       "game_id": "NHPort",
