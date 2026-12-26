@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T17:37:33Z",
+  "updated_at": "2026-12-26T18:12:36Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3105,7 +3105,7 @@
       "game_id": "fable-nx",
       "name": "Fable: The Lost Chapters (Xbox)",
       "version": "0.0.1",
-      "updated_at": "2026-12-26T17:09:47Z",
+      "updated_at": "2026-12-26T18:12:36Z",
       "zip_size": 2963583454,
       "uncompressed_size": 3556943832,
       "chunk_count": 1,
@@ -3114,7 +3114,7 @@
       "folder_id": "1n-9g5KnMDlHGCC_9caYZKYFfOR6o7tj3",
       "launch_nro": "switch/fable/fable.nro",
       "description": "===========================================================\r\nTÊN GAME: Fable: The Lost Chapters\r\nNĂM PHÁT HÀNH: 2005\r\nTHỂ LOẠI: Nhập vai hành động (Action RPG)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFable: The Lost Chapters là phiên bản mở rộng hoàn chỉnh của tựa game nhập vai hành động kinh điển trên Xbox do Lionhead Studios phát triển, đưa người chơi hóa thân thành một anh hùng từ thuở thơ ấu tại vùng đất Albion huyền bí. Mọi quyết định, hành động và phong cách chiến đấu của bạn đều trực tiếp định hình ngoại hình, danh tiếng thiện hay ác cùng cách thế giới xung quanh phản ứng. Bản port lên Nintendo Switch mang trọn vẹn nội dung chiến dịch gốc cùng chương kết mở rộng The Lost Chapters với đầy đủ nhiệm vụ, vũ khí và trùm cuối mới.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hệ thống thiện ác sâu sắc: Từng lựa chọn đạo đức làm thay đổi ngoại hình nhân vật, thái độ dân làng và diễn biến cốt truyện.\r\n- Chiến đấu linh hoạt ba nhánh: Tự do kết hợp cận chiến, cung thuật và hệ thống phép thuật đa dạng để xây dựng lối chơi riêng.\r\n- Trọn vẹn nội dung The Lost Chapters: Bổ sung vùng đất Northern Wastes, chuỗi nhiệm vụ hậu truyện, trang bị mới và trận chiến trùm cuối hoành tráng.\r\n- Hoạt động đời sống phong phú: Mua nhà, kết hôn, câu cá, giao thương và khám phá vô số bí mật ẩn giấu khắp vương quốc Albion.",
-      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+      "icon_sha256": "bf6fb1b241913308053a79cbee462194fabd2d5199b45a49ed239a6a73be1de3"
     },
     {
       "game_id": "legomovie-nx",
@@ -3135,10 +3135,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "3a889982dc0ab12ca10e47a4e9f0274fce8e6a947deb8c47365966af8d6d66d7",
-    "size": 3634575,
-    "updated_at": "2026-12-26T17:37:28Z",
-    "cdn_path": "icons/icons_3a889982.zip"
+    "sha256": "e1389d933a9e745dc5fc3166e1d46ff0a89e1753f19bd6fd5e7e8bd343007d7f",
+    "size": 3664717,
+    "updated_at": "2026-12-26T18:12:32Z",
+    "cdn_path": "icons/icons_e1389d93.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
