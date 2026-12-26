@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T18:12:36Z",
+  "updated_at": "2026-12-26T18:14:30Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3120,7 +3120,7 @@
       "game_id": "legomovie-nx",
       "name": "The LEGO Movie Videogame (Xbox 360)",
       "version": "0.1.0",
-      "updated_at": "2026-12-26T17:12:34Z",
+      "updated_at": "2026-12-26T18:14:30Z",
       "zip_size": 5644781582,
       "uncompressed_size": 6015453257,
       "chunk_count": 2,
@@ -3129,16 +3129,16 @@
       "folder_id": "1ri6j1C3ktdDnlwpnmm-yDYHaKTeXjPCn",
       "launch_nro": "switch/legomovie-nx/legomovie-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: The LEGO Movie Videogame\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Phiêu lưu hành động, Giải đố, Gia đình\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nThe LEGO Movie Videogame là tựa game phiêu lưu hành động hài hước do TT Fusion phát triển dựa theo bộ phim hoạt hình đình đám The LEGO Movie, được port từ phiên bản Xbox 360 lên Nintendo Switch. Người chơi đồng hành cùng chàng công nhân bình thường Emmet bất ngờ bị nhận nhầm là \"Người Đặc Biệt\" trong hành trình ngăn chặn âm mưu dán keo cả thế giới LEGO của chúa tể Lord Business. Toàn bộ môi trường, công trình và hiệu ứng trong game đều được dựng từ các mảnh ghép LEGO sống động với lối chơi giải đố và phá hủy vui nhộn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hơn 90 nhân vật quen thuộc: Điều khiển Emmet, Wyldstyle, Batman, Gandalf, Benny và nhiều anh hùng với kỹ năng riêng biệt.\r\n- Thế giới LEGO 100% mảnh ghép: Khám phá 15 màn chơi đầy màu sắc từ Bricksburg, Cloud Cuckoo Land đến sào huyệt Octan Tower.\r\n- Cơ chế Master Builder độc đáo: Thu thập bản thiết kế và lắp ráp các cỗ máy khổng lồ ngay giữa màn chơi để mở đường và đánh trùm.\r\n- Hài hước và dễ tiếp cận: Kết hợp chặt chẽ các phân cảnh phim kinh điển, câu đố thông minh cùng giá trị chơi lại cao để săn đủ khối gạch vàng.",
-      "icon_sha256": "29fe22fffefb44030b7d207331fe59df8ff740892cbcfe8fc807d97e0f938dbc"
+      "icon_sha256": "92248a0521328779c712c363ad8d7e3226616754ddaac54e290c6c5d28be3899"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "e1389d933a9e745dc5fc3166e1d46ff0a89e1753f19bd6fd5e7e8bd343007d7f",
-    "size": 3664717,
-    "updated_at": "2026-12-26T18:12:32Z",
-    "cdn_path": "icons/icons_e1389d93.zip"
+    "sha256": "9e3011cbfbb99484d4dbc09bc5f90bfc941af3ca3a83555e5bf76aa690008a08",
+    "size": 3703023,
+    "updated_at": "2026-12-26T18:14:25Z",
+    "cdn_path": "icons/icons_9e3011cb.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
