@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T19:09:23Z",
+  "updated_at": "2026-12-26T19:41:33Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3130,15 +3130,30 @@
       "launch_nro": "switch/legomovie-nx/legomovie-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: The LEGO Movie Videogame\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Phiêu lưu hành động, Giải đố, Gia đình\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nThe LEGO Movie Videogame là tựa game phiêu lưu hành động hài hước do TT Fusion phát triển dựa theo bộ phim hoạt hình đình đám The LEGO Movie, được port từ phiên bản Xbox 360 lên Nintendo Switch. Người chơi đồng hành cùng chàng công nhân bình thường Emmet bất ngờ bị nhận nhầm là \"Người Đặc Biệt\" trong hành trình ngăn chặn âm mưu dán keo cả thế giới LEGO của chúa tể Lord Business. Toàn bộ môi trường, công trình và hiệu ứng trong game đều được dựng từ các mảnh ghép LEGO sống động với lối chơi giải đố và phá hủy vui nhộn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hơn 90 nhân vật quen thuộc: Điều khiển Emmet, Wyldstyle, Batman, Gandalf, Benny và nhiều anh hùng với kỹ năng riêng biệt.\r\n- Thế giới LEGO 100% mảnh ghép: Khám phá 15 màn chơi đầy màu sắc từ Bricksburg, Cloud Cuckoo Land đến sào huyệt Octan Tower.\r\n- Cơ chế Master Builder độc đáo: Thu thập bản thiết kế và lắp ráp các cỗ máy khổng lồ ngay giữa màn chơi để mở đường và đánh trùm.\r\n- Hài hước và dễ tiếp cận: Kết hợp chặt chẽ các phân cảnh phim kinh điển, câu đố thông minh cùng giá trị chơi lại cao để săn đủ khối gạch vàng.",
       "icon_sha256": "92248a0521328779c712c363ad8d7e3226616754ddaac54e290c6c5d28be3899"
+    },
+    {
+      "game_id": "smwos-nx",
+      "name": "Spider-Man: Web of Shadows (Xbox 360)",
+      "version": "0.1.28",
+      "updated_at": "2026-12-26T19:41:22Z",
+      "zip_size": 5510371649,
+      "uncompressed_size": 5651430325,
+      "chunk_count": 2,
+      "manifest_file_id": "1Up6EMm8hFpJxL0jNlqUXEWqH266MjBKv",
+      "manifest_sha256": "e630d8d3083cf14f11ed7adca20c90059a42a8d743d9d0414550be99e725bc3a",
+      "folder_id": "1nm_L_R8Vp2Rde_BkLjZr8zB9Zc5nJGbE",
+      "launch_nro": "switch/smwos-nx/smwos-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Spider-Man: Web of Shadows\r\nNĂM PHÁT HÀNH: 2008\r\nTHỂ LOẠI: Hành động phiêu lưu, Thế giới mở, Siêu anh hùng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLấy bối cảnh thành phố New York đang rơi vào hỗn loạn bởi đại dịch Symbiote, Spider-Man: Web of Shadows cho phép bạn tự do đu tơ giữa các tòa nhà chọc trời và chiến đấu không ngừng nghỉ từ mặt đất lên đến tường nhà hay giữa không trung. Mọi lựa chọn theo hướng chính nghĩa hay bóng tối của bạn sẽ định hình đồng minh, diễn biến cốt truyện và nhiều cái kết khác nhau.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuyển đổi giáp tức thì: Linh hoạt đổi giữa bộ giáp Đỏ nhanh nhẹn và giáp Đen Symbiote uy lực ngay trong combo.\r\n- Chiến đấu đa địa hình: Phô diễn hệ thống Web-Strike tốc độ cao trên mặt đất, bám tường và giữa bầu trời New York.\r\n- Lựa chọn thiện ác: Quyết định theo phe Red hoặc Black để thay đổi thái độ thành phố, nhiệm vụ và kết cục trò chơi.\r\n- Dàn khách mời Marvel: Gặp gỡ và sát cánh hoặc đối đầu cùng Wolverine, Luke Cage, Moon Knight, Black Cat, Venom và Vulture.",
+      "icon_sha256": "408b243c2f8914cf8e4bf5935c59e3dc14a2e0735c1d04d6303b85bf39c371d7"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "9e3011cbfbb99484d4dbc09bc5f90bfc941af3ca3a83555e5bf76aa690008a08",
-    "size": 3703023,
-    "updated_at": "2026-12-26T18:14:25Z",
-    "cdn_path": "icons/icons_9e3011cb.zip"
+    "sha256": "43716968ed2443e5a2320990b79acbe662cc3a99c0671efcc71c8a13c0c3b0c7",
+    "size": 3725150,
+    "updated_at": "2026-12-26T19:41:28Z",
+    "cdn_path": "icons/icons_43716968.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
