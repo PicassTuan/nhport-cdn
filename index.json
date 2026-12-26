@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T17:12:44Z",
+  "updated_at": "2026-12-26T17:37:33Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3090,7 +3090,7 @@
       "game_id": "new-pok-pinball-ruby-and-nx",
       "name": "New Pokémon Pinball: Ruby & Sapphire (GBA)",
       "version": "2.0.1",
-      "updated_at": "2026-12-26T16:53:40Z",
+      "updated_at": "2026-12-26T17:37:33Z",
       "zip_size": 80296981,
       "uncompressed_size": 211415722,
       "chunk_count": 1,
@@ -3098,7 +3098,8 @@
       "manifest_sha256": "fd125ecbe9f0d9af66d450b3efb500c2b06b64e3063c8757f5507b95c429cb10",
       "folder_id": "1uRvrRzbq7JzqRAVfYA1Ir91BS9_r8u6m",
       "launch_nro": "switch/new-pokepinball-import.nro",
-      "description": "===========================================================\r\nTÊN GAME: New Pokémon Pinball: Ruby & Sapphire\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Pinball, Giải trí, Arcade\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNew Pokémon Pinball: Ruby & Sapphire là bản làm lại hiện đại trên Nintendo Switch dựa trên hai tựa game pinball kinh điển Pokémon Pinball (GBC) và Pokémon Pinball: Ruby & Sapphire (GBA), tích hợp sẵn tài nguyên từ ROM gốc. Người chơi điều khiển hai bàn pinball đặc trưng Ruby Field và Sapphire Field với hàng loạt cơ chế bắt, tiến hóa và ấp trứng Pokémon ngay trên bàn bi. Bản port tối ưu cho màn hình rộng Nintendo Switch, mang lại cảm giác chơi arcade mượt mà, trực quan và cực kỳ gây nghiện cho cả người chơi mới lẫn fan lâu năm.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hai bàn chơi Ruby & Sapphire kinh điển: Mỗi bàn sở hữu bố cục, cơ chế kích hoạt sự kiện và thử thách riêng biệt đầy sáng tạo.\r\n- Sưu tầm và tiến hóa Pokédex Hoenn: Bắt hơn 200 loài Pokémon, ấp trứng và tiến hóa ngay trong quá trình ghi điểm liên hoàn.\r\n- Mini-game đấu trùm hấp dẫn: Mở khóa các màn thưởng đối đầu Kecleon, Dusclops, Groudon, Kyogre và Rayquaza.\r\n- Tối ưu hóa cho Nintendo Switch: Hình ảnh sắc nét, tốc độ khung hình mượt mà và điều khiển flipper cực nhạy ở cả chế độ cầm tay lẫn xuất TV."
+      "description": "===========================================================\r\nTÊN GAME: New Pokémon Pinball: Ruby & Sapphire\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Pinball, Giải trí, Arcade\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNew Pokémon Pinball: Ruby & Sapphire là bản làm lại hiện đại trên Nintendo Switch dựa trên hai tựa game pinball kinh điển Pokémon Pinball (GBC) và Pokémon Pinball: Ruby & Sapphire (GBA), tích hợp sẵn tài nguyên từ ROM gốc. Người chơi điều khiển hai bàn pinball đặc trưng Ruby Field và Sapphire Field với hàng loạt cơ chế bắt, tiến hóa và ấp trứng Pokémon ngay trên bàn bi. Bản port tối ưu cho màn hình rộng Nintendo Switch, mang lại cảm giác chơi arcade mượt mà, trực quan và cực kỳ gây nghiện cho cả người chơi mới lẫn fan lâu năm.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hai bàn chơi Ruby & Sapphire kinh điển: Mỗi bàn sở hữu bố cục, cơ chế kích hoạt sự kiện và thử thách riêng biệt đầy sáng tạo.\r\n- Sưu tầm và tiến hóa Pokédex Hoenn: Bắt hơn 200 loài Pokémon, ấp trứng và tiến hóa ngay trong quá trình ghi điểm liên hoàn.\r\n- Mini-game đấu trùm hấp dẫn: Mở khóa các màn thưởng đối đầu Kecleon, Dusclops, Groudon, Kyogre và Rayquaza.\r\n- Tối ưu hóa cho Nintendo Switch: Hình ảnh sắc nét, tốc độ khung hình mượt mà và điều khiển flipper cực nhạy ở cả chế độ cầm tay lẫn xuất TV.",
+      "icon_sha256": "660609bd1f629a91dd37425416d8c16f8cc067a8d61efc9ec777f6bfc3b31ebc"
     },
     {
       "game_id": "fable-nx",
@@ -3134,10 +3135,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "2cec6591ff67048782054cab3b66f46d81aca5b780ec4062fb64364731e89946",
-    "size": 3582092,
-    "updated_at": "2026-12-26T17:12:40Z",
-    "cdn_path": "icons/icons_2cec6591.zip"
+    "sha256": "3a889982dc0ab12ca10e47a4e9f0274fce8e6a947deb8c47365966af8d6d66d7",
+    "size": 3634575,
+    "updated_at": "2026-12-26T17:37:28Z",
+    "cdn_path": "icons/icons_3a889982.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
