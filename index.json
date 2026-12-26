@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T16:02:16Z",
+  "updated_at": "2026-12-26T16:05:24Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2905,44 +2905,6 @@
       "description": "===========================================================\nTÊN GAME: Left 4 Dead 2\nNĂM PHÁT HÀNH: 2009\nTHỂ LOẠI: Bắn súng, Kinh dị sinh tồn, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nLeft 4 Dead 2 là tựa game bắn súng góc nhìn thứ nhất hợp tác kinh điển, đưa người chơi vào hành trình sinh tồn đầy nghẹt thở giữa đại dịch thây ma toàn cầu. Bản port lên Nintendo Switch mang lại trải nghiệm hành động kịch tính tương tự như trên PC, nơi bạn cùng đồng đội phải chiến đấu qua các chiến dịch đẫm máu. Game đòi hỏi sự phối hợp chiến thuật cao độ để chống lại các đợt tấn công điên cuồng từ lũ Infected và các chủng đặc biệt nguy hiểm.\n\n[ĐIỂM NỔI BẬT]\n- Lối chơi hợp tác: Trải nghiệm chiến dịch cốt truyện tối đa 4 người chơi với sự phối hợp chặt chẽ.\n- Kho vũ khí đa dạng: Sử dụng hàng loạt vũ khí cận chiến độc đáo cùng súng ống hạng nặng để tiêu diệt thây ma.\n- Đạo diễn AI thông minh: Hệ thống AI Director tự động thay đổi nhịp độ, số lượng kẻ thù và vật phẩm theo kỹ năng người chơi.\n- Đồ họa tối ưu: Mang lại trải nghiệm hành động mượt mà và ổn định ngay trên hệ máy cầm tay Nintendo Switch."
     },
     {
-      "game_id": "NHPort",
-      "name": "NHPort",
-      "version": "1.8.5",
-      "updated_at": "2026-12-25T23:31:13Z",
-      "zip_size": 1015353,
-      "uncompressed_size": 1963536,
-      "chunk_count": 1,
-      "manifest_file_id": "1HBZcYrFw7qy8TQPRfpRdHvKJRAdfUcOJ",
-      "manifest_sha256": "b677702229923d03219b34227251fa6a99aaab94fe4f2d4fcc32dc3e09b373e3",
-      "folder_id": "1dkxYYxcisqzuKDdGNSXOP_GwKKMtiweL",
-      "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
-      "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
-      "screenshots": [
-        {
-          "file_id": "1Lt7CVZxBRT0qkyuI-mZu0BHolnTI6Eix",
-          "sha256": "645086ddb270d4bc136ded428747fa5e4db8742f55f8f279098bd10f1146ed6a",
-          "size": 31212,
-          "cdn_path": "media/NHPort/shot_1_645086dd.jpg"
-        },
-        {
-          "file_id": "10sku4553N8hgVYe596AxJSJVliPuOBXA",
-          "sha256": "b69a465a403bab421a2f06746dbcbf2f825f0288562b716242125eae373f378f",
-          "size": 37853,
-          "cdn_path": "media/NHPort/shot_2_b69a465a.jpg"
-        },
-        {
-          "file_id": "1zYcB371h3XSM_nDfyOnOKuN2QTMppRha",
-          "sha256": "8e1ef9cb24facf0c79346153cb01375c616608d46ad3d15b8fe2b92102ea3dce",
-          "size": 24230,
-          "cdn_path": "media/NHPort/shot_3_8e1ef9cb.jpg"
-        }
-      ],
-      "launch_nro": "switch/NHPortNX/NHPort.nro",
-      "prev_base_folders": [
-        "1aEwH61FlJ7kYUbwsBsO7OcPnfVg6tdR9"
-      ]
-    },
-    {
       "game_id": "HPPS-NX",
       "name": "Harry Potter and the Philosopher's Stone (PC)",
       "version": "1.0.0",
@@ -3067,6 +3029,44 @@
       "launch_nro": "nsp/Persona 3 Reload (a5f424cd).nsp",
       "prev_base_folders": [
         "1zgWX6fBXOq_lvmdYTaMElmM4rDbSXZpd"
+      ]
+    },
+    {
+      "game_id": "NHPort",
+      "name": "NHPort",
+      "version": "1.8.6",
+      "updated_at": "2026-12-26T16:05:24Z",
+      "zip_size": 1016573,
+      "uncompressed_size": 1963536,
+      "chunk_count": 1,
+      "manifest_file_id": "1-Tc7rfr5ABH6kgB0tJJKctSYKforpfjI",
+      "manifest_sha256": "d4ba861a0e95d6659a589bac57eb2c83a1a2b74d5885845921db53ea2c38f8bc",
+      "folder_id": "1_nSCO3xQANGrHiEmQ6JhSXOugCs3JQC2",
+      "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
+      "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
+      "screenshots": [
+        {
+          "file_id": "1Lt7CVZxBRT0qkyuI-mZu0BHolnTI6Eix",
+          "sha256": "645086ddb270d4bc136ded428747fa5e4db8742f55f8f279098bd10f1146ed6a",
+          "size": 31212,
+          "cdn_path": "media/NHPort/shot_1_645086dd.jpg"
+        },
+        {
+          "file_id": "10sku4553N8hgVYe596AxJSJVliPuOBXA",
+          "sha256": "b69a465a403bab421a2f06746dbcbf2f825f0288562b716242125eae373f378f",
+          "size": 37853,
+          "cdn_path": "media/NHPort/shot_2_b69a465a.jpg"
+        },
+        {
+          "file_id": "1zYcB371h3XSM_nDfyOnOKuN2QTMppRha",
+          "sha256": "8e1ef9cb24facf0c79346153cb01375c616608d46ad3d15b8fe2b92102ea3dce",
+          "size": 24230,
+          "cdn_path": "media/NHPort/shot_3_8e1ef9cb.jpg"
+        }
+      ],
+      "launch_nro": "switch/NHPortNX/NHPort.nro",
+      "prev_base_folders": [
+        "1dkxYYxcisqzuKDdGNSXOP_GwKKMtiweL"
       ]
     }
   ],
