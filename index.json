@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:37:41Z",
+  "updated_at": "2026-12-26T00:38:08Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2980,7 +2980,7 @@
       "game_id": "HPPS-NX",
       "name": "Harry Potter and the Philosopher's Stone",
       "version": "1.0.0",
-      "updated_at": "2026-12-26T00:37:32Z",
+      "updated_at": "2026-12-26T00:38:08Z",
       "zip_size": 306675390,
       "uncompressed_size": 476065893,
       "chunk_count": 1,
@@ -2989,16 +2989,24 @@
       "folder_id": "1H7BxTl9-YQ-Y1tccwgruKBraTKoEmTrf",
       "launch_nro": "Harry Potter [05AB3FDD83F2E000][v0].nsp",
       "description": "===========================================================\r\nTÊN GAME: Harry Potter and the Philosopher's Stone\r\nNĂM PHÁT HÀNH: 2001\r\nTHỂ LOẠI: Hành động, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nHóa thân thành cậu bé phù thủy Harry Potter trong cuộc phiêu lưu kỳ thú tại trường Phù thủy và Pháp sư Hogwarts. Người chơi sẽ được khám phá các căn phòng bí mật, học các phép thuật kỳ diệu và tham gia vào những trận Quidditch đầy kịch tính. Bản port trên Nintendo Switch mang đến trải nghiệm hoài niệm mượt mà, tái hiện trọn vẹn thế giới phép thuật kinh điển ngay trên thiết bị cầm tay.\r\n\r\n[Điểm nổi bật]\r\n- Thế giới phép thuật: Khám phá lâu đài Hogwarts rộng lớn với vô số bí ẩn và câu đố cần giải đáp.\r\n- Hệ thống phép thuật: Học và thi triển nhiều bùa chú quen thuộc để tương tác với môi trường xung quanh.\r\n- Minigame Quidditch: Tham gia thi đấu môn thể thao bay lượn nổi tiếng của thế giới phù thủy.\r\n- Đồ họa hoài niệm: Trải nghiệm lại tựa game kinh điển với hiệu suất ổn định và tối ưu tốt cho tay cầm Switch.",
-      "icon_sha256": "6bb9aced851266f509549b3afe44f1ed43313ce16fb296cf5b3af60185a99b10"
+      "icon_sha256": "5224a37b003cf98af65a7b2be569828e89494ea154300f4147816ec4d4b73290",
+      "screenshots": [
+        {
+          "file_id": "1x25uscrtYV26jgY_n-K9XJuQgx-WQAsu",
+          "sha256": "0b911ad7247409b57af70204e01d8215ce9e86ce04b16f3cd9a9fce4956d7f94",
+          "size": 289750,
+          "cdn_path": "media/HPPS-NX/shot_1_0b911ad7.jpg"
+        }
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "a966a27a152fd697876ecd647acd9e2cd7cc23093f3230b5c098287804d5d8bd",
-    "size": 3330131,
-    "updated_at": "2026-12-26T00:37:37Z",
-    "cdn_path": "icons/icons_a966a27a.zip"
+    "sha256": "62203f5109e5d588c1da242ffec24f1a03afeb9ef38bb58cdda12e5d49871efb",
+    "size": 3354135,
+    "updated_at": "2026-12-26T00:38:04Z",
+    "cdn_path": "icons/icons_62203f51.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
