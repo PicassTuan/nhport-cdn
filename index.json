@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T17:09:55Z",
+  "updated_at": "2026-12-26T17:12:44Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3114,15 +3114,30 @@
       "launch_nro": "switch/fable/fable.nro",
       "description": "===========================================================\r\nTÊN GAME: Fable: The Lost Chapters\r\nNĂM PHÁT HÀNH: 2005\r\nTHỂ LOẠI: Nhập vai hành động (Action RPG)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFable: The Lost Chapters là phiên bản mở rộng hoàn chỉnh của tựa game nhập vai hành động kinh điển trên Xbox do Lionhead Studios phát triển, đưa người chơi hóa thân thành một anh hùng từ thuở thơ ấu tại vùng đất Albion huyền bí. Mọi quyết định, hành động và phong cách chiến đấu của bạn đều trực tiếp định hình ngoại hình, danh tiếng thiện hay ác cùng cách thế giới xung quanh phản ứng. Bản port lên Nintendo Switch mang trọn vẹn nội dung chiến dịch gốc cùng chương kết mở rộng The Lost Chapters với đầy đủ nhiệm vụ, vũ khí và trùm cuối mới.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hệ thống thiện ác sâu sắc: Từng lựa chọn đạo đức làm thay đổi ngoại hình nhân vật, thái độ dân làng và diễn biến cốt truyện.\r\n- Chiến đấu linh hoạt ba nhánh: Tự do kết hợp cận chiến, cung thuật và hệ thống phép thuật đa dạng để xây dựng lối chơi riêng.\r\n- Trọn vẹn nội dung The Lost Chapters: Bổ sung vùng đất Northern Wastes, chuỗi nhiệm vụ hậu truyện, trang bị mới và trận chiến trùm cuối hoành tráng.\r\n- Hoạt động đời sống phong phú: Mua nhà, kết hôn, câu cá, giao thương và khám phá vô số bí mật ẩn giấu khắp vương quốc Albion.",
       "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+    },
+    {
+      "game_id": "legomovie-nx",
+      "name": "The LEGO Movie Videogame (Xbox 360)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-26T17:12:34Z",
+      "zip_size": 5644781582,
+      "uncompressed_size": 6015453257,
+      "chunk_count": 2,
+      "manifest_file_id": "1e-7L1nNsQMtuhhig4m2IpO6dLPwWlC25",
+      "manifest_sha256": "a186cdb51c197a0c2465c4308ac9cc3fe7cf090f201cbbd6133078392db67df9",
+      "folder_id": "1ri6j1C3ktdDnlwpnmm-yDYHaKTeXjPCn",
+      "launch_nro": "switch/legomovie-nx/legomovie-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: The LEGO Movie Videogame\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Phiêu lưu hành động, Giải đố, Gia đình\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nThe LEGO Movie Videogame là tựa game phiêu lưu hành động hài hước do TT Fusion phát triển dựa theo bộ phim hoạt hình đình đám The LEGO Movie, được port từ phiên bản Xbox 360 lên Nintendo Switch. Người chơi đồng hành cùng chàng công nhân bình thường Emmet bất ngờ bị nhận nhầm là \"Người Đặc Biệt\" trong hành trình ngăn chặn âm mưu dán keo cả thế giới LEGO của chúa tể Lord Business. Toàn bộ môi trường, công trình và hiệu ứng trong game đều được dựng từ các mảnh ghép LEGO sống động với lối chơi giải đố và phá hủy vui nhộn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hơn 90 nhân vật quen thuộc: Điều khiển Emmet, Wyldstyle, Batman, Gandalf, Benny và nhiều anh hùng với kỹ năng riêng biệt.\r\n- Thế giới LEGO 100% mảnh ghép: Khám phá 15 màn chơi đầy màu sắc từ Bricksburg, Cloud Cuckoo Land đến sào huyệt Octan Tower.\r\n- Cơ chế Master Builder độc đáo: Thu thập bản thiết kế và lắp ráp các cỗ máy khổng lồ ngay giữa màn chơi để mở đường và đánh trùm.\r\n- Hài hước và dễ tiếp cận: Kết hợp chặt chẽ các phân cảnh phim kinh điển, câu đố thông minh cùng giá trị chơi lại cao để săn đủ khối gạch vàng.",
+      "icon_sha256": "29fe22fffefb44030b7d207331fe59df8ff740892cbcfe8fc807d97e0f938dbc"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "54f19cf1d52f7959ef030df16c0b4912ab1db444d396ffabe49fe01fb443f44e",
-    "size": 3564571,
-    "updated_at": "2026-12-26T17:09:51Z",
-    "cdn_path": "icons/icons_54f19cf1.zip"
+    "sha256": "2cec6591ff67048782054cab3b66f46d81aca5b780ec4062fb64364731e89946",
+    "size": 3582092,
+    "updated_at": "2026-12-26T17:12:40Z",
+    "cdn_path": "icons/icons_2cec6591.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
