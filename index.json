@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T09:54:35Z",
+  "updated_at": "2026-12-26T09:56:49Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3004,7 +3004,7 @@
       "game_id": "demons-souls-nx",
       "name": "Demon's Souls (PS3)",
       "version": "0.1.0",
-      "updated_at": "2026-12-26T09:54:35Z",
+      "updated_at": "2026-12-26T09:56:49Z",
       "zip_size": 6782549407,
       "uncompressed_size": 9097081419,
       "chunk_count": 2,
@@ -3012,16 +3012,25 @@
       "manifest_sha256": "081cf68acaaba225a78f269cec2daddfda8c0dd0682b397d39fd0ebdccb4aec0",
       "folder_id": "14CRiHfnRfgGCYjva5rD9Ajg77uAUu2Ul",
       "launch_nro": "switch/demons-souls/demons-souls.nro",
-      "description": "===========================================================\r\nTÊN GAME: Demon's Souls (PS3)\r\nNĂM PHÁT HÀNH: 2009\r\nTHỂ LOẠI: Nhập vai hành động (Action RPG), Soulslike\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDemon's Souls là kiệt tác nhập vai hành động kinh điển của FromSoftware từng làm nên nền móng cho cả dòng game Soulslike, đưa người chơi vào vương quốc Boletaria chìm trong sương mù quỷ ám. Trong vai chiến binh bị ràng buộc tại Nexus, bạn sẽ chinh phục năm vùng đất đầy cạm bẫy, đối đầu với các loài quái vật hung hãn và những con trùm khổng lồ đòi hỏi kỹ năng quan sát, căn thời gian né tránh lẫn phản đòn chính xác. Phiên bản port Switch này cho phép trải nghiệm trọn vẹn thế giới hắc ám đầy thử thách ngay trên máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Khai sinh dòng Soulslike: Lối chơi chiến đấu chậm rãi, nặng tính chiến thuật với thể lực, né đòn, đỡ đòn và trừng phạt sai lầm.\r\n- Năm vương quốc u ám: Khám phá Boletarian Palace, Stonefang Tunnel, Tower of Latria, Shrine of Storms và Valley of Defilement.\r\n- Cơ chế World Tendency độc đáo: Trạng thái thế giới biến đổi theo hành động của người chơi, mở ra sự kiện, kẻ địch và vật phẩm bí mật.\r\n- Xây dựng nhân vật tự do: Đa dạng lớp nhân vật, vũ khí, phép thuật và Miracle để tùy biến phong cách chiến đấu."
+      "description": "===========================================================\r\nTÊN GAME: Demon's Souls (PS3)\r\nNĂM PHÁT HÀNH: 2009\r\nTHỂ LOẠI: Nhập vai hành động (Action RPG), Soulslike\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDemon's Souls là kiệt tác nhập vai hành động kinh điển của FromSoftware từng làm nên nền móng cho cả dòng game Soulslike, đưa người chơi vào vương quốc Boletaria chìm trong sương mù quỷ ám. Trong vai chiến binh bị ràng buộc tại Nexus, bạn sẽ chinh phục năm vùng đất đầy cạm bẫy, đối đầu với các loài quái vật hung hãn và những con trùm khổng lồ đòi hỏi kỹ năng quan sát, căn thời gian né tránh lẫn phản đòn chính xác. Phiên bản port Switch này cho phép trải nghiệm trọn vẹn thế giới hắc ám đầy thử thách ngay trên máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Khai sinh dòng Soulslike: Lối chơi chiến đấu chậm rãi, nặng tính chiến thuật với thể lực, né đòn, đỡ đòn và trừng phạt sai lầm.\r\n- Năm vương quốc u ám: Khám phá Boletarian Palace, Stonefang Tunnel, Tower of Latria, Shrine of Storms và Valley of Defilement.\r\n- Cơ chế World Tendency độc đáo: Trạng thái thế giới biến đổi theo hành động của người chơi, mở ra sự kiện, kẻ địch và vật phẩm bí mật.\r\n- Xây dựng nhân vật tự do: Đa dạng lớp nhân vật, vũ khí, phép thuật và Miracle để tùy biến phong cách chiến đấu.",
+      "icon_sha256": "96dfab40fb68220bf099193ee380b10d0cb11c82b5ff9e30cbbbe639adc98320",
+      "screenshots": [
+        {
+          "file_id": "1-CGSIBGhVjbDSbIT0bJQBZb9BS4p7AHT",
+          "sha256": "6bc30289783c4877a531d9ba8cdf312e48c63ca1293a9fecc09f3e0b946b5938",
+          "size": 250655,
+          "cdn_path": "media/demons-souls-nx/shot_1_6bc30289.jpg"
+        }
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "d32192fa6ac683f5ce16264baf72fc4ac20e2e170cc14230669821a98e6d43f3",
-    "size": 3382453,
-    "updated_at": "2026-12-26T01:21:15Z",
-    "cdn_path": "icons/icons_d32192fa.zip"
+    "sha256": "2c38e3d4b5593c9f4c6c0ce53bf1bb7585a614a7475568c2237b0a1ad57d495a",
+    "size": 3416744,
+    "updated_at": "2026-12-26T09:56:45Z",
+    "cdn_path": "icons/icons_2c38e3d4.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
