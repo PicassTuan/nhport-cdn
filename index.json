@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T16:25:05Z",
+  "updated_at": "2026-12-26T16:39:17Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2983,7 +2983,7 @@
       "game_id": "status-monitor-overlay-nx",
       "name": "Status-Monitor-Overlay (Homebrew)",
       "version": "1.4.1",
-      "updated_at": "2026-12-26T16:00:31Z",
+      "updated_at": "2026-12-26T16:39:17Z",
       "zip_size": 662457,
       "uncompressed_size": 1253436,
       "chunk_count": 1,
@@ -2991,7 +2991,8 @@
       "manifest_sha256": "dc9f4abf51ace0ed3184d72d437a0004374f2c98703d76a0eda1bb86041f348f",
       "folder_id": "1sxPlhjkUdpu0drHsyEn-gzoU8NFjAMl-",
       "no_forwarder": true,
-      "description": "===========================================================\r\nTÊN GAME: Status-Monitor-Overlay (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Overlay / Sysmodule, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nStatus-Monitor-Overlay (Homebrew) là công cụ homebrew cho Nintendo Switch (Real-time hardware monitoring overlay. Tracks CPU/GPU/RAM, temperatures, fan speed, frequencies, battery stats, charger info, and more (all on-device).). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản Status Monitor Overlay 1.4.1+r5.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho."
+      "description": "===========================================================\r\nTÊN GAME: Status-Monitor-Overlay (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Overlay / Sysmodule, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nStatus-Monitor-Overlay (Homebrew) là công cụ homebrew cho Nintendo Switch (Real-time hardware monitoring overlay. Tracks CPU/GPU/RAM, temperatures, fan speed, frequencies, battery stats, charger info, and more (all on-device).). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản Status Monitor Overlay 1.4.1+r5.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
+      "icon_sha256": "5915c9f2ae9b265b460f67b038f1d99711ea3115b917a82c71b1292ce672538c"
     },
     {
       "game_id": "p3r-nx",
@@ -3073,10 +3074,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "b45ef2c82e5bcf6f33cc9326e702da070f916d5289874a5cfdca136b2201fc63",
-    "size": 3464516,
-    "updated_at": "2026-12-26T14:21:54Z",
-    "cdn_path": "icons/icons_b45ef2c8.zip"
+    "sha256": "e6979b481ce02d1587ce5a4138555366803d545b243259ffe72f1eb3e35def3d",
+    "size": 3493550,
+    "updated_at": "2026-12-26T16:39:13Z",
+    "cdn_path": "icons/icons_e6979b48.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
