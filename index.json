@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T16:39:17Z",
+  "updated_at": "2026-12-26T16:42:28Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2969,7 +2969,7 @@
       "game_id": "saltynx-nx",
       "name": "SaltyNX (Homebrew)",
       "version": "2.1.5",
-      "updated_at": "2026-12-26T15:51:46Z",
+      "updated_at": "2026-12-26T16:42:28Z",
       "zip_size": 273031,
       "uncompressed_size": 501803,
       "chunk_count": 1,
@@ -2977,7 +2977,8 @@
       "manifest_sha256": "16ed0e88e53ac627fd7353c9970ca087f49c1bb89dbf0b94ba18dc81b653813a",
       "folder_id": "1BzjUgoUITRNwqmfC01uESVNoxkd0Qlcw",
       "no_forwarder": true,
-      "description": "===========================================================\r\nTÊN GAME: SaltyNX (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Overlay / Sysmodule, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSaltyNX (Homebrew) là công cụ homebrew cho Nintendo Switch (Sysmodule for injecting custom codes into retail Nintendo Switch games.). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản SaltyNX 2.1.5.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho."
+      "description": "===========================================================\r\nTÊN GAME: SaltyNX (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Overlay / Sysmodule, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSaltyNX (Homebrew) là công cụ homebrew cho Nintendo Switch (Sysmodule for injecting custom codes into retail Nintendo Switch games.). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản SaltyNX 2.1.5.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
+      "icon_sha256": "05f8b4cc5419a52e6bde3f7677994c7deec74889ece344d3a1a64cd369a9885b"
     },
     {
       "game_id": "status-monitor-overlay-nx",
@@ -3074,10 +3075,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "e6979b481ce02d1587ce5a4138555366803d545b243259ffe72f1eb3e35def3d",
-    "size": 3493550,
-    "updated_at": "2026-12-26T16:39:13Z",
-    "cdn_path": "icons/icons_e6979b48.zip"
+    "sha256": "13c978657134d932c33ab7575821ef140c6128db90764fef5c7509842989a8bd",
+    "size": 3517621,
+    "updated_at": "2026-12-26T16:42:24Z",
+    "cdn_path": "icons/icons_13c97865.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
