@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T14:20:19Z",
+  "updated_at": "2026-12-26T14:22:02Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3027,7 +3027,7 @@
       "game_id": "bh2002-nx",
       "name": "Beach Head 2002 (PC)",
       "version": "1.0",
-      "updated_at": "2026-12-26T10:01:59Z",
+      "updated_at": "2026-12-26T14:22:02Z",
       "zip_size": 31438721,
       "uncompressed_size": 89136338,
       "chunk_count": 1,
@@ -3035,16 +3035,17 @@
       "manifest_sha256": "df25d818d93054291e988ac73dde53e3b6378297d304151f2cfb4f2f37509e93",
       "folder_id": "1aJW2GaB-1xNsLfmT5K7YouIr0Y5hJQQb",
       "launch_nro": "switch/BH2002-NX/BH2002-NX.nro",
-      "description": "===========================================================\r\nTÊN GAME: Beach Head 2002 (PC)\r\nNĂM PHÁT HÀNH: 2002\r\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Arcade\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nBeach Head 2002 là tựa game bắn súng arcade phòng thủ căn cứ kinh điển gắn liền với tuổi thơ của rất nhiều game thủ PC. Trong vai xạ thủ cố thủ tại boong-ke chiến lược, bạn phải xoay nòng súng liên tục để đánh chặn từng đợt đổ bộ ồ ạt từ bộ binh, xe tăng, thiết giáp, trực thăng lẫn máy bay phản lực địch. Phiên bản port Switch mang lại cảm giác bắn xả stress tốc độ cao, dễ làm quen và cực kỳ giải trí trên máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi phòng thủ dồn dập: Cố thủ tại một vị trí và tiêu diệt liên hoàn hàng loạt đợt tấn công ngày càng khốc liệt.\r\n- Kho vũ khí đa dạng: Chuyển đổi nhanh giữa súng máy hạng nặng, pháo chống tăng, tên lửa phòng không và bom gọi không kích.\r\n- Chiến trường ngày và đêm: Đối phó cả những màn tập kích ban đêm với pháo sáng rọi đường đầy kịch tính.\r\n- Giải trí nhanh gọn: Vào trận tức thì, phù hợp chơi xả stress ngắn ngay trên Nintendo Switch."
+      "description": "===========================================================\r\nTÊN GAME: Beach Head 2002 (PC)\r\nNĂM PHÁT HÀNH: 2002\r\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Arcade\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nBeach Head 2002 là tựa game bắn súng arcade phòng thủ căn cứ kinh điển gắn liền với tuổi thơ của rất nhiều game thủ PC. Trong vai xạ thủ cố thủ tại boong-ke chiến lược, bạn phải xoay nòng súng liên tục để đánh chặn từng đợt đổ bộ ồ ạt từ bộ binh, xe tăng, thiết giáp, trực thăng lẫn máy bay phản lực địch. Phiên bản port Switch mang lại cảm giác bắn xả stress tốc độ cao, dễ làm quen và cực kỳ giải trí trên máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi phòng thủ dồn dập: Cố thủ tại một vị trí và tiêu diệt liên hoàn hàng loạt đợt tấn công ngày càng khốc liệt.\r\n- Kho vũ khí đa dạng: Chuyển đổi nhanh giữa súng máy hạng nặng, pháo chống tăng, tên lửa phòng không và bom gọi không kích.\r\n- Chiến trường ngày và đêm: Đối phó cả những màn tập kích ban đêm với pháo sáng rọi đường đầy kịch tính.\r\n- Giải trí nhanh gọn: Vào trận tức thì, phù hợp chơi xả stress ngắn ngay trên Nintendo Switch.",
+      "icon_sha256": "b23f41089486ddd90c71dcf77ee1d5d5541ce5bcfdac9d5a845af4d007061ef5"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "2c38e3d4b5593c9f4c6c0ce53bf1bb7585a614a7475568c2237b0a1ad57d495a",
-    "size": 3416744,
-    "updated_at": "2026-12-26T09:56:45Z",
-    "cdn_path": "icons/icons_2c38e3d4.zip"
+    "sha256": "b45ef2c82e5bcf6f33cc9326e702da070f916d5289874a5cfdca136b2201fc63",
+    "size": 3464516,
+    "updated_at": "2026-12-26T14:21:54Z",
+    "cdn_path": "icons/icons_b45ef2c8.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
