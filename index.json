@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T14:22:02Z",
+  "updated_at": "2026-12-26T15:51:46Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3037,6 +3037,20 @@
       "launch_nro": "switch/BH2002-NX/BH2002-NX.nro",
       "description": "===========================================================\r\nTÊN GAME: Beach Head 2002 (PC)\r\nNĂM PHÁT HÀNH: 2002\r\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Arcade\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nBeach Head 2002 là tựa game bắn súng arcade phòng thủ căn cứ kinh điển gắn liền với tuổi thơ của rất nhiều game thủ PC. Trong vai xạ thủ cố thủ tại boong-ke chiến lược, bạn phải xoay nòng súng liên tục để đánh chặn từng đợt đổ bộ ồ ạt từ bộ binh, xe tăng, thiết giáp, trực thăng lẫn máy bay phản lực địch. Phiên bản port Switch mang lại cảm giác bắn xả stress tốc độ cao, dễ làm quen và cực kỳ giải trí trên máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi phòng thủ dồn dập: Cố thủ tại một vị trí và tiêu diệt liên hoàn hàng loạt đợt tấn công ngày càng khốc liệt.\r\n- Kho vũ khí đa dạng: Chuyển đổi nhanh giữa súng máy hạng nặng, pháo chống tăng, tên lửa phòng không và bom gọi không kích.\r\n- Chiến trường ngày và đêm: Đối phó cả những màn tập kích ban đêm với pháo sáng rọi đường đầy kịch tính.\r\n- Giải trí nhanh gọn: Vào trận tức thì, phù hợp chơi xả stress ngắn ngay trên Nintendo Switch.",
       "icon_sha256": "b23f41089486ddd90c71dcf77ee1d5d5541ce5bcfdac9d5a845af4d007061ef5"
+    },
+    {
+      "game_id": "saltynx-nx",
+      "name": "SaltyNX (Homebrew)",
+      "version": "2.1.5",
+      "updated_at": "2026-12-26T15:51:46Z",
+      "zip_size": 273031,
+      "uncompressed_size": 501803,
+      "chunk_count": 1,
+      "manifest_file_id": "1UsdlWc3S4J0gngDuobZffws9MePFRCHf",
+      "manifest_sha256": "16ed0e88e53ac627fd7353c9970ca087f49c1bb89dbf0b94ba18dc81b653813a",
+      "folder_id": "1BzjUgoUITRNwqmfC01uESVNoxkd0Qlcw",
+      "no_forwarder": true,
+      "description": "===========================================================\r\nTÊN GAME: SaltyNX (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Overlay / Sysmodule, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSaltyNX (Homebrew) là công cụ homebrew cho Nintendo Switch (Sysmodule for injecting custom codes into retail Nintendo Switch games.). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản SaltyNX 2.1.5.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
