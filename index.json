@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T16:01:10Z",
+  "updated_at": "2026-12-26T16:02:16Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2226,41 +2226,6 @@
       ]
     },
     {
-      "game_id": "p3r-nx",
-      "name": "Persona 3 Reload (Switch 2)",
-      "version": "3.0.0",
-      "updated_at": "2026-12-22T04:20:05Z",
-      "zip_size": 16342882875,
-      "uncompressed_size": 16342856393,
-      "chunk_count": 5,
-      "manifest_file_id": "18Q3FKtZFwGSIeLaLsn-6w2BTvqX_RD7e",
-      "manifest_sha256": "0a62d0f9ceb8b128acaed3b4c86ea48602babb18a33fdfb13be2efd15c6399c0",
-      "folder_id": "1zgWX6fBXOq_lvmdYTaMElmM4rDbSXZpd",
-      "launch_nro": "Persona 3 Reload (aa07344b).nsp",
-      "icon_sha256": "3ecad749b8e8d764522947c912b40d20ccb271cbb066d4eaa6785d99493a91f9",
-      "screenshots": [
-        {
-          "file_id": "155LkHjoxM2-j2UT0Weg-XBcZlBOf2bJ2",
-          "sha256": "4e934b7ad10920141a13a43684355bb4daf49b05894eb9d79dfe2bbb844657d1",
-          "size": 337581,
-          "cdn_path": "media/p3r-nx/shot_1_4e934b7a.jpg"
-        },
-        {
-          "file_id": "1vH8ZrWstoQ0frBp4ex_LytEqmwGRAYP0",
-          "sha256": "df38dd16ea5721c095860b70e2cffa9192a260b25ddd7aa145b4750d5797a911",
-          "size": 301621,
-          "cdn_path": "media/p3r-nx/shot_2_df38dd16.jpg"
-        },
-        {
-          "file_id": "1xdRiYQtuwzpSdxFigUGiEGvnKM9f-vka",
-          "sha256": "913c4ee557555337829d5bd7c2f02ef0966965158e85ce93ff235c1380a0ef06",
-          "size": 254924,
-          "cdn_path": "media/p3r-nx/shot_3_913c4ee5.jpg"
-        }
-      ],
-      "description": "===========================================================\nTÊN GAME: Persona 3 Reload\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Nhập vai (JRPG), Chiến thuật theo lượt, Mô phỏng đời sống\n===========================================================\n\n[GIỚI THIỆU]\nLà phiên bản làm lại toàn diện của kiệt tác kinh điển Persona 3, Persona 3 Reload đưa người chơi đến thành phố cảng Tatsumi Port Island trong vai một nam sinh chuyển trường. Sau khi phát hiện ra \"Dark Hour\" – khung giờ bí ẩn ẩn giấu giữa hai ngày, cậu gia nhập biệt đội S.E.E.S. để đối đầu với sinh vật bóng tối Shadows. Trò chơi kết hợp hài hòa giữa nhịp sống học đường ban ngày và hành trình khám phá tòa tháp bí ẩn Tartarus vào ban đêm.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa và giao diện lột xác: Tái hiện thế giới game bằng đồ họa hiện đại sắc nét, hiệu ứng ánh sáng ấn tượng cùng giao diện UI thời thượng.\n- Chiến đấu theo lượt nâng cấp: Bổ sung cơ chế chuyển lượt Shift linh hoạt, tuyệt kỹ Theurgy mãn nhãn và quyền điều khiển trực tiếp mọi đồng đội.\n- Cân bằng đời sống học đường: Tự do lên lịch học tập, làm thêm và gắn kết Social Links để mở khóa sức mạnh hợp thể Persona mới.\n- Nội dung & âm nhạc mở rộng: Bổ sung nhiều phân cảnh tương tác nhân vật mới, lồng tiếng đầy đủ cùng loạt bản nhạc nền phối lại đầy cuốn hút."
-    },
-    {
       "game_id": "Ounce2NX_DKB",
       "name": "Donkey Kong Bananza (Switch 2)",
       "version": "3.0.0",
@@ -3065,6 +3030,44 @@
       "folder_id": "1sxPlhjkUdpu0drHsyEn-gzoU8NFjAMl-",
       "no_forwarder": true,
       "description": "===========================================================\r\nTÊN GAME: Status-Monitor-Overlay (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Overlay / Sysmodule, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nStatus-Monitor-Overlay (Homebrew) là công cụ homebrew cho Nintendo Switch (Real-time hardware monitoring overlay. Tracks CPU/GPU/RAM, temperatures, fan speed, frequencies, battery stats, charger info, and more (all on-device).). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản Status Monitor Overlay 1.4.1+r5.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho."
+    },
+    {
+      "game_id": "p3r-nx",
+      "name": "Persona 3 Reload (Switch 2)",
+      "version": "3.1.0",
+      "updated_at": "2026-12-26T16:02:16Z",
+      "zip_size": 16613856786,
+      "uncompressed_size": 16613828384,
+      "chunk_count": 5,
+      "manifest_file_id": "1f13blRYuFJFhy9WeixkBGr6hjfWGLuUw",
+      "manifest_sha256": "5dbe87cec4be7af58d8aeb4bbb508226c69d12b181fc6ab3a170f09e67391042",
+      "folder_id": "12ZkkK1BwZGnfceHX9K4-Gw8ycB0CuYBk",
+      "description": "===========================================================\nTÊN GAME: Persona 3 Reload\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Nhập vai (JRPG), Chiến thuật theo lượt, Mô phỏng đời sống\n===========================================================\n\n[GIỚI THIỆU]\nLà phiên bản làm lại toàn diện của kiệt tác kinh điển Persona 3, Persona 3 Reload đưa người chơi đến thành phố cảng Tatsumi Port Island trong vai một nam sinh chuyển trường. Sau khi phát hiện ra \"Dark Hour\" – khung giờ bí ẩn ẩn giấu giữa hai ngày, cậu gia nhập biệt đội S.E.E.S. để đối đầu với sinh vật bóng tối Shadows. Trò chơi kết hợp hài hòa giữa nhịp sống học đường ban ngày và hành trình khám phá tòa tháp bí ẩn Tartarus vào ban đêm.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa và giao diện lột xác: Tái hiện thế giới game bằng đồ họa hiện đại sắc nét, hiệu ứng ánh sáng ấn tượng cùng giao diện UI thời thượng.\n- Chiến đấu theo lượt nâng cấp: Bổ sung cơ chế chuyển lượt Shift linh hoạt, tuyệt kỹ Theurgy mãn nhãn và quyền điều khiển trực tiếp mọi đồng đội.\n- Cân bằng đời sống học đường: Tự do lên lịch học tập, làm thêm và gắn kết Social Links để mở khóa sức mạnh hợp thể Persona mới.\n- Nội dung & âm nhạc mở rộng: Bổ sung nhiều phân cảnh tương tác nhân vật mới, lồng tiếng đầy đủ cùng loạt bản nhạc nền phối lại đầy cuốn hút.",
+      "icon_sha256": "3ecad749b8e8d764522947c912b40d20ccb271cbb066d4eaa6785d99493a91f9",
+      "screenshots": [
+        {
+          "file_id": "155LkHjoxM2-j2UT0Weg-XBcZlBOf2bJ2",
+          "sha256": "4e934b7ad10920141a13a43684355bb4daf49b05894eb9d79dfe2bbb844657d1",
+          "size": 337581,
+          "cdn_path": "media/p3r-nx/shot_1_4e934b7a.jpg"
+        },
+        {
+          "file_id": "1vH8ZrWstoQ0frBp4ex_LytEqmwGRAYP0",
+          "sha256": "df38dd16ea5721c095860b70e2cffa9192a260b25ddd7aa145b4750d5797a911",
+          "size": 301621,
+          "cdn_path": "media/p3r-nx/shot_2_df38dd16.jpg"
+        },
+        {
+          "file_id": "1xdRiYQtuwzpSdxFigUGiEGvnKM9f-vka",
+          "sha256": "913c4ee557555337829d5bd7c2f02ef0966965158e85ce93ff235c1380a0ef06",
+          "size": 254924,
+          "cdn_path": "media/p3r-nx/shot_3_913c4ee5.jpg"
+        }
+      ],
+      "launch_nro": "nsp/Persona 3 Reload (a5f424cd).nsp",
+      "prev_base_folders": [
+        "1zgWX6fBXOq_lvmdYTaMElmM4rDbSXZpd"
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
