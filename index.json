@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:39:47Z",
+  "updated_at": "2026-12-26T01:20:23Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2707,14 +2707,14 @@
       "game_id": "alien-shooter-nx",
       "name": "Alien Shooter (PC) [VH]",
       "version": "1.1",
-      "updated_at": "2026-12-26T00:07:19Z",
+      "updated_at": "2026-12-26T01:20:23Z",
       "zip_size": 64162328,
       "uncompressed_size": 121740046,
       "chunk_count": 1,
       "manifest_file_id": "16yRrlcWwlsciwc-kuxZ4KSyiHxACuoZB",
       "manifest_sha256": "aae5cb04b3d9ed3e237cbd952b5b4b12290514b7d5928d41bf7207b7a09a3a42",
       "folder_id": "1ErSbgyHRhkboFxmjbOPdcrI51d4UC9xz",
-      "description": "",
+      "description": "===========================================================\nTÊN GAME: Alien Shooter\nNĂM PHÁT HÀNH: 2003\nTHỂ LOẠI: Hành động, Bắn súng\n===========================================================\n\n[GIỚI THIỆU]\nAlien Shooter là tựa game bắn súng góc nhìn từ trên xuống kinh điển, đưa người chơi vào cuộc chiến sinh tồn đẫm máu chống lại hàng loạt quái vật ngoài hành tinh khát máu. Bản port homebrew trên Nintendo Switch mang đến trải nghiệm điều khiển mượt bằng tay cầm, kết hợp cốt truyện kịch tính qua các cơ sở nghiên cứu ngầm bí ẩn. Người chơi sẽ được sống lại cảm giác hoài niệm với những pha xả đạn mãn nhãn nay đã được tối ưu hoàn toàn cho hệ máy cầm tay.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa cổ điển: Giữ nguyên phong cách u tối, rùng rợn và đặc trưng của phiên bản PC gốc.\n- Kho vũ khí đa dạng: Từ súng lục, shotgun cho đến plasma gun và lựu đạn để tiêu diệt hàng đàn dị hình.\n- Nâng cấp nhân vật: Thu thập tiền trong game để cải thiện chỉ số tốc độ, giáp và mua trang bị tối tân.\n- Hỗ trợ tay cầm: Tối ưu hóa hệ thống điều khiển analog trên Nintendo Switch giúp ngắm bắn và di chuyển linh hoạt.",
       "icon_sha256": "2cf090ca148a5f5fd05c12c8fb2f4aecf9fc3ab57350bf788879d55d24156863",
       "screenshots": [
         {
