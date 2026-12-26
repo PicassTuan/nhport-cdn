@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T16:00:31Z",
+  "updated_at": "2026-12-26T16:01:10Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3051,20 +3051,6 @@
       "folder_id": "1BzjUgoUITRNwqmfC01uESVNoxkd0Qlcw",
       "no_forwarder": true,
       "description": "===========================================================\r\nTÊN GAME: SaltyNX (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Overlay / Sysmodule, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSaltyNX (Homebrew) là công cụ homebrew cho Nintendo Switch (Sysmodule for injecting custom codes into retail Nintendo Switch games.). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản SaltyNX 2.1.5.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho."
-    },
-    {
-      "game_id": "status-monitor-deux-nx",
-      "name": "Status-Monitor-Deux (Homebrew)",
-      "version": "0.2.1",
-      "updated_at": "2026-12-26T15:52:29Z",
-      "zip_size": 333018,
-      "uncompressed_size": 727649,
-      "chunk_count": 1,
-      "manifest_file_id": "1N0Wp5jfFRtleLYR0khmZJa8f4y3q8jAG",
-      "manifest_sha256": "ef4e3f19d900c67497ddab3987fd51d6de9932bf12f2bca0c48c30ff546da942",
-      "folder_id": "1-oa6DQuBiRa-wBuYUvuK69chWs333IjD",
-      "no_forwarder": true,
-      "description": "===========================================================\r\nTÊN GAME: Status-Monitor-Deux (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Overlay / Sysmodule, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nStatus-Monitor-Deux (Homebrew) là công cụ homebrew cho Nintendo Switch (Next iteration of Status Monitor overlay for Nintendo Switch that gives much more freedom in how people want it to look by utilizing custom scripting language). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản Status Monitor Deux 0.2.1.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho."
     },
     {
       "game_id": "status-monitor-overlay-nx",
