@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T01:20:23Z",
+  "updated_at": "2026-12-26T01:21:18Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2903,7 +2903,7 @@
       "game_id": "sys-clk-nx",
       "name": "sys-clk (Homebrew)",
       "version": "2.0.2",
-      "updated_at": "2026-12-25T19:36:35Z",
+      "updated_at": "2026-12-26T01:21:18Z",
       "zip_size": 3395890,
       "uncompressed_size": 8158707,
       "chunk_count": 1,
@@ -2911,7 +2911,8 @@
       "manifest_sha256": "81bf3225d26a41ed4edf74021fc2d25df3990915e86f95fc4343b4328dc94f54",
       "folder_id": "13NK_3XQj23bLI7RWKpKgKxKf_mAtfkyr",
       "no_forwarder": true,
-      "description": "===========================================================\r\nTÊN GAME: sys-clk (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Overlay / Sysmodule, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nsys-clk (Homebrew) là công cụ homebrew cho Nintendo Switch (Nintendo Switch homebrew overclocking/underclocking system module and frontend). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản 2.0.2.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho."
+      "description": "===========================================================\r\nTÊN GAME: sys-clk (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Overlay / Sysmodule, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nsys-clk (Homebrew) là công cụ homebrew cho Nintendo Switch (Nintendo Switch homebrew overclocking/underclocking system module and frontend). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản 2.0.2.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
+      "icon_sha256": "cd66e602b3b638153612d77aa015c3f2aeb4ff437c12f1877feb1f77d98d9cd6"
     },
     {
       "game_id": "l4d2-nx",
@@ -3003,10 +3004,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "62203f5109e5d588c1da242ffec24f1a03afeb9ef38bb58cdda12e5d49871efb",
-    "size": 3354135,
-    "updated_at": "2026-12-26T00:38:04Z",
-    "cdn_path": "icons/icons_62203f51.zip"
+    "sha256": "d32192fa6ac683f5ce16264baf72fc4ac20e2e170cc14230669821a98e6d43f3",
+    "size": 3382453,
+    "updated_at": "2026-12-26T01:21:15Z",
+    "cdn_path": "icons/icons_d32192fa.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
