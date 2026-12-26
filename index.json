@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T16:53:32Z",
+  "updated_at": "2026-12-26T16:53:40Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3085,6 +3085,20 @@
       "launch_nro": "switch/zombieshooter/ZombieShooter.nro",
       "description": "===========================================================\r\nTÊN GAME: Zombie Shooter\r\nNĂM PHÁT HÀNH: 2007\r\nTHỂ LOẠI: Bắn súng góc nhìn trên xuống (Top-Down Shooter), Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nZombie Shooter là tựa game bắn súng hành động góc nhìn từ trên xuống kinh điển trên PC do Sigma Team phát triển (cùng nhà sản xuất với dòng Alien Shooter), nay đã có mặt trên Nintendo Switch. Bối cảnh xoay quanh một căn cứ nghiên cứu bí mật bị bùng phát dịch bệnh biến toàn bộ con người thành xác sống khát máu, buộc bạn phải chiến đấu mở đường qua hàng trăm đợt quái vật áp đảo. Với nhịp độ dồn dập, kho vũ khí đa dạng và hiệu ứng cháy nổ đậm chất hoài niệm, game mang đến cảm giác xả đạn cực kỳ đã tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Mật độ quái vật dày đặc: Đối đầu hàng chục đến hàng trăm xác sống cùng lúc trên màn hình với tốc độ hành động không ngừng nghỉ.\r\n- Kho vũ khí và nâng cấp đa dạng: Mở khóa hơn 10 loại súng từ shotgun, súng máy đến súng phóng lựu cùng hệ thống cấy ghép tăng chỉ số nhân vật.\r\n- Nhiều chế độ chơi hấp dẫn: Bao gồm chiến dịch cốt truyện 10 màn kịch tính kết hợp chế độ Sinh tồn (Survive) và Đấu súng (Gun Stand) thử thách kỹ năng.\r\n- Điều khiển gọn nhẹ trên Switch: Chạy mượt mà ở mọi chế độ, dung lượng nhẹ và phù hợp để giải trí nhanh mọi lúc mọi nơi.",
       "icon_sha256": "0010d873227538e45813c0087a26c6a33b2df814a55c00b7b562e590770c6bd5"
+    },
+    {
+      "game_id": "new-pok-pinball-ruby-and-nx",
+      "name": "New Pokémon Pinball: Ruby & Sapphire (GBA)",
+      "version": "2.0.1",
+      "updated_at": "2026-12-26T16:53:40Z",
+      "zip_size": 80296981,
+      "uncompressed_size": 211415722,
+      "chunk_count": 1,
+      "manifest_file_id": "1zfiLgww9AuDZkTwnnO0yKX51NHviQeFx",
+      "manifest_sha256": "fd125ecbe9f0d9af66d450b3efb500c2b06b64e3063c8757f5507b95c429cb10",
+      "folder_id": "1uRvrRzbq7JzqRAVfYA1Ir91BS9_r8u6m",
+      "launch_nro": "switch/new-pokepinball-import.nro",
+      "description": "===========================================================\r\nTÊN GAME: New Pokémon Pinball: Ruby & Sapphire\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Pinball, Giải trí, Arcade\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNew Pokémon Pinball: Ruby & Sapphire là bản làm lại hiện đại trên Nintendo Switch dựa trên hai tựa game pinball kinh điển Pokémon Pinball (GBC) và Pokémon Pinball: Ruby & Sapphire (GBA), tích hợp sẵn tài nguyên từ ROM gốc. Người chơi điều khiển hai bàn pinball đặc trưng Ruby Field và Sapphire Field với hàng loạt cơ chế bắt, tiến hóa và ấp trứng Pokémon ngay trên bàn bi. Bản port tối ưu cho màn hình rộng Nintendo Switch, mang lại cảm giác chơi arcade mượt mà, trực quan và cực kỳ gây nghiện cho cả người chơi mới lẫn fan lâu năm.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hai bàn chơi Ruby & Sapphire kinh điển: Mỗi bàn sở hữu bố cục, cơ chế kích hoạt sự kiện và thử thách riêng biệt đầy sáng tạo.\r\n- Sưu tầm và tiến hóa Pokédex Hoenn: Bắt hơn 200 loài Pokémon, ấp trứng và tiến hóa ngay trong quá trình ghi điểm liên hoàn.\r\n- Mini-game đấu trùm hấp dẫn: Mở khóa các màn thưởng đối đầu Kecleon, Dusclops, Groudon, Kyogre và Rayquaza.\r\n- Tối ưu hóa cho Nintendo Switch: Hình ảnh sắc nét, tốc độ khung hình mượt mà và điều khiển flipper cực nhạy ở cả chế độ cầm tay lẫn xuất TV."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
