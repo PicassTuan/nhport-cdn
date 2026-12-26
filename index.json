@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:38:08Z",
+  "updated_at": "2026-12-26T00:39:47Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2978,9 +2978,9 @@
     },
     {
       "game_id": "HPPS-NX",
-      "name": "Harry Potter and the Philosopher's Stone",
+      "name": "Harry Potter and the Philosopher's Stone (PC)",
       "version": "1.0.0",
-      "updated_at": "2026-12-26T00:38:08Z",
+      "updated_at": "2026-12-26T00:39:47Z",
       "zip_size": 306675390,
       "uncompressed_size": 476065893,
       "chunk_count": 1,
