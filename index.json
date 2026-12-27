@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:30:26Z",
+  "updated_at": "2026-12-27T14:34:49Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3193,7 +3193,7 @@
       "game_id": "mario-kart-world-nx",
       "name": "Mario Kart World (Switch 2)",
       "version": "0.1.4.1",
-      "updated_at": "2026-12-27T11:29:30Z",
+      "updated_at": "2026-12-27T14:34:49Z",
       "zip_size": 8855794913,
       "uncompressed_size": 9034065588,
       "chunk_count": 3,
@@ -3202,7 +3202,7 @@
       "folder_id": "1zIcGKYjAdPmxkvckOu9iXgniBVScHoH3",
       "launch_nro": "Mario Kart World [port].nsp",
       "description": "===========================================================\r\nTÊN GAME: Mario Kart World\r\nNĂM PHÁT HÀNH: 2025\r\nTHỂ LOẠI: Đua xe, Thế giới mở, Tiệc tùng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLần đầu tiên trong lịch sử dòng game, Mario Kart World mở ra một thế giới liên kết rộng lớn, nơi bạn có thể tự do lái xe qua các cung đường nối liền giữa thành phố, sa mạc, rừng núi và bờ biển. Từ các chặng đua Grand Prix sôi động đến chế độ Knockout Tour đầy kịch tính, mọi pha bứt tốc, trượt dài và tung vật phẩm đều ngập tràn năng lượng.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở liên thông: Tự do khám phá và đua xuyên qua hàng loạt khu vực đa dạng nối tiếp nhau không gián đoạn.\r\n- Chế độ Knockout Tour mới: Cuộc đua loại trực tiếp căng thẳng qua nhiều chặng liên tiếp cho đến khi tìm ra nhà vô địch cuối cùng.\r\n- Kỹ thuật lái đa dạng: Bổ sung khả năng trượt thanh chắn (Rail Grind), nhảy bật tường và sử dụng vật phẩm chiến thuật linh hoạt.\r\n- Dàn nhân vật & trang phục phong phú: Lựa chọn hàng chục nhân vật quen thuộc của thế giới Mario cùng nhiều bộ trang phục và phương tiện độc đáo.",
-      "icon_sha256": "7bcec310485373f01fe64a918aafdd7daee431f2cb659c34cdd38641fda3927b"
+      "icon_sha256": "6646ddb12e308b023a49e23bc34e1e9b61c11361d8fbd91667772a4d7a2be223"
     },
     {
       "game_id": "pukey-goddess-shot-trick-nx",
@@ -3253,10 +3253,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "987aeba3ca20684e774e5c9e68e31efb633fb4935e973bad18f274c28f00d947",
-    "size": 3965059,
-    "updated_at": "2026-12-27T13:30:22Z",
-    "cdn_path": "icons/icons_987aeba3.zip"
+    "sha256": "90b6f3f4d97987d1cdc82e0b156c7f4dd13c0584696842d7e5a12aef9c76ae60",
+    "size": 4011973,
+    "updated_at": "2026-12-27T14:34:45Z",
+    "cdn_path": "icons/icons_90b6f3f4.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
