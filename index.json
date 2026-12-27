@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T03:44:29Z",
+  "updated_at": "2026-12-27T04:42:39Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3170,15 +3170,30 @@
       "launch_nro": "switch/re_tasm2-nx/re_tasm2-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: The Amazing Spider-Man 2\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Hành động phiêu lưu, Thế giới mở, Siêu anh hùng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLấy cảm hứng từ bộ phim cùng tên, The Amazing Spider-Man 2 đưa bạn hóa thân thành Peter Parker tuần tra thành phố Manhattan rộng lớn để truy lùng kẻ sát hại chú Ben. Đằng sau những vụ án đường phố là âm mưu ngày càng nguy hiểm, buộc Người Nhện phải đối đầu loạt phản diện sừng sỏ như Electro, Kraven the Hunter, Kingpin, Carnage và Green Goblin để bảo vệ thành phố.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đu tơ tự do nâng cấp: Cơ chế bắn tơ bám trực tiếp vào từng tòa nhà bằng hai tay trái/phải mang lại cảm giác bay lượn chân thực.\r\n- Hệ thống Anh hùng / Mối họa: Mọi hành động cứu người hoặc bỏ mặc tội phạm đều ảnh hưởng đến danh tiếng và phản ứng của người dân Manhattan.\r\n- Chiến đấu, ẩn nấp & trang phục: Kết hợp đòn thế linh hoạt, nâng cấp kỹ năng cùng nhiều bộ giáp Spider-Suit mở khóa có chỉ số riêng (kèm sẵn 3 gói DLC).\r\n- Dàn phản diện kinh điển: Chạm trán Electro, Shocker, Black Cat, Kraven the Hunter, Kingpin, Green Goblin và Carnage.",
       "icon_sha256": "3c6ee6f62b78a2fa623f982e234273df76aff85452527a6768a7d010a90b6d0f"
+    },
+    {
+      "game_id": "legobatman3-nx",
+      "name": "LEGO Batman 3: Beyond Gotham (Xbox 360)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-27T04:42:28Z",
+      "zip_size": 7169985441,
+      "uncompressed_size": 7548873785,
+      "chunk_count": 2,
+      "manifest_file_id": "14J7gCNKSyWfwAqcEBhxkyjO5uKPKdlvQ",
+      "manifest_sha256": "ddf339372aa9538b45b98f2c839103eb3fd644cce7bc955e89ae0de7d04e8488",
+      "folder_id": "15ZB_iXJlCD9RCrKVVbF8fG0tFkqtbxwm",
+      "launch_nro": "switch/legobatman3-nx/legobatman3-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: LEGO Batman 3: Beyond Gotham\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Hành động phiêu lưu, Giải đố, Siêu anh hùng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nBatman hợp lực cùng các siêu anh hùng thuộc Justice League để lao vào không gian, ngăn chặn ác nhân Brainiac dùng sức mạnh của các nhẫn Đèn Lồng (Lantern Rings) nhằm thu nhỏ các thế giới và phá hủy Trái Đất. Từ Watchtower trên quỹ đạo đến các hành tinh Lantern kỳ ảo, bạn sẽ trải nghiệm hành trình giải đố vui nhộn đặc trưng của dòng game LEGO.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Dàn nhân vật khổng lồ: Mở khóa hơn 150 nhân vật DC quen thuộc gồm Batman, Superman, Wonder Woman, Flash, Green Lantern và cả các phản diện đình đám.\r\n- Hệ thống bộ giáp đa năng: Hoán đổi nhanh các bộ giáp có kỹ năng riêng để giải đố, phá chướng ngại và hạ gục kẻ địch.\r\n- Phiêu lưu xuyên thiên hà: Khám phá Watchtower, Batcave, Hall of Justice và hàng loạt hành tinh Lantern đầy màu sắc.\r\n- Hài hước & giải trí nhẹ nhàng: Kết hợp hành động mượt mà, câu đố trực quan và chế độ phối hợp 2 người đầy vui nhộn.",
+      "icon_sha256": "ea4a27d0d22e16564321f076a42cd6399b62180faf0bb34e3e5d62a839e03b23"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "e2c42e2b09b6bd2aaa4350670bc1900f243bde341c4d3f76ca57aff6da92b54a",
-    "size": 3779392,
-    "updated_at": "2026-12-27T02:42:15Z",
-    "cdn_path": "icons/icons_e2c42e2b.zip"
+    "sha256": "c45fa22be4d67f29a8c2f91052e52b43bb0c07abf96e08efae52b3f1bcfeaa8a",
+    "size": 3801119,
+    "updated_at": "2026-12-27T04:42:34Z",
+    "cdn_path": "icons/icons_c45fa22b.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
