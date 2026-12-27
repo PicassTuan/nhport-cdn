@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T15:44:55Z",
+  "updated_at": "2026-12-27T15:47:24Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3238,7 +3238,7 @@
       "game_id": "eternum-nsp-nx",
       "name": "Eternum (PC) [VH]",
       "version": "1.0.0",
-      "updated_at": "2026-12-27T15:28:31Z",
+      "updated_at": "2026-12-27T15:47:24Z",
       "zip_size": 13376061477,
       "uncompressed_size": 13376060671,
       "chunk_count": 4,
@@ -3246,7 +3246,8 @@
       "manifest_sha256": "139dd06ba991eb4eafd7a1c5934dedceec4c189bd86d5e6a43ea0733b9a6e95f",
       "folder_id": "1z33JhAIE7DjG-2OtfBuhWM4nxK8a0rJ-",
       "launch_nro": "switch/eternum-nsp-nx/install/ETERNUM (PC) [VH].nsp",
-      "description": "===========================================================\r\nTÊN GAME: Eternum\r\nNĂM PHÁT HÀNH: 2022\r\nTHỂ LOẠI: Visual Novel, Phiêu lưu, Khoa học viễn tưởng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nEternum đưa bạn theo chân một chàng sinh viên chuyển đến thành phố Kredon để học tập và khám phá thế giới thực tế ảo siêu thực mang tên Eternum. Nơi đây kết nối hàng triệu người chơi qua các vùng đất giả tưởng sống động, nhưng ẩn sau vẻ ngoài hoàn hảo lại là những bí mật và âm mưu chưa từng được hé lộ. Phiên bản này đã được Việt hóa đầy đủ giúp bạn theo dõi trọn vẹn cốt truyện và hội thoại.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đã Việt hóa hoàn chỉnh: Nội dung hội thoại và lựa chọn được chuyển ngữ tiếng Việt mượt mà, dễ nắm bắt cốt truyện.\r\n- Hình ảnh sắc nét, đầu tư kỹ: Phong cách đồ họa hiện đại với nhiều phân cảnh giàu cảm xúc và góc quay điện ảnh.\r\n- Cốt truyện đa nhánh hấp dẫn: Mỗi lựa chọn trong đối thoại và hành động đều ảnh hưởng đến mối quan hệ cùng hướng đi của nhân vật.\r\n- Cài đặt trực tiếp 1 bước: Gói game dạng .nsp duy nhất, hỗ trợ tải và cài thẳng vào máy cực kỳ tiện lợi."
+      "description": "===========================================================\r\nTÊN GAME: Eternum\r\nNĂM PHÁT HÀNH: 2022\r\nTHỂ LOẠI: Visual Novel, Phiêu lưu, Khoa học viễn tưởng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nEternum đưa bạn theo chân một chàng sinh viên chuyển đến thành phố Kredon để học tập và khám phá thế giới thực tế ảo siêu thực mang tên Eternum. Nơi đây kết nối hàng triệu người chơi qua các vùng đất giả tưởng sống động, nhưng ẩn sau vẻ ngoài hoàn hảo lại là những bí mật và âm mưu chưa từng được hé lộ. Phiên bản này đã được Việt hóa đầy đủ giúp bạn theo dõi trọn vẹn cốt truyện và hội thoại.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đã Việt hóa hoàn chỉnh: Nội dung hội thoại và lựa chọn được chuyển ngữ tiếng Việt mượt mà, dễ nắm bắt cốt truyện.\r\n- Hình ảnh sắc nét, đầu tư kỹ: Phong cách đồ họa hiện đại với nhiều phân cảnh giàu cảm xúc và góc quay điện ảnh.\r\n- Cốt truyện đa nhánh hấp dẫn: Mỗi lựa chọn trong đối thoại và hành động đều ảnh hưởng đến mối quan hệ cùng hướng đi của nhân vật.\r\n- Cài đặt trực tiếp 1 bước: Gói game dạng .nsp duy nhất, hỗ trợ tải và cài thẳng vào máy cực kỳ tiện lợi.",
+      "icon_sha256": "faf58cb32950042035f5b65baeea9a87d38b3809d960db937330882191debb10"
     },
     {
       "game_id": "pukey-goddess-shot-trick-nx",
@@ -3270,10 +3271,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "df2f3ed6d6ed7c988ab4289191f2f87cef52d6ae6be5614916e34d337b245d57",
-    "size": 4026532,
-    "updated_at": "2026-12-27T15:44:51Z",
-    "cdn_path": "icons/icons_df2f3ed6.zip"
+    "sha256": "2eb641923f01b09d90b1422ce5c3348563e6eb1349b319dc14281f974208fffa",
+    "size": 4041968,
+    "updated_at": "2026-12-27T15:47:20Z",
+    "cdn_path": "icons/icons_2eb64192.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
