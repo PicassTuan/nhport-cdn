@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T04:45:33Z",
+  "updated_at": "2026-12-27T11:04:48Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3188,15 +3188,30 @@
       "prev_base_folders": [
         "1vcqKPikR_3Q_YMvGObzXfK_IJz8aCP0i"
       ]
+    },
+    {
+      "game_id": "mario-kart-world-nx",
+      "name": "Mario Kart World (Switch 2)",
+      "version": "0.1.4.1",
+      "updated_at": "2026-12-27T11:04:39Z",
+      "zip_size": 8853521415,
+      "uncompressed_size": 9031792388,
+      "chunk_count": 3,
+      "manifest_file_id": "1IQLv6s1RxnUe9BqrW83ak0qx0RL5-O80",
+      "manifest_sha256": "6cfc39563f213ee546e0b838741cf43f65a26e857920220c44f9e3fce462612b",
+      "folder_id": "1zIcGKYjAdPmxkvckOu9iXgniBVScHoH3",
+      "launch_nro": "switch/kart_worldigital/MarioKartWorldConfig.nro",
+      "description": "===========================================================\r\nTÊN GAME: Mario Kart World\r\nNĂM PHÁT HÀNH: 2025\r\nTHỂ LOẠI: Đua xe, Thế giới mở, Tiệc tùng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLần đầu tiên trong lịch sử dòng game, Mario Kart World mở ra một thế giới liên kết rộng lớn, nơi bạn có thể tự do lái xe qua các cung đường nối liền giữa thành phố, sa mạc, rừng núi và bờ biển. Từ các chặng đua Grand Prix sôi động đến chế độ Knockout Tour đầy kịch tính, mọi pha bứt tốc, trượt dài và tung vật phẩm đều ngập tràn năng lượng.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở liên thông: Tự do khám phá và đua xuyên qua hàng loạt khu vực đa dạng nối tiếp nhau không gián đoạn.\r\n- Chế độ Knockout Tour mới: Cuộc đua loại trực tiếp căng thẳng qua nhiều chặng liên tiếp cho đến khi tìm ra nhà vô địch cuối cùng.\r\n- Kỹ thuật lái đa dạng: Bổ sung khả năng trượt thanh chắn (Rail Grind), nhảy bật tường và sử dụng vật phẩm chiến thuật linh hoạt.\r\n- Dàn nhân vật & trang phục phong phú: Lựa chọn hàng chục nhân vật quen thuộc của thế giới Mario cùng nhiều bộ trang phục và phương tiện độc đáo.",
+      "icon_sha256": "7bcec310485373f01fe64a918aafdd7daee431f2cb659c34cdd38641fda3927b"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "2a0388a4636d41f5bc3af5af85cc099f594a6f6421009623c363a24f2d9e6a4c",
-    "size": 3823508,
-    "updated_at": "2026-12-27T04:44:39Z",
-    "cdn_path": "icons/icons_2a0388a4.zip"
+    "sha256": "8a620645e4cc0f92717f18f58e5b65b677d383d6204ea5f47c774413afc9d7d2",
+    "size": 3846948,
+    "updated_at": "2026-12-27T11:04:44Z",
+    "cdn_path": "icons/icons_8a620645.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
