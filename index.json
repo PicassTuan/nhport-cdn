@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T16:02:57Z",
+  "updated_at": "2026-12-27T16:04:28Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3301,7 +3301,7 @@
       "game_id": "sumertime-saga-vh-nx",
       "name": "Summertime Saga (PC) [VH]",
       "version": "1.0.0",
-      "updated_at": "2026-12-27T16:02:57Z",
+      "updated_at": "2026-12-27T16:04:28Z",
       "zip_size": 2630448331,
       "uncompressed_size": 2630447607,
       "chunk_count": 1,
@@ -3309,16 +3309,17 @@
       "manifest_sha256": "9c00c707841c1b773671741ab1486c6ca69c52bef46e600e9a1c6527286ee8db",
       "folder_id": "1301nJuhBZEYMiMwmHK-G0Ow6C94MfYg2",
       "launch_nro": "switch/sumertime-saga-vh-nx/install/05401e7429126000.nsp",
-      "description": "===========================================================\r\nTÊN GAME: Summertime Saga\r\nNĂM PHÁT HÀNH: 2016\r\nTHỂ LOẠI: Visual Novel, Mô phỏng đời sống, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSummertime Saga kể về một chàng trai trẻ vừa tốt nghiệp trung học và bước vào mùa hè đầy biến động tại thị trấn nhỏ. Vừa tìm cách trang trải nợ nần sau biến cố gia đình, bạn vừa khám phá cuộc sống xung quanh, làm việc kiếm tiền và xây dựng mối quan hệ với dàn nhân vật đa dạng trong thị trấn. Phiên bản này đã được Việt hóa giúp dễ theo dõi toàn bộ câu chuyện.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đã Việt hóa tiếng Việt: Hội thoại và giao diện được chuyển ngữ mượt mà, dễ nắm bắt cốt truyện và nhiệm vụ.\r\n- Phong cách vẽ tay 2D sinh động: Biểu cảm nhân vật rõ nét, nhiều bối cảnh và khung cảnh đa dạng trong thị trấn.\r\n- Tự do quản lý thời gian: Phân chia lịch trình mỗi ngày giữa học tập, làm thêm, luyện tập và gặp gỡ các nhân vật.\r\n- Cài đặt trực tiếp 1 bước: Đóng gói dạng file .nsp duy nhất, tải và cài thẳng vào Switch cực kỳ nhanh gọn."
+      "description": "===========================================================\r\nTÊN GAME: Summertime Saga\r\nNĂM PHÁT HÀNH: 2016\r\nTHỂ LOẠI: Visual Novel, Mô phỏng đời sống, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSummertime Saga kể về một chàng trai trẻ vừa tốt nghiệp trung học và bước vào mùa hè đầy biến động tại thị trấn nhỏ. Vừa tìm cách trang trải nợ nần sau biến cố gia đình, bạn vừa khám phá cuộc sống xung quanh, làm việc kiếm tiền và xây dựng mối quan hệ với dàn nhân vật đa dạng trong thị trấn. Phiên bản này đã được Việt hóa giúp dễ theo dõi toàn bộ câu chuyện.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đã Việt hóa tiếng Việt: Hội thoại và giao diện được chuyển ngữ mượt mà, dễ nắm bắt cốt truyện và nhiệm vụ.\r\n- Phong cách vẽ tay 2D sinh động: Biểu cảm nhân vật rõ nét, nhiều bối cảnh và khung cảnh đa dạng trong thị trấn.\r\n- Tự do quản lý thời gian: Phân chia lịch trình mỗi ngày giữa học tập, làm thêm, luyện tập và gặp gỡ các nhân vật.\r\n- Cài đặt trực tiếp 1 bước: Đóng gói dạng file .nsp duy nhất, tải và cài thẳng vào Switch cực kỳ nhanh gọn.",
+      "icon_sha256": "30a84434746938d800b71081da99284b00e40ae3c0918d9ce53b2f64d078e3c4"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "df42d38b8fcf8572df3a58e83cad234e90eed45672cc3af069c0fbf02d7ace0f",
-    "size": 4092399,
-    "updated_at": "2026-12-27T15:55:39Z",
-    "cdn_path": "icons/icons_df42d38b.zip"
+    "sha256": "ffb8be25db99bd122e39522866dc63f26a9954f59d479d9f07d6e99f9b59d663",
+    "size": 4135385,
+    "updated_at": "2026-12-27T16:04:24Z",
+    "cdn_path": "icons/icons_ffb8be25.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
