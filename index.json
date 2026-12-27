@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T19:50:49Z",
+  "updated_at": "2026-12-27T02:38:23Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3145,6 +3145,20 @@
       "launch_nro": "switch/smwos-nx/smwos-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Spider-Man: Web of Shadows\r\nNĂM PHÁT HÀNH: 2008\r\nTHỂ LOẠI: Hành động phiêu lưu, Thế giới mở, Siêu anh hùng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLấy bối cảnh thành phố New York đang rơi vào hỗn loạn bởi đại dịch Symbiote, Spider-Man: Web of Shadows cho phép bạn tự do đu tơ giữa các tòa nhà chọc trời và chiến đấu không ngừng nghỉ từ mặt đất lên đến tường nhà hay giữa không trung. Mọi lựa chọn theo hướng chính nghĩa hay bóng tối của bạn sẽ định hình đồng minh, diễn biến cốt truyện và nhiều cái kết khác nhau.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuyển đổi giáp tức thì: Linh hoạt đổi giữa bộ giáp Đỏ nhanh nhẹn và giáp Đen Symbiote uy lực ngay trong combo.\r\n- Chiến đấu đa địa hình: Phô diễn hệ thống Web-Strike tốc độ cao trên mặt đất, bám tường và giữa bầu trời New York.\r\n- Lựa chọn thiện ác: Quyết định theo phe Red hoặc Black để thay đổi thái độ thành phố, nhiệm vụ và kết cục trò chơi.\r\n- Dàn khách mời Marvel: Gặp gỡ và sát cánh hoặc đối đầu cùng Wolverine, Luke Cage, Moon Knight, Black Cat, Venom và Vulture.",
       "icon_sha256": "872fdc769e66827f2ec7d3f8ff186301a874625d53b8d3af8c4323046a1318bb"
+    },
+    {
+      "game_id": "re-tasm2-nx",
+      "name": "The Amazing Spider-Man 2 (Xbox 360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-27T02:38:23Z",
+      "zip_size": 6790304025,
+      "uncompressed_size": 7232951941,
+      "chunk_count": 2,
+      "manifest_file_id": "11QkpKcG2Fu-iwCKt-0Zp2bk_owXXq98J",
+      "manifest_sha256": "e8803359bef4515f8810215555c66a21ec37b31f9786b14889ee086da7705bdc",
+      "folder_id": "15vsfftW5uQJ-SVfmJBHZVxS-gLOPwv7X",
+      "launch_nro": "switch/re_tasm2-nx/re_tasm2-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: The Amazing Spider-Man 2\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Hành động phiêu lưu, Thế giới mở, Siêu anh hùng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLấy cảm hứng từ bộ phim cùng tên, The Amazing Spider-Man 2 đưa bạn hóa thân thành Peter Parker tuần tra thành phố Manhattan rộng lớn để truy lùng kẻ sát hại chú Ben. Đằng sau những vụ án đường phố là âm mưu ngày càng nguy hiểm, buộc Người Nhện phải đối đầu loạt phản diện sừng sỏ như Electro, Kraven the Hunter, Kingpin, Carnage và Green Goblin để bảo vệ thành phố.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đu tơ tự do nâng cấp: Cơ chế bắn tơ bám trực tiếp vào từng tòa nhà bằng hai tay trái/phải mang lại cảm giác bay lượn chân thực.\r\n- Hệ thống Anh hùng / Mối họa: Mọi hành động cứu người hoặc bỏ mặc tội phạm đều ảnh hưởng đến danh tiếng và phản ứng của người dân Manhattan.\r\n- Chiến đấu, ẩn nấp & trang phục: Kết hợp đòn thế linh hoạt, nâng cấp kỹ năng cùng nhiều bộ giáp Spider-Suit mở khóa có chỉ số riêng (kèm sẵn 3 gói DLC).\r\n- Dàn phản diện kinh điển: Chạm trán Electro, Shocker, Black Cat, Kraven the Hunter, Kingpin, Green Goblin và Carnage."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
