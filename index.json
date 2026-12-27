@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T16:06:04Z",
+  "updated_at": "2026-12-27T17:10:33Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3316,7 +3316,7 @@
       "game_id": "agent17-nx",
       "name": "Agent 17 (PC)",
       "version": "1.0.0",
-      "updated_at": "2026-12-27T16:06:04Z",
+      "updated_at": "2026-12-27T17:10:33Z",
       "zip_size": 4081855735,
       "uncompressed_size": 4081855071,
       "chunk_count": 2,
@@ -3324,16 +3324,17 @@
       "manifest_sha256": "3ebb10c064104c7a9826895c1ea09a38709552712d5dd300259d06247a3d57b9",
       "folder_id": "1J-UnB4cFPg6o8DDU6RQvZeFvBSCvzHZV",
       "launch_nro": "switch/agent17-nx/install/056208af68cee000.nsp",
-      "description": "===========================================================\r\nTÊN GAME: Agent 17\r\nNĂM PHÁT HÀNH: 2021\r\nTHỂ LOẠI: Visual Novel, Phiêu lưu, Mô phỏng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTình cờ nhặt được một chiếc điện thoại kỳ lạ kết nối trực tiếp với mật vụ bí ẩn mang mật danh Agent 17, cuộc sống thường ngày của nhân vật chính bỗng chốc rẽ sang một hướng hoàn toàn khác. Trò chơi kết hợp yếu tố cốt truyện giàu kịch tính, hoàn thành nhiệm vụ hàng ngày và hệ thống tương tác nhân vật phong phú.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cốt truyện kịch tính & hài hước: Đan xen giữa đời sống học đường và các nhiệm vụ bí mật do Agent 17 giao phó.\r\n- Đồ họa 3D/2D sắc nét: Tạo hình nhân vật đầu tư kỹ lưỡng với nhiều phân cảnh tương tác và biểu cảm đa dạng.\r\n- Hệ thống nhiệm vụ & vật phẩm: Tự do di chuyển, mua sắm, nâng cấp chỉ số và mở khóa thêm nhiều tuyến truyện mới.\r\n- Cài đặt trực tiếp 1 bước: Đóng gói dạng file .nsp duy nhất, tải và cài thẳng vào Switch tiện lợi."
+      "description": "===========================================================\r\nTÊN GAME: Agent 17\r\nNĂM PHÁT HÀNH: 2021\r\nTHỂ LOẠI: Visual Novel, Phiêu lưu, Mô phỏng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTình cờ nhặt được một chiếc điện thoại kỳ lạ kết nối trực tiếp với mật vụ bí ẩn mang mật danh Agent 17, cuộc sống thường ngày của nhân vật chính bỗng chốc rẽ sang một hướng hoàn toàn khác. Trò chơi kết hợp yếu tố cốt truyện giàu kịch tính, hoàn thành nhiệm vụ hàng ngày và hệ thống tương tác nhân vật phong phú.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cốt truyện kịch tính & hài hước: Đan xen giữa đời sống học đường và các nhiệm vụ bí mật do Agent 17 giao phó.\r\n- Đồ họa 3D/2D sắc nét: Tạo hình nhân vật đầu tư kỹ lưỡng với nhiều phân cảnh tương tác và biểu cảm đa dạng.\r\n- Hệ thống nhiệm vụ & vật phẩm: Tự do di chuyển, mua sắm, nâng cấp chỉ số và mở khóa thêm nhiều tuyến truyện mới.\r\n- Cài đặt trực tiếp 1 bước: Đóng gói dạng file .nsp duy nhất, tải và cài thẳng vào Switch tiện lợi.",
+      "icon_sha256": "9cc30025088a1fe6ae3813f16d63995930a828f6bea7b8d2ff4d1268a8d5557f"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "ffb8be25db99bd122e39522866dc63f26a9954f59d479d9f07d6e99f9b59d663",
-    "size": 4135385,
-    "updated_at": "2026-12-27T16:04:24Z",
-    "cdn_path": "icons/icons_ffb8be25.zip"
+    "sha256": "eb1b8e8a2c1f90607d31e7e3f1c1ca0e51f083dcbe4e00ed34a207e56a3b0091",
+    "size": 4180739,
+    "updated_at": "2026-12-27T17:10:29Z",
+    "cdn_path": "icons/icons_eb1b8e8a.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
