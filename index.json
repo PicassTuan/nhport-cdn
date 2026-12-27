@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T17:52:09Z",
+  "updated_at": "2026-12-27T18:34:21Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3351,6 +3351,20 @@
         "manifest_sha256": "ff0dd3179dcdd3f7f192898cdbd164b9e4a8bbc1836243b8dc9e641825394b66",
         "folder_id": "13wQ9YN0YCzpsLec_mwJUr1cKadV0lib1"
       }
+    },
+    {
+      "game_id": "bloxicon-switch-b12-nsp-nx",
+      "name": "Bloxicon (Homebrew)",
+      "version": "1.5.1",
+      "updated_at": "2026-12-27T18:34:21Z",
+      "zip_size": 513767394,
+      "uncompressed_size": 513766616,
+      "chunk_count": 1,
+      "manifest_file_id": "1eIxdPRxrpBgbED4P8-WZGMcgJyXypIXD",
+      "manifest_sha256": "eb9d077976970879da077549f0a05f8f0c2b2978f767bada61c45d154ae51ce9",
+      "folder_id": "1ylRS80C_wctwvRlrdw90CXPCH3MFeQ_5",
+      "launch_nro": "switch/bloxicon-switch-b12-nsp-nx/install/Bloxicon-Switch-1.5.1-b12.nsp",
+      "description": "===========================================================\r\nTÊN GAME: Bloxicon\r\nNĂM PHÁT HÀNH: 2024\r\nTHỂ LOẠI: Sandbox, Phiêu lưu, Sáng tạo\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nBloxicon mang trải nghiệm thế giới khối vuông tự do và sáng tạo lên Nintendo Switch. Người chơi có thể khám phá địa hình rộng lớn, thu thập tài nguyên, xây dựng công trình theo trí tưởng tượng và tùy chỉnh trải nghiệm qua nhiều nội dung hỗ trợ.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đóng gói dạng .nsp tiện lợi: Cài đặt trực tiếp 1 bước nhanh gọn lên máy Nintendo Switch.\r\n- Dung lượng gọn nhẹ: Chỉ 490 MiB, tải nhanh và tiết kiệm bộ nhớ thẻ SD.\r\n- Lối chơi sáng tạo tự do: Thoải mái xây dựng, khám phá và thử nghiệm ý tưởng không giới hạn.\r\n- Tối ưu thao tác tay cầm: Điều khiển mượt mà với nút bấm chuẩn của Nintendo Switch."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
