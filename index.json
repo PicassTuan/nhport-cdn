@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T04:42:39Z",
+  "updated_at": "2026-12-27T04:44:44Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3175,7 +3175,7 @@
       "game_id": "legobatman3-nx",
       "name": "LEGO Batman 3: Beyond Gotham (Xbox 360)",
       "version": "0.1.0",
-      "updated_at": "2026-12-27T04:42:28Z",
+      "updated_at": "2026-12-27T04:44:44Z",
       "zip_size": 7169985441,
       "uncompressed_size": 7548873785,
       "chunk_count": 2,
@@ -3184,16 +3184,16 @@
       "folder_id": "15ZB_iXJlCD9RCrKVVbF8fG0tFkqtbxwm",
       "launch_nro": "switch/legobatman3-nx/legobatman3-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: LEGO Batman 3: Beyond Gotham\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Hành động phiêu lưu, Giải đố, Siêu anh hùng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nBatman hợp lực cùng các siêu anh hùng thuộc Justice League để lao vào không gian, ngăn chặn ác nhân Brainiac dùng sức mạnh của các nhẫn Đèn Lồng (Lantern Rings) nhằm thu nhỏ các thế giới và phá hủy Trái Đất. Từ Watchtower trên quỹ đạo đến các hành tinh Lantern kỳ ảo, bạn sẽ trải nghiệm hành trình giải đố vui nhộn đặc trưng của dòng game LEGO.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Dàn nhân vật khổng lồ: Mở khóa hơn 150 nhân vật DC quen thuộc gồm Batman, Superman, Wonder Woman, Flash, Green Lantern và cả các phản diện đình đám.\r\n- Hệ thống bộ giáp đa năng: Hoán đổi nhanh các bộ giáp có kỹ năng riêng để giải đố, phá chướng ngại và hạ gục kẻ địch.\r\n- Phiêu lưu xuyên thiên hà: Khám phá Watchtower, Batcave, Hall of Justice và hàng loạt hành tinh Lantern đầy màu sắc.\r\n- Hài hước & giải trí nhẹ nhàng: Kết hợp hành động mượt mà, câu đố trực quan và chế độ phối hợp 2 người đầy vui nhộn.",
-      "icon_sha256": "ea4a27d0d22e16564321f076a42cd6399b62180faf0bb34e3e5d62a839e03b23"
+      "icon_sha256": "4721b5d83139b6687462b3e6b5b024073cecb937ec13c0fe70cb635c9d6b4d74"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "c45fa22be4d67f29a8c2f91052e52b43bb0c07abf96e08efae52b3f1bcfeaa8a",
-    "size": 3801119,
-    "updated_at": "2026-12-27T04:42:34Z",
-    "cdn_path": "icons/icons_c45fa22b.zip"
+    "sha256": "2a0388a4636d41f5bc3af5af85cc099f594a6f6421009623c363a24f2d9e6a4c",
+    "size": 3823508,
+    "updated_at": "2026-12-27T04:44:39Z",
+    "cdn_path": "icons/icons_2a0388a4.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
