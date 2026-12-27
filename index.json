@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:37:09Z",
+  "updated_at": "2026-12-27T12:42:50Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3218,15 +3218,30 @@
       "launch_nro": "switch/pgst/ShotTrick_NX.nro",
       "description": "===========================================================\r\nTÊN GAME: Pukey Goddess Shot Trick\r\nNĂM PHÁT HÀNH: 2024\r\nTHỂ LOẠI: Hành động, Giải đố, Arcade\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nPukey Goddess Shot Trick mang đến trải nghiệm arcade nhịp độ nhanh với phong cách đồ họa và âm thanh vui nhộn. Người chơi cần căn góc chuẩn xác, tận dụng chuỗi thao tác khéo léo và phản xạ nhanh nhạy để chinh phục từng màn chơi đầy thử thách.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi arcade dễ nắm bắt: Điều khiển trực quan, nhịp độ gọn gàng phù hợp để giải trí nhanh trên Nintendo Switch.\r\n- Đòi hỏi canh góc & phản xạ: Kết hợp tư duy chọn đường bắn hợp lý và xử lý tình huống linh hoạt để đạt điểm cao.\r\n- Dung lượng gọn nhẹ: Tối ưu tải nhanh, cài đặt gọn trong một gói duy nhất với đầy đủ tài nguyên hình ảnh và âm thanh.\r\n- Phù hợp chơi giải trí ngắn: Mỗi màn chơi diễn ra súc tích, dễ chơi lại để phá kỷ lục cá nhân.",
       "icon_sha256": "4ce20719cfacb86fea25d0be3eae92945064a938b9ad59ae51af28962406d081"
+    },
+    {
+      "game_id": "cars2-nx",
+      "name": "Cars 2: The Video Game (Xbox 360)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-27T12:42:39Z",
+      "zip_size": 3152691705,
+      "uncompressed_size": 3243747861,
+      "chunk_count": 1,
+      "manifest_file_id": "1LsMmAMo6lfhclYs7VmBmOkuBf72m8lZR",
+      "manifest_sha256": "bfad8bbd218fd723ed05a439d21c00256bdaf73b2697f741e0aee72bc7a5d58d",
+      "folder_id": "1xbWbPZGWdZ3bGrxMGgW9Aa8mfciIiU7s",
+      "launch_nro": "switch/cars2-nx/cars2-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Cars 2: The Video Game\r\nNĂM PHÁT HÀNH: 2011\r\nTHỂ LOẠI: Đua xe, Hành động, Gia đình\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLấy cảm hứng từ bộ phim hoạt hình Cars 2 của Disney/Pixar, trò chơi đưa bạn gia nhập học viện điệp viên C.H.R.O.M.E. cùng Lightning McQueen, Mater và dàn xe quen thuộc. Bạn sẽ tham gia các cuộc đua tốc độ cao vòng quanh thế giới, đồng thời thực hiện những màn nhào lộn, bứt tốc và sử dụng vũ khí gián điệp đầy kịch tính.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Dàn nhân vật quen thuộc: Lựa chọn hơn 20 nhân vật từ vũ trụ Cars gồm Lightning McQueen, Mater, Finn McMissile và Holley Shiftwell.\r\n- Kỹ thuật lái phong phú: Biểu diễn drift, lái 2 bánh, chạy lùi, nhảy bật và tích năng lượng Turbo để vượt mặt đối thủ.\r\n- Nhiều chế độ chơi hấp dẫn: Trải nghiệm đua thường, đấu trường Battle Race dùng vũ khí, tấn công thời gian và nhiệm vụ sinh tồn.\r\n- Đấu trường quốc tế sống động: Chu du qua các đường đua lấy cảm hứng từ Tokyo, London, Ý cùng nhiều địa danh nổi tiếng.",
+      "icon_sha256": "410e8a1f7c9f037da98d309cc10336fe269f27b3e0375e1b3eaa96614cc34205"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "f03c1c0215e04bafc9df30cd9b2edec7e28785699b4488aaef846a8976817d4d",
-    "size": 3882935,
-    "updated_at": "2026-12-27T12:37:04Z",
-    "cdn_path": "icons/icons_f03c1c02.zip"
+    "sha256": "78937a93c7054ae85da7a6ba18664cc026351737c49cbb10b651e0723e49d08f",
+    "size": 3923888,
+    "updated_at": "2026-12-27T12:42:45Z",
+    "cdn_path": "icons/icons_78937a93.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
