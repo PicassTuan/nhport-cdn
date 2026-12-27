@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T14:34:49Z",
+  "updated_at": "2026-12-27T15:28:31Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3248,6 +3248,20 @@
       "launch_nro": "switch/mgsgz-nx/mgsgz-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Metal Gear Solid V: Ground Zeroes\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Hành động lén lút, Chiến thuật, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nĐóng vai huyền thoại Big Boss (Snake) xâm nhập căn cứ quân sự Camp Omega được canh phòng nghiêm ngặt tại Cuba để giải cứu Paz và Chico. Là phần mở đầu cho Metal Gear Solid V: The Phantom Pain, Ground Zeroes giới thiệu lối chơi lén lút tự do trong môi trường mở với đồ họa Fox Engine ấn tượng và hệ thống thời tiết/ánh sáng chân thực.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hành động lén lút tự do: Tự chọn đường xâm nhập, ẩn nấp trong bóng tối, lợi dụng góc khuất và đánh lạc hướng lính gác theo phong cách riêng.\r\n- Cơ chế Reflex Mode kịch tính: Làm chậm thời gian trong tích tắc khi bị phát hiện để kịp thời hạ gục kẻ địch trước khi báo động vang lên.\r\n- Điều khiển phương tiện & khí tài: Lái xe jeep, thiết giáp và sử dụng ống nhòm đánh dấu mục tiêu chiến thuật toàn căn cứ.\r\n- Giá trị chơi lại cao: Kèm nhiều nhiệm vụ phụ (Side Ops), thử thách ẩn và chế độ độ khó Hard để chinh phục hạng S.",
       "icon_sha256": "ea453c3ac4093829a9210418a7b3c94b8055191c0e0095c1a3186577aee2e725"
+    },
+    {
+      "game_id": "eternum-nsp-nx",
+      "name": "Eternum (PC) [VH]",
+      "version": "1.0.0",
+      "updated_at": "2026-12-27T15:28:31Z",
+      "zip_size": 13376061477,
+      "uncompressed_size": 13376060671,
+      "chunk_count": 4,
+      "manifest_file_id": "1NQgMdSwEhKIqAs4dL8-9gw0-LXI1VK25",
+      "manifest_sha256": "139dd06ba991eb4eafd7a1c5934dedceec4c189bd86d5e6a43ea0733b9a6e95f",
+      "folder_id": "1z33JhAIE7DjG-2OtfBuhWM4nxK8a0rJ-",
+      "launch_nro": "switch/eternum-nsp-nx/install/ETERNUM (PC) [VH].nsp",
+      "description": "===========================================================\r\nTÊN GAME: Eternum\r\nNĂM PHÁT HÀNH: 2022\r\nTHỂ LOẠI: Visual Novel, Phiêu lưu, Khoa học viễn tưởng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nEternum đưa bạn theo chân một chàng sinh viên chuyển đến thành phố Kredon để học tập và khám phá thế giới thực tế ảo siêu thực mang tên Eternum. Nơi đây kết nối hàng triệu người chơi qua các vùng đất giả tưởng sống động, nhưng ẩn sau vẻ ngoài hoàn hảo lại là những bí mật và âm mưu chưa từng được hé lộ. Phiên bản này đã được Việt hóa đầy đủ giúp bạn theo dõi trọn vẹn cốt truyện và hội thoại.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đã Việt hóa hoàn chỉnh: Nội dung hội thoại và lựa chọn được chuyển ngữ tiếng Việt mượt mà, dễ nắm bắt cốt truyện.\r\n- Hình ảnh sắc nét, đầu tư kỹ: Phong cách đồ họa hiện đại với nhiều phân cảnh giàu cảm xúc và góc quay điện ảnh.\r\n- Cốt truyện đa nhánh hấp dẫn: Mỗi lựa chọn trong đối thoại và hành động đều ảnh hưởng đến mối quan hệ cùng hướng đi của nhân vật.\r\n- Cài đặt trực tiếp 1 bước: Gói game dạng .nsp duy nhất, hỗ trợ tải và cài thẳng vào máy cực kỳ tiện lợi."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
