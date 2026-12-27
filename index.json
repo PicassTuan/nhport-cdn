@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:57:28Z",
+  "updated_at": "2026-12-27T13:30:26Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3238,7 +3238,7 @@
       "game_id": "mgsgz-nx",
       "name": "Metal Gear Solid V: Ground Zeroes (Xbox 360)",
       "version": "0.1.0",
-      "updated_at": "2026-12-27T12:57:17Z",
+      "updated_at": "2026-12-27T13:30:26Z",
       "zip_size": 1604871361,
       "uncompressed_size": 1771231389,
       "chunk_count": 1,
@@ -3247,16 +3247,16 @@
       "folder_id": "1TcOwgm01uKtGJaLhDj6scbFNVrTD70ur",
       "launch_nro": "switch/mgsgz-nx/mgsgz-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Metal Gear Solid V: Ground Zeroes\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Hành động lén lút, Chiến thuật, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nĐóng vai huyền thoại Big Boss (Snake) xâm nhập căn cứ quân sự Camp Omega được canh phòng nghiêm ngặt tại Cuba để giải cứu Paz và Chico. Là phần mở đầu cho Metal Gear Solid V: The Phantom Pain, Ground Zeroes giới thiệu lối chơi lén lút tự do trong môi trường mở với đồ họa Fox Engine ấn tượng và hệ thống thời tiết/ánh sáng chân thực.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hành động lén lút tự do: Tự chọn đường xâm nhập, ẩn nấp trong bóng tối, lợi dụng góc khuất và đánh lạc hướng lính gác theo phong cách riêng.\r\n- Cơ chế Reflex Mode kịch tính: Làm chậm thời gian trong tích tắc khi bị phát hiện để kịp thời hạ gục kẻ địch trước khi báo động vang lên.\r\n- Điều khiển phương tiện & khí tài: Lái xe jeep, thiết giáp và sử dụng ống nhòm đánh dấu mục tiêu chiến thuật toàn căn cứ.\r\n- Giá trị chơi lại cao: Kèm nhiều nhiệm vụ phụ (Side Ops), thử thách ẩn và chế độ độ khó Hard để chinh phục hạng S.",
-      "icon_sha256": "cec0c6fe1576c08703c9e7468c38540fb6e2784b5c75702b01ec020a5f58ef56"
+      "icon_sha256": "ea453c3ac4093829a9210418a7b3c94b8055191c0e0095c1a3186577aee2e725"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "06f7167364bed1d2932cf0d3ecb8a72ae651044d14ab521e1f2b758cd94217e7",
-    "size": 3944562,
-    "updated_at": "2026-12-27T12:57:23Z",
-    "cdn_path": "icons/icons_06f71673.zip"
+    "sha256": "987aeba3ca20684e774e5c9e68e31efb633fb4935e973bad18f274c28f00d947",
+    "size": 3965059,
+    "updated_at": "2026-12-27T13:30:22Z",
+    "cdn_path": "icons/icons_987aeba3.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
