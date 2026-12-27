@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T15:47:24Z",
+  "updated_at": "2026-12-27T15:55:42Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3266,15 +3266,45 @@
       "prev_base_folders": [
         "1gfDTuYJipvFEC2pEsYU5G1J7rPsxra2K"
       ]
+    },
+    {
+      "game_id": "the3rdbirthdaynx-nx",
+      "name": "The 3rd Birthday (PSP)",
+      "version": "2.0.1-174",
+      "updated_at": "2026-12-27T15:54:48Z",
+      "zip_size": 1278802266,
+      "uncompressed_size": 1517297530,
+      "chunk_count": 1,
+      "manifest_file_id": "1rZw-BV9BaSgBgTjviaFG_meiq_ibv5Kh",
+      "manifest_sha256": "a9331de087ad65585d616149a2e183baf7da6cf8d004232e47a1b04e94d9d3b8",
+      "folder_id": "18vCbT5SsyUAu0ayThgxKDIek7lwJnDbP",
+      "launch_nro": "switch/The3rdBirthdayNX/The3rdBirthdayNX.nro",
+      "description": "===========================================================\r\nTÊN GAME: The 3rd Birthday\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Bắn súng góc nhìn thứ ba, Nhập vai hành động, Kinh dị\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLấy bối cảnh New York bị sinh vật kỳ dị Twisted tàn phá, The 3rd Birthday đưa bạn đồng hành cùng Aya Brea quay ngược thời gian bằng hệ thống Overdive để ngăn chặn thảm họa diệt vong. Trò chơi kết hợp nhịp bắn súng chiến thuật căng thẳng, yếu tố nhập vai nâng cấp vũ khí/DNA và cốt truyện bí ẩn đầy kịch tính của dòng Parasite Eve.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cơ chế Overdive độc đáo: Nhập xác linh hoạt vào đồng minh trên chiến trường để đổi vị trí chiến thuật, cứu viện và hạ gục trùm.\r\n- Bắn súng kết hợp RPG: Tự do nâng cấp vũ khí, phối hợp kỹ năng Over Energy (OE) để tăng cường sức mạnh cho Aya.\r\n- Bầu không khí hành động kịch tính: Những pha đấu trùm quy mô lớn cùng hiệu ứng ánh sáng và âm thanh đầy áp lực.\r\n- Chơi mượt trên Switch: Đóng gói gọn nhẹ kèm file cấu hình tối ưu sẵn cho PPSSPP.",
+      "icon_sha256": "450aceb75af9f29e606d8a23f830203d15d6192a62b0641900f0c1298b7a752c"
+    },
+    {
+      "game_id": "callofcthulhu-nx",
+      "name": "Call of Cthulhu: Dark Corners of the Earth (Xbox)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-27T15:55:33Z",
+      "zip_size": 1797951973,
+      "uncompressed_size": 2554980161,
+      "chunk_count": 1,
+      "manifest_file_id": "1BkyeW7i8RlDin-4Hw6MTFlSbbdaUVKX2",
+      "manifest_sha256": "d97c311c8002bfde2b3230946d2f8f11890b76aa2fd7ac390513ee31f9b96e5b",
+      "folder_id": "1scjIEKTrH0xy0nFu_FOlhTxLT65zewPC",
+      "launch_nro": "switch/callofcthulhu/callofcthulhu.nro",
+      "description": "===========================================================\r\nTÊN GAME: Call of Cthulhu: Dark Corners of the Earth\r\nNĂM PHÁT HÀNH: 2005\r\nTHỂ LOẠI: Kinh dị sinh tồn, Hành động góc nhìn thứ nhất, Điều tra\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nVào vai thám tử tư Jack Walters đặt chân đến thị trấn ven biển u ám Innsmouth để điều tra vụ mất tích bí ẩn. Lấy cảm hứng trực tiếp từ tiểu thuyết của H.P. Lovecraft, Call of Cthulhu: Dark Corners of the Earth nhanh chóng biến cuộc điều tra thành cơn ác mộng sinh tồn nghẹt thở giữa các giáo phái điên loạn và những thế lực cổ xưa vượt ngoài hiểu biết của con người.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hệ thống Sanity (Tinh thần) độc đáo: Chứng kiến cảnh rùng rợn khiến Jack hoảng loạn, ảo giác và run tay khi ngắm bắn.\r\n- Không khí kinh dị Lovecraftian đậm đặc: Nhịp độ chuyển dần từ điều tra lén lút sang rượt đuổi và sinh tồn đầy ám ảnh.\r\n- Cơ chế thương tích thực tế: Xử lý vết thương, gãy xương và chảy máu trực tiếp bằng băng gạc hay nẹp chuyên dụng thay vì thanh máu thông thường.\r\n- Giải đố & ẩn nấp căng thẳng: Đòi hỏi quan sát kỹ môi trường và sử dụng ánh sáng, chướng ngại vật để thoát thân.",
+      "icon_sha256": "0064e5957942eac7782172fd40bbfa0d49e105de2b0ee1d96df96af8bd7a791c"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "2eb641923f01b09d90b1422ce5c3348563e6eb1349b319dc14281f974208fffa",
-    "size": 4041968,
-    "updated_at": "2026-12-27T15:47:20Z",
-    "cdn_path": "icons/icons_2eb64192.zip"
+    "sha256": "df42d38b8fcf8572df3a58e83cad234e90eed45672cc3af069c0fbf02d7ace0f",
+    "size": 4092399,
+    "updated_at": "2026-12-27T15:55:39Z",
+    "cdn_path": "icons/icons_df42d38b.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
