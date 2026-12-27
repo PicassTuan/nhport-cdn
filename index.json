@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T18:46:52Z",
+  "updated_at": "2026-12-27T18:50:07Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3380,15 +3380,30 @@
       "launch_nro": "switch/fc4-nx/fc4.nro",
       "description": "===========================================================\r\nTÊN GAME: Far Cry 4\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Thế giới mở, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nĐặt chân đến vùng đất Kyrat hoang dã nằm ẩn mình giữa dãy Himalaya hùng vĩ, bạn vào vai Ajay Ghale trở về quê hương để thực hiện di nguyện của mẹ. Ngay lập tức bị cuốn vào cuộc nội chiến khốc liệt chống lại tên độc tài tàn bạo Pagan Min, bạn phải tự do khám phá thế giới mở rộng lớn, chiếm cứ điểm và sử dụng kho vũ khí đa dạng để sinh tồn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở Kyrat tuyệt đẹp: Tự do di chuyển qua rừng núi, thung lũng, tuyết trắng bằng xe địa hình, dù lượn hay cả cưỡi voi chiến.\r\n- Hành động tự do đa phong cách: Lựa chọn đột kích trực diện với hỏa lực mạnh hoặc lén lút ám sát bằng cung tên và dao.\r\n- Hệ thống kỹ năng & chế tạo: Săn bắt thú hoang để nâng cấp trang bị, túi đạn và mở khóa nhánh kỹ năng Tiger / Elephant.\r\n- Cốt truyện lựa chọn: Các quyết định trong nhiệm vụ chính ảnh hưởng trực tiếp đến hướng phát triển của cuộc kháng chiến.",
       "icon_sha256": "f70e442d7ad002468315f31c58686fa35b27732243624758f266cdfcc3eecce7"
+    },
+    {
+      "game_id": "bao-nx",
+      "name": "Batman: Arkham Origins (Xbox 360)",
+      "version": "0.5.0-beta",
+      "updated_at": "2026-12-27T18:49:58Z",
+      "zip_size": 8762949366,
+      "uncompressed_size": 8897618230,
+      "chunk_count": 3,
+      "manifest_file_id": "1U5lfHyDV4qG3zrbNG_DxJdPG2QTs94l2",
+      "manifest_sha256": "f5bb65f7013b286b2349f55f5c93cd77b97a087d2a36a3be10308fb8611ce6a6",
+      "folder_id": "1XkpAax36cLAOkOwWAzOtz03cKUXP7IyV",
+      "launch_nro": "switch/bao-nx/bao-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Batman: Arkham Origins\r\nNĂM PHÁT HÀNH: 2013\r\nTHỂ LOẠI: Hành động phiêu lưu, Siêu anh hùng, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLấy bối cảnh đêm Giáng sinh tuyết phủ tại Gotham nhiều năm trước sự kiện Arkham Asylum, Batman: Arkham Origins kể về thời kỳ đầu khi Hiệp sĩ Bóng đêm còn trẻ và non kinh nghiệm. Khi tên trùm Black Mask treo thưởng khổng lồ để lấy mạng Batman, 8 sát thủ nguy hiểm nhất thế giới cùng đổ về thành phố, buộc anh phải chiến đấu để sống sót và khẳng định huyền thoại.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chiến đấu Freeflow mãn nhãn: Phản đòn, né tránh và kết hợp combo mượt mà kèm loạt tiện ích đặc trưng như Batarang và Remote Claw.\r\n- Chế độ Thám tử (Detective Mode): Tái hiện hiện trường vụ án theo thời gian thực để tìm ra manh mối và hung thủ.\r\n- Thành phố Gotham rộng lớn: Tự do bay lượn qua hai bờ Bắc - Nam Gotham phủ tuyết trong bầu không khí điện ảnh u tối.\r\n- Dàn trùm sát thủ khét tiếng: Đối đầu Deathstroke, Bane, Firefly, Deadshot, Copperhead và sự xuất hiện đầu tiên của Joker.",
+      "icon_sha256": "0d7430caf0eef97d1bc1cd90c2f90ce15fe86ef6f8bd6f0494113f26aa1b1cf3"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "e7d8fac14048426fdf39c188b25e46058ef406655b1b267d712b342ab44b4698",
-    "size": 4201649,
-    "updated_at": "2026-12-27T18:46:47Z",
-    "cdn_path": "icons/icons_e7d8fac1.zip"
+    "sha256": "a390a18bf9cae90c7bfd03a42c7293c26a7c89c346d4fd50465b247b68543f66",
+    "size": 4229408,
+    "updated_at": "2026-12-27T18:50:03Z",
+    "cdn_path": "icons/icons_a390a18b.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
