@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T11:29:30Z",
+  "updated_at": "2026-12-27T12:37:09Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3203,15 +3203,30 @@
       "launch_nro": "Mario Kart World [port].nsp",
       "description": "===========================================================\r\nTÊN GAME: Mario Kart World\r\nNĂM PHÁT HÀNH: 2025\r\nTHỂ LOẠI: Đua xe, Thế giới mở, Tiệc tùng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLần đầu tiên trong lịch sử dòng game, Mario Kart World mở ra một thế giới liên kết rộng lớn, nơi bạn có thể tự do lái xe qua các cung đường nối liền giữa thành phố, sa mạc, rừng núi và bờ biển. Từ các chặng đua Grand Prix sôi động đến chế độ Knockout Tour đầy kịch tính, mọi pha bứt tốc, trượt dài và tung vật phẩm đều ngập tràn năng lượng.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở liên thông: Tự do khám phá và đua xuyên qua hàng loạt khu vực đa dạng nối tiếp nhau không gián đoạn.\r\n- Chế độ Knockout Tour mới: Cuộc đua loại trực tiếp căng thẳng qua nhiều chặng liên tiếp cho đến khi tìm ra nhà vô địch cuối cùng.\r\n- Kỹ thuật lái đa dạng: Bổ sung khả năng trượt thanh chắn (Rail Grind), nhảy bật tường và sử dụng vật phẩm chiến thuật linh hoạt.\r\n- Dàn nhân vật & trang phục phong phú: Lựa chọn hàng chục nhân vật quen thuộc của thế giới Mario cùng nhiều bộ trang phục và phương tiện độc đáo.",
       "icon_sha256": "7bcec310485373f01fe64a918aafdd7daee431f2cb659c34cdd38641fda3927b"
+    },
+    {
+      "game_id": "pukey-goddess-shot-trick-nx",
+      "name": "Pukey Goddess Shot Trick (PC)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-27T12:36:59Z",
+      "zip_size": 446025086,
+      "uncompressed_size": 505055190,
+      "chunk_count": 1,
+      "manifest_file_id": "1Y-mcvMRvawUpiw8MrrLqd23kex9nkKCU",
+      "manifest_sha256": "c4848cb0d1bb7dfe9b8b634efff5b08c24b2e79d9f2fad1273e00f4b87293d81",
+      "folder_id": "1gfDTuYJipvFEC2pEsYU5G1J7rPsxra2K",
+      "launch_nro": "switch/pgst/ShotTrick_NX.nro",
+      "description": "===========================================================\r\nTÊN GAME: Pukey Goddess Shot Trick\r\nNĂM PHÁT HÀNH: 2024\r\nTHỂ LOẠI: Hành động, Giải đố, Arcade\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nPukey Goddess Shot Trick mang đến trải nghiệm arcade nhịp độ nhanh với phong cách đồ họa và âm thanh vui nhộn. Người chơi cần căn góc chuẩn xác, tận dụng chuỗi thao tác khéo léo và phản xạ nhanh nhạy để chinh phục từng màn chơi đầy thử thách.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi arcade dễ nắm bắt: Điều khiển trực quan, nhịp độ gọn gàng phù hợp để giải trí nhanh trên Nintendo Switch.\r\n- Đòi hỏi canh góc & phản xạ: Kết hợp tư duy chọn đường bắn hợp lý và xử lý tình huống linh hoạt để đạt điểm cao.\r\n- Dung lượng gọn nhẹ: Tối ưu tải nhanh, cài đặt gọn trong một gói duy nhất với đầy đủ tài nguyên hình ảnh và âm thanh.\r\n- Phù hợp chơi giải trí ngắn: Mỗi màn chơi diễn ra súc tích, dễ chơi lại để phá kỷ lục cá nhân.",
+      "icon_sha256": "4ce20719cfacb86fea25d0be3eae92945064a938b9ad59ae51af28962406d081"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "8a620645e4cc0f92717f18f58e5b65b677d383d6204ea5f47c774413afc9d7d2",
-    "size": 3846948,
-    "updated_at": "2026-12-27T11:04:44Z",
-    "cdn_path": "icons/icons_8a620645.zip"
+    "sha256": "f03c1c0215e04bafc9df30cd9b2edec7e28785699b4488aaef846a8976817d4d",
+    "size": 3882935,
+    "updated_at": "2026-12-27T12:37:04Z",
+    "cdn_path": "icons/icons_f03c1c02.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
