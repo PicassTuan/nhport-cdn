@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T15:55:42Z",
+  "updated_at": "2026-12-27T16:02:57Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3296,6 +3296,20 @@
       "launch_nro": "switch/callofcthulhu/callofcthulhu.nro",
       "description": "===========================================================\r\nTÊN GAME: Call of Cthulhu: Dark Corners of the Earth\r\nNĂM PHÁT HÀNH: 2005\r\nTHỂ LOẠI: Kinh dị sinh tồn, Hành động góc nhìn thứ nhất, Điều tra\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nVào vai thám tử tư Jack Walters đặt chân đến thị trấn ven biển u ám Innsmouth để điều tra vụ mất tích bí ẩn. Lấy cảm hứng trực tiếp từ tiểu thuyết của H.P. Lovecraft, Call of Cthulhu: Dark Corners of the Earth nhanh chóng biến cuộc điều tra thành cơn ác mộng sinh tồn nghẹt thở giữa các giáo phái điên loạn và những thế lực cổ xưa vượt ngoài hiểu biết của con người.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hệ thống Sanity (Tinh thần) độc đáo: Chứng kiến cảnh rùng rợn khiến Jack hoảng loạn, ảo giác và run tay khi ngắm bắn.\r\n- Không khí kinh dị Lovecraftian đậm đặc: Nhịp độ chuyển dần từ điều tra lén lút sang rượt đuổi và sinh tồn đầy ám ảnh.\r\n- Cơ chế thương tích thực tế: Xử lý vết thương, gãy xương và chảy máu trực tiếp bằng băng gạc hay nẹp chuyên dụng thay vì thanh máu thông thường.\r\n- Giải đố & ẩn nấp căng thẳng: Đòi hỏi quan sát kỹ môi trường và sử dụng ánh sáng, chướng ngại vật để thoát thân.",
       "icon_sha256": "0064e5957942eac7782172fd40bbfa0d49e105de2b0ee1d96df96af8bd7a791c"
+    },
+    {
+      "game_id": "sumertime-saga-vh-nx",
+      "name": "Summertime Saga (PC) [VH]",
+      "version": "1.0.0",
+      "updated_at": "2026-12-27T16:02:57Z",
+      "zip_size": 2630448331,
+      "uncompressed_size": 2630447607,
+      "chunk_count": 1,
+      "manifest_file_id": "1y6_9BaRRS2RRXrmhMqGcGe1ESU3QA82u",
+      "manifest_sha256": "9c00c707841c1b773671741ab1486c6ca69c52bef46e600e9a1c6527286ee8db",
+      "folder_id": "1301nJuhBZEYMiMwmHK-G0Ow6C94MfYg2",
+      "launch_nro": "switch/sumertime-saga-vh-nx/install/05401e7429126000.nsp",
+      "description": "===========================================================\r\nTÊN GAME: Summertime Saga\r\nNĂM PHÁT HÀNH: 2016\r\nTHỂ LOẠI: Visual Novel, Mô phỏng đời sống, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSummertime Saga kể về một chàng trai trẻ vừa tốt nghiệp trung học và bước vào mùa hè đầy biến động tại thị trấn nhỏ. Vừa tìm cách trang trải nợ nần sau biến cố gia đình, bạn vừa khám phá cuộc sống xung quanh, làm việc kiếm tiền và xây dựng mối quan hệ với dàn nhân vật đa dạng trong thị trấn. Phiên bản này đã được Việt hóa giúp dễ theo dõi toàn bộ câu chuyện.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đã Việt hóa tiếng Việt: Hội thoại và giao diện được chuyển ngữ mượt mà, dễ nắm bắt cốt truyện và nhiệm vụ.\r\n- Phong cách vẽ tay 2D sinh động: Biểu cảm nhân vật rõ nét, nhiều bối cảnh và khung cảnh đa dạng trong thị trấn.\r\n- Tự do quản lý thời gian: Phân chia lịch trình mỗi ngày giữa học tập, làm thêm, luyện tập và gặp gỡ các nhân vật.\r\n- Cài đặt trực tiếp 1 bước: Đóng gói dạng file .nsp duy nhất, tải và cài thẳng vào Switch cực kỳ nhanh gọn."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
