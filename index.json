@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:44:20Z",
+  "updated_at": "2026-12-27T12:44:38Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3221,9 +3221,9 @@
     },
     {
       "game_id": "cars2-nx",
-      "name": "Cars 2: The Video Game (Xbox 360)",
+      "name": "Cars 2 (Xbox 360)",
       "version": "0.1.0",
-      "updated_at": "2026-12-27T12:44:20Z",
+      "updated_at": "2026-12-27T12:44:38Z",
       "zip_size": 3152691705,
       "uncompressed_size": 3243747861,
       "chunk_count": 1,
