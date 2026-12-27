@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T17:10:51Z",
+  "updated_at": "2026-12-27T17:18:34Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3326,15 +3326,30 @@
       "launch_nro": "switch/agent17-nx/install/056208af68cee000.nsp",
       "description": "===========================================================\r\nTÊN GAME: Agent 17\r\nNĂM PHÁT HÀNH: 2021\r\nTHỂ LOẠI: Visual Novel, Phiêu lưu, Mô phỏng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTình cờ nhặt được một chiếc điện thoại kỳ lạ kết nối trực tiếp với mật vụ bí ẩn mang mật danh Agent 17, cuộc sống thường ngày của nhân vật chính bỗng chốc rẽ sang một hướng hoàn toàn khác. Trò chơi kết hợp yếu tố cốt truyện giàu kịch tính, hoàn thành nhiệm vụ hàng ngày và hệ thống tương tác nhân vật phong phú.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cốt truyện kịch tính & hài hước: Đan xen giữa đời sống học đường và các nhiệm vụ bí mật do Agent 17 giao phó.\r\n- Đồ họa 3D/2D sắc nét: Tạo hình nhân vật đầu tư kỹ lưỡng với nhiều phân cảnh tương tác và biểu cảm đa dạng.\r\n- Hệ thống nhiệm vụ & vật phẩm: Tự do di chuyển, mua sắm, nâng cấp chỉ số và mở khóa thêm nhiều tuyến truyện mới.\r\n- Cài đặt trực tiếp 1 bước: Đóng gói dạng file .nsp duy nhất, tải và cài thẳng vào Switch tiện lợi.",
       "icon_sha256": "9cc30025088a1fe6ae3813f16d63995930a828f6bea7b8d2ff4d1268a8d5557f"
+    },
+    {
+      "game_id": "tlou-nx",
+      "name": "The Last of Us Remastered (PS4)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-27T17:18:22Z",
+      "zip_size": 26042367625,
+      "uncompressed_size": 27598131414,
+      "chunk_count": 7,
+      "manifest_file_id": "1M6BOLLmqjkBGjm96palgMD6mt44vtCjY",
+      "manifest_sha256": "0f00b46df2046783c1a65f1093e1e3ef21498f8bd033b51808d8242e6cc718b7",
+      "folder_id": "1nHoujLZbRrA31iCGBB3Jn7mg1QI4zwae",
+      "launch_nro": "switch/tlou-nx/tlou-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: The Last of Us Remastered\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Hành động phiêu lưu, Sinh tồn, Cốt truyện\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nHai mươi năm sau khi đại dịch nấm ký sinh Cordyceps tàn phá nền văn minh nhân loại, Joel — một tay buôn lậu chai sạn — được giao nhiệm vụ hộ tống cô bé 14 tuổi Ellie băng qua nước Mỹ hoang tàn. Trên hành trình sinh tồn đầy hiểm nguy trước cả lũ nhiễm bệnh lẫn những kẻ cướp tàn nhẫn, tình cảm giữa hai con người xa lạ dần nảy nở và trở thành kiệt tác cảm xúc khó quên.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cốt truyện & diễn xuất đỉnh cao: Câu chuyện sinh tồn nhân văn, sâu lắng với những phân cảnh điện ảnh giàu cảm xúc.\r\n- Hành động lén lút & sinh tồn căng thẳng: Tận dụng môi trường, chế tạo vật phẩm từ nguyên liệu nhặt được và tính toán từng viên đạn.\r\n- Kẻ địch thông minh & đa dạng: Đối đầu với người thường nguy hiểm lẫn các dạng nhiễm bệnh như Runner, Clicker và Bloater.\r\n- Quy mô lớn được đóng gói chuẩn Switch: Tối ưu tải theo từng phân đoạn, giữ trọn chất lượng hình ảnh và âm thanh gốc.",
+      "icon_sha256": "18dfbd5a6e921c09860ed05b54b9fefe5b4a6aeda891182fa0355516a14e7f41"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "eb1b8e8a2c1f90607d31e7e3f1c1ca0e51f083dcbe4e00ed34a207e56a3b0091",
-    "size": 4180739,
-    "updated_at": "2026-12-27T17:10:29Z",
-    "cdn_path": "icons/icons_eb1b8e8a.zip"
+    "sha256": "c70f5827a15fd288ee1f0642723cd8a42595b2cab23974eafffcee6c14566bf0",
+    "size": 4190644,
+    "updated_at": "2026-12-27T17:18:28Z",
+    "cdn_path": "icons/icons_c70f5827.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
