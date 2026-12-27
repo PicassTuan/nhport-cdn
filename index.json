@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:44:38Z",
+  "updated_at": "2026-12-27T12:57:28Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3233,15 +3233,30 @@
       "launch_nro": "switch/cars2-nx/cars2-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Cars 2: The Video Game\r\nNĂM PHÁT HÀNH: 2011\r\nTHỂ LOẠI: Đua xe, Hành động, Gia đình\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLấy cảm hứng từ bộ phim hoạt hình Cars 2 của Disney/Pixar, trò chơi đưa bạn gia nhập học viện điệp viên C.H.R.O.M.E. cùng Lightning McQueen, Mater và dàn xe quen thuộc. Bạn sẽ tham gia các cuộc đua tốc độ cao vòng quanh thế giới, đồng thời thực hiện những màn nhào lộn, bứt tốc và sử dụng vũ khí gián điệp đầy kịch tính.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Dàn nhân vật quen thuộc: Lựa chọn hơn 20 nhân vật từ vũ trụ Cars gồm Lightning McQueen, Mater, Finn McMissile và Holley Shiftwell.\r\n- Kỹ thuật lái phong phú: Biểu diễn drift, lái 2 bánh, chạy lùi, nhảy bật và tích năng lượng Turbo để vượt mặt đối thủ.\r\n- Nhiều chế độ chơi hấp dẫn: Trải nghiệm đua thường, đấu trường Battle Race dùng vũ khí, tấn công thời gian và nhiệm vụ sinh tồn.\r\n- Đấu trường quốc tế sống động: Chu du qua các đường đua lấy cảm hứng từ Tokyo, London, Ý cùng nhiều địa danh nổi tiếng.",
       "icon_sha256": "5370d38e00aacc822e49826f82cbfc84dc48268252f9816c89ad9fd796cecd92"
+    },
+    {
+      "game_id": "mgsgz-nx",
+      "name": "Metal Gear Solid V: Ground Zeroes (Xbox 360)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-27T12:57:17Z",
+      "zip_size": 1604871361,
+      "uncompressed_size": 1771231389,
+      "chunk_count": 1,
+      "manifest_file_id": "116NFDT7XD5xicPPTdxiiAdvLxRsA_KAE",
+      "manifest_sha256": "e7064e3289e8ab223c67144fe925d213427ff2791561ba364c137af88cac7596",
+      "folder_id": "1TcOwgm01uKtGJaLhDj6scbFNVrTD70ur",
+      "launch_nro": "switch/mgsgz-nx/mgsgz-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Metal Gear Solid V: Ground Zeroes\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Hành động lén lút, Chiến thuật, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nĐóng vai huyền thoại Big Boss (Snake) xâm nhập căn cứ quân sự Camp Omega được canh phòng nghiêm ngặt tại Cuba để giải cứu Paz và Chico. Là phần mở đầu cho Metal Gear Solid V: The Phantom Pain, Ground Zeroes giới thiệu lối chơi lén lút tự do trong môi trường mở với đồ họa Fox Engine ấn tượng và hệ thống thời tiết/ánh sáng chân thực.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hành động lén lút tự do: Tự chọn đường xâm nhập, ẩn nấp trong bóng tối, lợi dụng góc khuất và đánh lạc hướng lính gác theo phong cách riêng.\r\n- Cơ chế Reflex Mode kịch tính: Làm chậm thời gian trong tích tắc khi bị phát hiện để kịp thời hạ gục kẻ địch trước khi báo động vang lên.\r\n- Điều khiển phương tiện & khí tài: Lái xe jeep, thiết giáp và sử dụng ống nhòm đánh dấu mục tiêu chiến thuật toàn căn cứ.\r\n- Giá trị chơi lại cao: Kèm nhiều nhiệm vụ phụ (Side Ops), thử thách ẩn và chế độ độ khó Hard để chinh phục hạng S.",
+      "icon_sha256": "cec0c6fe1576c08703c9e7468c38540fb6e2784b5c75702b01ec020a5f58ef56"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "b13253949269c1cd8e6a33dd76e7261da7754e92b9efcb59de11141dbc501999",
-    "size": 3931496,
-    "updated_at": "2026-12-27T12:44:15Z",
-    "cdn_path": "icons/icons_b1325394.zip"
+    "sha256": "06f7167364bed1d2932cf0d3ecb8a72ae651044d14ab521e1f2b758cd94217e7",
+    "size": 3944562,
+    "updated_at": "2026-12-27T12:57:23Z",
+    "cdn_path": "icons/icons_06f71673.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
