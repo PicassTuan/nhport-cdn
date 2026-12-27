@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T17:10:33Z",
+  "updated_at": "2026-12-27T17:10:51Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3314,9 +3314,9 @@
     },
     {
       "game_id": "agent17-nx",
-      "name": "Agent 17 (PC)",
+      "name": "Agent 17 (PC) [VH]",
       "version": "1.0.0",
-      "updated_at": "2026-12-27T17:10:33Z",
+      "updated_at": "2026-12-27T17:10:51Z",
       "zip_size": 4081855735,
       "uncompressed_size": 4081855071,
       "chunk_count": 2,
