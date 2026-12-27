@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:42:50Z",
+  "updated_at": "2026-12-27T12:44:20Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3223,7 +3223,7 @@
       "game_id": "cars2-nx",
       "name": "Cars 2: The Video Game (Xbox 360)",
       "version": "0.1.0",
-      "updated_at": "2026-12-27T12:42:39Z",
+      "updated_at": "2026-12-27T12:44:20Z",
       "zip_size": 3152691705,
       "uncompressed_size": 3243747861,
       "chunk_count": 1,
@@ -3232,16 +3232,16 @@
       "folder_id": "1xbWbPZGWdZ3bGrxMGgW9Aa8mfciIiU7s",
       "launch_nro": "switch/cars2-nx/cars2-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Cars 2: The Video Game\r\nNĂM PHÁT HÀNH: 2011\r\nTHỂ LOẠI: Đua xe, Hành động, Gia đình\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLấy cảm hứng từ bộ phim hoạt hình Cars 2 của Disney/Pixar, trò chơi đưa bạn gia nhập học viện điệp viên C.H.R.O.M.E. cùng Lightning McQueen, Mater và dàn xe quen thuộc. Bạn sẽ tham gia các cuộc đua tốc độ cao vòng quanh thế giới, đồng thời thực hiện những màn nhào lộn, bứt tốc và sử dụng vũ khí gián điệp đầy kịch tính.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Dàn nhân vật quen thuộc: Lựa chọn hơn 20 nhân vật từ vũ trụ Cars gồm Lightning McQueen, Mater, Finn McMissile và Holley Shiftwell.\r\n- Kỹ thuật lái phong phú: Biểu diễn drift, lái 2 bánh, chạy lùi, nhảy bật và tích năng lượng Turbo để vượt mặt đối thủ.\r\n- Nhiều chế độ chơi hấp dẫn: Trải nghiệm đua thường, đấu trường Battle Race dùng vũ khí, tấn công thời gian và nhiệm vụ sinh tồn.\r\n- Đấu trường quốc tế sống động: Chu du qua các đường đua lấy cảm hứng từ Tokyo, London, Ý cùng nhiều địa danh nổi tiếng.",
-      "icon_sha256": "410e8a1f7c9f037da98d309cc10336fe269f27b3e0375e1b3eaa96614cc34205"
+      "icon_sha256": "5370d38e00aacc822e49826f82cbfc84dc48268252f9816c89ad9fd796cecd92"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "78937a93c7054ae85da7a6ba18664cc026351737c49cbb10b651e0723e49d08f",
-    "size": 3923888,
-    "updated_at": "2026-12-27T12:42:45Z",
-    "cdn_path": "icons/icons_78937a93.zip"
+    "sha256": "b13253949269c1cd8e6a33dd76e7261da7754e92b9efcb59de11141dbc501999",
+    "size": 3931496,
+    "updated_at": "2026-12-27T12:44:15Z",
+    "cdn_path": "icons/icons_b1325394.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
