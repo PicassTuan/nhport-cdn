@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T15:28:31Z",
+  "updated_at": "2026-12-27T15:44:35Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3205,21 +3205,6 @@
       "icon_sha256": "6646ddb12e308b023a49e23bc34e1e9b61c11361d8fbd91667772a4d7a2be223"
     },
     {
-      "game_id": "pukey-goddess-shot-trick-nx",
-      "name": "Pukey Goddess Shot Trick (PC)",
-      "version": "1.0.0",
-      "updated_at": "2026-12-27T12:36:59Z",
-      "zip_size": 446025086,
-      "uncompressed_size": 505055190,
-      "chunk_count": 1,
-      "manifest_file_id": "1Y-mcvMRvawUpiw8MrrLqd23kex9nkKCU",
-      "manifest_sha256": "c4848cb0d1bb7dfe9b8b634efff5b08c24b2e79d9f2fad1273e00f4b87293d81",
-      "folder_id": "1gfDTuYJipvFEC2pEsYU5G1J7rPsxra2K",
-      "launch_nro": "switch/pgst/ShotTrick_NX.nro",
-      "description": "===========================================================\r\nTÊN GAME: Pukey Goddess Shot Trick\r\nNĂM PHÁT HÀNH: 2024\r\nTHỂ LOẠI: Hành động, Giải đố, Arcade\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nPukey Goddess Shot Trick mang đến trải nghiệm arcade nhịp độ nhanh với phong cách đồ họa và âm thanh vui nhộn. Người chơi cần căn góc chuẩn xác, tận dụng chuỗi thao tác khéo léo và phản xạ nhanh nhạy để chinh phục từng màn chơi đầy thử thách.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi arcade dễ nắm bắt: Điều khiển trực quan, nhịp độ gọn gàng phù hợp để giải trí nhanh trên Nintendo Switch.\r\n- Đòi hỏi canh góc & phản xạ: Kết hợp tư duy chọn đường bắn hợp lý và xử lý tình huống linh hoạt để đạt điểm cao.\r\n- Dung lượng gọn nhẹ: Tối ưu tải nhanh, cài đặt gọn trong một gói duy nhất với đầy đủ tài nguyên hình ảnh và âm thanh.\r\n- Phù hợp chơi giải trí ngắn: Mỗi màn chơi diễn ra súc tích, dễ chơi lại để phá kỷ lục cá nhân.",
-      "icon_sha256": "4ce20719cfacb86fea25d0be3eae92945064a938b9ad59ae51af28962406d081"
-    },
-    {
       "game_id": "cars2-nx",
       "name": "Cars 2 (Xbox 360)",
       "version": "0.1.0",
@@ -3262,6 +3247,24 @@
       "folder_id": "1z33JhAIE7DjG-2OtfBuhWM4nxK8a0rJ-",
       "launch_nro": "switch/eternum-nsp-nx/install/ETERNUM (PC) [VH].nsp",
       "description": "===========================================================\r\nTÊN GAME: Eternum\r\nNĂM PHÁT HÀNH: 2022\r\nTHỂ LOẠI: Visual Novel, Phiêu lưu, Khoa học viễn tưởng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nEternum đưa bạn theo chân một chàng sinh viên chuyển đến thành phố Kredon để học tập và khám phá thế giới thực tế ảo siêu thực mang tên Eternum. Nơi đây kết nối hàng triệu người chơi qua các vùng đất giả tưởng sống động, nhưng ẩn sau vẻ ngoài hoàn hảo lại là những bí mật và âm mưu chưa từng được hé lộ. Phiên bản này đã được Việt hóa đầy đủ giúp bạn theo dõi trọn vẹn cốt truyện và hội thoại.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đã Việt hóa hoàn chỉnh: Nội dung hội thoại và lựa chọn được chuyển ngữ tiếng Việt mượt mà, dễ nắm bắt cốt truyện.\r\n- Hình ảnh sắc nét, đầu tư kỹ: Phong cách đồ họa hiện đại với nhiều phân cảnh giàu cảm xúc và góc quay điện ảnh.\r\n- Cốt truyện đa nhánh hấp dẫn: Mỗi lựa chọn trong đối thoại và hành động đều ảnh hưởng đến mối quan hệ cùng hướng đi của nhân vật.\r\n- Cài đặt trực tiếp 1 bước: Gói game dạng .nsp duy nhất, hỗ trợ tải và cài thẳng vào máy cực kỳ tiện lợi."
+    },
+    {
+      "game_id": "pukey-goddess-shot-trick-nx",
+      "name": "Pukey Goddess Shot Trick (PC) [VH]",
+      "version": "1.0.1",
+      "updated_at": "2026-12-27T15:44:35Z",
+      "zip_size": 435349437,
+      "uncompressed_size": 505118575,
+      "chunk_count": 1,
+      "manifest_file_id": "15wogYjM0zULLkZZNdgML3kOpkT2NBgwW",
+      "manifest_sha256": "ef20fb86988f7a3bb41550e78041253c5522db9bb515481ecab854a8bf9a2c44",
+      "folder_id": "1adrUJVH3V4CEs6jWYdMbnC7TacbBLqUH",
+      "description": "===========================================================\r\r\nTÊN GAME: Pukey Goddess Shot Trick\r\r\nNĂM PHÁT HÀNH: 2024\r\r\nTHỂ LOẠI: Hành động, Giải đố, Arcade\r\r\n===========================================================\r\r\n\r\r\n[GIỚI THIỆU]\r\r\nPukey Goddess Shot Trick mang đến trải nghiệm arcade nhịp độ nhanh với phong cách đồ họa và âm thanh vui nhộn. Người chơi cần căn góc chuẩn xác, tận dụng chuỗi thao tác khéo léo và phản xạ nhanh nhạy để chinh phục từng màn chơi đầy thử thách.\r\r\n\r\r\n[ĐIỂM NỔI BẬT]\r\r\n- Lối chơi arcade dễ nắm bắt: Điều khiển trực quan, nhịp độ gọn gàng phù hợp để giải trí nhanh trên Nintendo Switch.\r\r\n- Đòi hỏi canh góc & phản xạ: Kết hợp tư duy chọn đường bắn hợp lý và xử lý tình huống linh hoạt để đạt điểm cao.\r\r\n- Dung lượng gọn nhẹ: Tối ưu tải nhanh, cài đặt gọn trong một gói duy nhất với đầy đủ tài nguyên hình ảnh và âm thanh.\r\r\n- Phù hợp chơi giải trí ngắn: Mỗi màn chơi diễn ra súc tích, dễ chơi lại để phá kỷ lục cá nhân.",
+      "icon_sha256": "4ce20719cfacb86fea25d0be3eae92945064a938b9ad59ae51af28962406d081",
+      "launch_nro": "switch/pgst/ShotTrick_NX.nro",
+      "prev_base_folders": [
+        "1gfDTuYJipvFEC2pEsYU5G1J7rPsxra2K"
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
