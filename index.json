@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T03:43:48Z",
+  "updated_at": "2026-12-27T03:44:29Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2815,7 +2815,7 @@
       "game_id": "ff13-2-nx",
       "name": "Final Fantasy XIII-2 (Xbox 360) [VH]",
       "version": "1.0.1",
-      "updated_at": "2026-12-27T03:43:48Z",
+      "updated_at": "2026-12-27T03:44:29Z",
       "zip_size": 9435404060,
       "uncompressed_size": 9743384141,
       "chunk_count": 3,
@@ -2824,7 +2824,17 @@
       "folder_id": "12CNKek8nOLFRDwowPDJdMq2jw5XMeIvX",
       "launch_nro": "switch/fnxf_xiii-2/fnxf_xiii-2_o3_lto.nro",
       "description": "===========================================================\r\nTÊN GAME: Final Fantasy XIII-2 (Xbox 360)\r\nNĂM PHÁT HÀNH: 2011\r\nTHỂ LOẠI: Nhập vai (JRPG), Phiêu lưu, Du hành thời gian\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFinal Fantasy XIII-2 là hậu bản trực tiếp của Final Fantasy XIII, theo chân Serah Farron và chàng trai đến từ tương lai Noel Kreiss trong hành trình du hành xuyên các dòng thời gian để tìm lại Lightning và sửa chữa những nghịch lý đe dọa sự tồn vong của thế giới. Phiên bản port từ Xbox 360 mang đến hệ thống chiến đấu Paradigm Shift cải tiến cùng lối chơi phi tuyến tính tự do hơn trên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Du hành thời gian đa nhánh: Khám phá nhiều kỷ nguyên khác nhau qua hệ thống Historia Crux, mở khóa kết thúc ẩn và thay đổi tiến trình lịch sử.\r\n- Thu phục và huấn luyện quái vật: Bắt hơn 150 loài quái vật tham gia tổ đội làm thành viên thứ ba với kỹ năng Feral Link độc đáo.\r\n- Chiến đấu Paradigm Shift mượt mà: Chuyển đổi đội hình tức thì, chuyển nhân vật điều khiển linh hoạt giữa trận và tương tác Cinematic Action kịch tính.\r\n- Cải tiến trải nghiệm khám phá: Bản đồ rộng mở hơn, nhiều nhiệm vụ phụ, câu đố thời gian và kho nội dung hậu cốt truyện phong phú.",
-      "icon_sha256": "69c74f217ac69141d71fb60a11d01e95242558addcfca16d5a4454d61aa8966e"
+      "icon_sha256": "69c74f217ac69141d71fb60a11d01e95242558addcfca16d5a4454d61aa8966e",
+      "viethoa": {
+        "version": "1.0",
+        "updated_at": "2026-12-27T03:44:29Z",
+        "zip_size": 892677,
+        "uncompressed_size": 955356,
+        "chunk_count": 1,
+        "manifest_file_id": "1GJKUowKiPfw-8XydWBicGzF0jT5OIAXs",
+        "manifest_sha256": "3083739b1f7fc674ef531d3bca1478144060e27e84a81b65f71c4350614a5381",
+        "folder_id": "14kSGK2k0XMda1YmbJpOYbob6GVHgnCiN"
+      }
     },
     {
       "game_id": "half-life-2-nx",
