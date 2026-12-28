@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T04:45:13Z",
+  "updated_at": "2026-12-28T05:03:47Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3429,15 +3429,30 @@
       "launch_nro": "switch/switch-browser/switch-browser.nro",
       "description": "===========================================================\r\nTÊN GAME: Switch Browser\r\nNĂM PHÁT HÀNH: 2024\r\nTHỂ LOẠI: Công cụ, Trình duyệt web, Homebrew\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSwitch Browser là ứng dụng trình duyệt web độc lập chạy trực tiếp trên Nintendo Switch thông qua Homebrew Menu. Ứng dụng giúp bạn mở nhanh các trang web, tra cứu thông tin, đọc tin tức hoặc truy cập dịch vụ trực tuyến ngay trên màn hình Switch mà không cần chuyển sang thiết bị khác.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Trình duyệt gọn nhẹ: Khởi động nhanh, giao diện trực quan dễ thao tác bằng cả cảm ứng lẫn tay cầm.\r\n- Chạy độc lập trên Homebrew: Tách biệt khỏi applet trình duyệt hạn chế của hệ thống, dễ dùng ở chế độ Full RAM.\r\n- Hỗ trợ đầy đủ tài nguyên: Đóng gói sẵn thư mục chuẩn SD (`switch/switch-browser/`), tải về mở là dùng ngay.\r\n- Dung lượng nhỏ gọn: Chỉ ~175 MiB, không chiếm nhiều bộ nhớ thẻ SD.",
       "icon_sha256": "129daa7b8ff43514eaf17af1ab53bbcf5213ea7465dd184cb9ef60c530b842a2"
+    },
+    {
+      "game_id": "mua2-nx",
+      "name": "Marvel: Ultimate Alliance 2 (Xbox 360)",
+      "version": "0.5.0",
+      "updated_at": "2026-12-28T05:03:37Z",
+      "zip_size": 7525063343,
+      "uncompressed_size": 7524640553,
+      "chunk_count": 2,
+      "manifest_file_id": "1V3T7Sltn_baAwsAHB84qZZTuH9aPboiz",
+      "manifest_sha256": "cedc6702b5058e680b4d49dfd3823ded87b9f511c6c03d802194b943864a0bb1",
+      "folder_id": "13i7iP7hiSpELeEkRcamFhW-qiHHFcf62",
+      "launch_nro": "switch/mua2-nx/mua2-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Marvel: Ultimate Alliance 2\r\nNĂM PHÁT HÀNH: 2009\r\nTHỂ LOẠI: Nhập vai hành động, Siêu anh hùng, Co-op\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDựa trên hai sự kiện truyện tranh nổi tiếng Secret War và Civil War của Marvel, Marvel: Ultimate Alliance 2 cho phép bạn lập đội hình 4 siêu anh hùng gồm Iron Man, Captain America, Spider-Man, Wolverine, Deadpool... và chọn phe ủng hộ hoặc chống lại Đạo luật Đăng ký Siêu anh hùng. Cốt truyện kịch tính, combo hợp kích mãn nhãn và chế độ chơi phối hợp khiến game trở thành huyền thoại bất hủ.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Dàn hơn 24 siêu anh hùng Marvel: Tự do ghép đội hình yêu thích từ Avengers, X-Men, Fantastic Four đến Deadpool và Venom.\r\n- Kỹ năng Fusion (Hợp kích) bùng nổ: Kết hợp chiêu thức của 2 anh hùng để tạo ra đòn đánh diện rộng đầy uy lực.\r\n- Lựa chọn phe Civil War: Quyết định đứng về phía Iron Man (Pro-Reg) hay Captain America (Anti-Reg), mở ra các nhiệm vụ và hội thoại khác nhau.\r\n- Hành động nhập vai nhịp độ cao: Nâng cấp kỹ năng, trang bị nâng chỉ số và phối hợp phá hủy môi trường đầy sướng tay.",
+      "icon_sha256": "1739b04bed6e098b29b95629c9da97e5555a9e74ecce185db1ed4d9be7ae0fa5"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "49e09b5a0a8ed7a833fbfd1824b54a7092b24453000fb53eff6958cddbb8c7ea",
-    "size": 4276798,
-    "updated_at": "2026-12-28T04:45:09Z",
-    "cdn_path": "icons/icons_49e09b5a.zip"
+    "sha256": "bad0f569455e91d402eaaf1679f1ca89b15bc45d0c678ed3249afd778fe66e24",
+    "size": 4325204,
+    "updated_at": "2026-12-28T05:03:42Z",
+    "cdn_path": "icons/icons_bad0f569.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
