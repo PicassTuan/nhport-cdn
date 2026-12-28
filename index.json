@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T04:25:31Z",
+  "updated_at": "2026-12-28T04:39:14Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3404,16 +3404,16 @@
       "game_id": "thelaunchernx-nx",
       "name": "TheLauncherNX (Homebrew)",
       "version": "1.0.11",
-      "updated_at": "2026-12-28T04:13:53Z",
-      "zip_size": 4457938,
+      "updated_at": "2026-12-28T04:39:14Z",
+      "zip_size": 4457966,
       "uncompressed_size": 10616312,
       "chunk_count": 1,
-      "manifest_file_id": "1ZvLueFEaXenJA_3JCvgpP462c_4AD960",
-      "manifest_sha256": "6118ed2a7dc0c9d36b0492bdc462394fbb97719083e4e5c4917a81a435960c14",
+      "manifest_file_id": "1SbB0xCyhWxx5Pn-ulTSFbUA57J1ChuA6",
+      "manifest_sha256": "7da4847522ac7fa3747f3a1d41b3c2124e48d7fb959e53ee9d3153a3491ee21b",
       "folder_id": "1fWGHhTBuoOwEFzO1cJfzxHZPxH53y2BP",
-      "no_forwarder": true,
       "description": "===========================================================\r\nTÊN GAME: TheLauncherNX (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Homebrew, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTheLauncherNX (Homebrew) là công cụ homebrew cho Nintendo Switch (Open-source Nintendo Switch HOME launcher based on CardsNX with direct Spotify (NXtify) integration, instant Last Played sorting, new software collection picker, and isolated IDs/paths.). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản TheLauncherNX v1.0.11.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
-      "icon_sha256": "3b07d8aa2c1236e0167e9ca1688909046b039211d26abfa4deaed8f5caa47423"
+      "icon_sha256": "3b07d8aa2c1236e0167e9ca1688909046b039211d26abfa4deaed8f5caa47423",
+      "no_forwarder": true
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
