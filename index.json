@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T11:41:53Z",
+  "updated_at": "2026-12-28T12:54:22Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3473,15 +3473,30 @@
       "prev_base_folders": [
         "1cTbpp786L-suDF7uxF_zaOkfR7z4YOHP"
       ]
+    },
+    {
+      "game_id": "kefir-hub-nx",
+      "name": "kefir-hub (Homebrew)",
+      "version": "0.14.840",
+      "updated_at": "2026-12-28T12:54:13Z",
+      "zip_size": 14823777,
+      "uncompressed_size": 26742473,
+      "chunk_count": 1,
+      "manifest_file_id": "169vBoRb0JY42jWppP7r9vDPgj4sjS2nZ",
+      "manifest_sha256": "63f9769b04db59c277b80c272315b37e5bcb1ac82ac12d139798ce2a38be296c",
+      "folder_id": "1R8OsNQ_LRBLkbjPML07JUh6R-uylqvOZ",
+      "launch_nro": "switch/kefir-hub/kefir-hub.nro",
+      "description": "===========================================================\r\nTÊN GAME: kefir-hub (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Homebrew, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nkefir-hub (Homebrew) là công cụ homebrew cho Nintendo Switch (A hombrew menu for the Nintendo Switch). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản Kefir Hub 0.14.840.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
+      "icon_sha256": "7959aefab0a2d6c99492c7cc2147e17c6e83b60849940105a1b138785f9fcfb2"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "266cb88dd518c4fa5412fac080ff1cb7ab5109831f37a8f824dc984ff33f3947",
-    "size": 4358099,
-    "updated_at": "2026-12-28T06:26:53Z",
-    "cdn_path": "icons/icons_266cb88d.zip"
+    "sha256": "bde179ed047850c0ad958fc7d07024c2b61e7516164b3b06d9a67ebc4b9b3d07",
+    "size": 4375049,
+    "updated_at": "2026-12-28T12:54:18Z",
+    "cdn_path": "icons/icons_bde179ed.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
