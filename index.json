@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T16:01:04Z",
+  "updated_at": "2026-12-28T16:21:22Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3518,6 +3518,20 @@
       "launch_nro": "NFS.Underground.2.01a8302034850000.nsp",
       "description": "===========================================================\r\nTÊN GAME: Need For Speed: Underground 2\r\nNĂM PHÁT HÀNH: 2004\r\nTHỂ LOẠI: Đua xe, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNeed For Speed: Underground 2 đưa người chơi bước vào thế giới văn hóa xe độ ngầm đầy sôi động về đêm tại một thành phố rộng lớn. Trò chơi kết hợp hoàn hảo giữa những màn đua xe đường phố nghẹt thở và khả năng tùy chỉnh xe hơi vô cùng chi tiết từ ngoại thất đến động cơ. Bản port homebrew trên Nintendo Switch mang lại trải nghiệm hoài niệm mượt mà, cho phép game thủ thưởng thức tựa game kinh điển này mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở: Tự do khám phá thành phố về đêm để tìm kiếm các sự kiện đua và cửa hàng phụ tùng.\r\n- Tùy chỉnh chiều sâu: Hàng loạt phụ tùng bản quyền từ các thương hiệu lớn để nâng cấp và làm đẹp xe.\r\n- Đa dạng chế độ đua: Thử thách bản thân qua các thể loại như Drift, Drag, Street X và Circuit.\r\n- Trải nghiệm di động: Tối ưu hóa điều khiển để chơi game đua xe kinh điển trực tiếp trên Nintendo Switch.",
       "icon_sha256": "e1fa24098dc6dcd5b449c78bee5f2d9485d2a1e47b00404578a8c204e5ce779b"
+    },
+    {
+      "game_id": "ACNL-NX",
+      "name": "Animal Crossing: New Leaf (3DS)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-28T16:21:22Z",
+      "zip_size": 756058688,
+      "uncompressed_size": 1663921030,
+      "chunk_count": 1,
+      "manifest_file_id": "1PFcmL1uFKp9I_RQuKLmcawm52gz785zE",
+      "manifest_sha256": "5bd693f77fce5ae43ae2fe7caedd887914ec36c7ba8b72c8b726142b3325bc4d",
+      "folder_id": "1h74Cu1ZhUAAN4rrOVJDlVkr9qECD_EKu",
+      "launch_nro": "FallenLeaf [05EE1B149F9B4000][v0].nsp",
+      "description": "===========================================================\r\nTÊN GAME: Animal Crossing: New Leaf\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Mô phỏng cuộc sống, Xây dựng thị trấn\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nAnimal Crossing: New Leaf đưa người chơi vào vai Thị trưởng của một thị trấn đáng yêu đầy những cư dân động vật ngộ nghĩnh. Bạn sẽ tự do trang trí nhà cửa, thiết kế thị trấn, câu cá, bắt côn trùng và tận hưởng cuộc sống thư giãn theo thời gian thực. Bản port homebrew trên Nintendo Switch mang đến trải nghiệm mượt mà, giúp người hâm mộ hoài niệm lại tựa game kinh điển của hệ máy 3DS ngay trên màn hình lớn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa nâng cấp: Hình ảnh sắc nét hơn, tái hiện hoàn hảo thế giới đáng yêu của phiên bản gốc.\r\n- Tự do sáng tạo: Thoải mái thiết kế thị trấn, xây dựng công trình công cộng và trang trí nội thất nhà cửa.\r\n- Thời gian thực: Trò chơi diễn ra theo đồng hồ thực tế với các mùa và sự kiện thay đổi quanh năm.\r\n- Điều khiển tối ưu: Tận dụng hoàn hảo các nút bấm của Nintendo Switch cho trải nghiệm chơi thoải mái."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
