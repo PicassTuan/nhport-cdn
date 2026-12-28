@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T04:14:02Z",
+  "updated_at": "2026-12-28T04:15:20Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3321,7 +3321,7 @@
       "game_id": "bloxicon-switch-b12-nsp-nx",
       "name": "Bloxicon (Homebrew)",
       "version": "1.5.1",
-      "updated_at": "2026-12-27T18:34:21Z",
+      "updated_at": "2026-12-28T04:15:20Z",
       "zip_size": 513767394,
       "uncompressed_size": 513766616,
       "chunk_count": 1,
@@ -3329,7 +3329,8 @@
       "manifest_sha256": "eb9d077976970879da077549f0a05f8f0c2b2978f767bada61c45d154ae51ce9",
       "folder_id": "1ylRS80C_wctwvRlrdw90CXPCH3MFeQ_5",
       "launch_nro": "switch/bloxicon-switch-b12-nsp-nx/install/Bloxicon-Switch-1.5.1-b12.nsp",
-      "description": "===========================================================\r\nTÊN GAME: Bloxicon\r\nNĂM PHÁT HÀNH: 2024\r\nTHỂ LOẠI: Sandbox, Phiêu lưu, Sáng tạo\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nBloxicon mang trải nghiệm thế giới khối vuông tự do và sáng tạo lên Nintendo Switch. Người chơi có thể khám phá địa hình rộng lớn, thu thập tài nguyên, xây dựng công trình theo trí tưởng tượng và tùy chỉnh trải nghiệm qua nhiều nội dung hỗ trợ.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đóng gói dạng .nsp tiện lợi: Cài đặt trực tiếp 1 bước nhanh gọn lên máy Nintendo Switch.\r\n- Dung lượng gọn nhẹ: Chỉ 490 MiB, tải nhanh và tiết kiệm bộ nhớ thẻ SD.\r\n- Lối chơi sáng tạo tự do: Thoải mái xây dựng, khám phá và thử nghiệm ý tưởng không giới hạn.\r\n- Tối ưu thao tác tay cầm: Điều khiển mượt mà với nút bấm chuẩn của Nintendo Switch."
+      "description": "===========================================================\r\nTÊN GAME: Bloxicon\r\nNĂM PHÁT HÀNH: 2024\r\nTHỂ LOẠI: Sandbox, Phiêu lưu, Sáng tạo\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nBloxicon mang trải nghiệm thế giới khối vuông tự do và sáng tạo lên Nintendo Switch. Người chơi có thể khám phá địa hình rộng lớn, thu thập tài nguyên, xây dựng công trình theo trí tưởng tượng và tùy chỉnh trải nghiệm qua nhiều nội dung hỗ trợ.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đóng gói dạng .nsp tiện lợi: Cài đặt trực tiếp 1 bước nhanh gọn lên máy Nintendo Switch.\r\n- Dung lượng gọn nhẹ: Chỉ 490 MiB, tải nhanh và tiết kiệm bộ nhớ thẻ SD.\r\n- Lối chơi sáng tạo tự do: Thoải mái xây dựng, khám phá và thử nghiệm ý tưởng không giới hạn.\r\n- Tối ưu thao tác tay cầm: Điều khiển mượt mà với nút bấm chuẩn của Nintendo Switch.",
+      "icon_sha256": "84590e5c9231d0d6d84936456dc2d29b21008ec7a15d11c73a5635071efac312"
     },
     {
       "game_id": "fc4-nx",
@@ -3418,10 +3419,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "4ee607b5397b6ed2f1268b20d330ecc9f1e307014693116901f20f44addcd83d",
-    "size": 4238880,
-    "updated_at": "2026-12-28T04:13:58Z",
-    "cdn_path": "icons/icons_4ee607b5.zip"
+    "sha256": "7455eb7396e1af2c78a058eb65de71478a243caf989f24485c2fbb6770838310",
+    "size": 4264516,
+    "updated_at": "2026-12-28T04:15:15Z",
+    "cdn_path": "icons/icons_7455eb73.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
