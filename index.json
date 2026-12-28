@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T12:54:22Z",
+  "updated_at": "2026-12-28T13:06:22Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3437,16 +3437,31 @@
       "icon_sha256": "5dfcfb0d4e731a243382a42415a2768303d142879de55a209ae50b240c3159f3"
     },
     {
+      "game_id": "kefir-hub-nx",
+      "name": "kefir-hub (Homebrew)",
+      "version": "0.14.840",
+      "updated_at": "2026-12-28T12:54:13Z",
+      "zip_size": 14823777,
+      "uncompressed_size": 26742473,
+      "chunk_count": 1,
+      "manifest_file_id": "169vBoRb0JY42jWppP7r9vDPgj4sjS2nZ",
+      "manifest_sha256": "63f9769b04db59c277b80c272315b37e5bcb1ac82ac12d139798ce2a38be296c",
+      "folder_id": "1R8OsNQ_LRBLkbjPML07JUh6R-uylqvOZ",
+      "launch_nro": "switch/kefir-hub/kefir-hub.nro",
+      "description": "===========================================================\r\nTÊN GAME: kefir-hub (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Homebrew, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nkefir-hub (Homebrew) là công cụ homebrew cho Nintendo Switch (A hombrew menu for the Nintendo Switch). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản Kefir Hub 0.14.840.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
+      "icon_sha256": "7959aefab0a2d6c99492c7cc2147e17c6e83b60849940105a1b138785f9fcfb2"
+    },
+    {
       "game_id": "NHPort",
       "name": "NHPort",
-      "version": "1.8.9",
-      "updated_at": "2026-12-28T11:38:20Z",
-      "zip_size": 1019834,
+      "version": "1.9.0",
+      "updated_at": "2026-12-28T13:06:22Z",
+      "zip_size": 1021054,
       "uncompressed_size": 1967632,
       "chunk_count": 1,
-      "manifest_file_id": "1mVT25tR6wLgJqYsXd7pWf4UgfZu5H7o_",
-      "manifest_sha256": "43c1c695bada2b62523007af9ca1355b1e6bf5d71388adfda195baba2aceafa9",
-      "folder_id": "1BKDa_jK4diFBUWPU3zrEYFpzGMiIPn1m",
+      "manifest_file_id": "11LTIrn8l9-BVH0VNAIFUsz1oZP-tnnSn",
+      "manifest_sha256": "de41a20d4e0b298a8cd6c8468c750a85277b924cd75ef73cae34a5ebda6f0b2d",
+      "folder_id": "1S8oNAPRHSF2ab-v96ZcRnWhStJAXuQpF",
       "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
       "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
       "screenshots": [
@@ -3471,23 +3486,8 @@
       ],
       "launch_nro": "switch/NHPortNX/NHPort.nro",
       "prev_base_folders": [
-        "1cTbpp786L-suDF7uxF_zaOkfR7z4YOHP"
+        "1BKDa_jK4diFBUWPU3zrEYFpzGMiIPn1m"
       ]
-    },
-    {
-      "game_id": "kefir-hub-nx",
-      "name": "kefir-hub (Homebrew)",
-      "version": "0.14.840",
-      "updated_at": "2026-12-28T12:54:13Z",
-      "zip_size": 14823777,
-      "uncompressed_size": 26742473,
-      "chunk_count": 1,
-      "manifest_file_id": "169vBoRb0JY42jWppP7r9vDPgj4sjS2nZ",
-      "manifest_sha256": "63f9769b04db59c277b80c272315b37e5bcb1ac82ac12d139798ce2a38be296c",
-      "folder_id": "1R8OsNQ_LRBLkbjPML07JUh6R-uylqvOZ",
-      "launch_nro": "switch/kefir-hub/kefir-hub.nro",
-      "description": "===========================================================\r\nTÊN GAME: kefir-hub (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Homebrew, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nkefir-hub (Homebrew) là công cụ homebrew cho Nintendo Switch (A hombrew menu for the Nintendo Switch). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản Kefir Hub 0.14.840.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
-      "icon_sha256": "7959aefab0a2d6c99492c7cc2147e17c6e83b60849940105a1b138785f9fcfb2"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
