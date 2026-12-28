@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T05:28:26Z",
+  "updated_at": "2026-12-28T06:26:57Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3459,15 +3459,30 @@
       "launch_nro": "switch/mirrorsedge-nx/mirrorsedge-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Mirror's Edge\r\nNĂM PHÁT HÀNH: 2008\r\nTHỂ LOẠI: Hành động phiêu lưu, Parkour góc nhìn thứ nhất\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTrong một thành phố tương lai bóng bẩy nhưng bị kiểm soát ngặt nghèo, Faith là một Runner chuyên chuyển phát thông tin bí mật trên những mái nhà chọc trời. Khi người chị gái bị gài bẫy vào một vụ án mạng, Faith phải chạy, bật nhảy và vượt qua lực lượng truy đuổi bằng những pha parkour góc nhìn thứ nhất nghẹt thở để phơi bày sự thật.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Parkour góc nhìn thứ nhất chân thực: Kết nối mượt mà động tác chạy tường, trượt gầm, đu dây và nhảy qua nóc nhà với cảm giác tốc độ cực cao.\r\n- Phong cách thị giác Runner's Vision: Thiết kế tối giản trắng - đỏ nổi bật giúp bạn đọc đường chạy tức thì giữa nhịp độ dồn dập.\r\n- Nhịp độ hành động & né tránh: Ưu tiên tận dụng đà chạy, cận chiến tước vũ khí và thoát hiểm linh hoạt thay vì đấu súng.\r\n- Âm nhạc & bầu không khí điện ảnh: Nhạc nền điện tử cuốn hút kết hợp ánh sáng thành phố ban ngày độc đáo.",
       "icon_sha256": "b48225b496351d6ada79047edf10881502812d65f3dd597754b4a964c0418f77"
+    },
+    {
+      "game_id": "tf2-nx",
+      "name": "Team Fortress 2 (PC)",
+      "version": "1.0.2",
+      "updated_at": "2026-12-28T06:26:48Z",
+      "zip_size": 17315892954,
+      "uncompressed_size": 18460993163,
+      "chunk_count": 5,
+      "manifest_file_id": "1GjFSYUs7Ql5SLVCBL818CtnBYIbK4usi",
+      "manifest_sha256": "b5fda8b2ca8d844f55656ad7fdb2651e2a7971162af8589722f82f5bc92d9427",
+      "folder_id": "15hreHkiahlBtQ_qwFQXu9t1AOszX7Ye-",
+      "launch_nro": "switch/tf2_nx/tf2_nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Team Fortress 2\r\nNĂM PHÁT HÀNH: 2007\r\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Hành động, Đồng đội\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTeam Fortress 2 là huyền thoại bắn súng đồng đội của Valve nổi bật với phong cách đồ họa hoạt hình đầy cá tính và sự hài hước đặc trưng. Với 9 lớp nhân vật sở hữu kỹ năng, vũ khí và vai trò hoàn toàn khác biệt, trò chơi mang đến những trận đấu chiến thuật sôi động, đòi hỏi phối hợp ăn ý cùng phản xạ nhanh nhạy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- 9 lớp nhân vật kinh điển: Scout, Soldier, Pyro, Demoman, Heavy, Engineer, Medic, Sniper và Spy với lối chơi độc nhất.\r\n- Phong cách nghệ thuật vượt thời gian: Tạo hình nhân vật biểu cảm, bản đồ sáng rõ dễ nhận diện mục tiêu trong giao tranh.\r\n- Kho vũ khí & chế độ đa dạng: Trải nghiệm các chế độ quen thuộc như Control Point, Payload, Capture the Flag cùng loạt bản đồ kinh điển.\r\n- Đóng gói chuẩn Switch: Tối ưu tải theo phân đoạn kèm đầy đủ dữ liệu game và file chạy tf2_nx.nro.",
+      "icon_sha256": "5dfcfb0d4e731a243382a42415a2768303d142879de55a209ae50b240c3159f3"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "6e11502e494b7a172fdba4a0e0c4d7b8652c674ebaac4d342748d159ae20fa6b",
-    "size": 4343483,
-    "updated_at": "2026-12-28T05:28:21Z",
-    "cdn_path": "icons/icons_6e11502e.zip"
+    "sha256": "266cb88dd518c4fa5412fac080ff1cb7ab5109831f37a8f824dc984ff33f3947",
+    "size": 4358099,
+    "updated_at": "2026-12-28T06:26:53Z",
+    "cdn_path": "icons/icons_266cb88d.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
