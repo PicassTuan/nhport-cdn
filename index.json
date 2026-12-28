@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T11:33:44Z",
+  "updated_at": "2026-12-28T11:34:34Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2974,44 +2974,6 @@
       ]
     },
     {
-      "game_id": "NHPort",
-      "name": "NHPort",
-      "version": "1.8.7",
-      "updated_at": "2026-12-26T16:24:07Z",
-      "zip_size": 1019829,
-      "uncompressed_size": 1967632,
-      "chunk_count": 1,
-      "manifest_file_id": "1SrRbYpOrrnGeXjmQ_5kGPL7F0Jf-nFrs",
-      "manifest_sha256": "eb46036038b1c7c5af9732097af9145ca7c9f77c365ccf1cc113d62d2f131113",
-      "folder_id": "1XqjUBg_WFgN0mrT9KXKhCfUgTktKVeSv",
-      "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
-      "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
-      "screenshots": [
-        {
-          "file_id": "1Lt7CVZxBRT0qkyuI-mZu0BHolnTI6Eix",
-          "sha256": "645086ddb270d4bc136ded428747fa5e4db8742f55f8f279098bd10f1146ed6a",
-          "size": 31212,
-          "cdn_path": "media/NHPort/shot_1_645086dd.jpg"
-        },
-        {
-          "file_id": "10sku4553N8hgVYe596AxJSJVliPuOBXA",
-          "sha256": "b69a465a403bab421a2f06746dbcbf2f825f0288562b716242125eae373f378f",
-          "size": 37853,
-          "cdn_path": "media/NHPort/shot_2_b69a465a.jpg"
-        },
-        {
-          "file_id": "1zYcB371h3XSM_nDfyOnOKuN2QTMppRha",
-          "sha256": "8e1ef9cb24facf0c79346153cb01375c616608d46ad3d15b8fe2b92102ea3dce",
-          "size": 24230,
-          "cdn_path": "media/NHPort/shot_3_8e1ef9cb.jpg"
-        }
-      ],
-      "launch_nro": "switch/NHPortNX/NHPort.nro",
-      "prev_base_folders": [
-        "1_nSCO3xQANGrHiEmQ6JhSXOugCs3JQC2"
-      ]
-    },
-    {
       "game_id": "zombieshooter-nx",
       "name": "Zombie Shooter (PC)",
       "version": "1.2.3",
@@ -3464,6 +3426,44 @@
       "launch_nro": "switch/tf2_nx/tf2_nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Team Fortress 2\r\nNĂM PHÁT HÀNH: 2007\r\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Hành động, Đồng đội\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTeam Fortress 2 là huyền thoại bắn súng đồng đội của Valve nổi bật với phong cách đồ họa hoạt hình đầy cá tính và sự hài hước đặc trưng. Với 9 lớp nhân vật sở hữu kỹ năng, vũ khí và vai trò hoàn toàn khác biệt, trò chơi mang đến những trận đấu chiến thuật sôi động, đòi hỏi phối hợp ăn ý cùng phản xạ nhanh nhạy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- 9 lớp nhân vật kinh điển: Scout, Soldier, Pyro, Demoman, Heavy, Engineer, Medic, Sniper và Spy với lối chơi độc nhất.\r\n- Phong cách nghệ thuật vượt thời gian: Tạo hình nhân vật biểu cảm, bản đồ sáng rõ dễ nhận diện mục tiêu trong giao tranh.\r\n- Kho vũ khí & chế độ đa dạng: Trải nghiệm các chế độ quen thuộc như Control Point, Payload, Capture the Flag cùng loạt bản đồ kinh điển.\r\n- Đóng gói chuẩn Switch: Tối ưu tải theo phân đoạn kèm đầy đủ dữ liệu game và file chạy tf2_nx.nro.",
       "icon_sha256": "5dfcfb0d4e731a243382a42415a2768303d142879de55a209ae50b240c3159f3"
+    },
+    {
+      "game_id": "NHPort",
+      "name": "NHPort",
+      "version": "1.8.7",
+      "updated_at": "2026-12-28T11:34:34Z",
+      "zip_size": 1019835,
+      "uncompressed_size": 1967632,
+      "chunk_count": 1,
+      "manifest_file_id": "1GAtfEZzSEdSkRfcLeVneDm4NQGPyzHeO",
+      "manifest_sha256": "8c2e1bdb79e3c07e2482d8257a28fa87946e9d37d5a5ed41d9c27127e04d4765",
+      "folder_id": "1XqjUBg_WFgN0mrT9KXKhCfUgTktKVeSv",
+      "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
+      "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
+      "screenshots": [
+        {
+          "file_id": "1Lt7CVZxBRT0qkyuI-mZu0BHolnTI6Eix",
+          "sha256": "645086ddb270d4bc136ded428747fa5e4db8742f55f8f279098bd10f1146ed6a",
+          "size": 31212,
+          "cdn_path": "media/NHPort/shot_1_645086dd.jpg"
+        },
+        {
+          "file_id": "10sku4553N8hgVYe596AxJSJVliPuOBXA",
+          "sha256": "b69a465a403bab421a2f06746dbcbf2f825f0288562b716242125eae373f378f",
+          "size": 37853,
+          "cdn_path": "media/NHPort/shot_2_b69a465a.jpg"
+        },
+        {
+          "file_id": "1zYcB371h3XSM_nDfyOnOKuN2QTMppRha",
+          "sha256": "8e1ef9cb24facf0c79346153cb01375c616608d46ad3d15b8fe2b92102ea3dce",
+          "size": 24230,
+          "cdn_path": "media/NHPort/shot_3_8e1ef9cb.jpg"
+        }
+      ],
+      "launch_nro": "switch/NHPortNX/NHPort.nro",
+      "prev_base_folders": [
+        "1_nSCO3xQANGrHiEmQ6JhSXOugCs3JQC2"
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
