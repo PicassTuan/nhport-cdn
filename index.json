@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T06:26:57Z",
+  "updated_at": "2026-12-28T11:13:32Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3296,7 +3296,7 @@
       "game_id": "tlou-nx",
       "name": "The Last of Us Remastered (PS4) [VH]",
       "version": "0.1.0",
-      "updated_at": "2026-12-27T17:52:09Z",
+      "updated_at": "2026-12-28T11:13:32Z",
       "zip_size": 26042367625,
       "uncompressed_size": 27598131414,
       "chunk_count": 7,
@@ -3305,17 +3305,7 @@
       "folder_id": "1nHoujLZbRrA31iCGBB3Jn7mg1QI4zwae",
       "launch_nro": "switch/tlou-nx/tlou-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: The Last of Us Remastered\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Hành động phiêu lưu, Sinh tồn, Cốt truyện\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nHai mươi năm sau khi đại dịch nấm ký sinh Cordyceps tàn phá nền văn minh nhân loại, Joel — một tay buôn lậu chai sạn — được giao nhiệm vụ hộ tống cô bé 14 tuổi Ellie băng qua nước Mỹ hoang tàn. Trên hành trình sinh tồn đầy hiểm nguy trước cả lũ nhiễm bệnh lẫn những kẻ cướp tàn nhẫn, tình cảm giữa hai con người xa lạ dần nảy nở và trở thành kiệt tác cảm xúc khó quên.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cốt truyện & diễn xuất đỉnh cao: Câu chuyện sinh tồn nhân văn, sâu lắng với những phân cảnh điện ảnh giàu cảm xúc.\r\n- Hành động lén lút & sinh tồn căng thẳng: Tận dụng môi trường, chế tạo vật phẩm từ nguyên liệu nhặt được và tính toán từng viên đạn.\r\n- Kẻ địch thông minh & đa dạng: Đối đầu với người thường nguy hiểm lẫn các dạng nhiễm bệnh như Runner, Clicker và Bloater.\r\n- Quy mô lớn được đóng gói chuẩn Switch: Tối ưu tải theo từng phân đoạn, giữ trọn chất lượng hình ảnh và âm thanh gốc.",
-      "icon_sha256": "18dfbd5a6e921c09860ed05b54b9fefe5b4a6aeda891182fa0355516a14e7f41",
-      "viethoa": {
-        "version": "1.0",
-        "updated_at": "2026-12-27T17:51:43Z",
-        "zip_size": 320334776,
-        "uncompressed_size": 349763321,
-        "chunk_count": 1,
-        "manifest_file_id": "1fzMTK1IcgFayLXZ8p5SC_M3jV1k_xPX8",
-        "manifest_sha256": "ff0dd3179dcdd3f7f192898cdbd164b9e4a8bbc1836243b8dc9e641825394b66",
-        "folder_id": "13wQ9YN0YCzpsLec_mwJUr1cKadV0lib1"
-      }
+      "icon_sha256": "18dfbd5a6e921c09860ed05b54b9fefe5b4a6aeda891182fa0355516a14e7f41"
     },
     {
       "game_id": "bloxicon-switch-b12-nsp-nx",
