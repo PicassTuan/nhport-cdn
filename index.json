@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T15:59:55Z",
+  "updated_at": "2026-12-28T16:00:15Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3508,7 +3508,7 @@
       "game_id": "NFSU2-NX",
       "name": "Need For Speed: Undergroud 2 (PS2)",
       "version": "0.0.1",
-      "updated_at": "2026-12-28T15:59:44Z",
+      "updated_at": "2026-12-28T16:00:15Z",
       "zip_size": 2054143572,
       "uncompressed_size": 2769068587,
       "chunk_count": 1,
@@ -3517,16 +3517,16 @@
       "folder_id": "1Y_2DCuAjfDuTqz76KnPq2VPZCs0wW14Q",
       "launch_nro": "NFS.Underground.2.01a8302034850000.nsp",
       "description": "===========================================================\r\nTÊN GAME: Need For Speed: Underground 2\r\nNĂM PHÁT HÀNH: 2004\r\nTHỂ LOẠI: Đua xe, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNeed For Speed: Underground 2 đưa người chơi bước vào thế giới văn hóa xe độ ngầm đầy sôi động về đêm tại một thành phố rộng lớn. Trò chơi kết hợp hoàn hảo giữa những màn đua xe đường phố nghẹt thở và khả năng tùy chỉnh xe hơi vô cùng chi tiết từ ngoại thất đến động cơ. Bản port homebrew trên Nintendo Switch mang lại trải nghiệm hoài niệm mượt mà, cho phép game thủ thưởng thức tựa game kinh điển này mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở: Tự do khám phá thành phố về đêm để tìm kiếm các sự kiện đua và cửa hàng phụ tùng.\r\n- Tùy chỉnh chiều sâu: Hàng loạt phụ tùng bản quyền từ các thương hiệu lớn để nâng cấp và làm đẹp xe.\r\n- Đa dạng chế độ đua: Thử thách bản thân qua các thể loại như Drift, Drag, Street X và Circuit.\r\n- Trải nghiệm di động: Tối ưu hóa điều khiển để chơi game đua xe kinh điển trực tiếp trên Nintendo Switch.",
-      "icon_sha256": "80746c02f09332e2dd4991bbfbf577a754bf4d74792b5e1522528b4a5055a48d"
+      "icon_sha256": "e1fa24098dc6dcd5b449c78bee5f2d9485d2a1e47b00404578a8c204e5ce779b"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "46e4079b0b27dea7e3b9dbd84bad7df896c031c163082bcbb27889691dd39a62",
-    "size": 4451692,
-    "updated_at": "2026-12-28T15:59:49Z",
-    "cdn_path": "icons/icons_46e4079b.zip"
+    "sha256": "a6f660b5d5217a541fed8e2075d41b5020c11e41767bdfeb592755967d2560f0",
+    "size": 4453703,
+    "updated_at": "2026-12-28T16:00:11Z",
+    "cdn_path": "icons/icons_a6f660b5.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
