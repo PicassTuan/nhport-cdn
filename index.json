@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T17:51:00Z",
+  "updated_at": "2026-12-28T17:51:18Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3578,15 +3578,30 @@
       "launch_nro": "switch/FruitSlot_Switch_EN_v1.2.2.nro",
       "description": "===========================================================\r\nTÊN GAME: Fruit Slot Remastered\r\nNĂM PHÁT HÀNH: 2024\r\nTHỂ LOẠI: Arcade, Giải trí, Mini-game\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFruit Slot Remastered tái hiện trò chơi máy xèng hoa quả cổ điển với giao diện tiếng Anh gọn gàng, hiệu ứng âm thanh vui nhộn và nhịp chơi nhanh nhạy. Chỉ với vài MB dung lượng, đây là lựa chọn giải trí nhẹ nhàng để thư giãn ngay trên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Giao diện tiếng Anh rõ ràng: Bản Remastered tối ưu hiển thị sắc nét và thao tác nút bấm mượt mà trên Switch.\r\n- Dung lượng siêu nhẹ: Chỉ ~8.1 MiB, tải và cài xong trong tích tắc.\r\n- Phong cách arcade cổ điển: Hiệu ứng quay, đèn báo và âm thanh quen thuộc tạo cảm giác hoài niệm.\r\n- Chơi nhanh mọi lúc: Mở là chơi ngay, phù hợp giải trí ngắn.",
       "icon_sha256": "b78d95a218fe02193995e757a43ab6c48c9d7964e5be96d2da74a849fbe1dab5"
+    },
+    {
+      "game_id": "spoiler-alert-nx",
+      "name": "Spoiler Alert (PC)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-28T17:51:09Z",
+      "zip_size": 22162670,
+      "uncompressed_size": 29914290,
+      "chunk_count": 1,
+      "manifest_file_id": "1nrd4iRnHWnde9Ag8_qLDTzsnEsmXu8Ky",
+      "manifest_sha256": "1ef9846a0520ecc36c0cc31d06a5dadd96727db425ede9c1f686407ab4956279",
+      "folder_id": "1W1E2IFO6bDZ50cmNFFrt9HkUL28n2pRf",
+      "launch_nro": "switch/spoiler_alert/SpoilerAlert.nro",
+      "description": "===========================================================\r\nTÊN GAME: Spoiler Alert\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Platformer, Giải đố, Hài hước\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSpoiler Alert là tựa game platformer độc đáo nơi mọi thứ diễn ra... ngược lại từ kết thúc về điểm xuất phát. Bạn đã hoàn thành trò chơi rồi — giờ nhiệm vụ của bạn là chạy lùi qua từng màn chơi, \"nhả\" lại tiền xu, hồi sinh kẻ địch và né tránh nghịch lý thời gian để đưa mọi thứ về đúng trật tự ban đầu.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Ý tưởng chơi ngược sáng tạo: Đảo ngược toàn bộ quy tắc của dòng platformer cổ điển mang lại trải nghiệm mới lạ và hài hước.\r\n- Điều khiển gọn, nhịp độ nhanh: Phản xạ chuẩn xác để nhảy, tránh bẫy và hoàn thành từng màn trong thời gian ngắn.\r\n- Hơn 100 màn chơi thử thách: Độ khó tăng dần cùng các trận đấu trùm ngược đầy bất ngờ.\r\n- Dung lượng cực nhẹ: Chỉ ~21 MiB, tải về chạy mượt mà trên Nintendo Switch.",
+      "icon_sha256": "2b3adb5e01ec5e4b99df544d87ca2dc950a67177bdee859ee767ff0c964d055b"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "1e1f6747ec34c7bf17b93bc1efb523aa41080e8cbd74bd9fa69bd6f87778da50",
-    "size": 4620641,
-    "updated_at": "2026-12-28T17:50:55Z",
-    "cdn_path": "icons/icons_1e1f6747.zip"
+    "sha256": "f102a818a5d4870864566e71feabca8bb82254feab09b9abcb9906b2352a6dbf",
+    "size": 4664766,
+    "updated_at": "2026-12-28T17:51:13Z",
+    "cdn_path": "icons/icons_f102a818.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
