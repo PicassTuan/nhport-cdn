@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T15:50:21Z",
+  "updated_at": "2026-12-28T15:50:41Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3493,7 +3493,7 @@
       "game_id": "rbl-nx",
       "name": "Spiked (Mobile)",
       "version": "1.0.0",
-      "updated_at": "2026-12-28T15:50:12Z",
+      "updated_at": "2026-12-28T15:50:41Z",
       "zip_size": 108664852,
       "uncompressed_size": 234675372,
       "chunk_count": 1,
@@ -3502,16 +3502,16 @@
       "folder_id": "1wShuztNh7QAlI-Ors05xVjYXsct2DUh_",
       "launch_nro": "Spiked [05357EDB2463D000][v0].nsp",
       "description": "===========================================================\r\nTÊN GAME: Spiked (Mobile)\r\nNĂM PHÁT HÀNH: 2023\r\nTHỂ LOẠI: Hành động, Thông thường\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSpiked là một tựa game di động gây nghiện nay đã có mặt trên Nintendo Switch thông qua kho game homebrew NHPort. Người chơi sẽ điều khiển nhân vật khéo léo vượt qua các chướng ngại vật sắc nhọn và hoàn thành màn chơi đầy thử thách. Bản port này mang lại trải nghiệm điều khiển mượt bằng tay cầm, giữ nguyên lối chơi nhanh và cuốn hút từ phiên bản gốc.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi tốc độ: Thử thách phản xạ nhanh nhạy của người chơi qua từng màn.\r\n- Điều khiển tối ưu: Tương thích hoàn hảo với các nút bấm trên Nintendo Switch.\r\n- Đồ họa tối giản: Phong cách hình ảnh hiện đại, sạch sẽ và dễ nhìn.\r\n- Phù hợp giải trí: Thích hợp cho những phút giây thư giãn ngắn trên máy.",
-      "icon_sha256": "7be71a4de825514910f18578fb23856db43b34d8d6d0d425a63ae71d1679b71b"
+      "icon_sha256": "dee92a8019c2de37b131bea889642103e293c2fa7d481e99adb0f33fe28ff4f3"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "78636e11e73a4fabc79382f1bb34c2a4cd99a57f96fe44b8a350ae0f35b942a8",
-    "size": 4395752,
-    "updated_at": "2026-12-28T15:50:16Z",
-    "cdn_path": "icons/icons_78636e11.zip"
+    "sha256": "b5f6513e2088a779d50054ca956dba1844c7d11005189776c1ccb365934da9c9",
+    "size": 4409317,
+    "updated_at": "2026-12-28T15:50:36Z",
+    "cdn_path": "icons/icons_b5f6513e.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
