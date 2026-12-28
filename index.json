@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T05:03:47Z",
+  "updated_at": "2026-12-28T05:28:26Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3444,15 +3444,30 @@
       "launch_nro": "switch/mua2-nx/mua2-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Marvel: Ultimate Alliance 2\r\nNĂM PHÁT HÀNH: 2009\r\nTHỂ LOẠI: Nhập vai hành động, Siêu anh hùng, Co-op\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDựa trên hai sự kiện truyện tranh nổi tiếng Secret War và Civil War của Marvel, Marvel: Ultimate Alliance 2 cho phép bạn lập đội hình 4 siêu anh hùng gồm Iron Man, Captain America, Spider-Man, Wolverine, Deadpool... và chọn phe ủng hộ hoặc chống lại Đạo luật Đăng ký Siêu anh hùng. Cốt truyện kịch tính, combo hợp kích mãn nhãn và chế độ chơi phối hợp khiến game trở thành huyền thoại bất hủ.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Dàn hơn 24 siêu anh hùng Marvel: Tự do ghép đội hình yêu thích từ Avengers, X-Men, Fantastic Four đến Deadpool và Venom.\r\n- Kỹ năng Fusion (Hợp kích) bùng nổ: Kết hợp chiêu thức của 2 anh hùng để tạo ra đòn đánh diện rộng đầy uy lực.\r\n- Lựa chọn phe Civil War: Quyết định đứng về phía Iron Man (Pro-Reg) hay Captain America (Anti-Reg), mở ra các nhiệm vụ và hội thoại khác nhau.\r\n- Hành động nhập vai nhịp độ cao: Nâng cấp kỹ năng, trang bị nâng chỉ số và phối hợp phá hủy môi trường đầy sướng tay.",
       "icon_sha256": "1739b04bed6e098b29b95629c9da97e5555a9e74ecce185db1ed4d9be7ae0fa5"
+    },
+    {
+      "game_id": "mirrorsedge-launcher-nx",
+      "name": "Mirror's Edge (Xbox 360)",
+      "version": "0.0.1",
+      "updated_at": "2026-12-28T05:28:16Z",
+      "zip_size": 5072415005,
+      "uncompressed_size": 6553983356,
+      "chunk_count": 2,
+      "manifest_file_id": "14jRtJ01YXbgZShhiNBqxJKhXnpVr8mdk",
+      "manifest_sha256": "d65512df5e0b6bbb06f63c17c8e997617e08e6442cbb0655c3c91f208ddb17fa",
+      "folder_id": "1SGz-kWwmIorusDKRRHCsBKl9eSs4MXGR",
+      "launch_nro": "switch/mirrorsedge-nx/mirrorsedge-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Mirror's Edge\r\nNĂM PHÁT HÀNH: 2008\r\nTHỂ LOẠI: Hành động phiêu lưu, Parkour góc nhìn thứ nhất\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTrong một thành phố tương lai bóng bẩy nhưng bị kiểm soát ngặt nghèo, Faith là một Runner chuyên chuyển phát thông tin bí mật trên những mái nhà chọc trời. Khi người chị gái bị gài bẫy vào một vụ án mạng, Faith phải chạy, bật nhảy và vượt qua lực lượng truy đuổi bằng những pha parkour góc nhìn thứ nhất nghẹt thở để phơi bày sự thật.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Parkour góc nhìn thứ nhất chân thực: Kết nối mượt mà động tác chạy tường, trượt gầm, đu dây và nhảy qua nóc nhà với cảm giác tốc độ cực cao.\r\n- Phong cách thị giác Runner's Vision: Thiết kế tối giản trắng - đỏ nổi bật giúp bạn đọc đường chạy tức thì giữa nhịp độ dồn dập.\r\n- Nhịp độ hành động & né tránh: Ưu tiên tận dụng đà chạy, cận chiến tước vũ khí và thoát hiểm linh hoạt thay vì đấu súng.\r\n- Âm nhạc & bầu không khí điện ảnh: Nhạc nền điện tử cuốn hút kết hợp ánh sáng thành phố ban ngày độc đáo.",
+      "icon_sha256": "b48225b496351d6ada79047edf10881502812d65f3dd597754b4a964c0418f77"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "bad0f569455e91d402eaaf1679f1ca89b15bc45d0c678ed3249afd778fe66e24",
-    "size": 4325204,
-    "updated_at": "2026-12-28T05:03:42Z",
-    "cdn_path": "icons/icons_bad0f569.zip"
+    "sha256": "6e11502e494b7a172fdba4a0e0c4d7b8652c674ebaac4d342748d159ae20fa6b",
+    "size": 4343483,
+    "updated_at": "2026-12-28T05:28:21Z",
+    "cdn_path": "icons/icons_6e11502e.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
