@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T16:21:43Z",
+  "updated_at": "2026-12-28T16:42:34Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3561,7 +3561,7 @@
     "proxy_bases": [
       "https://nhp.22042008.xyz/dl/",
       "https://nhp.220420082.xyz/dl/",
-      "https://nhport-dl.ptuanchplay.workers.dev/dl/"
+      "https://nhp3.220420083.xyz/dl/"
     ]
   },
   "announcement": {
