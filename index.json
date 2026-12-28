@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T11:13:32Z",
+  "updated_at": "2026-12-28T11:15:19Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3294,9 +3294,9 @@
     },
     {
       "game_id": "tlou-nx",
-      "name": "The Last of Us Remastered (PS4) [VH]",
+      "name": "The Last of Us Remastered (PS4)",
       "version": "0.1.0",
-      "updated_at": "2026-12-28T11:13:32Z",
+      "updated_at": "2026-12-28T11:15:19Z",
       "zip_size": 26042367625,
       "uncompressed_size": 27598131414,
       "chunk_count": 7,
