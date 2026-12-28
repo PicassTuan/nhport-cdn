@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T11:34:34Z",
+  "updated_at": "2026-12-28T11:35:42Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3430,14 +3430,14 @@
     {
       "game_id": "NHPort",
       "name": "NHPort",
-      "version": "1.8.7",
-      "updated_at": "2026-12-28T11:34:34Z",
-      "zip_size": 1019835,
+      "version": "1.8.8",
+      "updated_at": "2026-12-28T11:35:42Z",
+      "zip_size": 1019829,
       "uncompressed_size": 1967632,
       "chunk_count": 1,
-      "manifest_file_id": "1GAtfEZzSEdSkRfcLeVneDm4NQGPyzHeO",
-      "manifest_sha256": "8c2e1bdb79e3c07e2482d8257a28fa87946e9d37d5a5ed41d9c27127e04d4765",
-      "folder_id": "1XqjUBg_WFgN0mrT9KXKhCfUgTktKVeSv",
+      "manifest_file_id": "1oV42zb9H2LiLwd3LsrV4Ep9ugcuQ69Rz",
+      "manifest_sha256": "64d1b25612cd9be884d0f9a9affc066d738dbc38371cd1139a90f076ab0024b0",
+      "folder_id": "1cTbpp786L-suDF7uxF_zaOkfR7z4YOHP",
       "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
       "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
       "screenshots": [
@@ -3462,7 +3462,7 @@
       ],
       "launch_nro": "switch/NHPortNX/NHPort.nro",
       "prev_base_folders": [
-        "1_nSCO3xQANGrHiEmQ6JhSXOugCs3JQC2"
+        "1XqjUBg_WFgN0mrT9KXKhCfUgTktKVeSv"
       ]
     }
   ],
