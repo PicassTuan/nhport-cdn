@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T18:50:07Z",
+  "updated_at": "2026-12-28T03:30:24Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3395,15 +3395,30 @@
       "launch_nro": "switch/bao-nx/bao-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Batman: Arkham Origins\r\nNĂM PHÁT HÀNH: 2013\r\nTHỂ LOẠI: Hành động phiêu lưu, Siêu anh hùng, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLấy bối cảnh đêm Giáng sinh tuyết phủ tại Gotham nhiều năm trước sự kiện Arkham Asylum, Batman: Arkham Origins kể về thời kỳ đầu khi Hiệp sĩ Bóng đêm còn trẻ và non kinh nghiệm. Khi tên trùm Black Mask treo thưởng khổng lồ để lấy mạng Batman, 8 sát thủ nguy hiểm nhất thế giới cùng đổ về thành phố, buộc anh phải chiến đấu để sống sót và khẳng định huyền thoại.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chiến đấu Freeflow mãn nhãn: Phản đòn, né tránh và kết hợp combo mượt mà kèm loạt tiện ích đặc trưng như Batarang và Remote Claw.\r\n- Chế độ Thám tử (Detective Mode): Tái hiện hiện trường vụ án theo thời gian thực để tìm ra manh mối và hung thủ.\r\n- Thành phố Gotham rộng lớn: Tự do bay lượn qua hai bờ Bắc - Nam Gotham phủ tuyết trong bầu không khí điện ảnh u tối.\r\n- Dàn trùm sát thủ khét tiếng: Đối đầu Deathstroke, Bane, Firefly, Deadshot, Copperhead và sự xuất hiện đầu tiên của Joker.",
       "icon_sha256": "0d7430caf0eef97d1bc1cd90c2f90ce15fe86ef6f8bd6f0494113f26aa1b1cf3"
+    },
+    {
+      "game_id": "thelaunchernx-nx",
+      "name": "TheLauncherNX (Homebrew)",
+      "version": "1.0.11",
+      "updated_at": "2026-12-28T03:30:15Z",
+      "zip_size": 112044616,
+      "uncompressed_size": 191157282,
+      "chunk_count": 1,
+      "manifest_file_id": "1hDkkcf3mBlDZuaNTFRf6Nm3ZHR-ydzIy",
+      "manifest_sha256": "8ab6cc77d371b9ff38efd47eddf78b1880c6e81aa3a0c105b200cadc32f576d0",
+      "folder_id": "1x51PCNGO7yZW1ZKVyP_dD5-t2OcXsyVT",
+      "no_forwarder": true,
+      "description": "===========================================================\r\nTÊN GAME: TheLauncherNX (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Homebrew, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTheLauncherNX (Homebrew) là công cụ homebrew cho Nintendo Switch (Open-source Nintendo Switch HOME launcher based on CardsNX with direct Spotify (NXtify) integration, instant Last Played sorting, new software collection picker, and isolated IDs/paths.). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản TheLauncherNX v1.0.11.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
+      "icon_sha256": "3b07d8aa2c1236e0167e9ca1688909046b039211d26abfa4deaed8f5caa47423"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "a390a18bf9cae90c7bfd03a42c7293c26a7c89c346d4fd50465b247b68543f66",
-    "size": 4229408,
-    "updated_at": "2026-12-27T18:50:03Z",
-    "cdn_path": "icons/icons_a390a18b.zip"
+    "sha256": "e1423dc25518ae27826a7facad63c2dc227886d93e5b402549d890ba8712843c",
+    "size": 4238880,
+    "updated_at": "2026-12-28T03:30:19Z",
+    "cdn_path": "icons/icons_e1423dc2.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
