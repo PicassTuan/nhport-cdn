@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T16:21:22Z",
+  "updated_at": "2026-12-28T16:21:43Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3523,7 +3523,7 @@
       "game_id": "ACNL-NX",
       "name": "Animal Crossing: New Leaf (3DS)",
       "version": "1.0.0",
-      "updated_at": "2026-12-28T16:21:22Z",
+      "updated_at": "2026-12-28T16:21:43Z",
       "zip_size": 756058688,
       "uncompressed_size": 1663921030,
       "chunk_count": 1,
@@ -3531,16 +3531,17 @@
       "manifest_sha256": "5bd693f77fce5ae43ae2fe7caedd887914ec36c7ba8b72c8b726142b3325bc4d",
       "folder_id": "1h74Cu1ZhUAAN4rrOVJDlVkr9qECD_EKu",
       "launch_nro": "FallenLeaf [05EE1B149F9B4000][v0].nsp",
-      "description": "===========================================================\r\nTÊN GAME: Animal Crossing: New Leaf\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Mô phỏng cuộc sống, Xây dựng thị trấn\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nAnimal Crossing: New Leaf đưa người chơi vào vai Thị trưởng của một thị trấn đáng yêu đầy những cư dân động vật ngộ nghĩnh. Bạn sẽ tự do trang trí nhà cửa, thiết kế thị trấn, câu cá, bắt côn trùng và tận hưởng cuộc sống thư giãn theo thời gian thực. Bản port homebrew trên Nintendo Switch mang đến trải nghiệm mượt mà, giúp người hâm mộ hoài niệm lại tựa game kinh điển của hệ máy 3DS ngay trên màn hình lớn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa nâng cấp: Hình ảnh sắc nét hơn, tái hiện hoàn hảo thế giới đáng yêu của phiên bản gốc.\r\n- Tự do sáng tạo: Thoải mái thiết kế thị trấn, xây dựng công trình công cộng và trang trí nội thất nhà cửa.\r\n- Thời gian thực: Trò chơi diễn ra theo đồng hồ thực tế với các mùa và sự kiện thay đổi quanh năm.\r\n- Điều khiển tối ưu: Tận dụng hoàn hảo các nút bấm của Nintendo Switch cho trải nghiệm chơi thoải mái."
+      "description": "===========================================================\r\nTÊN GAME: Animal Crossing: New Leaf\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Mô phỏng cuộc sống, Xây dựng thị trấn\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nAnimal Crossing: New Leaf đưa người chơi vào vai Thị trưởng của một thị trấn đáng yêu đầy những cư dân động vật ngộ nghĩnh. Bạn sẽ tự do trang trí nhà cửa, thiết kế thị trấn, câu cá, bắt côn trùng và tận hưởng cuộc sống thư giãn theo thời gian thực. Bản port homebrew trên Nintendo Switch mang đến trải nghiệm mượt mà, giúp người hâm mộ hoài niệm lại tựa game kinh điển của hệ máy 3DS ngay trên màn hình lớn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa nâng cấp: Hình ảnh sắc nét hơn, tái hiện hoàn hảo thế giới đáng yêu của phiên bản gốc.\r\n- Tự do sáng tạo: Thoải mái thiết kế thị trấn, xây dựng công trình công cộng và trang trí nội thất nhà cửa.\r\n- Thời gian thực: Trò chơi diễn ra theo đồng hồ thực tế với các mùa và sự kiện thay đổi quanh năm.\r\n- Điều khiển tối ưu: Tận dụng hoàn hảo các nút bấm của Nintendo Switch cho trải nghiệm chơi thoải mái.",
+      "icon_sha256": "8dc85fac313a431c1fb16b4d1730b2288048c8d7b3c950ac941ee26c22754eee"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "a6f660b5d5217a541fed8e2075d41b5020c11e41767bdfeb592755967d2560f0",
-    "size": 4453703,
-    "updated_at": "2026-12-28T16:00:11Z",
-    "cdn_path": "icons/icons_a6f660b5.zip"
+    "sha256": "da4601abfcd69784708fae22e9e1f456f761236382e321a86b4f3e614b86c55d",
+    "size": 4513013,
+    "updated_at": "2026-12-28T16:21:37Z",
+    "cdn_path": "icons/icons_da4601ab.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
