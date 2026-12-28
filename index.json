@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T17:44:24Z",
+  "updated_at": "2026-12-28T17:44:45Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3548,15 +3548,30 @@
       "launch_nro": "switch/fh2/fh2.nro",
       "description": "===========================================================\r\nTÊN GAME: Forza Horizon 2\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Đua xe, Thế giới mở, Thể thao\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nForza Horizon 2 đưa lễ hội tốc độ trở lại tại vùng ven biển Địa Trung Hải rực nắng trải dài từ miền Nam nước Pháp đến nước Ý thơ mộng. Phá bỏ mọi rào cản đường nhựa, bạn có thể tự do băng qua những cánh đồng, đồi núi và bờ biển trong hàng trăm siêu xe tuyệt đẹp dưới hệ thống thời tiết thay đổi sống động.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở Nam Âu tuyệt đẹp: Tự do rong ruổi trên những cung đường ven biển, phố cổ và địa hình off-road rộng lớn.\r\n- Thời tiết & ngày đêm sống động: Mưa rào, ánh nắng chiều và mặt đường ướt ảnh hưởng trực tiếp đến cảm giác lái.\r\n- Kho siêu xe đồ sộ: Sưu tầm, nâng cấp và tinh chỉnh hàng trăm mẫu xe từ cổ điển đến hypercar hiện đại.\r\n- Cảm giác lái mượt mà, phấn khích: Cân bằng hoàn hảo giữa tính chân thực của dòng Forza và sự phóng khoáng của thể loại arcade.",
       "icon_sha256": "2492e24b36c3101d45fb0f91f0ef5ceb8e0decb669b1fef2bfd8e65fc45cf41c"
+    },
+    {
+      "game_id": "transformers2rotf-nx",
+      "name": "Transformers: Revenge of the Fallen (Xbox 360)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-28T17:44:34Z",
+      "zip_size": 7327235731,
+      "uncompressed_size": 7464379093,
+      "chunk_count": 2,
+      "manifest_file_id": "1aKY5KgS6VhQU8YWgaiJAgS2XCvHhiM46",
+      "manifest_sha256": "e00848e3144b0f6e386eaee2a02001b35f698e40130e90c4dfbd706ad8382b62",
+      "folder_id": "1kha3c6btWiMKskw17AM0d_tkJXg2Aa57",
+      "launch_nro": "switch/Transformers2ROTF/T2ROTF.nro",
+      "description": "===========================================================\r\nTÊN GAME: Transformers: Revenge of the Fallen\r\nNĂM PHÁT HÀNH: 2009\r\nTHỂ LOẠI: Hành động bắn súng, Robot biến hình, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLấy cảm hứng từ bom tấn điện ảnh cùng tên, Transformers: Revenge of the Fallen cho phép bạn lựa chọn sát cánh cùng phe Autobots bảo vệ Trái Đất hoặc gia nhập Decepticons gieo rắc hủy diệt. Điều khiển các chiến binh khổng lồ như Optimus Prime, Bumblebee, Megatron hay Starscream, biến hình linh hoạt giữa dạng robot và phương tiện chiến đấu giữa chiến trường rực lửa.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hai chiến dịch độc lập: Trải nghiệm cốt truyện đầy đủ ở cả hai phe Autobots và Decepticons với nhiệm vụ khác biệt.\r\n- Biến hình tức thì trong chiến đấu: Chuyển đổi mượt mà giữa robot và xe hơi, xe tăng hoặc máy bay để né đòn và tung đòn bất ngờ.\r\n- Dàn nhân vật biểu tượng: Điều khiển Optimus Prime, Bumblebee, Ironhide, Megatron, Starscream, Soundwave và nhiều nhân vật khác.\r\n- Nhịp độ hành động dồn dập: Phá hủy môi trường, tận dụng vũ khí đặc trưng và kỹ năng tối thượng của từng robot.",
+      "icon_sha256": "42ab5cdaf5c7b3c2108b143a013fe119e20122bfcc072d815ba5a392cb133bc4"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "28d296189577413248e913652a60b322b44060aaf3dea8a0f3d1e4c2f0794451",
-    "size": 4535023,
-    "updated_at": "2026-12-28T17:44:19Z",
-    "cdn_path": "icons/icons_28d29618.zip"
+    "sha256": "f10cfd1f23448a8c32e86edaa68cf8ab24480cf7e097869fa23ba97dff774b27",
+    "size": 4586636,
+    "updated_at": "2026-12-28T17:44:39Z",
+    "cdn_path": "icons/icons_f10cfd1f.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
