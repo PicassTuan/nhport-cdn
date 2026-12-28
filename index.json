@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T17:44:45Z",
+  "updated_at": "2026-12-28T17:51:00Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3563,15 +3563,30 @@
       "launch_nro": "switch/Transformers2ROTF/T2ROTF.nro",
       "description": "===========================================================\r\nTÊN GAME: Transformers: Revenge of the Fallen\r\nNĂM PHÁT HÀNH: 2009\r\nTHỂ LOẠI: Hành động bắn súng, Robot biến hình, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLấy cảm hứng từ bom tấn điện ảnh cùng tên, Transformers: Revenge of the Fallen cho phép bạn lựa chọn sát cánh cùng phe Autobots bảo vệ Trái Đất hoặc gia nhập Decepticons gieo rắc hủy diệt. Điều khiển các chiến binh khổng lồ như Optimus Prime, Bumblebee, Megatron hay Starscream, biến hình linh hoạt giữa dạng robot và phương tiện chiến đấu giữa chiến trường rực lửa.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hai chiến dịch độc lập: Trải nghiệm cốt truyện đầy đủ ở cả hai phe Autobots và Decepticons với nhiệm vụ khác biệt.\r\n- Biến hình tức thì trong chiến đấu: Chuyển đổi mượt mà giữa robot và xe hơi, xe tăng hoặc máy bay để né đòn và tung đòn bất ngờ.\r\n- Dàn nhân vật biểu tượng: Điều khiển Optimus Prime, Bumblebee, Ironhide, Megatron, Starscream, Soundwave và nhiều nhân vật khác.\r\n- Nhịp độ hành động dồn dập: Phá hủy môi trường, tận dụng vũ khí đặc trưng và kỹ năng tối thượng của từng robot.",
       "icon_sha256": "42ab5cdaf5c7b3c2108b143a013fe119e20122bfcc072d815ba5a392cb133bc4"
+    },
+    {
+      "game_id": "fruit-slot-remastered-en-nx",
+      "name": "Fruit Slot Remastered (PC)",
+      "version": "1.2.2",
+      "updated_at": "2026-12-28T17:50:51Z",
+      "zip_size": 8478209,
+      "uncompressed_size": 15579832,
+      "chunk_count": 1,
+      "manifest_file_id": "1bdswioqV7NSPqtPoCSZBkr4hkkJexXQn",
+      "manifest_sha256": "c68fc8e42b67a4c36cedb851777760bb3fbeeaf7a8ad9820f10b6aedddd0b11c",
+      "folder_id": "1w6CPl6zA8gqjZbE_rVrFa5PeZ9CyyGDB",
+      "launch_nro": "switch/FruitSlot_Switch_EN_v1.2.2.nro",
+      "description": "===========================================================\r\nTÊN GAME: Fruit Slot Remastered\r\nNĂM PHÁT HÀNH: 2024\r\nTHỂ LOẠI: Arcade, Giải trí, Mini-game\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFruit Slot Remastered tái hiện trò chơi máy xèng hoa quả cổ điển với giao diện tiếng Anh gọn gàng, hiệu ứng âm thanh vui nhộn và nhịp chơi nhanh nhạy. Chỉ với vài MB dung lượng, đây là lựa chọn giải trí nhẹ nhàng để thư giãn ngay trên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Giao diện tiếng Anh rõ ràng: Bản Remastered tối ưu hiển thị sắc nét và thao tác nút bấm mượt mà trên Switch.\r\n- Dung lượng siêu nhẹ: Chỉ ~8.1 MiB, tải và cài xong trong tích tắc.\r\n- Phong cách arcade cổ điển: Hiệu ứng quay, đèn báo và âm thanh quen thuộc tạo cảm giác hoài niệm.\r\n- Chơi nhanh mọi lúc: Mở là chơi ngay, phù hợp giải trí ngắn.",
+      "icon_sha256": "b78d95a218fe02193995e757a43ab6c48c9d7964e5be96d2da74a849fbe1dab5"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "f10cfd1f23448a8c32e86edaa68cf8ab24480cf7e097869fa23ba97dff774b27",
-    "size": 4586636,
-    "updated_at": "2026-12-28T17:44:39Z",
-    "cdn_path": "icons/icons_f10cfd1f.zip"
+    "sha256": "1e1f6747ec34c7bf17b93bc1efb523aa41080e8cbd74bd9fa69bd6f87778da50",
+    "size": 4620641,
+    "updated_at": "2026-12-28T17:50:55Z",
+    "cdn_path": "icons/icons_1e1f6747.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
