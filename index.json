@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T15:50:41Z",
+  "updated_at": "2026-12-28T15:59:55Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3503,15 +3503,30 @@
       "launch_nro": "Spiked [05357EDB2463D000][v0].nsp",
       "description": "===========================================================\r\nTÊN GAME: Spiked (Mobile)\r\nNĂM PHÁT HÀNH: 2023\r\nTHỂ LOẠI: Hành động, Thông thường\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSpiked là một tựa game di động gây nghiện nay đã có mặt trên Nintendo Switch thông qua kho game homebrew NHPort. Người chơi sẽ điều khiển nhân vật khéo léo vượt qua các chướng ngại vật sắc nhọn và hoàn thành màn chơi đầy thử thách. Bản port này mang lại trải nghiệm điều khiển mượt bằng tay cầm, giữ nguyên lối chơi nhanh và cuốn hút từ phiên bản gốc.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi tốc độ: Thử thách phản xạ nhanh nhạy của người chơi qua từng màn.\r\n- Điều khiển tối ưu: Tương thích hoàn hảo với các nút bấm trên Nintendo Switch.\r\n- Đồ họa tối giản: Phong cách hình ảnh hiện đại, sạch sẽ và dễ nhìn.\r\n- Phù hợp giải trí: Thích hợp cho những phút giây thư giãn ngắn trên máy.",
       "icon_sha256": "dee92a8019c2de37b131bea889642103e293c2fa7d481e99adb0f33fe28ff4f3"
+    },
+    {
+      "game_id": "NFSU2-NX",
+      "name": "Need For Speed: Undergroud 2 (PS2)",
+      "version": "0.0.1",
+      "updated_at": "2026-12-28T15:59:44Z",
+      "zip_size": 2054143572,
+      "uncompressed_size": 2769068587,
+      "chunk_count": 1,
+      "manifest_file_id": "1Hk041yaPCdqfTIeLYOrwPr3HLKO0aEWF",
+      "manifest_sha256": "70114b0d677962d2c5b4766bb13bd6d91181184cd109b5745053a54dd864ae41",
+      "folder_id": "1Y_2DCuAjfDuTqz76KnPq2VPZCs0wW14Q",
+      "launch_nro": "NFS.Underground.2.01a8302034850000.nsp",
+      "description": "===========================================================\r\nTÊN GAME: Need For Speed: Underground 2\r\nNĂM PHÁT HÀNH: 2004\r\nTHỂ LOẠI: Đua xe, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNeed For Speed: Underground 2 đưa người chơi bước vào thế giới văn hóa xe độ ngầm đầy sôi động về đêm tại một thành phố rộng lớn. Trò chơi kết hợp hoàn hảo giữa những màn đua xe đường phố nghẹt thở và khả năng tùy chỉnh xe hơi vô cùng chi tiết từ ngoại thất đến động cơ. Bản port homebrew trên Nintendo Switch mang lại trải nghiệm hoài niệm mượt mà, cho phép game thủ thưởng thức tựa game kinh điển này mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở: Tự do khám phá thành phố về đêm để tìm kiếm các sự kiện đua và cửa hàng phụ tùng.\r\n- Tùy chỉnh chiều sâu: Hàng loạt phụ tùng bản quyền từ các thương hiệu lớn để nâng cấp và làm đẹp xe.\r\n- Đa dạng chế độ đua: Thử thách bản thân qua các thể loại như Drift, Drag, Street X và Circuit.\r\n- Trải nghiệm di động: Tối ưu hóa điều khiển để chơi game đua xe kinh điển trực tiếp trên Nintendo Switch.",
+      "icon_sha256": "80746c02f09332e2dd4991bbfbf577a754bf4d74792b5e1522528b4a5055a48d"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "b5f6513e2088a779d50054ca956dba1844c7d11005189776c1ccb365934da9c9",
-    "size": 4409317,
-    "updated_at": "2026-12-28T15:50:36Z",
-    "cdn_path": "icons/icons_b5f6513e.zip"
+    "sha256": "46e4079b0b27dea7e3b9dbd84bad7df896c031c163082bcbb27889691dd39a62",
+    "size": 4451692,
+    "updated_at": "2026-12-28T15:59:49Z",
+    "cdn_path": "icons/icons_46e4079b.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
