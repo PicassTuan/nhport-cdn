@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T04:01:44Z",
+  "updated_at": "2026-12-28T04:03:08Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3398,15 +3398,30 @@
       "prev_base_folders": [
         "1wJuj_2rMwAqaxfYpI5ZdHC3tnnEXe9Ri"
       ]
+    },
+    {
+      "game_id": "slaunch-nx",
+      "name": "slaunch (Homebrew)",
+      "version": "2.6.0",
+      "updated_at": "2026-12-28T04:02:59Z",
+      "zip_size": 98165740,
+      "uncompressed_size": 134776929,
+      "chunk_count": 1,
+      "manifest_file_id": "16ZmqmJv4GI53vCMbEF0t_CzRy1Blqr-i",
+      "manifest_sha256": "0edf9544d3240eea43e20defa2e4f4bbf5536070274d2813ac65c1b47706f2af",
+      "folder_id": "1XGJ39cs_c3OvJI6PjZlfUWUUp9__yO8R",
+      "no_forwarder": true,
+      "description": "===========================================================\r\nTÊN GAME: slaunch (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Homebrew, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nslaunch (Homebrew) là công cụ homebrew cho Nintendo Switch (instant and beautiful Nintendo Switch HOME Menu replacement). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản v2.6.0.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
+      "icon_sha256": "aa7b84602225cae332a3194084b9fb09a6a13dae1fb59d6f26400cdf2321fbac"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "e1423dc25518ae27826a7facad63c2dc227886d93e5b402549d890ba8712843c",
-    "size": 4238880,
-    "updated_at": "2026-12-28T03:30:19Z",
-    "cdn_path": "icons/icons_e1423dc2.zip"
+    "sha256": "62a4289ae1a10866d4bd35a298c068a60e8c9b2a1a3d8a58292b26d102d84243",
+    "size": 4239148,
+    "updated_at": "2026-12-28T04:03:04Z",
+    "cdn_path": "icons/icons_62a4289a.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
