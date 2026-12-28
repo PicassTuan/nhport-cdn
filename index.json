@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T16:42:34Z",
+  "updated_at": "2026-12-28T17:44:24Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3533,15 +3533,30 @@
       "launch_nro": "FallenLeaf [05EE1B149F9B4000][v0].nsp",
       "description": "===========================================================\r\nTÊN GAME: Animal Crossing: New Leaf\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Mô phỏng cuộc sống, Xây dựng thị trấn\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nAnimal Crossing: New Leaf đưa người chơi vào vai Thị trưởng của một thị trấn đáng yêu đầy những cư dân động vật ngộ nghĩnh. Bạn sẽ tự do trang trí nhà cửa, thiết kế thị trấn, câu cá, bắt côn trùng và tận hưởng cuộc sống thư giãn theo thời gian thực. Bản port homebrew trên Nintendo Switch mang đến trải nghiệm mượt mà, giúp người hâm mộ hoài niệm lại tựa game kinh điển của hệ máy 3DS ngay trên màn hình lớn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa nâng cấp: Hình ảnh sắc nét hơn, tái hiện hoàn hảo thế giới đáng yêu của phiên bản gốc.\r\n- Tự do sáng tạo: Thoải mái thiết kế thị trấn, xây dựng công trình công cộng và trang trí nội thất nhà cửa.\r\n- Thời gian thực: Trò chơi diễn ra theo đồng hồ thực tế với các mùa và sự kiện thay đổi quanh năm.\r\n- Điều khiển tối ưu: Tận dụng hoàn hảo các nút bấm của Nintendo Switch cho trải nghiệm chơi thoải mái.",
       "icon_sha256": "8dc85fac313a431c1fb16b4d1730b2288048c8d7b3c950ac941ee26c22754eee"
+    },
+    {
+      "game_id": "fh2-nx",
+      "name": "Forza Horizon 2 (Xbox 360)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-28T17:44:14Z",
+      "zip_size": 7800163505,
+      "uncompressed_size": 7799433915,
+      "chunk_count": 2,
+      "manifest_file_id": "1fJsJic9vDoTbktwCudozPrnh29vneGje",
+      "manifest_sha256": "abca73888136595f73ab3c4193d0557861d89ae738af54fac1a6b3ec96a863e4",
+      "folder_id": "1EILLosxdBXCw1dTTmjHqmUlRukKphuSe",
+      "launch_nro": "switch/fh2/fh2.nro",
+      "description": "===========================================================\r\nTÊN GAME: Forza Horizon 2\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Đua xe, Thế giới mở, Thể thao\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nForza Horizon 2 đưa lễ hội tốc độ trở lại tại vùng ven biển Địa Trung Hải rực nắng trải dài từ miền Nam nước Pháp đến nước Ý thơ mộng. Phá bỏ mọi rào cản đường nhựa, bạn có thể tự do băng qua những cánh đồng, đồi núi và bờ biển trong hàng trăm siêu xe tuyệt đẹp dưới hệ thống thời tiết thay đổi sống động.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở Nam Âu tuyệt đẹp: Tự do rong ruổi trên những cung đường ven biển, phố cổ và địa hình off-road rộng lớn.\r\n- Thời tiết & ngày đêm sống động: Mưa rào, ánh nắng chiều và mặt đường ướt ảnh hưởng trực tiếp đến cảm giác lái.\r\n- Kho siêu xe đồ sộ: Sưu tầm, nâng cấp và tinh chỉnh hàng trăm mẫu xe từ cổ điển đến hypercar hiện đại.\r\n- Cảm giác lái mượt mà, phấn khích: Cân bằng hoàn hảo giữa tính chân thực của dòng Forza và sự phóng khoáng của thể loại arcade.",
+      "icon_sha256": "2492e24b36c3101d45fb0f91f0ef5ceb8e0decb669b1fef2bfd8e65fc45cf41c"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "da4601abfcd69784708fae22e9e1f456f761236382e321a86b4f3e614b86c55d",
-    "size": 4513013,
-    "updated_at": "2026-12-28T16:21:37Z",
-    "cdn_path": "icons/icons_da4601ab.zip"
+    "sha256": "28d296189577413248e913652a60b322b44060aaf3dea8a0f3d1e4c2f0794451",
+    "size": 4535023,
+    "updated_at": "2026-12-28T17:44:19Z",
+    "cdn_path": "icons/icons_28d29618.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
