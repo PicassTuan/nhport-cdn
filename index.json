@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T07:52:24Z",
+  "updated_at": "2026-12-29T07:52:45Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3560,16 +3560,31 @@
       ]
     },
     {
+      "game_id": "gta4nx-nx",
+      "name": "Grand Theft Auto IV (Xbox 360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-29T07:52:24Z",
+      "zip_size": 7114604491,
+      "uncompressed_size": 7114106007,
+      "chunk_count": 2,
+      "manifest_file_id": "1mN2SVtGBDOQ9Z1eJDlUK2AJlfiKxtgNi",
+      "manifest_sha256": "5b29a05108db71a7c0d55420e5b237c6b70641ead42d9cb918151186fee4859c",
+      "folder_id": "1XZQh0ck63ttmOh03wLXIo_ZkqTCpxnAX",
+      "launch_nro": "switch/gta4nx/gta4nx.nro",
+      "description": "===========================================================\nTÊN GAME: Grand Theft Auto IV (Xbox 360)\nNĂM PHÁT HÀNH: 2008\nTHỂ LOẠI: Hành động, Phiêu lưu, Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nGrand Theft Auto IV đưa người chơi theo chân Niko Bellic đến thành phố Liberty City rộng lớn để tìm kiếm Giấc mơ Mỹ nhưng nhanh chóng bị cuốn vào thế giới ngầm đầy âm mưu. Trò chơi nổi bật với cốt truyện sâu sắc, cơ chế vật lý Euphoria chân thực và nhịp sống đô thị sống động đến từng chi tiết.\n\n[ĐIỂM NỔI BẬT]\n- Cốt truyện điện ảnh: Hành trình gai góc, nhiều lựa chọn ảnh hưởng trực tiếp đến số phận nhân vật.\n- Liberty City sống động: Tái hiện chân thực New York với hàng loạt quận huyện và hoạt động phụ.\n- Vật lý Euphoria chân thực: Phản ứng va chạm, lái xe và đấu súng mang lại cảm giác nặng đô.\n- Kho vũ khí & phương tiện: Đa dạng xe hơi, mô tô, trực thăng cùng hệ thống ẩn nấp chiến thuật.",
+      "icon_sha256": "c07f62011bf549b053051e52dcfc545c49a57e4fd94e38e7f8b23116162c116c"
+    },
+    {
       "game_id": "NHPort",
       "name": "NHPort",
-      "version": "1.9.3",
-      "updated_at": "2026-12-29T07:32:32Z",
-      "zip_size": 1035074,
-      "uncompressed_size": 1996304,
+      "version": "1.9.4",
+      "updated_at": "2026-12-29T07:52:45Z",
+      "zip_size": 1035684,
+      "uncompressed_size": 2000400,
       "chunk_count": 1,
-      "manifest_file_id": "1EYt8DfBQjWtAnA4AZrK6TXaua94-w-Zm",
-      "manifest_sha256": "6ff4a513fad8c40c1e10eccd960534051073603d1998e23999a269603ae18ece",
-      "folder_id": "1tOpvaO-YGFaBD5l6A-z0dH3KETgExXZ5",
+      "manifest_file_id": "1wP22HdKM6G_CoMDSk-BCohK_rtJtGY9G",
+      "manifest_sha256": "e33bdab840d40e7647d66a2d0f03f21ec1bf01eff3d2364e10bf5d82e6589bd9",
+      "folder_id": "1NCx05gxUHhnyNaTPmoPgnE5Ao0LXnSCx",
       "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
       "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
       "screenshots": [
@@ -3594,23 +3609,8 @@
       ],
       "launch_nro": "switch/NHPortNX/NHPort.nro",
       "prev_base_folders": [
-        "1WwiK_WaHYizmT1Oev--TCpKYb-er--7T"
+        "1tOpvaO-YGFaBD5l6A-z0dH3KETgExXZ5"
       ]
-    },
-    {
-      "game_id": "gta4nx-nx",
-      "name": "Grand Theft Auto IV (Xbox 360)",
-      "version": "1.0.0",
-      "updated_at": "2026-12-29T07:52:24Z",
-      "zip_size": 7114604491,
-      "uncompressed_size": 7114106007,
-      "chunk_count": 2,
-      "manifest_file_id": "1mN2SVtGBDOQ9Z1eJDlUK2AJlfiKxtgNi",
-      "manifest_sha256": "5b29a05108db71a7c0d55420e5b237c6b70641ead42d9cb918151186fee4859c",
-      "folder_id": "1XZQh0ck63ttmOh03wLXIo_ZkqTCpxnAX",
-      "launch_nro": "switch/gta4nx/gta4nx.nro",
-      "description": "===========================================================\nTÊN GAME: Grand Theft Auto IV (Xbox 360)\nNĂM PHÁT HÀNH: 2008\nTHỂ LOẠI: Hành động, Phiêu lưu, Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nGrand Theft Auto IV đưa người chơi theo chân Niko Bellic đến thành phố Liberty City rộng lớn để tìm kiếm Giấc mơ Mỹ nhưng nhanh chóng bị cuốn vào thế giới ngầm đầy âm mưu. Trò chơi nổi bật với cốt truyện sâu sắc, cơ chế vật lý Euphoria chân thực và nhịp sống đô thị sống động đến từng chi tiết.\n\n[ĐIỂM NỔI BẬT]\n- Cốt truyện điện ảnh: Hành trình gai góc, nhiều lựa chọn ảnh hưởng trực tiếp đến số phận nhân vật.\n- Liberty City sống động: Tái hiện chân thực New York với hàng loạt quận huyện và hoạt động phụ.\n- Vật lý Euphoria chân thực: Phản ứng va chạm, lái xe và đấu súng mang lại cảm giác nặng đô.\n- Kho vũ khí & phương tiện: Đa dạng xe hơi, mô tô, trực thăng cùng hệ thống ẩn nấp chiến thuật.",
-      "icon_sha256": "c07f62011bf549b053051e52dcfc545c49a57e4fd94e38e7f8b23116162c116c"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
