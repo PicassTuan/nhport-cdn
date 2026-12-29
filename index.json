@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T07:32:32Z",
+  "updated_at": "2026-12-29T07:51:25Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3596,15 +3596,30 @@
       "prev_base_folders": [
         "1WwiK_WaHYizmT1Oev--TCpKYb-er--7T"
       ]
+    },
+    {
+      "game_id": "gta4nx-nx",
+      "name": "Grand Theft Auto IV (Xbox 360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-29T07:51:17Z",
+      "zip_size": 7114604491,
+      "uncompressed_size": 7114106007,
+      "chunk_count": 2,
+      "manifest_file_id": "1mN2SVtGBDOQ9Z1eJDlUK2AJlfiKxtgNi",
+      "manifest_sha256": "5b29a05108db71a7c0d55420e5b237c6b70641ead42d9cb918151186fee4859c",
+      "folder_id": "1XZQh0ck63ttmOh03wLXIo_ZkqTCpxnAX",
+      "launch_nro": "switch/gta4nx/gta4nx.nro",
+      "description": "===========================================================\nTÊN GAME: Grand Theft Auto IV (Xbox 360)\nNĂM PHÁT HÀNH: 2008\nTHỂ LOẠI: Hành động, Phiêu lưu, Thế giới mở\n===========================================================\n\n[GIỚI THIỆU]\nGrand Theft Auto IV đưa người chơi theo chân Niko Bellic đến thành phố Liberty City rộng lớn để tìm kiếm Giấc mơ Mỹ nhưng nhanh chóng bị cuốn vào thế giới ngầm đầy âm mưu. Trò chơi nổi bật với cốt truyện sâu sắc, cơ chế vật lý Euphoria chân thực và nhịp sống đô thị sống động đến từng chi tiết.\n\n[ĐIỂM NỔI BẬT]\n- Cốt truyện điện ảnh: Hành trình gai góc, nhiều lựa chọn ảnh hưởng trực tiếp đến số phận nhân vật.\n- Liberty City sống động: Tái hiện chân thực New York với hàng loạt quận huyện và hoạt động phụ.\n- Vật lý Euphoria chân thực: Phản ứng va chạm, lái xe và đấu súng mang lại cảm giác nặng đô.\n- Kho vũ khí & phương tiện: Đa dạng xe hơi, mô tô, trực thăng cùng hệ thống ẩn nấp chiến thuật.",
+      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "f102a818a5d4870864566e71feabca8bb82254feab09b9abcb9906b2352a6dbf",
-    "size": 4664766,
-    "updated_at": "2026-12-28T17:51:13Z",
-    "cdn_path": "icons/icons_f102a818.zip"
+    "sha256": "63fc224335e551b44cd439727e878f9ce80ee98b2ea3dc01b7e20c3b449f8f00",
+    "size": 4671514,
+    "updated_at": "2026-12-29T07:51:20Z",
+    "cdn_path": "icons/icons_63fc2243.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
