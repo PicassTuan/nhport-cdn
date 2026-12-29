@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T08:08:35Z",
+  "updated_at": "2026-12-29T08:09:15Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3640,15 +3640,30 @@
       "no_forwarder": true,
       "description": "===========================================================\r\nTÊN GAME: NX-Activity-Log\r\nNĂM PHÁT HÀNH: 2024\r\nTHỂ LOẠI: Tiện ích hệ thống\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNX-Activity-Log là ứng dụng homebrew thiết yếu trên Nintendo Switch giúp hiển thị thời gian chơi game một cách chi tiết và chính xác hơn so với hệ thống gốc. Ứng dụng khắc phục các hạn chế của phần mềm nguyên bản bằng cách theo dõi cả các phiên chơi không gắn với tài khoản người dùng cụ thể. Trải nghiệm trên NHPort mang lại khả năng quản lý dữ liệu chơi game toàn diện ngay trên chiếc máy Switch của bạn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Theo dõi chính xác: Hiển thị thời gian chơi cho cả các NSP Forwarder và ứng dụng homebrew chạy ẩn.\r\n- Tài khoản Unattributed: Cho phép xem toàn bộ dữ liệu chơi không gắn với bất kỳ tài khoản người dùng nào.\r\n- Tổng hợp toàn diện: Tích hợp mục Tổng cộng để xem tổng thời gian chơi của tất cả người dùng và dữ liệu ẩn.\r\n- Chuyển đổi nhanh chóng: Hỗ trợ chuyển đổi tài khoản người dùng trực tiếp ngay trong giao diện ứng dụng.",
       "icon_sha256": "957263ed9779cdfc01b253e4bbd502bc7f8beab4f74ed4c537356e3389959fca"
+    },
+    {
+      "game_id": "bdd3-nx",
+      "name": "Brazilian Drug Dealer 3 (PC)",
+      "version": "1.1.0",
+      "updated_at": "2026-12-29T08:09:06Z",
+      "zip_size": 511952406,
+      "uncompressed_size": 1178816670,
+      "chunk_count": 1,
+      "manifest_file_id": "1xOwbLnpJQ1dDYPUx_LIWAzh5W0IqLpWB",
+      "manifest_sha256": "22711b877dbe17944afac4c63d54b81528273df13bc5f1589f8165a6a9a32fda",
+      "folder_id": "1rC-jMH4YMxOlf08iaSuvIvphoHUopA6O",
+      "launch_nro": "switch/bdd3/bdd3-nx.nro",
+      "description": "===========================================================\nTÊN GAME: Brazilian Drug Dealer 3 (PC)\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Hành động, Boomer Shooter\n===========================================================\n\n[GIỚI THIỆU]\nBrazilian Drug Dealer 3 là tựa game bắn súng góc nhìn thứ nhất phong cách cổ điển (boomer shooter) lấy cảm hứng từ Quake và Doom, đưa người chơi vào cuộc chiến hỗn loạn tại khu ổ chuột Rio de Janeiro đầy màu sắc. Với tốc độ di chuyển chóng mặt, kho vũ khí đa dạng và tính hài hước đặc trưng, trò chơi mang lại trải nghiệm hành động cực kỳ giải trí.\n\n[ĐIỂM NỔI BẬT]\n- Nhịp độ dồn dập: Chạy, nhảy, strafe tốc độ cao theo đúng tinh thần bắn súng thập niên 90.\n- Bối cảnh độc đáo: Tái hiện khu phố Brazil với đồ họa low-poly retro và âm nhạc sôi động.\n- Kho vũ khí phong phú: Hàng loạt súng ống độc lạ với sức công phá mạnh mẽ.\n- Thiết kế màn chơi sáng tạo: Kết hợp chiến đấu liên tục với tìm đường và khám phá bí mật.",
+      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "ded2a8c912fb1f6f41c49c9527f16068975e4362af62ae81dafbee4f14379cfb",
-    "size": 4748885,
-    "updated_at": "2026-12-29T08:08:27Z",
-    "cdn_path": "icons/icons_ded2a8c9.zip"
+    "sha256": "3a0b23cebc376677fdd702a2e97992d0c363bfd0bb2638194c689ac437d565ab",
+    "size": 4755629,
+    "updated_at": "2026-12-29T08:09:10Z",
+    "cdn_path": "icons/icons_3a0b23ce.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
