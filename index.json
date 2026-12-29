@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T07:52:45Z",
+  "updated_at": "2026-12-29T07:55:32Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3297,7 +3297,7 @@
       "game_id": "fc4-nx",
       "name": "Far Cry 4 (Xbox 360)",
       "version": "0.1.0",
-      "updated_at": "2026-12-27T18:46:41Z",
+      "updated_at": "2026-12-29T07:55:32Z",
       "zip_size": 5974868139,
       "uncompressed_size": 6444531383,
       "chunk_count": 2,
@@ -3306,7 +3306,7 @@
       "folder_id": "1RCjdu3JDI9Z03-qLpYajKYq_kPxlPbzY",
       "launch_nro": "switch/fc4-nx/fc4.nro",
       "description": "===========================================================\r\nTÊN GAME: Far Cry 4\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Thế giới mở, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nĐặt chân đến vùng đất Kyrat hoang dã nằm ẩn mình giữa dãy Himalaya hùng vĩ, bạn vào vai Ajay Ghale trở về quê hương để thực hiện di nguyện của mẹ. Ngay lập tức bị cuốn vào cuộc nội chiến khốc liệt chống lại tên độc tài tàn bạo Pagan Min, bạn phải tự do khám phá thế giới mở rộng lớn, chiếm cứ điểm và sử dụng kho vũ khí đa dạng để sinh tồn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở Kyrat tuyệt đẹp: Tự do di chuyển qua rừng núi, thung lũng, tuyết trắng bằng xe địa hình, dù lượn hay cả cưỡi voi chiến.\r\n- Hành động tự do đa phong cách: Lựa chọn đột kích trực diện với hỏa lực mạnh hoặc lén lút ám sát bằng cung tên và dao.\r\n- Hệ thống kỹ năng & chế tạo: Săn bắt thú hoang để nâng cấp trang bị, túi đạn và mở khóa nhánh kỹ năng Tiger / Elephant.\r\n- Cốt truyện lựa chọn: Các quyết định trong nhiệm vụ chính ảnh hưởng trực tiếp đến hướng phát triển của cuộc kháng chiến.",
-      "icon_sha256": "f70e442d7ad002468315f31c58686fa35b27732243624758f266cdfcc3eecce7"
+      "icon_sha256": "1a433fd7546f3e70d0bbe520a5212458923cad09d06fc9b77c00f79fb463c5eb"
     },
     {
       "game_id": "bao-nx",
@@ -3616,10 +3616,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "c813f0e3955f4de1abf9faad5eaf03c69f1d7cf3ecd3fa9672943f576e3a3738",
-    "size": 4704898,
-    "updated_at": "2026-12-29T07:52:19Z",
-    "cdn_path": "icons/icons_c813f0e3.zip"
+    "sha256": "8875b77ed215efdf399aa5b8599c05e821584ae30c6dd886e9dbee0187802fee",
+    "size": 4743262,
+    "updated_at": "2026-12-29T07:55:28Z",
+    "cdn_path": "icons/icons_8875b77e.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
