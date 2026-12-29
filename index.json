@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T08:06:58Z",
+  "updated_at": "2026-12-29T08:08:12Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3625,15 +3625,30 @@
       "folder_id": "1qmwSOhEsC5Fro9p6h3JFeyP9iJLIYDQo",
       "launch_nro": "Splatoon Raiders.nsp",
       "description": "===========================================================\nTÊN GAME: Splatoon Raiders (Switch 2)\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ ba, Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nSplatoon Raiders là phần game ngoại truyện đầy màu sắc của vũ trụ Splatoon dành cho Nintendo Switch 2. Người chơi sẽ đồng hành cùng các nhân vật quen thuộc khám phá quần đảo Spirhalite bí ẩn, thực hiện các nhiệm vụ đột kích bằng súng mực và vượt qua hàng loạt thử thách hành động sáng tạo.\n\n[ĐIỂM NỔI BẬT]\n- Bối cảnh hoàn toàn mới: Phiêu lưu khám phá quần đảo Spirhalite với nhiều khu vực độc đáo.\n- Lối chơi bắn mực đặc trưng: Kết hợp di chuyển linh hoạt dạng mực, chiến thuật địa hình và giải đố.\n- Đồng hành cùng bộ ba Deep Cut: Tương tác với các nhân vật được yêu thích từ dòng game Splatoon.\n- Đồ họa tươi sáng sắc nét: Phong cách nghệ thuật đường phố rực rỡ cùng âm nhạc sôi động."
+    },
+    {
+      "game_id": "nx-activity-log-nx",
+      "name": "NX-Activity-Log (Homebrew)",
+      "version": "1.1.0",
+      "updated_at": "2026-12-29T08:08:04Z",
+      "zip_size": 593976,
+      "uncompressed_size": 1449997,
+      "chunk_count": 1,
+      "manifest_file_id": "1DSebFlKQxnzplRg2aJKHTQSDyKgTX7w_",
+      "manifest_sha256": "dc755d00ed51e08f884afe9aecc2cac46242545022af60dc62d3022075cdae08",
+      "folder_id": "13TT4DN43wz5TrbbdJYvTOUSNWrTweCvW",
+      "no_forwarder": true,
+      "description": "===========================================================\r\nTÊN GAME: NX-Activity-Log\r\nNĂM PHÁT HÀNH: 2024\r\nTHỂ LOẠI: Tiện ích hệ thống\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNX-Activity-Log là ứng dụng homebrew thiết yếu trên Nintendo Switch giúp hiển thị thời gian chơi game một cách chi tiết và chính xác hơn so với hệ thống gốc. Ứng dụng khắc phục các hạn chế của phần mềm nguyên bản bằng cách theo dõi cả các phiên chơi không gắn với tài khoản người dùng cụ thể. Trải nghiệm trên NHPort mang lại khả năng quản lý dữ liệu chơi game toàn diện ngay trên chiếc máy Switch của bạn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Theo dõi chính xác: Hiển thị thời gian chơi cho cả các NSP Forwarder và ứng dụng homebrew chạy ẩn.\r\n- Tài khoản Unattributed: Cho phép xem toàn bộ dữ liệu chơi không gắn với bất kỳ tài khoản người dùng nào.\r\n- Tổng hợp toàn diện: Tích hợp mục Tổng cộng để xem tổng thời gian chơi của tất cả người dùng và dữ liệu ẩn.\r\n- Chuyển đổi nhanh chóng: Hỗ trợ chuyển đổi tài khoản người dùng trực tiếp ngay trong giao diện ứng dụng.",
+      "icon_sha256": "018f00dedac7b954f18ef9ccd27b720f0d45e431c65ab1629ac24ba2455ae957"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "8875b77ed215efdf399aa5b8599c05e821584ae30c6dd886e9dbee0187802fee",
-    "size": 4743262,
-    "updated_at": "2026-12-29T07:55:28Z",
-    "cdn_path": "icons/icons_8875b77e.zip"
+    "sha256": "14c13487793be61323a77bbbb72fd02b29fd26ddaf7a630721dadcde5fb4a896",
+    "size": 4755396,
+    "updated_at": "2026-12-29T08:08:08Z",
+    "cdn_path": "icons/icons_14c13487.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
