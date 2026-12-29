@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T17:47:05Z",
+  "updated_at": "2026-12-29T17:52:33Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3638,14 +3638,14 @@
     {
       "game_id": "nhport-test",
       "name": "NHPort Beta (Test)",
-      "version": "2.0.0-b4",
-      "updated_at": "2026-12-29T17:47:05Z",
-      "zip_size": 1723761,
-      "uncompressed_size": 3425808,
+      "version": "2.0.4-b4",
+      "updated_at": "2026-12-29T17:52:33Z",
+      "zip_size": 1724620,
+      "uncompressed_size": 3429904,
       "chunk_count": 1,
-      "manifest_file_id": "16OB6A02wIsRvQjIO7NLgRLVcO_m8U8KP",
-      "manifest_sha256": "6846cbdf41b29c1a41f4b1a311928205c1451fe1a4a6b1a6a11723bc33fc70fd",
-      "folder_id": "132Y-0nPq4usjrIcztlyqaWBam9lHwehp",
+      "manifest_file_id": "1pqQWQdDFGJ170nlTie0DXxIwzM9tgG-z",
+      "manifest_sha256": "2b9f1c346e0bf06f224640064c0d993b61394165dfcb434e4a14861d48482dae",
+      "folder_id": "1jrJLXN_MNLZfDN96w-KiJsN_SnmXGIFn",
       "description": "===========================================================\r\nTÊN GAME: NHPort Beta (Test)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Ứng dụng Homebrew / Thử nghiệm (Store Beta)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNHPort Beta là phiên bản thử nghiệm riêng biệt của kho tải game port NHPort dành cho Nintendo Switch, được cài đặt độc lập tại thư mục /switch/NHPortBeta/NHPortBeta.nro để kiểm thử các cải tiến tốc độ tải, tối ưu giao diện và cơ chế luồng mạng mới mà hoàn toàn không ảnh hưởng hay ghi đè bản NHPort ổn định.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cài đặt song song an toàn: Tách biệt hoàn toàn khỏi NHPort bản chính thức và dùng chung bộ đệm icon/danh sách game đã cài.\r\n- Luồng tải keep-alive thích ứng: Ưu tiên kênh API chính với cửa sổ 16 MiB giữ kết nối và tự hạ bậc khi máy chủ giới hạn băng thông.\r\n- Bộ đếm thời gian đầy đủ: Hiển thị đồng thời thời gian Đã chạy và ước tính Còn lại cùng tốc độ làm mượt 3 giây.\r\n- Tự động cập nhật riêng kênh Beta: Nhận bản thử nghiệm mới liên tục mà không xung đột với nhánh ổn định.",
       "icon_sha256": "a004880bd98579bcdf6772e5f2a39f42adc5ba2204676f534fe6c9be502b2a41",
       "screenshots": [
@@ -3670,7 +3670,7 @@
       ],
       "launch_nro": "switch/NHPortBeta/NHPortBeta.nro",
       "prev_base_folders": [
-        "1FR2NsjCrNanJfdNxjJWGRTPxpgNepqKf"
+        "132Y-0nPq4usjrIcztlyqaWBam9lHwehp"
       ]
     }
   ],
