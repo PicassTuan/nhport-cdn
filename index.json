@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T09:11:23Z",
+  "updated_at": "2026-12-29T10:05:08Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3220,7 +3220,7 @@
       "game_id": "tlou-nx",
       "name": "The Last of Us Remastered (PS4) [VH]",
       "version": "0.1.0",
-      "updated_at": "2026-12-28T11:41:53Z",
+      "updated_at": "2026-12-29T10:05:08Z",
       "zip_size": 26042367625,
       "uncompressed_size": 27598131414,
       "chunk_count": 7,
@@ -3238,7 +3238,8 @@
         "manifest_file_id": "1n44M3b_6qaV3YgdLD2GXGoAoRGlg7Bfu",
         "manifest_sha256": "3940fd299f2ded43432a89d533cd0e7a5c9f111656390c2e8db169b722f57577",
         "folder_id": "1aNCdzpBpYa-4KLgxRbzJloa4JwdY4vWj"
-      }
+      },
+      "launch_nro": "switch/tlou-nx/tlou-nx.nro"
     },
     {
       "game_id": "bloxicon-switch-b12-nsp-nx",
@@ -3622,14 +3623,14 @@
     {
       "game_id": "nhport-test",
       "name": "NHPort Beta (Test)",
-      "version": "2.0.0-b1",
-      "updated_at": "2026-12-29T09:11:23Z",
-      "zip_size": 1650718,
+      "version": "2.0.0-b2",
+      "updated_at": "2026-12-29T09:35:20Z",
+      "zip_size": 1651373,
       "uncompressed_size": 3294736,
       "chunk_count": 1,
-      "manifest_file_id": "1ujh__iY7qVktqHEnRj3r1Zl_fACAYMn8",
-      "manifest_sha256": "0344773fe08d8194a1dee0b857df540a7c415bc727f2348e78dcafe908a07bb4",
-      "folder_id": "1bCVQfgbuSdByj9q_C7OeFea5AroA5lPK",
+      "manifest_file_id": "1R7mtwMfPMYCw4MKUXXZg4vcZYCGS7JoX",
+      "manifest_sha256": "93d0caabd7d9fb7d504a619a41e5113af3153ffa303274067d12b3f4af546ba7",
+      "folder_id": "1FR2NsjCrNanJfdNxjJWGRTPxpgNepqKf",
       "description": "===========================================================\r\nTÊN GAME: NHPort Beta (Test)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Ứng dụng Homebrew / Thử nghiệm (Store Beta)\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNHPort Beta là phiên bản thử nghiệm riêng biệt của kho tải game port NHPort dành cho Nintendo Switch, được cài đặt độc lập tại thư mục /switch/NHPortBeta/NHPortBeta.nro để kiểm thử các cải tiến tốc độ tải, tối ưu giao diện và cơ chế luồng mạng mới mà hoàn toàn không ảnh hưởng hay ghi đè bản NHPort ổn định.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cài đặt song song an toàn: Tách biệt hoàn toàn khỏi NHPort bản chính thức và dùng chung bộ đệm icon/danh sách game đã cài.\r\n- Luồng tải keep-alive thích ứng: Ưu tiên kênh API chính với cửa sổ 16 MiB giữ kết nối và tự hạ bậc khi máy chủ giới hạn băng thông.\r\n- Bộ đếm thời gian đầy đủ: Hiển thị đồng thời thời gian Đã chạy và ước tính Còn lại cùng tốc độ làm mượt 3 giây.\r\n- Tự động cập nhật riêng kênh Beta: Nhận bản thử nghiệm mới liên tục mà không xung đột với nhánh ổn định.",
       "icon_sha256": "a004880bd98579bcdf6772e5f2a39f42adc5ba2204676f534fe6c9be502b2a41",
       "screenshots": [
@@ -3654,7 +3655,7 @@
       ],
       "launch_nro": "switch/NHPortBeta/NHPortBeta.nro",
       "prev_base_folders": [
-        "1PvRilUlMyiA7OWJHPl4yOpuFz_B9ii2x"
+        "1bCVQfgbuSdByj9q_C7OeFea5AroA5lPK"
       ]
     }
   ],
