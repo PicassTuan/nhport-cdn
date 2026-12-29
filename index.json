@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T17:51:18Z",
+  "updated_at": "2026-12-29T03:06:58Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3437,21 +3437,6 @@
       "icon_sha256": "5dfcfb0d4e731a243382a42415a2768303d142879de55a209ae50b240c3159f3"
     },
     {
-      "game_id": "kefir-hub-nx",
-      "name": "kefir-hub (Homebrew)",
-      "version": "0.14.840",
-      "updated_at": "2026-12-28T12:54:13Z",
-      "zip_size": 14823777,
-      "uncompressed_size": 26742473,
-      "chunk_count": 1,
-      "manifest_file_id": "169vBoRb0JY42jWppP7r9vDPgj4sjS2nZ",
-      "manifest_sha256": "63f9769b04db59c277b80c272315b37e5bcb1ac82ac12d139798ce2a38be296c",
-      "folder_id": "1R8OsNQ_LRBLkbjPML07JUh6R-uylqvOZ",
-      "launch_nro": "switch/kefir-hub/kefir-hub.nro",
-      "description": "===========================================================\r\nTÊN GAME: kefir-hub (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Homebrew, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nkefir-hub (Homebrew) là công cụ homebrew cho Nintendo Switch (A hombrew menu for the Nintendo Switch). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản Kefir Hub 0.14.840.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
-      "icon_sha256": "7959aefab0a2d6c99492c7cc2147e17c6e83b60849940105a1b138785f9fcfb2"
-    },
-    {
       "game_id": "NHPort",
       "name": "NHPort",
       "version": "1.9.0",
@@ -3593,6 +3578,24 @@
       "launch_nro": "switch/spoiler_alert/SpoilerAlert.nro",
       "description": "===========================================================\r\nTÊN GAME: Spoiler Alert\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Platformer, Giải đố, Hài hước\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSpoiler Alert là tựa game platformer độc đáo nơi mọi thứ diễn ra... ngược lại từ kết thúc về điểm xuất phát. Bạn đã hoàn thành trò chơi rồi — giờ nhiệm vụ của bạn là chạy lùi qua từng màn chơi, \"nhả\" lại tiền xu, hồi sinh kẻ địch và né tránh nghịch lý thời gian để đưa mọi thứ về đúng trật tự ban đầu.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Ý tưởng chơi ngược sáng tạo: Đảo ngược toàn bộ quy tắc của dòng platformer cổ điển mang lại trải nghiệm mới lạ và hài hước.\r\n- Điều khiển gọn, nhịp độ nhanh: Phản xạ chuẩn xác để nhảy, tránh bẫy và hoàn thành từng màn trong thời gian ngắn.\r\n- Hơn 100 màn chơi thử thách: Độ khó tăng dần cùng các trận đấu trùm ngược đầy bất ngờ.\r\n- Dung lượng cực nhẹ: Chỉ ~21 MiB, tải về chạy mượt mà trên Nintendo Switch.",
       "icon_sha256": "2b3adb5e01ec5e4b99df544d87ca2dc950a67177bdee859ee767ff0c964d055b"
+    },
+    {
+      "game_id": "kefir-hub-nx",
+      "name": "kefir-hub (Homebrew)",
+      "version": "0.14.851.1",
+      "updated_at": "2026-12-29T03:06:58Z",
+      "zip_size": 14819242,
+      "uncompressed_size": 26644485,
+      "chunk_count": 1,
+      "manifest_file_id": "18QLxrBowO3RwDbHX_5e8yvpjYbeyEKPR",
+      "manifest_sha256": "3e83acbd498f8d1355fe46c59b3e7c661230eb6cb0c40cfee09e76d833a38937",
+      "folder_id": "1qaF7JX0gbUmJ7M9uodc3msGsb2-Mk4oX",
+      "description": "===========================================================\r\nTÊN GAME: kefir-hub (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Homebrew, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nkefir-hub (Homebrew) là công cụ homebrew cho Nintendo Switch (A hombrew menu for the Nintendo Switch). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản Kefir Hub 0.14.840.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
+      "icon_sha256": "7959aefab0a2d6c99492c7cc2147e17c6e83b60849940105a1b138785f9fcfb2",
+      "launch_nro": "switch/kefir-hub/kefir-hub.nro",
+      "prev_base_folders": [
+        "1R8OsNQ_LRBLkbjPML07JUh6R-uylqvOZ"
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
