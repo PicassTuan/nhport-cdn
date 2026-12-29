@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T08:09:15Z",
+  "updated_at": "2026-12-29T08:10:04Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3645,7 +3645,7 @@
       "game_id": "bdd3-nx",
       "name": "Brazilian Drug Dealer 3 (PC)",
       "version": "1.1.0",
-      "updated_at": "2026-12-29T08:09:06Z",
+      "updated_at": "2026-12-29T08:10:04Z",
       "zip_size": 511952406,
       "uncompressed_size": 1178816670,
       "chunk_count": 1,
@@ -3654,16 +3654,16 @@
       "folder_id": "1rC-jMH4YMxOlf08iaSuvIvphoHUopA6O",
       "launch_nro": "switch/bdd3/bdd3-nx.nro",
       "description": "===========================================================\nTÊN GAME: Brazilian Drug Dealer 3 (PC)\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Hành động, Boomer Shooter\n===========================================================\n\n[GIỚI THIỆU]\nBrazilian Drug Dealer 3 là tựa game bắn súng góc nhìn thứ nhất phong cách cổ điển (boomer shooter) lấy cảm hứng từ Quake và Doom, đưa người chơi vào cuộc chiến hỗn loạn tại khu ổ chuột Rio de Janeiro đầy màu sắc. Với tốc độ di chuyển chóng mặt, kho vũ khí đa dạng và tính hài hước đặc trưng, trò chơi mang lại trải nghiệm hành động cực kỳ giải trí.\n\n[ĐIỂM NỔI BẬT]\n- Nhịp độ dồn dập: Chạy, nhảy, strafe tốc độ cao theo đúng tinh thần bắn súng thập niên 90.\n- Bối cảnh độc đáo: Tái hiện khu phố Brazil với đồ họa low-poly retro và âm nhạc sôi động.\n- Kho vũ khí phong phú: Hàng loạt súng ống độc lạ với sức công phá mạnh mẽ.\n- Thiết kế màn chơi sáng tạo: Kết hợp chiến đấu liên tục với tìm đường và khám phá bí mật.",
-      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+      "icon_sha256": "3296c5a8186d2f158277c6f7eab193ffc02f7246c05dbb02448578e09a5cde48"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "3a0b23cebc376677fdd702a2e97992d0c363bfd0bb2638194c689ac437d565ab",
-    "size": 4755629,
-    "updated_at": "2026-12-29T08:09:10Z",
-    "cdn_path": "icons/icons_3a0b23ce.zip"
+    "sha256": "b57a0a1de1342b5643c0299c464f5d66fea9411d7141bb8dc2afa5508435efe3",
+    "size": 4813052,
+    "updated_at": "2026-12-29T08:10:00Z",
+    "cdn_path": "icons/icons_b57a0a1d.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
