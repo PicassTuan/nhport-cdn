@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T08:08:12Z",
+  "updated_at": "2026-12-29T08:08:26Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3627,28 +3627,28 @@
       "description": "===========================================================\nTÊN GAME: Splatoon Raiders (Switch 2)\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ ba, Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nSplatoon Raiders là phần game ngoại truyện đầy màu sắc của vũ trụ Splatoon dành cho Nintendo Switch 2. Người chơi sẽ đồng hành cùng các nhân vật quen thuộc khám phá quần đảo Spirhalite bí ẩn, thực hiện các nhiệm vụ đột kích bằng súng mực và vượt qua hàng loạt thử thách hành động sáng tạo.\n\n[ĐIỂM NỔI BẬT]\n- Bối cảnh hoàn toàn mới: Phiêu lưu khám phá quần đảo Spirhalite với nhiều khu vực độc đáo.\n- Lối chơi bắn mực đặc trưng: Kết hợp di chuyển linh hoạt dạng mực, chiến thuật địa hình và giải đố.\n- Đồng hành cùng bộ ba Deep Cut: Tương tác với các nhân vật được yêu thích từ dòng game Splatoon.\n- Đồ họa tươi sáng sắc nét: Phong cách nghệ thuật đường phố rực rỡ cùng âm nhạc sôi động."
     },
     {
-      "game_id": "nx-activity-log-nx",
-      "name": "NX-Activity-Log (Homebrew)",
-      "version": "1.1.0",
-      "updated_at": "2026-12-29T08:08:04Z",
-      "zip_size": 593976,
-      "uncompressed_size": 1449997,
+      "game_id": "tomeocam-nx",
+      "name": "To Meo Cam (Homebrew)",
+      "version": "1.5.0",
+      "updated_at": "2026-12-29T08:08:17Z",
+      "zip_size": 6036406,
+      "uncompressed_size": 13999612,
       "chunk_count": 1,
-      "manifest_file_id": "1DSebFlKQxnzplRg2aJKHTQSDyKgTX7w_",
-      "manifest_sha256": "dc755d00ed51e08f884afe9aecc2cac46242545022af60dc62d3022075cdae08",
-      "folder_id": "13TT4DN43wz5TrbbdJYvTOUSNWrTweCvW",
-      "no_forwarder": true,
-      "description": "===========================================================\r\nTÊN GAME: NX-Activity-Log\r\nNĂM PHÁT HÀNH: 2024\r\nTHỂ LOẠI: Tiện ích hệ thống\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNX-Activity-Log là ứng dụng homebrew thiết yếu trên Nintendo Switch giúp hiển thị thời gian chơi game một cách chi tiết và chính xác hơn so với hệ thống gốc. Ứng dụng khắc phục các hạn chế của phần mềm nguyên bản bằng cách theo dõi cả các phiên chơi không gắn với tài khoản người dùng cụ thể. Trải nghiệm trên NHPort mang lại khả năng quản lý dữ liệu chơi game toàn diện ngay trên chiếc máy Switch của bạn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Theo dõi chính xác: Hiển thị thời gian chơi cho cả các NSP Forwarder và ứng dụng homebrew chạy ẩn.\r\n- Tài khoản Unattributed: Cho phép xem toàn bộ dữ liệu chơi không gắn với bất kỳ tài khoản người dùng nào.\r\n- Tổng hợp toàn diện: Tích hợp mục Tổng cộng để xem tổng thời gian chơi của tất cả người dùng và dữ liệu ẩn.\r\n- Chuyển đổi nhanh chóng: Hỗ trợ chuyển đổi tài khoản người dùng trực tiếp ngay trong giao diện ứng dụng.",
-      "icon_sha256": "018f00dedac7b954f18ef9ccd27b720f0d45e431c65ab1629ac24ba2455ae957"
+      "manifest_file_id": "1BqiMyFWOPB4u_-YTFciFIfrhMPoMBNct",
+      "manifest_sha256": "e8b5619a2bf25aed37b996897a040beea80662a814660a7808b4ea6df209e6a3",
+      "folder_id": "1wTVZBFwwD4hahBqq-9jexSV7fVib9VBs",
+      "launch_nro": "switch/tomeocam/tomeocam.nro",
+      "description": "===========================================================\nTÊN GAME: To Meo Cam (Homebrew)\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Công cụ, Homebrew, Việt hóa\n===========================================================\n\n[GIỚI THIỆU]\nTổ Mèo Cam (To Meo Cam) là ứng dụng homebrew tiện ích trên Nintendo Switch giúp người chơi dễ dàng tải và cài đặt các bản Việt hóa cho game trực tiếp ngay trên máy. Với giao diện thân thiện và thao tác nhanh gọn, bạn có thể cập nhật bản dịch mới nhất mà không cần tháo thẻ nhớ.\n\n[ĐIỂM NỔI BẬT]\n- Cài Việt hóa trực tiếp: Tải và áp dụng bản dịch cho game ngay trên Nintendo Switch.\n- Thao tác đơn giản: Giao diện gọn gàng, dễ sử dụng, tự động đặt đúng thư mục trên thẻ SD.\n- Cập nhật tiện lợi: Hỗ trợ kiểm tra và cập nhật phiên bản mới nhanh chóng.\n- Nhẹ & ổn định: Hoạt động dưới dạng file .nro thuần trong Homebrew Menu.",
+      "icon_sha256": "688032b05510a3f093abd41a3dea3b2cf90613ec68791058d979ba24809a1428"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "14c13487793be61323a77bbbb72fd02b29fd26ddaf7a630721dadcde5fb4a896",
-    "size": 4755396,
-    "updated_at": "2026-12-29T08:08:08Z",
-    "cdn_path": "icons/icons_14c13487.zip"
+    "sha256": "55fc70c7d8d986c913c3cccb08d5298c4e1b48a5570d241e9bcfc63b18c32135",
+    "size": 4768992,
+    "updated_at": "2026-12-29T08:08:21Z",
+    "cdn_path": "icons/icons_55fc70c7.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
