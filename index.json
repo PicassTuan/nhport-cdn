@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T08:10:04Z",
+  "updated_at": "2026-12-29T08:10:40Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3616,7 +3616,7 @@
       "game_id": "splatoon-raiders-nx",
       "name": "Splatoon Raiders (Switch 2)",
       "version": "1.0.0",
-      "updated_at": "2026-12-29T08:06:58Z",
+      "updated_at": "2026-12-29T08:10:40Z",
       "zip_size": 13878118870,
       "uncompressed_size": 13878118616,
       "chunk_count": 4,
@@ -3624,7 +3624,8 @@
       "manifest_sha256": "f2852b34ae5de1c98bbab17eb457c8891e21248b043d2713c573990ef12c3a3f",
       "folder_id": "1qmwSOhEsC5Fro9p6h3JFeyP9iJLIYDQo",
       "launch_nro": "Splatoon Raiders.nsp",
-      "description": "===========================================================\nTÊN GAME: Splatoon Raiders (Switch 2)\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ ba, Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nSplatoon Raiders là phần game ngoại truyện đầy màu sắc của vũ trụ Splatoon dành cho Nintendo Switch 2. Người chơi sẽ đồng hành cùng các nhân vật quen thuộc khám phá quần đảo Spirhalite bí ẩn, thực hiện các nhiệm vụ đột kích bằng súng mực và vượt qua hàng loạt thử thách hành động sáng tạo.\n\n[ĐIỂM NỔI BẬT]\n- Bối cảnh hoàn toàn mới: Phiêu lưu khám phá quần đảo Spirhalite với nhiều khu vực độc đáo.\n- Lối chơi bắn mực đặc trưng: Kết hợp di chuyển linh hoạt dạng mực, chiến thuật địa hình và giải đố.\n- Đồng hành cùng bộ ba Deep Cut: Tương tác với các nhân vật được yêu thích từ dòng game Splatoon.\n- Đồ họa tươi sáng sắc nét: Phong cách nghệ thuật đường phố rực rỡ cùng âm nhạc sôi động."
+      "description": "===========================================================\nTÊN GAME: Splatoon Raiders (Switch 2)\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ ba, Phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nSplatoon Raiders là phần game ngoại truyện đầy màu sắc của vũ trụ Splatoon dành cho Nintendo Switch 2. Người chơi sẽ đồng hành cùng các nhân vật quen thuộc khám phá quần đảo Spirhalite bí ẩn, thực hiện các nhiệm vụ đột kích bằng súng mực và vượt qua hàng loạt thử thách hành động sáng tạo.\n\n[ĐIỂM NỔI BẬT]\n- Bối cảnh hoàn toàn mới: Phiêu lưu khám phá quần đảo Spirhalite với nhiều khu vực độc đáo.\n- Lối chơi bắn mực đặc trưng: Kết hợp di chuyển linh hoạt dạng mực, chiến thuật địa hình và giải đố.\n- Đồng hành cùng bộ ba Deep Cut: Tương tác với các nhân vật được yêu thích từ dòng game Splatoon.\n- Đồ họa tươi sáng sắc nét: Phong cách nghệ thuật đường phố rực rỡ cùng âm nhạc sôi động.",
+      "icon_sha256": "b23f43e6df08367977352a13194fcb4b0578fafaa23e5376eb99d411dfb384fd"
     },
     {
       "game_id": "nx-activity-log-nx",
@@ -3660,10 +3661,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "b57a0a1de1342b5643c0299c464f5d66fea9411d7141bb8dc2afa5508435efe3",
-    "size": 4813052,
-    "updated_at": "2026-12-29T08:10:00Z",
-    "cdn_path": "icons/icons_b57a0a1d.zip"
+    "sha256": "8f413e5daf200c38527654de2897e2f58d4b6b81439fdc856a3f615dd7af1bda",
+    "size": 4868472,
+    "updated_at": "2026-12-29T08:10:34Z",
+    "cdn_path": "icons/icons_8f413e5d.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
