@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T10:05:08Z",
+  "updated_at": "2026-12-29T10:32:08Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3657,15 +3657,30 @@
       "prev_base_folders": [
         "1bCVQfgbuSdByj9q_C7OeFea5AroA5lPK"
       ]
+    },
+    {
+      "game_id": "Horizon-nx",
+      "name": "Minecraft (PC)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-29T10:31:57Z",
+      "zip_size": 443332900,
+      "uncompressed_size": 676000098,
+      "chunk_count": 1,
+      "manifest_file_id": "1d2446ufOBUyWG8UXx2aFjt4XRaX09rAQ",
+      "manifest_sha256": "1b2af6b157831437ce5c679fa5d919f6a058e539a256e21e2b4e17777a18854b",
+      "folder_id": "1c_3Ll4Nz7XRxEL60DhNGTRGJ3rCdt2lf",
+      "launch_nro": "Horizon [0509E78F0A48E000][v0].nsp",
+      "description": "===========================================================\r\nTÊN GAME: Minecraft\r\nNĂM PHÁT HÀNH: 2011\r\nTHỂ LOẠI: Sinh tồn, Thế giới mở, Xây dựng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMinecraft là tựa game kinh điển cho phép người chơi tự do sáng tạo, khám phá và sinh tồn trong một thế giới hình khối vô tận. Phiên bản port lên Nintendo Switch mang lại trải nghiệm thế giới mở mượt mà, nơi bạn có thể thoải mái xây dựng công trình vĩ đại hoặc chiến đấu với quái vật mọi lúc mọi nơi. Trò chơi kết hợp hoàn hảo giữa yếu tố phiêu lưu khám phá và khả năng tùy biến không giới hạn theo trí tưởng tượng của game thủ.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới vô tận: Khám phá các quần xã sinh vật đa dạng từ rừng rậm đến hang động tối tăm.\r\n- Chế độ đa dạng: Trải nghiệm lối chơi sinh tồn thử thách hoặc tự do sáng tạo không giới hạn.\r\n- Tối ưu tốt trên Switch: Điều khiển trực quan, hỗ trợ chơi di động và chế độ TV tiện lợi.\r\n- Chơi cùng bạn bè: Hỗ trợ kết nối nhiều người chơi để cùng nhau xây dựng thế giới mơ ước.",
+      "icon_sha256": "2bd325274b4fbadc8a68e58b2077f66aa27dc86dc689e98e825d2b6af4d626b3"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "28509c838708f4191b7c189d88f17112b7c57568d0c4f869d475e0c070a66b76",
-    "size": 4875922,
-    "updated_at": "2026-12-29T08:11:36Z",
-    "cdn_path": "icons/icons_28509c83.zip"
+    "sha256": "cc64c442e9d0b9e349cbb8ef30136b1d74ae5f95fc9d08598c51b12306dff5da",
+    "size": 4886579,
+    "updated_at": "2026-12-29T10:32:02Z",
+    "cdn_path": "icons/icons_cc64c442.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
