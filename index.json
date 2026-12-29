@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T08:10:40Z",
+  "updated_at": "2026-12-29T08:11:41Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3631,7 +3631,7 @@
       "game_id": "nx-activity-log-nx",
       "name": "NX-Activity-Log (Homebrew)",
       "version": "1.1.0",
-      "updated_at": "2026-12-29T08:08:35Z",
+      "updated_at": "2026-12-29T08:11:41Z",
       "zip_size": 593976,
       "uncompressed_size": 1449997,
       "chunk_count": 1,
@@ -3640,7 +3640,7 @@
       "folder_id": "13TT4DN43wz5TrbbdJYvTOUSNWrTweCvW",
       "no_forwarder": true,
       "description": "===========================================================\r\nTÊN GAME: NX-Activity-Log\r\nNĂM PHÁT HÀNH: 2024\r\nTHỂ LOẠI: Tiện ích hệ thống\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNX-Activity-Log là ứng dụng homebrew thiết yếu trên Nintendo Switch giúp hiển thị thời gian chơi game một cách chi tiết và chính xác hơn so với hệ thống gốc. Ứng dụng khắc phục các hạn chế của phần mềm nguyên bản bằng cách theo dõi cả các phiên chơi không gắn với tài khoản người dùng cụ thể. Trải nghiệm trên NHPort mang lại khả năng quản lý dữ liệu chơi game toàn diện ngay trên chiếc máy Switch của bạn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Theo dõi chính xác: Hiển thị thời gian chơi cho cả các NSP Forwarder và ứng dụng homebrew chạy ẩn.\r\n- Tài khoản Unattributed: Cho phép xem toàn bộ dữ liệu chơi không gắn với bất kỳ tài khoản người dùng nào.\r\n- Tổng hợp toàn diện: Tích hợp mục Tổng cộng để xem tổng thời gian chơi của tất cả người dùng và dữ liệu ẩn.\r\n- Chuyển đổi nhanh chóng: Hỗ trợ chuyển đổi tài khoản người dùng trực tiếp ngay trong giao diện ứng dụng.",
-      "icon_sha256": "957263ed9779cdfc01b253e4bbd502bc7f8beab4f74ed4c537356e3389959fca"
+      "icon_sha256": "e1cea27b459b89977082416bc7ba199f0250988aac4da110dc2e30121a3a9ffc"
     },
     {
       "game_id": "bdd3-nx",
@@ -3661,10 +3661,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "8f413e5daf200c38527654de2897e2f58d4b6b81439fdc856a3f615dd7af1bda",
-    "size": 4868472,
-    "updated_at": "2026-12-29T08:10:34Z",
-    "cdn_path": "icons/icons_8f413e5d.zip"
+    "sha256": "28509c838708f4191b7c189d88f17112b7c57568d0c4f869d475e0c070a66b76",
+    "size": 4875922,
+    "updated_at": "2026-12-29T08:11:36Z",
+    "cdn_path": "icons/icons_28509c83.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
