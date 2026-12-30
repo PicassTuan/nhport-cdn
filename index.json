@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T21:27:41Z",
+  "updated_at": "2026-12-30T21:38:25Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4289,7 +4289,7 @@
       "game_id": "mario-party-nx",
       "name": "Mario Party",
       "version": "0.2.119",
-      "updated_at": "2026-12-30T21:27:31Z",
+      "updated_at": "2026-12-30T21:38:25Z",
       "zip_size": 40915470,
       "uncompressed_size": 83773208,
       "chunk_count": 1,
@@ -4298,16 +4298,16 @@
       "folder_id": "1l0i0EU5ZyaXPyWOjTZEUeQ4j-wNaMqC4",
       "launch_nro": "switch/starroll/starroll.nro",
       "description": "===========================================================\r\nTÊN GAME: Mario Party\r\nNĂM PHÁT HÀNH: 1998\r\nTHỂ LOẠI: Tiệc tùng, Mini-game\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMario Party là tựa game giải trí kinh điển đưa người chơi vào bàn cờ đầy màu sắc cùng các nhân vật quen thuộc của vũ trụ Mario. Mục tiêu của bạn là thu thập thật nhiều ngôi sao và tiền vàng thông qua việc tung xúc sắc và chiến thắng hàng loạt mini-game vui nhộn. Phiên bản port lên Nintendo Switch mang lại những phút giây thư giãn tuyệt vời, hỗ trợ chơi nhiều người cực kỳ náo nhiệt cùng bạn bè và gia đình.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi cổ điển: Trải nghiệm bàn cờ và hệ thống mini-game huyền thoại từ phiên bản gốc.\r\n- Đa dạng nhân vật: Hóa thân thành Mario, Luigi, Peach, Yoshi và nhiều gương mặt quen thuộc khác.\r\n- Hỗ trợ multiplayer: Thỏa sức tranh tài cùng bạn bè trong các màn đấu nhóm hoặc đấu đơn kịch tính.\r\n- Tối ưu cho Switch: Bản port mượt điều khiển nhạy, hoàn hảo cho các buổi họp mặt di động.",
-      "icon_sha256": "01339d5b601dc050966caa73861d821d287f3fa5aae1eb5cc03dabc84fb8e912"
+      "icon_sha256": "879dd428cdf898005ef426b7c64a3c3644093423d3f19105b9ddb543c35b8650"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "560099eb8e23e52697a39dbb2b70a479f8f0bd23b9f8129ef0c80f48b9705744",
-    "size": 6316477,
-    "updated_at": "2026-12-30T21:27:35Z",
-    "cdn_path": "icons/icons_560099eb.zip"
+    "sha256": "d81105707958b708cc92f5ab6688cab883d230420305f631821283bac2e21ac4",
+    "size": 6357661,
+    "updated_at": "2026-12-30T21:38:20Z",
+    "cdn_path": "icons/icons_d8110570.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
