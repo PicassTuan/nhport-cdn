@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T23:29:05Z",
+  "updated_at": "2026-12-30T23:29:30Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4394,7 +4394,7 @@
       "game_id": "magic-canvas-coloring-book-dlc-nx",
       "name": "Magic Canvas: Coloring Book + DLC (Mobile)",
       "version": "1.0.0",
-      "updated_at": "2026-12-30T23:29:05Z",
+      "updated_at": "2026-12-30T23:29:30Z",
       "zip_size": 236988576,
       "uncompressed_size": 236987478,
       "chunk_count": 1,
@@ -4402,16 +4402,17 @@
       "manifest_sha256": "a9e3d3642d20149fa95e5660bf541ecf72b98401df30a51f9f9c8e6748cbdeae",
       "folder_id": "1RU4pnf0QbO1i2rrzxd_Jvs9oAPTiS8Ph",
       "launch_nro": "sxs-magic_canvas_coloring_book.nsp",
-      "description": "===========================================================\r\nTÊN GAME: Magic Canvas: Coloring Book + DLC\r\nNĂM PHÁT HÀNH: 2023\r\nTHỂ LOẠI: Tô màu, Thư giãn, Nghệ thuật\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMagic Canvas: Coloring Book + DLC là tựa game tô màu thư giãn dành cho mọi lứa tuổi, đưa người chơi vào thế giới nghệ thuật đầy màu sắc và sáng tạo. Trò chơi kết hợp sẵn gói nội dung mở rộng (DLC) mang đến kho tàn tranh vẽ khổng lồ với nhiều chủ đề đa dạng từ thiên nhiên, động vật đến phong cách trừu tượng. Phiên bản port trên Nintendo Switch mang lại trải nghiệm tuyệt vời khi bạn có thể tô màu trực tiếp bằng màn hình cảm ứng hoặc tay cầm một cách mượt mà, tiện lợi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Kho tranh phong phú: Hàng trăm bức tranh đa dạng chủ đề từ game gốc và toàn bộ các gói DLC đi kèm.\r\n- Điều khiển linh hoạt: Hỗ trợ tối ưu cảm ứng màn hình Nintendo Switch giúp việc tô màu chi tiết trở nên dễ dàng.\r\n- Âm thanh thư giãn: Nhạc nền nhẹ nhàng giúp xả stress hiệu quả sau những giờ phút căng thẳng.\r\n- Thỏa sức sáng tạo: Không giới hạn màu sắc, cho phép người chơi tự do tạo nên những kiệt tác mang phong cách riêng."
+      "description": "===========================================================\r\nTÊN GAME: Magic Canvas: Coloring Book + DLC\r\nNĂM PHÁT HÀNH: 2023\r\nTHỂ LOẠI: Tô màu, Thư giãn, Nghệ thuật\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMagic Canvas: Coloring Book + DLC là tựa game tô màu thư giãn dành cho mọi lứa tuổi, đưa người chơi vào thế giới nghệ thuật đầy màu sắc và sáng tạo. Trò chơi kết hợp sẵn gói nội dung mở rộng (DLC) mang đến kho tàn tranh vẽ khổng lồ với nhiều chủ đề đa dạng từ thiên nhiên, động vật đến phong cách trừu tượng. Phiên bản port trên Nintendo Switch mang lại trải nghiệm tuyệt vời khi bạn có thể tô màu trực tiếp bằng màn hình cảm ứng hoặc tay cầm một cách mượt mà, tiện lợi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Kho tranh phong phú: Hàng trăm bức tranh đa dạng chủ đề từ game gốc và toàn bộ các gói DLC đi kèm.\r\n- Điều khiển linh hoạt: Hỗ trợ tối ưu cảm ứng màn hình Nintendo Switch giúp việc tô màu chi tiết trở nên dễ dàng.\r\n- Âm thanh thư giãn: Nhạc nền nhẹ nhàng giúp xả stress hiệu quả sau những giờ phút căng thẳng.\r\n- Thỏa sức sáng tạo: Không giới hạn màu sắc, cho phép người chơi tự do tạo nên những kiệt tác mang phong cách riêng.",
+      "icon_sha256": "e2eb3a99a1117bc1942d8a1ee4b45369062c2641bd678d4343264c639a85d95a"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "39cbd7a87d6c84e19a892b5cb205b1866dcd4cd86f339d67a275a0622ef60613",
-    "size": 6629416,
-    "updated_at": "2026-12-30T23:27:48Z",
-    "cdn_path": "icons/icons_39cbd7a8.zip"
+    "sha256": "2717f0bf3126a65396e3c26da6a3388d6042c073acf25c59863fbd99194dbc3b",
+    "size": 6688809,
+    "updated_at": "2026-12-30T23:29:25Z",
+    "cdn_path": "icons/icons_2717f0bf.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
