@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T13:31:30Z",
+  "updated_at": "2026-12-30T13:53:42Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4014,15 +4014,30 @@
       "launch_nro": "switch/gunstarsNX/gunstars.nro",
       "description": "===========================================================\r\nTÊN GAME: Gunstar Heroes\r\nNĂM PHÁT HÀNH: 1993\r\nTHỂ LOẠI: Hành động, Bắn súng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nGunstar Heroes là tựa game hành động bắn súng góc nhìn ngang kinh điển, nơi người chơi bước vào cuộc chiến chống lại đế chế tàn ác để bảo vệ cội nguồn sức mạnh. Bạn sẽ điều khiển những nhân vật sở hữu khả năng chiến đấu linh hoạt, kết hợp nhiều loại vũ khí độc đáo để vượt qua hàng loạt kẻ thù và trùm cuối khổng lồ. Phiên bản homebrew trên Nintendo Switch mang lại trải nghiệm hoài cổ hoàn hảo với tốc độ mượt định mức và hệ thống điều khiển tối ưu cho tay cầm.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi tốc độ cao: Trải nghiệm những màn đối đầu mãn nhãn và dồn dập từ đầu đến cuối game.\r\n- Kết hợp vũ khí đa dạng: Cho phép người chơi trộn lẫn các loại đạn khác nhau để tạo ra sức mạnh hủy diệt riêng biệt.\r\n- Chế độ co-op hấp dẫn: Hỗ trợ chơi cùng bạn bè trên cùng một hệ thống Nintendo Switch vô cùng tiện lợi.\r\n- Đồ họa pixel sắc nét: Giữ nguyên vẹn phong cách nghệ thuật 16-bit đặc trưng nhưng hiển thị hoàn hảo trên màn hình Switch.",
       "icon_sha256": "89ae3b0ecf0a48ffa4dbf715367c99649749d261de8df7774ea063b394da8971"
+    },
+    {
+      "game_id": "pok-park-2-wonders-beyond-nx",
+      "name": "PokéPark 2: Wonders Beyond (Wii U)",
+      "version": "1.1",
+      "updated_at": "2026-12-30T13:53:32Z",
+      "zip_size": 871648926,
+      "uncompressed_size": 945914929,
+      "chunk_count": 1,
+      "manifest_file_id": "1x7gVyKBRlMSSYxoXfQyl5lcvjM742yaz",
+      "manifest_sha256": "63464ef8eb2251c9217b737af9d1a5c7f84e97ac3749f76304d0d061b8bb9360",
+      "folder_id": "1msM5tilt70GM_mcA5dh2anYzoqAm8sg2",
+      "launch_nro": "switch/WBrecomp/pokeparks1-1.1-usa-deko3d.nro",
+      "description": "===========================================================\r\nTÊN GAME: PokéPark 2: Wonders Beyond\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Phiêu lưu, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTrò chơi đưa người chơi bước vào một thế giới Pokémon đầy màu sắc, nơi Pikachu cùng các bạn đồng hành phải giải cứu PokéPark khỏi một mối đe dọa bí ẩn tại Wish Park. Người chơi sẽ điều khiển linh hoạt bốn chú Pokémon khác nhau để khám phá môi trường, vượt qua các chướng ngại vật và tham gia vào những trận chiến thú vị. Bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, cho phép người chơi tận hưởng cuộc phiêu lưu hấp dẫn này mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Bốn nhân vật điều khiển: Luân phiên sử dụng Pikachu, Oshawott, Snivy và Tepig với các kỹ năng đặc trưng.\r\n- Thế giới mở rộng lớn: Khám phá nhiều khu vực sinh thái đa dạng từ rừng rậm đến thế giới giải trí kỳ bí.\r\n- Trò chơi phụ phong phú: Tham gia các minigame hấp dẫn và thử thách kỹ năng cùng nhiều Pokémon khác.\r\n- Tương tác sinh động: Kết bạn và giao lưu với hàng trăm loài Pokémon quen thuộc trong suốt hành trình.",
+      "icon_sha256": "2c51f2c01fd05a38f965bff7f753687a8ed4c87f7081813b9644349824876234"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "5b8802843f8d870a5319ad7cb0c7e726f6026403a99759f5222070e7757c56d0",
-    "size": 5573943,
-    "updated_at": "2026-12-30T13:31:24Z",
-    "cdn_path": "icons/icons_5b880284.zip"
+    "sha256": "bce500e714bb0b807c23235ca70e4d48fea7a1c32115f625534d73f961638c12",
+    "size": 5616684,
+    "updated_at": "2026-12-30T13:53:37Z",
+    "cdn_path": "icons/icons_bce500e7.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
