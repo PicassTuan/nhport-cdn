@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:40:16Z",
+  "updated_at": "2026-12-30T14:40:41Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3480,24 +3480,6 @@
       "icon_sha256": "2b3adb5e01ec5e4b99df544d87ca2dc950a67177bdee859ee767ff0c964d055b"
     },
     {
-      "game_id": "kefir-hub-nx",
-      "name": "kefir-hub (Homebrew)",
-      "version": "0.14.851.1",
-      "updated_at": "2026-12-29T03:06:58Z",
-      "zip_size": 14819242,
-      "uncompressed_size": 26644485,
-      "chunk_count": 1,
-      "manifest_file_id": "18QLxrBowO3RwDbHX_5e8yvpjYbeyEKPR",
-      "manifest_sha256": "3e83acbd498f8d1355fe46c59b3e7c661230eb6cb0c40cfee09e76d833a38937",
-      "folder_id": "1qaF7JX0gbUmJ7M9uodc3msGsb2-Mk4oX",
-      "description": "===========================================================\r\nTÊN GAME: kefir-hub (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Homebrew, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nkefir-hub (Homebrew) là công cụ homebrew cho Nintendo Switch (A hombrew menu for the Nintendo Switch). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản Kefir Hub 0.14.840.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
-      "icon_sha256": "7959aefab0a2d6c99492c7cc2147e17c6e83b60849940105a1b138785f9fcfb2",
-      "launch_nro": "switch/kefir-hub/kefir-hub.nro",
-      "prev_base_folders": [
-        "1R8OsNQ_LRBLkbjPML07JUh6R-uylqvOZ"
-      ]
-    },
-    {
       "game_id": "gta4nx-nx",
       "name": "Grand Theft Auto IV (Xbox 360)",
       "version": "1.0.0",
@@ -4134,6 +4116,24 @@
       "launch_nro": "switch/tomeocam-switch-a499711dc-nx/tomeocam-switch-2.0.0-a499711dc596.nro",
       "description": "===========================================================\r\nTÊN GAME: Tổ Mèo Cam (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Ứng dụng Homebrew / Tải Việt hóa Game Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTổ Mèo Cam là ứng dụng homebrew chuyên dụng cho Nintendo Switch giúp người dùng duyệt, tải và cài đặt trực tiếp các bản Việt hóa game ngay trên máy mà không cần máy tính hay cắm cáp USB. Giao diện tiếng Việt thân thiện, gọn nhẹ và tự động chép bản dịch vào đúng thư mục mod của từng tựa game.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Kho Việt hóa trực tiếp trên Switch: Duyệt và tải nhanh các bản Việt hóa game Nintendo Switch ngay trên máy.\r\n- Tự động cài đặt đúng thư mục: Giải nén và bố trí file mod Việt hóa chuẩn xác vào atmosphere/contents theo từng Title ID.\r\n- Không cần PC hay tháo thẻ nhớ: Thao tác hoàn toàn bằng tay cầm hoặc màn hình cảm ứng ngay trên Switch.\r\n- Dung lượng siêu nhẹ & cập nhật tiện lợi: Phiên bản 2.0.0 tối ưu hiệu năng và dễ dàng quản lý gói Việt hóa đã cài.",
       "icon_sha256": "688032b05510a3f093abd41a3dea3b2cf90613ec68791058d979ba24809a1428"
+    },
+    {
+      "game_id": "kefir-hub-nx",
+      "name": "kefir-hub (Homebrew)",
+      "version": "0.14.859",
+      "updated_at": "2026-12-30T14:40:41Z",
+      "zip_size": 14849187,
+      "uncompressed_size": 26771685,
+      "chunk_count": 1,
+      "manifest_file_id": "1rdq6gKxS-QkFSvnp4ch0Aw5bBfzCY0c7",
+      "manifest_sha256": "64d7c2b49be847ed97b54e164f0fa952f0d3043e5d7274f9ed46e6e2b762fd18",
+      "folder_id": "1UK6Gy3dMaqmfGngBYSE4NdXDg-1WV5jl",
+      "description": "===========================================================\r\nTÊN GAME: kefir-hub (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Homebrew, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nkefir-hub (Homebrew) là công cụ homebrew cho Nintendo Switch (A hombrew menu for the Nintendo Switch). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản Kefir Hub 0.14.840.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
+      "icon_sha256": "7959aefab0a2d6c99492c7cc2147e17c6e83b60849940105a1b138785f9fcfb2",
+      "launch_nro": "switch/kefir-hub/kefir-hub.nro",
+      "prev_base_folders": [
+        "1qaF7JX0gbUmJ7M9uodc3msGsb2-Mk4oX"
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
