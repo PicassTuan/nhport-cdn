@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T23:30:56Z",
+  "updated_at": "2026-12-30T23:32:39Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4419,15 +4419,30 @@
       "launch_nro": "sxs-flappy_dino.nsp",
       "description": "===========================================================\r\nTÊN GAME: Flappy Dino + DLC\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Hành động, Arcade\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFlappy Dino + DLC là tựa game arcade phong cách vượt chướng ngại vật gây nghiện, nơi người chơi điều khiển chú khủng long bay lượn khéo léo qua các khe hẹp. Phiên bản port lên Nintendo Switch mang đến trải nghiệm điều khiển mượt mà bằng các nút bấm vật lý trên tay cầm. Đóng gói kèm các nội dung DLC mở rộng, trò chơi hứa hẹn thử thách sự kiên nhẫn và phản xạ của bạn qua từng màn chơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi cổ điển: Điều khiển chú khủng long bay vượt qua các chướng ngại vật quen thuộc đầy thử thách.\r\n- Nội dung mở rộng: Bao gồm các gói DLC bổ sung thêm màn chơi, trang phục và chế độ mới.\r\n- Tối ưu cho Switch: Tận dụng hoàn hảo các nút bấm và cần analog để điều khiển chính xác.\r\n- Thư giãn nhanh: Phù hợp cho những phút giải trí ngắn với nhịp độ chơi nhanh và dồn dập.",
       "icon_sha256": "213de3dc6a9c344fcf0da3c0aed19af7f270e662b8037c128d1459ed80a77971"
+    },
+    {
+      "game_id": "cars-fast-as-lightning-nx",
+      "name": "Cars: Fast as Lightning (Mobile)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-30T23:32:29Z",
+      "zip_size": 367446733,
+      "uncompressed_size": 911648953,
+      "chunk_count": 1,
+      "manifest_file_id": "1nnZjjjMuVz45kqRdkYj1ZFCvXAA96Mjo",
+      "manifest_sha256": "d4719466bd78b110fb247a5bcfcab5aceccafc37c95e691988b9177c2d0218de",
+      "folder_id": "1hZlpmDCGC8YciQLwjkVF3XbUAhpJhD-6",
+      "launch_nro": "switch/cars_nx/cars_nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Cars: Fast as Lightning\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Đua xe, Thể thao\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nCars: Fast as Lightning là tựa game đua xe hấp dẫn dựa trên thương hiệu hoạt hình nổi tiếng của Disney Pixar, nơi người chơi được đồng hành cùng các nhân vật quen thuộc như Lightning McQueen và Mater. Trò chơi kết hợp giữa phong cách đua xe tốc độ cao và yếu tố xây dựng thị trấn Radiator Springs quen thuộc. Phiên bản homebrew trên Nintendo Switch mang đến trải nghiệm điều khiển mượt phí mã nguồn mở, cho phép người hâm mộ thưởng thức trọn vẹn những đường đua đầy màu sắc ngay trên máy console cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Nhân vật quen thuộc: Gặp gỡ và điều khiển những chiếc xe đua nổi tiếng đến từ vũ trụ Cars.\r\n- Xây dựng thị trấn: Tự tay thiết kế và phát triển Radiator Springs theo phong cách riêng của bạn.\r\n- Đồ họa sống động: Tái hiện chân thực thế giới hoạt hình đầy màu sắc ngay trên Nintendo Switch.\r\n- Lối chơi tốc độ: Trải nghiệm các màn đua xe kịch tính với hệ thống điều khiển được tối ưu hóa.",
+      "icon_sha256": "30e5d7463751d4899c6ac9f54417a5b89536aaf8756fccbd75f64a2e1404ecb9"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "c552f49848d43bb9f9ef24988b3194f266a78b5132665c299080f9807fe5f6e2",
-    "size": 6744387,
-    "updated_at": "2026-12-30T23:30:51Z",
-    "cdn_path": "icons/icons_c552f498.zip"
+    "sha256": "234f822f9a81fd760ca8394d0773a3760a77ffa4a9e666e00ecf5c679d824521",
+    "size": 6774311,
+    "updated_at": "2026-12-30T23:32:34Z",
+    "cdn_path": "icons/icons_234f822f.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
