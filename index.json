@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T04:20:54Z",
+  "updated_at": "2026-12-30T04:25:43Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3790,15 +3790,30 @@
       "launch_nro": "switch/fnac3/fnac3recomp.nro",
       "description": "===========================================================\r\nTÊN GAME: Five Nights at Candy's 3 (PC)\r\nNĂM PHÁT HÀNH: 2017\r\nTHỂ LOẠI: Kinh dị / Sinh tồn / Point & Click\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFive Nights at Candy's 3 là phần khép lại bộ ba game kinh dị fangame nổi tiếng lấy cảm hứng từ FNaF, xoay quanh những cơn ác mộng thời thơ ấu của Mary Schmidt. Phiên bản recompile tối ưu mượt mà giúp trải nghiệm bầu không khí rùng rợn ngay trên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cơ chế đèn pin căng thẳng: Quan sát kỹ bóng tối trong phòng ngủ, soi đèn ngăn chặn Monster Rat và Monster Cat tấn công.\r\n- Minigame cốt truyện sâu sắc: Khám phá quá khứ bí ẩn tại nhà hát Rat & Cat Theater qua các màn chơi phong cách retro.\r\n- Âm thanh rùng rợn: Hiệu ứng tiếng động định hướng đòi hỏi lắng nghe cẩn thận từng bước chân dưới gầm giường.\r\n- Đêm chơi mở rộng & thử thách: Tích hợp nhiều bí mật, kết thúc ẩn và độ khó tăng dần cho fan dòng game kinh dị.",
       "icon_sha256": "b758bcc914530e55a5e46fd39baf87c3f85a4b6ded27cd5501ad3043ff3a10f0"
+    },
+    {
+      "game_id": "colorsplash-nx",
+      "name": "Paper Mario: Color Splash (Wii U)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T04:25:33Z",
+      "zip_size": 7629781739,
+      "uncompressed_size": 8395918685,
+      "chunk_count": 2,
+      "manifest_file_id": "1TX2zIoarsN1gp4Y-FgJtt8T0EgX5w303",
+      "manifest_sha256": "be84526f241a61f415f8b035ca50c3c4a993007564fba1d676e440114b017e9e",
+      "folder_id": "1vZUlnfWHJ12DxajsRJWw4mI4n5p-jEZE",
+      "launch_nro": "switch/colorsplash-nx/colorsplash-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Paper Mario: Color Splash (Wii U)\r\nNĂM PHÁT HÀNH: 2016\r\nTHỂ LOẠI: Phiêu lưu / Nhập vai / Giải đố\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nPaper Mario: Color Splash đưa Mario và người bạn đồng hành Huey đến đảo Prism để tìm lại những ngôi sao sắc màu bị đánh cắp. Phiên bản port trực tiếp từ Wii U sang Nintendo Switch giữ trọn phong cách đồ họa thủ công giấy cắt tuyệt đẹp cùng những màn đối thoại hài hước đặc trưng.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa giấy cắt độc đáo: Tái hiện sống động thế giới bằng bìa cứng, sơn nước và hiệu ứng ánh sáng sắc nét.\r\n- Búa Sơn đa năng: Dùng Paint Hammer để tô lại những mảng màu bị mất, mở khóa bí mật và giải đố môi trường.\r\n- Chiến đấu thẻ bài chiến thuật: Kết hợp thẻ kỹ năng, tô màu tăng sát thương và sử dụng thẻ đồ vật (Thing Cards) đấu trùm.\r\n- Cốt truyện hài hước: Chuỗi nhiệm vụ sáng tạo cùng lời thoại dí dỏm đậm chất dòng Paper Mario.",
+      "icon_sha256": "656a8b08e47b8588555365b6fd72e7ec0dc7262077ccf0b940c95e687058b539"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "5027cf26bcf24385d10723486fa299076a1792e633357d036988b8ae12d4e6e8",
-    "size": 5136509,
-    "updated_at": "2026-12-30T04:20:48Z",
-    "cdn_path": "icons/icons_5027cf26.zip"
+    "sha256": "3265a69a109c116e95c7651e0f3211a120981520456045c7fcfeffbe84863521",
+    "size": 5169291,
+    "updated_at": "2026-12-30T04:25:38Z",
+    "cdn_path": "icons/icons_3265a69a.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
