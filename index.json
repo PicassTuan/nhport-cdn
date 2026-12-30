@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T21:39:44Z",
+  "updated_at": "2026-12-30T21:44:50Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4226,21 +4226,6 @@
       "icon_sha256": "b14c95dd74b6b977ebf9d39b4c2eadf58e88ebdefe7d969cd70cd79532db5fb8"
     },
     {
-      "game_id": "star-wars-rogue-squadron-iii-rebel-str-nx",
-      "name": "Star Wars Rogue Squadron III: Rebel Strike",
-      "version": "0.1.0",
-      "updated_at": "2026-12-30T21:39:44Z",
-      "zip_size": 1401284187,
-      "uncompressed_size": 1401282951,
-      "chunk_count": 1,
-      "manifest_file_id": "1E5NX3UJgC_RVSH7lzuz8QPH5xuJfRqmg",
-      "manifest_sha256": "a674971d2e2569f10069758a9269366935a04aaa29212133131c15996f73e44e",
-      "folder_id": "1ArCRMtmXzFBFsUfAKQDm-rSBgQrip70B",
-      "launch_nro": "switch/RebelStrike-NX/RebelStrike-NX.nro",
-      "description": "===========================================================\r\nTÊN GAME: Star Wars Rogue Squadron III: Rebel Strike\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Hành động, Bắn súng, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nStar Wars Rogue Squadron III: Rebel Strike đưa người chơi trở lại những trận chiến không gian và mặt đất hoành tráng trong vũ trụ Chiến tranh Giữa các Vì sao. Bạn sẽ vào vai các phi công huyền thoại tham gia vào những nhiệm vụ then chốt chống lại Đế chế Ngân hà. Phiên bản port homebrew này mang đến trải nghiệm hành động kịch tính ngay trên chiếc Nintendo Switch của bạn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa cải tiến: Tái hiện chân thực các chiến trường kinh điển của vũ trụ Star Wars.\r\n- Lối chơi đa dạng: Kết hợp giữa lái phi thuyền chiến đấu không gian và điều khiển nhân vật trên bộ.\r\n- Nhiệm vụ phong phú: Bám sát các sự kiện quan trọng trong phần ba của bộ ba kinh điển.\r\n- Tối ưu hóa tốt: Mang lại trải nghiệm mượt mà cho hệ thống máy chơi game cầm tay Nintendo Switch.",
-      "icon_sha256": "a836d223be28f401b42182cb2006c73c8b45acac8820f6f5882e0cd617d4c61d"
-    },
-    {
       "game_id": "gta-tropical-edition-nx",
       "name": "GTA Tropical Edition (Homebrew)",
       "version": "0.1.0",
@@ -4299,6 +4284,21 @@
       "launch_nro": "switch/starroll/starroll.nro",
       "description": "===========================================================\r\nTÊN GAME: Mario Party\r\nNĂM PHÁT HÀNH: 1998\r\nTHỂ LOẠI: Tiệc tùng, Mini-game\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMario Party là tựa game giải trí kinh điển đưa người chơi vào bàn cờ đầy màu sắc cùng các nhân vật quen thuộc của vũ trụ Mario. Mục tiêu của bạn là thu thập thật nhiều ngôi sao và tiền vàng thông qua việc tung xúc sắc và chiến thắng hàng loạt mini-game vui nhộn. Phiên bản port lên Nintendo Switch mang lại những phút giây thư giãn tuyệt vời, hỗ trợ chơi nhiều người cực kỳ náo nhiệt cùng bạn bè và gia đình.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi cổ điển: Trải nghiệm bàn cờ và hệ thống mini-game huyền thoại từ phiên bản gốc.\r\n- Đa dạng nhân vật: Hóa thân thành Mario, Luigi, Peach, Yoshi và nhiều gương mặt quen thuộc khác.\r\n- Hỗ trợ multiplayer: Thỏa sức tranh tài cùng bạn bè trong các màn đấu nhóm hoặc đấu đơn kịch tính.\r\n- Tối ưu cho Switch: Bản port mượt điều khiển nhạy, hoàn hảo cho các buổi họp mặt di động.",
       "icon_sha256": "879dd428cdf898005ef426b7c64a3c3644093423d3f19105b9ddb543c35b8650"
+    },
+    {
+      "game_id": "star-wars-rogue-squadron-iii-rebel-str-nx",
+      "name": "Star Wars Rogue Squadron III: Rebel Strike",
+      "version": "0.1.0",
+      "updated_at": "2026-12-30T21:44:50Z",
+      "zip_size": 1401284187,
+      "uncompressed_size": 1401282951,
+      "chunk_count": 1,
+      "manifest_file_id": "1nY2uruRPZ9zHK19f3Uy1BvFyGDdlnGP8",
+      "manifest_sha256": "421a126b851292a2483d9ce153850cb1ab3cfbc9615d67a4dd6d45e4c56d68e0",
+      "folder_id": "1ArCRMtmXzFBFsUfAKQDm-rSBgQrip70B",
+      "description": "===========================================================\r\nTÊN GAME: Star Wars Rogue Squadron III: Rebel Strike\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Hành động, Bắn súng, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nStar Wars Rogue Squadron III: Rebel Strike là tựa game hành động góc nhìn thứ ba đưa người chơi tái hiện những trận chiến mang tính biểu tượng trong vũ trụ Chiến tranh Giữa các vì sao. Bạn sẽ được tham gia vào các màn không chiến quy mô lớn bằng phi thuyền quen thuộc hoặc trực tiếp điều khiển nhân vật đi bộ trong các nhiệm vụ chiến đấu trên mặt đất. Bản port homebrew trên Nintendo Switch mang lại trải nghiệm hoài niệm mượt mà, cho phép game thủ thưởng thức lại một trong những tựa game Star Wars kinh điển nhất ngay trên thiết bị cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi đa dạng: Kết hợp hoàn hảo giữa các màn lái phi thuyền không gian và chiến đấu bộ binh trực diện.\r\n- Trận chiến hoành tráng: Tái hiện chân thực các sự kiện kinh điển từ bộ ba phim kinh điển của thương hiệu.\r\n- Đồ họa ấn tượng: Tối ưu hóa tốt trên hệ thống Nintendo Switch để giữ nguyên vẹn trải nghiệm gốc.\r\n- Hỗ trợ điều khiển linh hoạt: Tương thích hoàn hảo với tay cầm Joy-Con và Pro Controller của máy.",
+      "icon_sha256": "a836d223be28f401b42182cb2006c73c8b45acac8820f6f5882e0cd617d4c61d",
+      "launch_nro": "switch/RebelStrike-NX/RebelStrike-NX.nro"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
