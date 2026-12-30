@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T21:58:24Z",
+  "updated_at": "2026-12-30T21:59:07Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4226,21 +4226,6 @@
       "icon_sha256": "b14c95dd74b6b977ebf9d39b4c2eadf58e88ebdefe7d969cd70cd79532db5fb8"
     },
     {
-      "game_id": "mario-party-nx",
-      "name": "Mario Party",
-      "version": "0.2.119",
-      "updated_at": "2026-12-30T21:38:25Z",
-      "zip_size": 40915470,
-      "uncompressed_size": 83773208,
-      "chunk_count": 1,
-      "manifest_file_id": "1ZsBbxzL6LFXkh6fBtmL29M87XMM5JgNK",
-      "manifest_sha256": "3fd6a901842518153be43e4b762ac06093dcf9e60ac71a209fa6ee8544ee0477",
-      "folder_id": "1l0i0EU5ZyaXPyWOjTZEUeQ4j-wNaMqC4",
-      "launch_nro": "switch/starroll/starroll.nro",
-      "description": "===========================================================\r\nTÊN GAME: Mario Party\r\nNĂM PHÁT HÀNH: 1998\r\nTHỂ LOẠI: Tiệc tùng, Mini-game\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMario Party là tựa game giải trí kinh điển đưa người chơi vào bàn cờ đầy màu sắc cùng các nhân vật quen thuộc của vũ trụ Mario. Mục tiêu của bạn là thu thập thật nhiều ngôi sao và tiền vàng thông qua việc tung xúc sắc và chiến thắng hàng loạt mini-game vui nhộn. Phiên bản port lên Nintendo Switch mang lại những phút giây thư giãn tuyệt vời, hỗ trợ chơi nhiều người cực kỳ náo nhiệt cùng bạn bè và gia đình.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi cổ điển: Trải nghiệm bàn cờ và hệ thống mini-game huyền thoại từ phiên bản gốc.\r\n- Đa dạng nhân vật: Hóa thân thành Mario, Luigi, Peach, Yoshi và nhiều gương mặt quen thuộc khác.\r\n- Hỗ trợ multiplayer: Thỏa sức tranh tài cùng bạn bè trong các màn đấu nhóm hoặc đấu đơn kịch tính.\r\n- Tối ưu cho Switch: Bản port mượt điều khiển nhạy, hoàn hảo cho các buổi họp mặt di động.",
-      "icon_sha256": "879dd428cdf898005ef426b7c64a3c3644093423d3f19105b9ddb543c35b8650"
-    },
-    {
       "game_id": "star-wars-rogue-squadron-iii-rebel-str-nx",
       "name": "Star Wars Rogue Squadron III: Rebel Strike",
       "version": "0.1.0",
@@ -4299,6 +4284,21 @@
       "description": "===========================================================\r\nTÊN GAME: RollerCoaster Tycoon\r\nNĂM PHÁT HÀNH: 1999\r\nTHỂ LOẠI: Mô phỏng, Xây dựng, Chiến thuật\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nRollerCoaster Tycoon là tựa game mô phỏng kinh điển nơi bạn đảm nhận vai trò quản lý công viên giải trí, từ việc thiết kế những đường tàu lượn siêu tốc thót tim đến việc giữ cho khách tham quan luôn vui vẻ và hài lòng. Phiên bản port lên Nintendo Switch mang lại trải nghiệm xây dựng hoài cổ mượt mà, cho phép người chơi thỏa sức sáng tạo mọi lúc mọi nơi nhờ khả năng điều khiển được tối ưu hóa hoàn hảo cho tay cầm. Bạn sẽ phải cân đối tài chính, thuê nhân viên và mở rộng quy mô công viên để vượt qua các thử thách phong phú trong game.\r\n\r\n[ĐiỂM NỔI BẬT]\r\n- Lối chơi cổ điển: Trải nghiệm trọn vẹn tựa game quản lý công viên giải trí huyền thoại ngay trên chiếc Nintendo Switch của bạn.\r\n- Xây dựng tự do: Thiết kế và tùy chỉnh vô số loại tàu lượn siêu tốc độc đáo cùng các khu vực giải trí theo sở thích riêng.\r\n- Quản lý chi tiết: Theo dõi tài chính, tâm trạng khách hàng và điều hành đội ngũ nhân viên để công viên luôn hoạt động hiệu quả.\r\n- Điều khiển tối ưu: Giao diện và các phím bấm được tinh chỉnh giúp việc xây dựng và quản lý trở nên dễ dàng, trực quan.",
       "icon_sha256": "0c8db960db37159ad2acd408b4512759db636d256a08cc12b62446d8716a8308",
       "launch_nro": "switch/rct1sw/rct1sw.nro"
+    },
+    {
+      "game_id": "mario-party-nx",
+      "name": "Mario Party (Arcade)",
+      "version": "0.2.119",
+      "updated_at": "2026-12-30T21:59:07Z",
+      "zip_size": 40915470,
+      "uncompressed_size": 83773208,
+      "chunk_count": 1,
+      "manifest_file_id": "1gqDdYdsgvyVqa9x8bu_E2stmV39iYY3q",
+      "manifest_sha256": "877dba85d4e89948a6b100e31046d04f96572969115f0b0e631b3e6067956d3d",
+      "folder_id": "1l0i0EU5ZyaXPyWOjTZEUeQ4j-wNaMqC4",
+      "description": "===========================================================\r\nTÊN GAME: Mario Party\r\nNĂM PHÁT HÀNH: 1998\r\nTHỂ LOẠI: Tiệc tùng, Mini-game\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMario Party là tựa game giải trí kinh điển xoay quanh các bàn cờ kỹ thuật số sôi động và loạt mini-game cạnh tranh đầy tiếng cười giữa các nhân vật quen thuộc của Nintendo. Người chơi sẽ tung xúc sắc, di chuyển trên bản đồ, thu thập xu và các ngôi sao để giành chiến thắng cuối cùng. Phiên bản port homebrew trên Nintendo Switch mang lại trải nghiệm hoài cổ mượt mà, cho phép game thủ thưởng thức lại những phút giây thư giãn đỉnh cao ngay trên thiết bị cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi cổ điển: Giữ nguyên vẹn cơ chế bàn cờ và mini-game hấp dẫn từ phiên bản gốc.\r\n- Hỗ trợ nhiều người chơi: Tận hưởng những trận đấu vui nhộn cùng bạn bè và gia đình trên cùng một máy Switch.\r\n- Hiệu suất ổn định: Bản port được tối ưu hóa tốt, chạy mượt mà ở tốc độ khung hình cao.\r\n- Điều khiển linh hoạt: Tương thích hoàn hảo với tay cầm Joy-Con và Pro Controller của hệ thống.",
+      "icon_sha256": "879dd428cdf898005ef426b7c64a3c3644093423d3f19105b9ddb543c35b8650",
+      "launch_nro": "switch/starroll/starroll.nro"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
