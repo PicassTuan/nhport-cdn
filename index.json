@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:39:32Z",
+  "updated_at": "2026-12-30T14:40:16Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4119,15 +4119,30 @@
       "launch_nro": "switch/flipendo2-nx/Flipendo-HP2-Switch.nro",
       "description": "===========================================================\r\nTÊN GAME: Harry Potter and the Chamber of Secrets\r\nNĂM PHÁT HÀNH: 2002\r\nTHỂ LOẠI: Hành động phiêu lưu, Nhập vai\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTrò chơi đưa người chơi trở lại thế giới phép thuật kỳ diệu tại trường Hogwarts cùng cậu bé phù thủy Harry Potter trong hành trình khám phá bí mật về căn phòng chứa bí ẩn. Bạn sẽ được tham gia các lớp học phép thuật, thu thập thẻ bài, bay lượn trên chổi và chiến đấu với các sinh vật huyền bí bằng những bùa chú quen thuộc. Bản port lên Nintendo Switch mang lại trải nghiệm hoài niệm mượt mà, cho phép game thủ thưởng thức tựa game kinh điển này mọi lúc mọi nơi ngay trên hệ thống cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở: Tự do khám phá lâu đài Hogwarts và các khu vực xung quanh với nhiều bí mật ẩn giấu.\r\n- Hệ thống phép thuật: Học và nâng cấp các bùa chú mới để giải đố và chiến đấu với kẻ thù.\r\n- Mini-game hấp dẫn: Trải nghiệm các trận đấu Quidditch kịch tính và những thử thách bay lượn thú vị.\r\n- Tối ưu hóa hoàn hảo: Chạy ổn định trên Nintendo Switch với hệ thống điều khiển được tinh chỉnh tiện lợi.",
       "icon_sha256": "3742108785bfd2c390dd4eabb6983dd84a2bfffddb51cada234eafd28259b9a1"
+    },
+    {
+      "game_id": "tomeocam-nx",
+      "name": "Tổ Mèo Cam (Homebrew)",
+      "version": "2.0.0",
+      "updated_at": "2026-12-30T14:40:05Z",
+      "zip_size": 5787302,
+      "uncompressed_size": 13868444,
+      "chunk_count": 1,
+      "manifest_file_id": "1bsKdGY6V1Oc_59--YnoEuLD9bhhRuE1b",
+      "manifest_sha256": "cba941c58cec675f6df8febd1c5fc0fbff008479bcab1464b77f39ff2dc369bd",
+      "folder_id": "1L3OrwsAkFEx0_n8rt1ij3qNgEk_s7ytA",
+      "launch_nro": "switch/tomeocam-switch-a499711dc-nx/tomeocam-switch-2.0.0-a499711dc596.nro",
+      "description": "===========================================================\r\nTÊN GAME: Tổ Mèo Cam (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Ứng dụng Homebrew / Tải Việt hóa Game Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTổ Mèo Cam là ứng dụng homebrew chuyên dụng cho Nintendo Switch giúp người dùng duyệt, tải và cài đặt trực tiếp các bản Việt hóa game ngay trên máy mà không cần máy tính hay cắm cáp USB. Giao diện tiếng Việt thân thiện, gọn nhẹ và tự động chép bản dịch vào đúng thư mục mod của từng tựa game.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Kho Việt hóa trực tiếp trên Switch: Duyệt và tải nhanh các bản Việt hóa game Nintendo Switch ngay trên máy.\r\n- Tự động cài đặt đúng thư mục: Giải nén và bố trí file mod Việt hóa chuẩn xác vào atmosphere/contents theo từng Title ID.\r\n- Không cần PC hay tháo thẻ nhớ: Thao tác hoàn toàn bằng tay cầm hoặc màn hình cảm ứng ngay trên Switch.\r\n- Dung lượng siêu nhẹ & cập nhật tiện lợi: Phiên bản 2.0.0 tối ưu hiệu năng và dễ dàng quản lý gói Việt hóa đã cài.",
+      "icon_sha256": "688032b05510a3f093abd41a3dea3b2cf90613ec68791058d979ba24809a1428"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "5448623474758c47d100d799d7b14f604b004434d6cb60da94ba7941a6082e4a",
-    "size": 5892452,
-    "updated_at": "2026-12-30T14:39:27Z",
-    "cdn_path": "icons/icons_54486234.zip"
+    "sha256": "b45ff6552a1321d897b3daa7bd6c5c9d69b155987d3dc690c18ab0ef710e4596",
+    "size": 5918182,
+    "updated_at": "2026-12-30T14:40:11Z",
+    "cdn_path": "icons/icons_b45ff655.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
