@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T01:39:32Z",
+  "updated_at": "2026-12-30T02:37:30Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2898,44 +2898,6 @@
       "icon_sha256": "5915c9f2ae9b265b460f67b038f1d99711ea3115b917a82c71b1292ce672538c"
     },
     {
-      "game_id": "p3r-nx",
-      "name": "Persona 3 Reload (Switch 2)",
-      "version": "3.1.0",
-      "updated_at": "2026-12-26T19:09:23Z",
-      "zip_size": 16613854067,
-      "uncompressed_size": 16613825821,
-      "chunk_count": 5,
-      "manifest_file_id": "1M5vL4bIia1U4oHr4NPl7sq2VR9-wzRO7",
-      "manifest_sha256": "a277442a272830166907a9f62a2c654ba291dcdd02fee9bfcad239afce0bc3ea",
-      "folder_id": "12ZkkK1BwZGnfceHX9K4-Gw8ycB0CuYBk",
-      "description": "===========================================================\nTÊN GAME: Persona 3 Reload\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Nhập vai (JRPG), Chiến thuật theo lượt, Mô phỏng đời sống\n===========================================================\n\n[GIỚI THIỆU]\nLà phiên bản làm lại toàn diện của kiệt tác kinh điển Persona 3, Persona 3 Reload đưa người chơi đến thành phố cảng Tatsumi Port Island trong vai một nam sinh chuyển trường. Sau khi phát hiện ra \"Dark Hour\" – khung giờ bí ẩn ẩn giấu giữa hai ngày, cậu gia nhập biệt đội S.E.E.S. để đối đầu với sinh vật bóng tối Shadows. Trò chơi kết hợp hài hòa giữa nhịp sống học đường ban ngày và hành trình khám phá tòa tháp bí ẩn Tartarus vào ban đêm.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa và giao diện lột xác: Tái hiện thế giới game bằng đồ họa hiện đại sắc nét, hiệu ứng ánh sáng ấn tượng cùng giao diện UI thời thượng.\n- Chiến đấu theo lượt nâng cấp: Bổ sung cơ chế chuyển lượt Shift linh hoạt, tuyệt kỹ Theurgy mãn nhãn và quyền điều khiển trực tiếp mọi đồng đội.\n- Cân bằng đời sống học đường: Tự do lên lịch học tập, làm thêm và gắn kết Social Links để mở khóa sức mạnh hợp thể Persona mới.\n- Nội dung & âm nhạc mở rộng: Bổ sung nhiều phân cảnh tương tác nhân vật mới, lồng tiếng đầy đủ cùng loạt bản nhạc nền phối lại đầy cuốn hút.",
-      "icon_sha256": "3ecad749b8e8d764522947c912b40d20ccb271cbb066d4eaa6785d99493a91f9",
-      "screenshots": [
-        {
-          "file_id": "155LkHjoxM2-j2UT0Weg-XBcZlBOf2bJ2",
-          "sha256": "4e934b7ad10920141a13a43684355bb4daf49b05894eb9d79dfe2bbb844657d1",
-          "size": 337581,
-          "cdn_path": "media/p3r-nx/shot_1_4e934b7a.jpg"
-        },
-        {
-          "file_id": "1vH8ZrWstoQ0frBp4ex_LytEqmwGRAYP0",
-          "sha256": "df38dd16ea5721c095860b70e2cffa9192a260b25ddd7aa145b4750d5797a911",
-          "size": 301621,
-          "cdn_path": "media/p3r-nx/shot_2_df38dd16.jpg"
-        },
-        {
-          "file_id": "1xdRiYQtuwzpSdxFigUGiEGvnKM9f-vka",
-          "sha256": "913c4ee557555337829d5bd7c2f02ef0966965158e85ce93ff235c1380a0ef06",
-          "size": 254924,
-          "cdn_path": "media/p3r-nx/shot_3_913c4ee5.jpg"
-        }
-      ],
-      "launch_nro": "nsp/Persona 3 Reload (a5f424cd).nsp",
-      "prev_base_folders": [
-        "1zgWX6fBXOq_lvmdYTaMElmM4rDbSXZpd"
-      ]
-    },
-    {
       "game_id": "zombieshooter-nx",
       "name": "Zombie Shooter (PC)",
       "version": "1.2.3",
@@ -3749,6 +3711,44 @@
       "launch_nro": "switch/NHPortNX/NHPort.nro",
       "prev_base_folders": [
         "1XafHrvloAKggWg8OeaXM-V2a8cW2Fd88"
+      ]
+    },
+    {
+      "game_id": "p3r-nx",
+      "name": "Persona 3 Reload (Switch 2)",
+      "version": "3.1.1",
+      "updated_at": "2026-12-30T02:37:30Z",
+      "zip_size": 23526435978,
+      "uncompressed_size": 23526435680,
+      "chunk_count": 6,
+      "manifest_file_id": "1JNgAb-c20BkcVGqIrD_bfJZfsJ3IbuJG",
+      "manifest_sha256": "2c119f9b83a13a3f626b262e0dd2312911013de451d0f7ee4c12b10b1d73d8aa",
+      "folder_id": "1tTnzCeLSHSbklNroCmWZ9S37c-p5QYXA",
+      "description": "===========================================================\nTÊN GAME: Persona 3 Reload (Switch 2)\nNĂM PHÁT HÀNH: 2024\nTHỂ LOẠI: Nhập vai, Theo lượt, Phiêu lưu, Anime\n===========================================================\n\n[GIỚI THIỆU]\nPersona 3 Reload là bản làm lại toàn diện của tượng đài nhập vai kinh điển Persona 3 với đồ họa hiện đại, giao diện mượt mà và phần lồng tiếng làm mới hoàn toàn. Bạn vào vai học sinh chuyển trường gia nhập đội SEES để khám phá tháp Tartarus trong Giờ Bóng Tối và vén màn bí ẩn đằng sau hiện tượng kỳ bí.\n\n[ĐIỂM NỔI BẬT]\n- Cài trực tiếp gói NSP: Tải và cài thẳng vào Home Menu mà không cần tệp tạm trên thẻ nhớ FAT32.\n- Đồ họa & giao diện tái thiết kế: Hình ảnh sắc nét, hoạt ảnh chiến đấu và hiệu ứng kỹ năng Theurgy sống động.\n- Chiến đấu theo lượt chiến thuật: Hệ thống Shift linh hoạt kết hợp khai thác điểm yếu và đòn All-Out Attack mãn nhãn.\n- Đời sống học đường giàu cảm xúc: Xây dựng mối quan hệ Social Link sâu sắc, cân bằng lịch sinh hoạt ban ngày và chinh phục Tartarus ban đêm.",
+      "icon_sha256": "3ecad749b8e8d764522947c912b40d20ccb271cbb066d4eaa6785d99493a91f9",
+      "screenshots": [
+        {
+          "file_id": "155LkHjoxM2-j2UT0Weg-XBcZlBOf2bJ2",
+          "sha256": "4e934b7ad10920141a13a43684355bb4daf49b05894eb9d79dfe2bbb844657d1",
+          "size": 337581,
+          "cdn_path": "media/p3r-nx/shot_1_4e934b7a.jpg"
+        },
+        {
+          "file_id": "1vH8ZrWstoQ0frBp4ex_LytEqmwGRAYP0",
+          "sha256": "df38dd16ea5721c095860b70e2cffa9192a260b25ddd7aa145b4750d5797a911",
+          "size": 301621,
+          "cdn_path": "media/p3r-nx/shot_2_df38dd16.jpg"
+        },
+        {
+          "file_id": "1xdRiYQtuwzpSdxFigUGiEGvnKM9f-vka",
+          "sha256": "913c4ee557555337829d5bd7c2f02ef0966965158e85ce93ff235c1380a0ef06",
+          "size": 254924,
+          "cdn_path": "media/p3r-nx/shot_3_913c4ee5.jpg"
+        }
+      ],
+      "launch_nro": "switch/p3r-nx/install/Persona 3 Reload.nsp",
+      "prev_base_folders": [
+        "12ZkkK1BwZGnfceHX9K4-Gw8ycB0CuYBk"
       ]
     }
   ],
