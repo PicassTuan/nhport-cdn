@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T23:29:30Z",
+  "updated_at": "2026-12-30T23:30:30Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4404,6 +4404,20 @@
       "launch_nro": "sxs-magic_canvas_coloring_book.nsp",
       "description": "===========================================================\r\nTÊN GAME: Magic Canvas: Coloring Book + DLC\r\nNĂM PHÁT HÀNH: 2023\r\nTHỂ LOẠI: Tô màu, Thư giãn, Nghệ thuật\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMagic Canvas: Coloring Book + DLC là tựa game tô màu thư giãn dành cho mọi lứa tuổi, đưa người chơi vào thế giới nghệ thuật đầy màu sắc và sáng tạo. Trò chơi kết hợp sẵn gói nội dung mở rộng (DLC) mang đến kho tàn tranh vẽ khổng lồ với nhiều chủ đề đa dạng từ thiên nhiên, động vật đến phong cách trừu tượng. Phiên bản port trên Nintendo Switch mang lại trải nghiệm tuyệt vời khi bạn có thể tô màu trực tiếp bằng màn hình cảm ứng hoặc tay cầm một cách mượt mà, tiện lợi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Kho tranh phong phú: Hàng trăm bức tranh đa dạng chủ đề từ game gốc và toàn bộ các gói DLC đi kèm.\r\n- Điều khiển linh hoạt: Hỗ trợ tối ưu cảm ứng màn hình Nintendo Switch giúp việc tô màu chi tiết trở nên dễ dàng.\r\n- Âm thanh thư giãn: Nhạc nền nhẹ nhàng giúp xả stress hiệu quả sau những giờ phút căng thẳng.\r\n- Thỏa sức sáng tạo: Không giới hạn màu sắc, cho phép người chơi tự do tạo nên những kiệt tác mang phong cách riêng.",
       "icon_sha256": "e2eb3a99a1117bc1942d8a1ee4b45369062c2641bd678d4343264c639a85d95a"
+    },
+    {
+      "game_id": "flappy-dino-dlc-nx",
+      "name": "Flappy Dino + DLC (Mobile)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T23:30:30Z",
+      "zip_size": 116146808,
+      "uncompressed_size": 116146054,
+      "chunk_count": 1,
+      "manifest_file_id": "17Z00C-DFr6SfRy3DGCjTq0eiXnunCCoH",
+      "manifest_sha256": "a64136cd4eccb0c1edf61a36a534b1b812255cc1d3c5b4c0f4024515e0abd78b",
+      "folder_id": "1nmZhIh-60pvW0N_IG549bvH9lyWDvhhM",
+      "launch_nro": "sxs-flappy_dino.nsp",
+      "description": "===========================================================\r\nTÊN GAME: Flappy Dino + DLC\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Hành động, Arcade\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFlappy Dino + DLC là tựa game arcade phong cách vượt chướng ngại vật gây nghiện, nơi người chơi điều khiển chú khủng long bay lượn khéo léo qua các khe hẹp. Phiên bản port lên Nintendo Switch mang đến trải nghiệm điều khiển mượt mà bằng các nút bấm vật lý trên tay cầm. Đóng gói kèm các nội dung DLC mở rộng, trò chơi hứa hẹn thử thách sự kiên nhẫn và phản xạ của bạn qua từng màn chơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi cổ điển: Điều khiển chú khủng long bay vượt qua các chướng ngại vật quen thuộc đầy thử thách.\r\n- Nội dung mở rộng: Bao gồm các gói DLC bổ sung thêm màn chơi, trang phục và chế độ mới.\r\n- Tối ưu cho Switch: Tận dụng hoàn hảo các nút bấm và cần analog để điều khiển chính xác.\r\n- Thư giãn nhanh: Phù hợp cho những phút giải trí ngắn với nhịp độ chơi nhanh và dồn dập."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
