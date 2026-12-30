@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T13:04:26Z",
+  "updated_at": "2026-12-30T13:05:29Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3939,15 +3939,30 @@
       "launch_nro": "switch/alienshooter2/AlienShooter2.nro",
       "description": "===========================================================\r\nTÊN GAME: Alien Shooter 2 - Reloaded\r\nNĂM PHÁT HÀNH: 2009\r\nTHỂ LOẠI: Hành động, Bắn súng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nAlien Shooter 2 - Reloaded là tựa game bắn súng góc nhìn từ trên xuống đầy kịch tính, đưa người chơi vào cuộc chiến đẫm máu chống lại hàng ngàn quái vật ngoài hành tinh. Bạn sẽ phải thu thập vũ khí, nâng cấp trang bị và chiến đấu qua các màn chơi đen tối để cứu lấy nhân loại đang bờ vực diệt vong. Bản port lên Nintendo Switch mang lại trải nghiệm điều khiển mượt bằng tay cầm, giữ trọn vẹn nhịp độ hành động nghẹt thở và những màn chiến đấu hoành tráng trên màn hình lớn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa đỉnh cao: Hiệu ứng ánh sáng ấn tượng cùng hàng trăm kẻ thù xuất hiện cùng lúc trên màn hình.\r\n- Kho vũ khí đồ sộ: Hơn 50 loại súng từ súng lục, shotgun cho đến pháo plasma và vũ khí hạng nặng.\r\n- Hệ thống nhân vật phong phú: Nhiều lớp nhân vật với các kỹ năng đặc biệt có thể nâng cấp theo ý thích.\r\n- Điều khiển tối ưu: Tương thích hoàn hảo với hệ thống nút bấm của Nintendo Switch cho những pha né tránh và xả đạn chính xác.",
       "icon_sha256": "dd7fd31a28fc2fdbc11ec750ea611fc94fd44e45987b4021deef2b20cf7df16a"
+    },
+    {
+      "game_id": "mario-teaches-typing-nx",
+      "name": "Mario Teaches Typing (PC)",
+      "version": "4.4.5",
+      "updated_at": "2026-12-30T13:05:18Z",
+      "zip_size": 1365214,
+      "uncompressed_size": 3259648,
+      "chunk_count": 1,
+      "manifest_file_id": "1ePAgrwDE0QYlVoE60fLaqzvJdS71xvaZ",
+      "manifest_sha256": "dff5c204a2d14c6bb3f7499754ad7741c0ddbed59356e440d18ce84fdd86fbb1",
+      "folder_id": "1sPOby2mnqlyycyk63JV4jYO4mqadA6aR",
+      "launch_nro": "switch/MarioTypingNX/MarioTypingNX.nro",
+      "description": "===========================================================\r\nTÊN GAME: Mario Teaches Typing\r\nNĂM PHÁT HÀNH: 1992\r\nTHỂ LOẠI: Giáo dục, Gõ phím\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMario Teaches Typing là tựa game giáo dục cổ điển đưa nhân vật nấm lùn quen thuộc vào hành trình rèn luyện kỹ năng đánh máy cho người chơi. Bạn sẽ điều khiển Mario vượt qua các chướng ngại vật bằng cách gõ chính xác các chữ cái và từ ngữ xuất hiện trên màn hình. Phiên bản homebrew trên Nintendo Switch mang đến trải nghiệm mượt mà, giúp người chơi vừa giải trí vừa nâng cao tốc độ gõ phím ngay trên chiếc console cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Học mà chơi: Kết hợp giữa trò chơi phiêu lưu kinh điển và luyện tập kỹ năng gõ phím bổ ích.\r\n- Nhân vật quen thuộc: Đồng hành cùng Mario, Luigi và Công chúa Peach qua các bài học thú vị.\r\n- Tùy chỉnh độ khó: Phù hợp cho cả người mới bắt đầu làm quen với bàn phím lẫn người muốn nâng cao tốc độ.\r\n- Tương thích tốt: Bản port chạy ổn định trên Nintendo Switch, hỗ trợ linh hoạt các thiết bị điều khiển.",
+      "icon_sha256": "23f244ddc4523bf84379df9e6ed5551d91915857f69f338c21ce881b0efbc522"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "14878b2db230676ccb33d9b2cdc3a0eb5c18a0a0105d3489909e5175e5b4fc1c",
-    "size": 5426390,
-    "updated_at": "2026-12-30T13:04:21Z",
-    "cdn_path": "icons/icons_14878b2d.zip"
+    "sha256": "0974cf242918b948e05d96cadc7f17e624a0081487d110fcaca1c8fb7d289610",
+    "size": 5461479,
+    "updated_at": "2026-12-30T13:05:23Z",
+    "cdn_path": "icons/icons_0974cf24.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
