@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:14:19Z",
+  "updated_at": "2026-12-30T14:19:05Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4074,15 +4074,30 @@
       "launch_nro": "switch/thug-nx/thug-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Tony Hawk's Underground\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Thể thao, Trượt ván, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTony Hawk's Underground là tựa game trượt ván kinh điển đưa người chơi vào hành trình từ một tay trượt vô danh thành một huyền thoại chuyên nghiệp. Khác với các phần trước, game nổi bật với chế độ cốt truyện có chiều sâu, cho phép người chơi xuống ván đi bộ và khám phá các thành phố lớn. Phiên bản port lên Nintendo Switch mang đến trải nghiệm hoài cổ mượt mà, giúp game thủ tận hưởng những màn combo mãn nhãn ngay trên chiếc console cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cốt truyện hấp dẫn: Theo chân nhân vật chính vượt qua mọi thử thách để vươn lên đỉnh cao làng trượt ván thế giới.\r\n- Tự do khám phá: Cơ chế đi bộ độc đáo cho phép tương tác với môi trường và tìm kiếm các khu vực trượt ván ẩn.\r\n- Trình chỉnh sửa phong phú: Thỏa sức tạo ra công viên trượt ván, nhân vật và thiết kế ván trượt theo sở thích riêng.\r\n- Hiệu năng ổn định: Tối ưu hóa hoàn hảo cho Nintendo Switch, mang lại cảm giác điều khiển quen thuộc và chuẩn xác.",
       "icon_sha256": "3ddb0657e66b0942954ea93578e9ab9017706b218cf17bf86470b3458fd49cfe"
+    },
+    {
+      "game_id": "need-for-speed-underground-nx",
+      "name": "Need for Speed: Underground (PC)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T14:18:54Z",
+      "zip_size": 864834811,
+      "uncompressed_size": 1301524788,
+      "chunk_count": 1,
+      "manifest_file_id": "1N_dA9YE-xpAoUm5zKMLxE3x105Jdtjuj",
+      "manifest_sha256": "75dc0b8c607904c5bfd766961bb6514254c1e080de1d4ca8e2d4a9757b8b660b",
+      "folder_id": "1FZ4WlNPVydlUiJruTpCkzJWeuBTj5Lx-",
+      "launch_nro": "switch/nfsu-switch/NFSU_switch.nro",
+      "description": "===========================================================\r\nTÊN GAME: Need for Speed: Underground\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Đua xe đường phố\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNeed for Speed: Underground là tựa game đua xe kinh điển đưa người chơi vào thế giới ngầm đầy neon của những cuộc đua xe đường phố trái phép về đêm. Bạn sẽ phải cạnh tranh khốc liệt để giành ngôi vương, kiếm tiền thưởng và mở khóa hàng loạt siêu xe để tùy chỉnh từ trong ra ngoài. Phiên bản port lên Nintendo Switch mang lại trải nghiệm tốc độ đỉnh cao, cho phép game thủ tận hưởng những khúc cua nghẹt thở ngay trên thiết bị cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Tùy chỉnh xe chi tiết: Nâng cấp động cơ, độ body kit, mâm xe và sơn màu phong phú theo sở thích cá nhân.\r\n- Chế độ sự nghiệp hấp dẫn: Theo chân cốt truyện kịch tính để vươn lên trở thành tay đua đường phố số một.\r\n- Đồ họa cải tiến: Tái hiện hoàn hảo bầu không khí thành phố về đêm rực rỡ ánh đèn và hiệu ứng tốc độ mãn nhãn.\r\n- Điều khiển tối ưu: Tận dụng tối đa các nút bấm của Nintendo Switch cho cảm giác lái mượt mà và chuẩn xác.",
+      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "dfb989aa8e32e4136b62f848b7df845f89f0a25bffe811f72983805950bcf78b",
-    "size": 5780289,
-    "updated_at": "2026-12-30T14:14:14Z",
-    "cdn_path": "icons/icons_dfb989aa.zip"
+    "sha256": "7f1cb297c5cda0731b2ee9c4f5620bfb7a077c169b8e36da19555a1d5c4aeec1",
+    "size": 5787077,
+    "updated_at": "2026-12-30T14:19:00Z",
+    "cdn_path": "icons/icons_7f1cb297.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
