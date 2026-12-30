@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:11:38Z",
+  "updated_at": "2026-12-30T14:14:19Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4059,15 +4059,30 @@
       "launch_nro": "switch/CourageReborn.nro",
       "description": "===========================================================\r\nTÊN GAME: The Legend of Zelda: Twilight Princess\r\nNĂM PHÁT HÀNH: 2006\r\nTHỂ LOẠI: Hành động phiêu lưu, Nhập vai\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nThe Legend of Zelda: Twilight Princess đưa người chơi vào hành trình giải cứu vùng đất Hyrule khỏi thế giới bóng tối đang xâm chiếm thông qua sự đồng hành giữa Link và sinh vật bí ẩn Midna. Trò chơi kết hợp hoàn hảo giữa giải đố dungeon cổ điển, chiến đấu bằng kiếm thuật và cơ chế biến hình thành sói độc đáo. Bản homebrew trên Nintendo Switch mang đến trải nghiệm mượt mà, giúp game thủ thưởng thức lại tựa game kinh điển này ngay trên hệ máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cốt truyện đen tối: Khám phá một Hyrule u ám với cốt truyện có chiều sâu và cảm xúc hơn các phần trước.\r\n- Cơ chế biến hình: Chuyển đổi linh hoạt giữa hình dạng con người của Link và dạng sói với các kỹ năng đặc biệt.\r\n- Thế giới rộng lớn: Khám phá các đồng cỏ bao la, hang động kỳ bí và những ngôi đền thử thách trí tuệ.\r\n- Tối ưu hoàn hảo: Chạy ổn định trên Nintendo Switch với khả năng điều khiển linh hoạt và tiện lợi.",
       "icon_sha256": "08a7841730aad3297e14cc8291c4aff74654603fc247991f695f8f2493e4f68d"
+    },
+    {
+      "game_id": "tony-hawk-s-underground-nx",
+      "name": "Tony Hawk's Underground (PS2)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T14:14:09Z",
+      "zip_size": 1351400744,
+      "uncompressed_size": 1351400082,
+      "chunk_count": 1,
+      "manifest_file_id": "153qBN8Oz4kpr9nKGBxnGYvleQxBxqWc4",
+      "manifest_sha256": "8e6bf020edd6a12f55589a073c752aefe15971017ad9dfa2c77a1fa5d3f4fdcb",
+      "folder_id": "17x37W1A1LCP8CioJNgs-AHZCKl-gyNKu",
+      "launch_nro": "switch/thug-nx/thug-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Tony Hawk's Underground\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Thể thao, Trượt ván, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTony Hawk's Underground là tựa game trượt ván kinh điển đưa người chơi vào hành trình từ một tay trượt vô danh thành một huyền thoại chuyên nghiệp. Khác với các phần trước, game nổi bật với chế độ cốt truyện có chiều sâu, cho phép người chơi xuống ván đi bộ và khám phá các thành phố lớn. Phiên bản port lên Nintendo Switch mang đến trải nghiệm hoài cổ mượt mà, giúp game thủ tận hưởng những màn combo mãn nhãn ngay trên chiếc console cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cốt truyện hấp dẫn: Theo chân nhân vật chính vượt qua mọi thử thách để vươn lên đỉnh cao làng trượt ván thế giới.\r\n- Tự do khám phá: Cơ chế đi bộ độc đáo cho phép tương tác với môi trường và tìm kiếm các khu vực trượt ván ẩn.\r\n- Trình chỉnh sửa phong phú: Thỏa sức tạo ra công viên trượt ván, nhân vật và thiết kế ván trượt theo sở thích riêng.\r\n- Hiệu năng ổn định: Tối ưu hóa hoàn hảo cho Nintendo Switch, mang lại cảm giác điều khiển quen thuộc và chuẩn xác.",
+      "icon_sha256": "3ddb0657e66b0942954ea93578e9ab9017706b218cf17bf86470b3458fd49cfe"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "81a4d99de15ba1f3396560b38614e20f5eff339e63ef43ef245c296cbc5ad34e",
-    "size": 5736176,
-    "updated_at": "2026-12-30T14:11:32Z",
-    "cdn_path": "icons/icons_81a4d99d.zip"
+    "sha256": "dfb989aa8e32e4136b62f848b7df845f89f0a25bffe811f72983805950bcf78b",
+    "size": 5780289,
+    "updated_at": "2026-12-30T14:14:14Z",
+    "cdn_path": "icons/icons_dfb989aa.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
