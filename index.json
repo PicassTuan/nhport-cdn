@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:19:05Z",
+  "updated_at": "2026-12-30T14:28:07Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4079,7 +4079,7 @@
       "game_id": "need-for-speed-underground-nx",
       "name": "Need for Speed: Underground (PC)",
       "version": "1.0.0",
-      "updated_at": "2026-12-30T14:18:54Z",
+      "updated_at": "2026-12-30T14:28:07Z",
       "zip_size": 864834811,
       "uncompressed_size": 1301524788,
       "chunk_count": 1,
@@ -4088,16 +4088,16 @@
       "folder_id": "1FZ4WlNPVydlUiJruTpCkzJWeuBTj5Lx-",
       "launch_nro": "switch/nfsu-switch/NFSU_switch.nro",
       "description": "===========================================================\r\nTÊN GAME: Need for Speed: Underground\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Đua xe đường phố\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNeed for Speed: Underground là tựa game đua xe kinh điển đưa người chơi vào thế giới ngầm đầy neon của những cuộc đua xe đường phố trái phép về đêm. Bạn sẽ phải cạnh tranh khốc liệt để giành ngôi vương, kiếm tiền thưởng và mở khóa hàng loạt siêu xe để tùy chỉnh từ trong ra ngoài. Phiên bản port lên Nintendo Switch mang lại trải nghiệm tốc độ đỉnh cao, cho phép game thủ tận hưởng những khúc cua nghẹt thở ngay trên thiết bị cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Tùy chỉnh xe chi tiết: Nâng cấp động cơ, độ body kit, mâm xe và sơn màu phong phú theo sở thích cá nhân.\r\n- Chế độ sự nghiệp hấp dẫn: Theo chân cốt truyện kịch tính để vươn lên trở thành tay đua đường phố số một.\r\n- Đồ họa cải tiến: Tái hiện hoàn hảo bầu không khí thành phố về đêm rực rỡ ánh đèn và hiệu ứng tốc độ mãn nhãn.\r\n- Điều khiển tối ưu: Tận dụng tối đa các nút bấm của Nintendo Switch cho cảm giác lái mượt mà và chuẩn xác.",
-      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+      "icon_sha256": "6427e16a99cd1e405f8fb105ccb9470e8bf00c46d60f0ed33e2b5f9cee335392"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "7f1cb297c5cda0731b2ee9c4f5620bfb7a077c169b8e36da19555a1d5c4aeec1",
-    "size": 5787077,
-    "updated_at": "2026-12-30T14:19:00Z",
-    "cdn_path": "icons/icons_7f1cb297.zip"
+    "sha256": "ef04cf0445c110fe5949b477374dc4b9c7c571a61ab01de536c5f6877db6a9eb",
+    "size": 5830483,
+    "updated_at": "2026-12-30T14:28:01Z",
+    "cdn_path": "icons/icons_ef04cf04.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
