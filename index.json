@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T21:38:25Z",
+  "updated_at": "2026-12-30T21:39:44Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4229,7 +4229,7 @@
       "game_id": "star-wars-rogue-squadron-iii-rebel-str-nx",
       "name": "Star Wars Rogue Squadron III: Rebel Strike",
       "version": "0.1.0",
-      "updated_at": "2026-12-30T21:11:26Z",
+      "updated_at": "2026-12-30T21:39:44Z",
       "zip_size": 1401284187,
       "uncompressed_size": 1401282951,
       "chunk_count": 1,
@@ -4238,7 +4238,7 @@
       "folder_id": "1ArCRMtmXzFBFsUfAKQDm-rSBgQrip70B",
       "launch_nro": "switch/RebelStrike-NX/RebelStrike-NX.nro",
       "description": "===========================================================\r\nTÊN GAME: Star Wars Rogue Squadron III: Rebel Strike\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Hành động, Bắn súng, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nStar Wars Rogue Squadron III: Rebel Strike đưa người chơi trở lại những trận chiến không gian và mặt đất hoành tráng trong vũ trụ Chiến tranh Giữa các Vì sao. Bạn sẽ vào vai các phi công huyền thoại tham gia vào những nhiệm vụ then chốt chống lại Đế chế Ngân hà. Phiên bản port homebrew này mang đến trải nghiệm hành động kịch tính ngay trên chiếc Nintendo Switch của bạn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa cải tiến: Tái hiện chân thực các chiến trường kinh điển của vũ trụ Star Wars.\r\n- Lối chơi đa dạng: Kết hợp giữa lái phi thuyền chiến đấu không gian và điều khiển nhân vật trên bộ.\r\n- Nhiệm vụ phong phú: Bám sát các sự kiện quan trọng trong phần ba của bộ ba kinh điển.\r\n- Tối ưu hóa tốt: Mang lại trải nghiệm mượt mà cho hệ thống máy chơi game cầm tay Nintendo Switch.",
-      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+      "icon_sha256": "a836d223be28f401b42182cb2006c73c8b45acac8820f6f5882e0cd617d4c61d"
     },
     {
       "game_id": "gta-tropical-edition-nx",
@@ -4304,10 +4304,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "d81105707958b708cc92f5ab6688cab883d230420305f631821283bac2e21ac4",
-    "size": 6357661,
-    "updated_at": "2026-12-30T21:38:20Z",
-    "cdn_path": "icons/icons_d8110570.zip"
+    "sha256": "daae38cece704712080ad4f92ebb855a9bf21c4f44963fb567b6063575fefdac",
+    "size": 6392200,
+    "updated_at": "2026-12-30T21:39:39Z",
+    "cdn_path": "icons/icons_daae38ce.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
