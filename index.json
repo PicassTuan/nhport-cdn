@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T20:18:22Z",
+  "updated_at": "2026-12-30T20:18:47Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4184,7 +4184,7 @@
       "game_id": "kirby-air-riders-nx",
       "name": "Kirby Air Riders",
       "version": "1.0.0",
-      "updated_at": "2026-12-30T20:18:22Z",
+      "updated_at": "2026-12-30T20:18:47Z",
       "zip_size": 22041805200,
       "uncompressed_size": 22041804720,
       "chunk_count": 6,
@@ -4192,16 +4192,17 @@
       "manifest_sha256": "966ecef04b583763d2a2a57227b93931076e05f852c4b028830cf0c7a11be600",
       "folder_id": "1_fyh5IwOQK3mZcM8oXo4AH3Z2UVTBzjW",
       "launch_nro": "Kirby Air Riders.nsp",
-      "description": "===========================================================\r\nTÊN GAME: Kirby Air Riders\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Đua xe, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nKirby Air Riders là tựa game đua xe tốc độ cao đưa người chơi vào thế giới đầy màu sắc cùng nhân vật đáng yêu Kirby và những người bạn. Trò chơi kết hợp giữa phong cách đua xe khéo léo và cơ chế chiến đấu độc đáo trên các phương tiện bay lượn kỳ diệu. Bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, điều khiển tối ưu cùng những phút giây giải trí vui nhộn bên bạn bè.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi độc đáo: Kết hợp giữa tốc độ đua xe và các đòn tấn công đặc trưng của Kirby.\r\n- Đa dạng nhân vật: Hóa thân thành Kirby với nhiều màu sắc hoặc các nhân vật quen thuộc khác trong series.\r\n- Bản đồ phong phú: Khám phá nhiều đường đua sáng tạo với chướng ngại vật và bí mật ẩn giấu.\r\n- Chế độ nhiều người chơi: Thỏa sức tranh tài cùng bạn bè trong những trận đua kịch tính và vui nhộn."
+      "description": "===========================================================\r\nTÊN GAME: Kirby Air Riders\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Đua xe, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nKirby Air Riders là tựa game đua xe tốc độ cao đưa người chơi vào thế giới đầy màu sắc cùng nhân vật đáng yêu Kirby và những người bạn. Trò chơi kết hợp giữa phong cách đua xe khéo léo và cơ chế chiến đấu độc đáo trên các phương tiện bay lượn kỳ diệu. Bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, điều khiển tối ưu cùng những phút giây giải trí vui nhộn bên bạn bè.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi độc đáo: Kết hợp giữa tốc độ đua xe và các đòn tấn công đặc trưng của Kirby.\r\n- Đa dạng nhân vật: Hóa thân thành Kirby với nhiều màu sắc hoặc các nhân vật quen thuộc khác trong series.\r\n- Bản đồ phong phú: Khám phá nhiều đường đua sáng tạo với chướng ngại vật và bí mật ẩn giấu.\r\n- Chế độ nhiều người chơi: Thỏa sức tranh tài cùng bạn bè trong những trận đua kịch tính và vui nhộn.",
+      "icon_sha256": "4665a894cba77e7d450a63e7734e7b0c2943369a087b83d0524fef805f0a8de3"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "2ca9edc35657fd60d1e64eb3e9c3a80ace67315c13b9b56d319d8042c906db48",
-    "size": 6034956,
-    "updated_at": "2026-12-30T20:00:05Z",
-    "cdn_path": "icons/icons_2ca9edc3.zip"
+    "sha256": "4b5c37a88039ba9318abd830dc598d440c65b11633ef8f3dd69b944ed2ff479d",
+    "size": 6075073,
+    "updated_at": "2026-12-30T20:18:41Z",
+    "cdn_path": "icons/icons_4b5c37a8.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
