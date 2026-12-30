@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T22:37:05Z",
+  "updated_at": "2026-12-30T22:51:44Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4359,6 +4359,20 @@
       "launch_nro": "switch/ONI3/ONI3.nro",
       "description": "===========================================================\r\nTÊN GAME: Onimusha 3: Demon Siege\r\nNĂM PHÁT HÀNH: 2004\r\nTHỂ LOẠI: Hành động, Chặt chém, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nOnimusha 3: Demon Siege là tựa game hành động chặt chém đỉnh cao, đưa người chơi vào cuộc chiến xuyên thời gian giữa samurai Samanosuke và sĩ quan tương lai Jacques trong bối cảnh Paris hiện đại bị quái vật Genma tấn công. Bản port homebrew trên Nintendo Switch mang đến trải nghiệm chiến đấu mãn nhãn, kết hợp giữa cận chiến samurai và vũ khí hiện đại mượt mà. Người chơi sẽ được khám phá cốt truyện kịch tính, giải các câu đố hóc búa và tận hưởng cơ chế hấp thụ linh hồn đặc trưng của dòng game ngay trên hệ máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Bối cảnh độc đáo: Cuộc phiêu lưu kết hợp giữa Nhật Bản phong kiến và thành phố Paris hiện đại đầy lôi cuốn.\r\n- Lệnh chiến đấu linh hoạt: Điều khiển linh hoạt giữa hai nhân vật chính với phong cách chiến đấu và vũ khí hoàn toàn khác biệt.\r\n- Đồ họa tối ưu: Trải nghiệm hình ảnh sắc nét và ổn định khi chơi trên cả chế độ cầm tay lẫn dock của Nintendo Switch.\r\n- Cơ chế hấp thụ linh hồn: Thu thập linh hồn kẻ địch để nâng cấp vũ khí, giáp trụ và mở khóa kỹ năng mạnh mẽ.",
       "icon_sha256": "d52144b87631fa63267fc59b1a32f64535ce93870ab8ad8af305e2abbfa281da"
+    },
+    {
+      "game_id": "2014-fifa-world-cup-brazil-nx",
+      "name": "2014 FIFA World Cup Brazil (Xbox 360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T22:51:44Z",
+      "zip_size": 6009320838,
+      "uncompressed_size": 6264897275,
+      "chunk_count": 2,
+      "manifest_file_id": "1hB8TWwh-q63AKutaHiOBbd60z4UsUjkQ",
+      "manifest_sha256": "ab7f4d29924b9569a63c7e12e7beb71d8f1d575df6c4c5d448afa7161575e405",
+      "folder_id": "1pFGXQqvgdWbi_ouEEdFKd67BxtUreGQY",
+      "launch_nro": "switch/brazuca-nx/brazuca-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: 2014 FIFA World Cup Brazil\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Thể thao, Bóng đá\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\n2014 FIFA World Cup Brazil là tựa game mô phỏng bóng đá đình đám đưa người chơi đến với bầu không khí cuồng nhiệt của ngày hội bóng đá lớn nhất hành tinh tại xứ sở samba. Bạn có thể chọn từ 203 đội tuyển quốc gia chính thức để chinh phục chiếc cúp vàng danh giá qua các vòng loại và bảng đấu chân thực. Bản port lên Nintendo Switch mang lại trải nghiệm thi đấu mượt mà, cho phép người hâm mộ tận hưởng những trận cầu đỉnh cao mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đội hình đầy đủ: Gói trọn 203 đội tuyển quốc gia, sân vận động chính thức và hàng nghìn cầu thủ từ giải đấu năm 2014.\r\n- Lối chơi cải tiến: Cơ chế kiểm soát bóng, chuyền và sút được tinh chỉnh mượt mà tạo nên những pha bóng sống động.\r\n- Chế độ giải đấu: Tái hiện trọn vẹn hành trình vòng loại và vòng chung kết World Cup đầy kịch tính.\r\n- Tối ưu cho Switch: Trải nghiệm những trận cầu đỉnh cao hoàn hảo trên hệ thống máy cầm tay của Nintendo."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
