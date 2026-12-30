@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T18:00:11Z",
+  "updated_at": "2026-12-30T00:44:48Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3672,6 +3672,20 @@
       "prev_base_folders": [
         "1CI54m2wUTy_LoAr0hy9AoSoPl3iGIjTN"
       ]
+    },
+    {
+      "game_id": "project-zomboid-41-nx",
+      "name": "Project Zomboid Build 41 (PC)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T00:44:48Z",
+      "zip_size": 2528076239,
+      "uncompressed_size": 7202085395,
+      "chunk_count": 1,
+      "manifest_file_id": "1LWdoZM5KokzHCvt_aGN5EiEeCeFuQA-E",
+      "manifest_sha256": "fdd785b9d221125d0266a1399a9842cd618f0243091200daea4d9bf20bdaded7",
+      "folder_id": "1AyK6O0aLejjaj6PdxzQ6zAL21m9fTwW0",
+      "launch_nro": "switch/pz41.nro",
+      "description": "===========================================================\r\nTÊN GAME: Project Zomboid Build 41 (PC)\r\nNĂM PHÁT HÀNH: 2021\r\nTHỂ LOẠI: Sinh tồn, Nhập vai, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nProject Zomboid Build 41 là tựa game sinh tồn hậu tận thế zombie góc nhìn đẳng cự siêu chân thực, nay được đưa lên Nintendo Switch. Bạn phải tự mình tìm kiếm nhu yếu phẩm, gia cố căn cứ, đối phó với đói khát, bệnh tật và hàng ngàn thây ma giữa vùng Knox rộng lớn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Sinh tồn chi tiết bậc nhất: Quản lý sức khỏe, vết thương, tâm lý, nhiệt độ, nấu ăn, trồng trọt và sửa chữa phương tiện cực kỳ chân thực.\r\n- Thế giới mở rộng lớn: Tự do khám phá các thị trấn, khu dân cư, siêu thị và vùng nông thôn đầy rẫy nguy hiểm lẫn tài nguyên quý giá.\r\n- Hệ thống xây dựng & chế tạo sâu: Chặt cây, đóng rào chắn, lắp máy phát điện và tạo dựng căn cứ trú ẩn vững chắc qua mùa đông.\r\n- Tùy biến lối chơi linh hoạt: Hỗ trợ nhiều kịch bản sinh tồn và mức độ thử thách khác nhau cho trải nghiệm chơi lại vô tận."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
