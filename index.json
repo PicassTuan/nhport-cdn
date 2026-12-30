@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T22:51:44Z",
+  "updated_at": "2026-12-30T22:53:41Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4364,7 +4364,7 @@
       "game_id": "2014-fifa-world-cup-brazil-nx",
       "name": "2014 FIFA World Cup Brazil (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-30T22:51:44Z",
+      "updated_at": "2026-12-30T22:53:41Z",
       "zip_size": 6009320838,
       "uncompressed_size": 6264897275,
       "chunk_count": 2,
@@ -4372,16 +4372,17 @@
       "manifest_sha256": "ab7f4d29924b9569a63c7e12e7beb71d8f1d575df6c4c5d448afa7161575e405",
       "folder_id": "1pFGXQqvgdWbi_ouEEdFKd67BxtUreGQY",
       "launch_nro": "switch/brazuca-nx/brazuca-nx.nro",
-      "description": "===========================================================\r\nTÊN GAME: 2014 FIFA World Cup Brazil\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Thể thao, Bóng đá\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\n2014 FIFA World Cup Brazil là tựa game mô phỏng bóng đá đình đám đưa người chơi đến với bầu không khí cuồng nhiệt của ngày hội bóng đá lớn nhất hành tinh tại xứ sở samba. Bạn có thể chọn từ 203 đội tuyển quốc gia chính thức để chinh phục chiếc cúp vàng danh giá qua các vòng loại và bảng đấu chân thực. Bản port lên Nintendo Switch mang lại trải nghiệm thi đấu mượt mà, cho phép người hâm mộ tận hưởng những trận cầu đỉnh cao mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đội hình đầy đủ: Gói trọn 203 đội tuyển quốc gia, sân vận động chính thức và hàng nghìn cầu thủ từ giải đấu năm 2014.\r\n- Lối chơi cải tiến: Cơ chế kiểm soát bóng, chuyền và sút được tinh chỉnh mượt mà tạo nên những pha bóng sống động.\r\n- Chế độ giải đấu: Tái hiện trọn vẹn hành trình vòng loại và vòng chung kết World Cup đầy kịch tính.\r\n- Tối ưu cho Switch: Trải nghiệm những trận cầu đỉnh cao hoàn hảo trên hệ thống máy cầm tay của Nintendo."
+      "description": "===========================================================\r\nTÊN GAME: 2014 FIFA World Cup Brazil\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Thể thao, Bóng đá\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\n2014 FIFA World Cup Brazil là tựa game mô phỏng bóng đá đình đám đưa người chơi đến với bầu không khí cuồng nhiệt của ngày hội bóng đá lớn nhất hành tinh tại xứ sở samba. Bạn có thể chọn từ 203 đội tuyển quốc gia chính thức để chinh phục chiếc cúp vàng danh giá qua các vòng loại và bảng đấu chân thực. Bản port lên Nintendo Switch mang lại trải nghiệm thi đấu mượt mà, cho phép người hâm mộ tận hưởng những trận cầu đỉnh cao mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đội hình đầy đủ: Gói trọn 203 đội tuyển quốc gia, sân vận động chính thức và hàng nghìn cầu thủ từ giải đấu năm 2014.\r\n- Lối chơi cải tiến: Cơ chế kiểm soát bóng, chuyền và sút được tinh chỉnh mượt mà tạo nên những pha bóng sống động.\r\n- Chế độ giải đấu: Tái hiện trọn vẹn hành trình vòng loại và vòng chung kết World Cup đầy kịch tính.\r\n- Tối ưu cho Switch: Trải nghiệm những trận cầu đỉnh cao hoàn hảo trên hệ thống máy cầm tay của Nintendo.",
+      "icon_sha256": "88f0cc642fd0f53261af486e2c3029d4af504df5791685ecbf0657d1e6efa391"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "de2d1a33be37039a642e1f5017a6663a612795c56628ed3baf7d54b74fbdf11e",
-    "size": 6545898,
-    "updated_at": "2026-12-30T22:37:00Z",
-    "cdn_path": "icons/icons_de2d1a33.zip"
+    "sha256": "b59ab0281441e19fb3d2722b53ba85ffaadb6c29c15c2414f756a3a105d18f02",
+    "size": 6595224,
+    "updated_at": "2026-12-30T22:53:36Z",
+    "cdn_path": "icons/icons_b59ab028.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
