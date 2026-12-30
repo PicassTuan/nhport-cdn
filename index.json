@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T01:21:29Z",
+  "updated_at": "2026-12-30T01:22:51Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3684,7 +3684,7 @@
       "game_id": "skate3rust-nx",
       "name": "Skate 3 (Xbox 360)",
       "version": "0.1.1",
-      "updated_at": "2026-12-30T01:00:26Z",
+      "updated_at": "2026-12-30T01:22:51Z",
       "zip_size": 4033381908,
       "uncompressed_size": 5013400286,
       "chunk_count": 2,
@@ -3693,7 +3693,7 @@
       "folder_id": "1FS6AhF1iB6OgNHm3JfpfqkPHukAGrqIL",
       "launch_nro": "switch/skate3rust/skate3rust.nro",
       "description": "===========================================================\r\nTÊN GAME: Skate 3 (Xbox 360)\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Thể thao, Trượt ván, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSkate 3 là tựa game trượt ván thế giới mở lừng danh lấy bối cảnh thành phố ven biển Port Carverton, nổi bật với cơ chế điều khiển ván Flick-It bằng cần analog độc đáo. Phiên bản port Rust Engine mang trải nghiệm trượt ván tự do đậm chất kỹ thuật lên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Điều khiển Flick-It chân thực: Thực hiện đủ loại kỹ thuật Ollie, Kickflip, Grind và Grab chính xác dựa trên thao tác cần analog.\r\n- Thành phố Port Carverton rộng mở: Khám phá 3 khu vực lớn với công viên trượt ván, cầu thang, dốc cao và vô số địa điểm biểu diễn sáng tạo.\r\n- Vật lý ragdoll hài hước: Chế độ Hall of Meat ghi lại những pha ngã nhào mãn nhãn và đầy tính giải trí.\r\n- Thử thách đa dạng: Từ thi đấu biểu diễn, quay video quảng bá thương hiệu đến tự thiết kế công viên trượt ván riêng.",
-      "icon_sha256": "5a0e2099931d76f340cf6466aec0c711a4e61b5b24904d9543b2e18e693c4106"
+      "icon_sha256": "b75c005425594741c616cfe6e29a1eded055d91c9570435f512124b9077eda4f"
     },
     {
       "game_id": "pes18-nx",
@@ -3752,10 +3752,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "2bc412185de5a79b839fb32887d8784907efdaa178ca1b4bc2ac32e0d4ba0ca8",
-    "size": 5066331,
-    "updated_at": "2026-12-30T01:21:24Z",
-    "cdn_path": "icons/icons_2bc41218.zip"
+    "sha256": "f769beb4fcd5588691fbe0254db11419d96cef898a2b4fc3fe5fab203edd09bb",
+    "size": 5079979,
+    "updated_at": "2026-12-30T01:22:46Z",
+    "cdn_path": "icons/icons_f769beb4.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
