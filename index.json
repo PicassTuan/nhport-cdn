@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T05:32:16Z",
+  "updated_at": "2026-12-30T06:27:55Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3866,15 +3866,30 @@
       "launch_nro": "switch/reT2T/TwoThrones.nro",
       "description": "===========================================================\r\nTÊN GAME: Prince of Persia: The Two Thrones (Xbox)\r\nNĂM PHÁT HÀNH: 2005\r\nTHỂ LOẠI: Hành động / Phiêu lưu / Parkour\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nPrince of Persia: The Two Thrones khép lại bộ ba Cát Thời Gian (Sands of Time) khi Hoàng tử trở về Babylon đang chìm trong khói lửa và phải đối đầu với chính bản ngã Dark Prince trong mình. Bản port native từ Xbox mang trọn vẹn những pha chạy tường đỉnh cao lên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Song hành hai phong cách chiến đấu: Chuyển đổi linh hoạt giữa Hoàng tử chuẩn mực và Dark Prince dùng xích Daggertail cực kỳ uy lực.\r\n- Cơ chế Speed Kill ám sát nhanh: Hạ gục kẻ địch chớp nhoáng bằng chuỗi bấm đúng nhịp đầy kịch tính.\r\n- Parkour & giải đố mượt mà: Đu xà, chạy tường, leo trèo kết hợp đảo ngược thời gian đặc trưng của dòng game.\r\n- Đã biên dịch sẵn shader: Tích hợp sẵn bộ shader và tối ưu native giúp khung hình ổn định ngay từ những màn đầu.",
       "icon_sha256": "db6bc8e7ece2db40821c26e498d41551ae7622a25b3143107a17527824710c88"
+    },
+    {
+      "game_id": "fnv-nx",
+      "name": "Fallout: New Vegas (Xbox 360) [VH]",
+      "version": "1.0.2",
+      "updated_at": "2026-12-30T06:27:45Z",
+      "zip_size": 5947641398,
+      "uncompressed_size": 6896726072,
+      "chunk_count": 2,
+      "manifest_file_id": "1tuiwGLrAzaYIHMFOgNuw7jnMVwWPC6hw",
+      "manifest_sha256": "62bc5986559c103f2d802846a9032cd7f0a47f7605a44d6241f211f7eba4b415",
+      "folder_id": "1WuRCpGKOh6-48Y8qn9nC_wKu4akTW3p5",
+      "launch_nro": "switch/fnv-nx/fnv.nro",
+      "description": "===========================================================\r\nTÊN GAME: Fallout: New Vegas (Xbox 360) [VH]\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Nhập vai (RPG) / Hành động / Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFallout: New Vegas đưa bạn vào vai Người Giao Hàng (The Courier) giữa hoang mạc Mojave hậu tận thế, nơi mọi lựa chọn phe phái đều định đoạt số phận của New Vegas. Phiên bản port FNV-NX từ Xbox 360 lên Nintendo Switch đã được tích hợp sẵn bản Việt hóa đầy đủ Base Game + 6 DLC chính thức (Việt hóa bởi Bonano, tài trợ bởi Topo Shop).\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Việt hóa 100% Base Game & 6 DLC: Trọn bộ 65.000+ chuỗi hội thoại gốc cùng 6 DLC (Dead Money, Honest Hearts, Old World Blues, Lonesome Road, Gun Runners' Arsenal, Courier's Stash).\r\n- Bộ 9 font VN chuẩn nét: Tích hợp sẵn bộ font tiếng Việt có dấu chuẩn Bethesda, bật sẵn phụ đề hội thoại và Việt hóa cả Menu chính.\r\n- Tối ưu sẵn cho Switch: Đi kèm bộ shader Deko3D, khử răng cưa SMAA, chế độ 4 core và đã lọc sạch các gói DLC trùng lặp giúp vào game mượt mà.\r\n- Tự do định hình cốt truyện: Hệ thống chỉ số S.P.E.C.I.A.L., chiến thuật V.A.T.S. cùng hàng loạt nhánh kết thúc đa dạng.",
+      "icon_sha256": "454803a7871533c16d47715af0a7210da0d47d3fafe009ffbf7b182cd55650f2"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "16ddeabc9315617aa7a87104a922bd111413d3a3b8a3fda57cf7d1cd035a8ddb",
-    "size": 5308825,
-    "updated_at": "2026-12-30T05:32:11Z",
-    "cdn_path": "icons/icons_16ddeabc.zip"
+    "sha256": "980f26db2dde8b9813196eda5950df488346d5426466b6ebdb3c4526942eb6d8",
+    "size": 5341261,
+    "updated_at": "2026-12-30T06:27:50Z",
+    "cdn_path": "icons/icons_980f26db.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
