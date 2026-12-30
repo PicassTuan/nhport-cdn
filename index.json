@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T20:42:00Z",
+  "updated_at": "2026-12-30T21:11:36Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4224,15 +4224,30 @@
       "launch_nro": "switch/midway-nx/midway-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Battlestations: Midway\r\nNĂM PHÁT HÀNH: 2007\r\nTHỂ LOẠI: Hành động, Chiến thuật, Mô phỏng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nBattlestations: Midway là tựa game kết hợp độc đáo giữa hành động góc nhìn thứ ba và chiến thuật thời gian thực, đặt người chơi vào bối cảnh chiến tranh khốc liệt tại Thái Bình Dương trong Thế chiến II. Bạn sẽ được trực tiếp điều khiển nhiều loại phương tiện chiến đấu khác nhau như tàu chiến, máy bay và tàu ngầm trong các trận hải chiến lịch sử. Bản port lên Nintendo Switch mang lại trải nghiệm chiến đấu hoành tráng, mượt mẽ ngay trên hệ máy cầm tay nhờ hệ thống điều khiển được tối ưu hóa.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Điều khiển đa dạng: Chuyển đổi linh hoạt giữa việc lái máy bay chiến đấu, chỉ huy tàu sân sân hay điều khiển tàu ngầm.\r\n- Lối chơi chiến thuật: Vừa tham gia chiến đấu trực tiếp vừa quản lý chiến lược toàn cục của cả hạm đội.\r\n- Bối cảnh lịch sử: Tái hiện chân thực và kịch tính các chiến dịch hải quân lớn, đỉnh điểm là trận chiến Midway huyền thoại.\r\n- Trải nghiệm tối ưu: Đưa những trận hải chiến quy mô lớn lên Nintendo Switch với hiệu năng ổn định và điều khiển tiện lợi.",
       "icon_sha256": "b14c95dd74b6b977ebf9d39b4c2eadf58e88ebdefe7d969cd70cd79532db5fb8"
+    },
+    {
+      "game_id": "star-wars-rogue-squadron-iii-rebel-str-nx",
+      "name": "Star Wars Rogue Squadron III: Rebel Strike",
+      "version": "0.1.0",
+      "updated_at": "2026-12-30T21:11:26Z",
+      "zip_size": 1401284187,
+      "uncompressed_size": 1401282951,
+      "chunk_count": 1,
+      "manifest_file_id": "1E5NX3UJgC_RVSH7lzuz8QPH5xuJfRqmg",
+      "manifest_sha256": "a674971d2e2569f10069758a9269366935a04aaa29212133131c15996f73e44e",
+      "folder_id": "1ArCRMtmXzFBFsUfAKQDm-rSBgQrip70B",
+      "launch_nro": "switch/RebelStrike-NX/RebelStrike-NX.nro",
+      "description": "===========================================================\r\nTÊN GAME: Star Wars Rogue Squadron III: Rebel Strike\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Hành động, Bắn súng, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nStar Wars Rogue Squadron III: Rebel Strike đưa người chơi trở lại những trận chiến không gian và mặt đất hoành tráng trong vũ trụ Chiến tranh Giữa các Vì sao. Bạn sẽ vào vai các phi công huyền thoại tham gia vào những nhiệm vụ then chốt chống lại Đế chế Ngân hà. Phiên bản port homebrew này mang đến trải nghiệm hành động kịch tính ngay trên chiếc Nintendo Switch của bạn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa cải tiến: Tái hiện chân thực các chiến trường kinh điển của vũ trụ Star Wars.\r\n- Lối chơi đa dạng: Kết hợp giữa lái phi thuyền chiến đấu không gian và điều khiển nhân vật trên bộ.\r\n- Nhiệm vụ phong phú: Bám sát các sự kiện quan trọng trong phần ba của bộ ba kinh điển.\r\n- Tối ưu hóa tốt: Mang lại trải nghiệm mượt mà cho hệ thống máy chơi game cầm tay Nintendo Switch.",
+      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "6f69f16e9bbef8c7efe940ef5786a31f74b1b453216a99bd60d7e2ec7fa7b4fb",
-    "size": 6178023,
-    "updated_at": "2026-12-30T20:41:55Z",
-    "cdn_path": "icons/icons_6f69f16e.zip"
+    "sha256": "d119338535917541d5a3ab1933f8342328cfdc630d9c67ad654140ef57ef8cc8",
+    "size": 6184835,
+    "updated_at": "2026-12-30T21:11:31Z",
+    "cdn_path": "icons/icons_d1193385.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
