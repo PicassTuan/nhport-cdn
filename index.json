@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:41:40Z",
+  "updated_at": "2026-12-30T15:13:11Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3435,21 +3435,6 @@
       "icon_sha256": "2492e24b36c3101d45fb0f91f0ef5ceb8e0decb669b1fef2bfd8e65fc45cf41c"
     },
     {
-      "game_id": "transformers2rotf-nx",
-      "name": "Transformers: Revenge of the Fallen (Xbox 360)",
-      "version": "0.1.0",
-      "updated_at": "2026-12-28T17:44:34Z",
-      "zip_size": 7327235731,
-      "uncompressed_size": 7464379093,
-      "chunk_count": 2,
-      "manifest_file_id": "1aKY5KgS6VhQU8YWgaiJAgS2XCvHhiM46",
-      "manifest_sha256": "e00848e3144b0f6e386eaee2a02001b35f698e40130e90c4dfbd706ad8382b62",
-      "folder_id": "1kha3c6btWiMKskw17AM0d_tkJXg2Aa57",
-      "launch_nro": "switch/Transformers2ROTF/T2ROTF.nro",
-      "description": "===========================================================\r\nTÊN GAME: Transformers: Revenge of the Fallen\r\nNĂM PHÁT HÀNH: 2009\r\nTHỂ LOẠI: Hành động bắn súng, Robot biến hình, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLấy cảm hứng từ bom tấn điện ảnh cùng tên, Transformers: Revenge of the Fallen cho phép bạn lựa chọn sát cánh cùng phe Autobots bảo vệ Trái Đất hoặc gia nhập Decepticons gieo rắc hủy diệt. Điều khiển các chiến binh khổng lồ như Optimus Prime, Bumblebee, Megatron hay Starscream, biến hình linh hoạt giữa dạng robot và phương tiện chiến đấu giữa chiến trường rực lửa.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hai chiến dịch độc lập: Trải nghiệm cốt truyện đầy đủ ở cả hai phe Autobots và Decepticons với nhiệm vụ khác biệt.\r\n- Biến hình tức thì trong chiến đấu: Chuyển đổi mượt mà giữa robot và xe hơi, xe tăng hoặc máy bay để né đòn và tung đòn bất ngờ.\r\n- Dàn nhân vật biểu tượng: Điều khiển Optimus Prime, Bumblebee, Ironhide, Megatron, Starscream, Soundwave và nhiều nhân vật khác.\r\n- Nhịp độ hành động dồn dập: Phá hủy môi trường, tận dụng vũ khí đặc trưng và kỹ năng tối thượng của từng robot.",
-      "icon_sha256": "42ab5cdaf5c7b3c2108b143a013fe119e20122bfcc072d815ba5a392cb133bc4"
-    },
-    {
       "game_id": "fruit-slot-remastered-en-nx",
       "name": "Fruit Slot Remastered (PC)",
       "version": "1.2.2",
@@ -4134,6 +4119,21 @@
       "prev_base_folders": [
         "1qaF7JX0gbUmJ7M9uodc3msGsb2-Mk4oX"
       ]
+    },
+    {
+      "game_id": "transformers2rotf-nx",
+      "name": "Transformers: Revenge of the Fallen (Xbox 360)",
+      "version": "0.1.1",
+      "updated_at": "2026-12-30T15:13:11Z",
+      "zip_size": 7327233169,
+      "uncompressed_size": 7464375149,
+      "chunk_count": 2,
+      "manifest_file_id": "1bZY81KH00tlvlMX94qFzvbHLKkG0Sgy3",
+      "manifest_sha256": "1ff9bd461f1885049fb6589bab3194c461f1dbb56fea9cc97478254efb2cc77e",
+      "folder_id": "1-C_Xd8U5Xh2d4GSG98wt4_uwh9tWVnEn",
+      "description": "===========================================================\r\nTÊN GAME: Transformers: Revenge of the Fallen\r\nNĂM PHÁT HÀNH: 2009\r\nTHỂ LOẠI: Hành động bắn súng, Robot biến hình, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLấy cảm hứng từ bom tấn điện ảnh cùng tên, Transformers: Revenge of the Fallen cho phép bạn lựa chọn sát cánh cùng phe Autobots bảo vệ Trái Đất hoặc gia nhập Decepticons gieo rắc hủy diệt. Điều khiển các chiến binh khổng lồ như Optimus Prime, Bumblebee, Megatron hay Starscream, biến hình linh hoạt giữa dạng robot và phương tiện chiến đấu giữa chiến trường rực lửa.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hai chiến dịch độc lập: Trải nghiệm cốt truyện đầy đủ ở cả hai phe Autobots và Decepticons với nhiệm vụ khác biệt.\r\n- Biến hình tức thì trong chiến đấu: Chuyển đổi mượt mà giữa robot và xe hơi, xe tăng hoặc máy bay để né đòn và tung đòn bất ngờ.\r\n- Dàn nhân vật biểu tượng: Điều khiển Optimus Prime, Bumblebee, Ironhide, Megatron, Starscream, Soundwave và nhiều nhân vật khác.\r\n- Nhịp độ hành động dồn dập: Phá hủy môi trường, tận dụng vũ khí đặc trưng và kỹ năng tối thượng của từng robot.",
+      "icon_sha256": "42ab5cdaf5c7b3c2108b143a013fe119e20122bfcc072d815ba5a392cb133bc4",
+      "launch_nro": "switch/Transformers2ROTF/T2ROTF.nro"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
