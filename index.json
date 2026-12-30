@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T02:43:00Z",
+  "updated_at": "2026-12-30T02:44:02Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3715,9 +3715,9 @@
     },
     {
       "game_id": "p3r-nx",
-      "name": "Persona 3 Reload (Switch 2)",
+      "name": "Persona 3 Reload (Switch 2) [VH]",
       "version": "3.1.1",
-      "updated_at": "2026-12-30T02:43:00Z",
+      "updated_at": "2026-12-30T02:44:02Z",
       "zip_size": 23526435978,
       "uncompressed_size": 23526435680,
       "chunk_count": 6,
