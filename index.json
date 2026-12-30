@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T00:44:48Z",
+  "updated_at": "2026-12-30T00:50:13Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3686,15 +3686,30 @@
       "folder_id": "1AyK6O0aLejjaj6PdxzQ6zAL21m9fTwW0",
       "launch_nro": "switch/pz41.nro",
       "description": "===========================================================\r\nTÊN GAME: Project Zomboid Build 41 (PC)\r\nNĂM PHÁT HÀNH: 2021\r\nTHỂ LOẠI: Sinh tồn, Nhập vai, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nProject Zomboid Build 41 là tựa game sinh tồn hậu tận thế zombie góc nhìn đẳng cự siêu chân thực, nay được đưa lên Nintendo Switch. Bạn phải tự mình tìm kiếm nhu yếu phẩm, gia cố căn cứ, đối phó với đói khát, bệnh tật và hàng ngàn thây ma giữa vùng Knox rộng lớn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Sinh tồn chi tiết bậc nhất: Quản lý sức khỏe, vết thương, tâm lý, nhiệt độ, nấu ăn, trồng trọt và sửa chữa phương tiện cực kỳ chân thực.\r\n- Thế giới mở rộng lớn: Tự do khám phá các thị trấn, khu dân cư, siêu thị và vùng nông thôn đầy rẫy nguy hiểm lẫn tài nguyên quý giá.\r\n- Hệ thống xây dựng & chế tạo sâu: Chặt cây, đóng rào chắn, lắp máy phát điện và tạo dựng căn cứ trú ẩn vững chắc qua mùa đông.\r\n- Tùy biến lối chơi linh hoạt: Hỗ trợ nhiều kịch bản sinh tồn và mức độ thử thách khác nhau cho trải nghiệm chơi lại vô tận."
+    },
+    {
+      "game_id": "hctp-nx",
+      "name": "WWE SmackDown! Here Comes the Pain (PS2)",
+      "version": "2.0.0",
+      "updated_at": "2026-12-30T00:50:02Z",
+      "zip_size": 3188511392,
+      "uncompressed_size": 3541469157,
+      "chunk_count": 1,
+      "manifest_file_id": "1NSZ2_GbtQP7nvBJRT-7yxNC6mNFom0dv",
+      "manifest_sha256": "25d1ba4ca681dfe8e9559d9d0b3181e1d60e9aefc57cf22a145d4f85469d775f",
+      "folder_id": "1bh63NL8DnQKxzDuKhsKLy_aVpzp9Fytf",
+      "launch_nro": "switch/HCTP/HCTP.nro",
+      "description": "===========================================================\r\nTÊN GAME: WWE SmackDown! Here Comes the Pain (PS2)\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Đối kháng, Thể thao, Đấu vật\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nWWE SmackDown! Here Comes the Pain là tượng đài game đấu vật kinh điển thời kỳ PS2, nổi tiếng với nhịp độ trận đấu bùng nổ, dàn siêu sao huyền thoại và lối chơi vật lý cực kỳ đã tay. Phiên bản port giúp bạn sống lại những trận đấu kịch tính ngay trên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Dàn đô vật huyền thoại: Quy tụ Brock Lesnar, The Rock, Stone Cold, Undertaker, Kurt Angle, Rey Mysterio cùng hàng chục ngôi sao WWE kinh điển.\r\n- Chế độ Season Mode đỉnh cao: Tự do xây dựng cốt truyện, liên minh, phản bội và tranh đai vô địch theo lựa chọn của riêng bạn.\r\n- Đa dạng thể thức thi đấu: Hỗ trợ Elimination Chamber, Bra and Panties, First Blood, Hell in a Cell, TLC và chiến đấu hậu trường tự do.\r\n- Hệ thống đòn vật chiến thuật: Cơ chế phân vùng sát thương cơ thể và phản đòn trực quan, dễ làm quen nhưng cực kỳ cuốn hút.",
+      "icon_sha256": "55b59e1fb5a7410488313b3222a0f6d61b118f5eedff1c46fcf1f43c6a9abad4"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "b1cf142ee4cd0ba8ed77ad5075b5c8c092d6b18a7ccfac88e3fcd0ba0db909ee",
-    "size": 4889364,
-    "updated_at": "2026-12-29T10:32:23Z",
-    "cdn_path": "icons/icons_b1cf142e.zip"
+    "sha256": "fa6c6dfb1f0136a8c7836f5ff9ff3fe005f3ef57f7c14b9d6fce6f7df4bdf1e4",
+    "size": 4907840,
+    "updated_at": "2026-12-30T00:50:07Z",
+    "cdn_path": "icons/icons_fa6c6dfb.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
