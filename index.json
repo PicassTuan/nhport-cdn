@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T21:25:27Z",
+  "updated_at": "2026-12-30T21:26:44Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4269,15 +4269,30 @@
       "launch_nro": "switch/lost-vikings-nx/lost-vikings-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: The Lost Vikings\r\nNĂM PHÁT HÀNH: 1992\r\nTHỂ LOẠI: Giải đố, Đi cảnh\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nThe Lost Vikings là tựa game giải đố đi cảnh kinh điển, kể về cuộc phiêu lưu của ba người Viking bị bắt cóc bởi quái vật ngoài hành tinh và phải tìm đường trở về nhà. Người chơi sẽ điều khiển phiên bản port trên Nintendo Switch luân phiên giữa ba nhân vật với các kỹ năng độc đáo riêng biệt để vượt qua các chướng ngại vật hiểm trở. Trải nghiệm trên Switch mang lại cảm giác hoài niệm trọn vẹn nhờ hệ thống điều khiển mượt mà và màn hình hiển thị sắc nét.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi phối hợp: Điều khiển ba nhân vật có khả năng chiến đấu, di chuyển và giải đố hoàn toàn khác nhau.\r\n- Cốt truyện hài hước: Khám phá hành trình vượt qua nhiều thế giới thời gian và không gian kỳ lạ đầy thú vị.\r\n- Thiết kế màn chơi thông minh: Đối mặt với vô số câu đố hóc búa đòi hỏi tư duy logic cao để qua màn.\r\n- Tối ưu hóa hoàn hảo: Bản port chạy ổn định trên Nintendo Switch, mang lại trải nghiệm hoài cổ tuyệt vời.",
       "icon_sha256": "d1544750d858290caf037f706b2cc37c59e6de85d4a296267e41dc3d71a488ae"
+    },
+    {
+      "game_id": "rollercoaster-tycoon-nx",
+      "name": "RollerCoaster Tycoon (PC)",
+      "version": "0.8.0",
+      "updated_at": "2026-12-30T21:26:33Z",
+      "zip_size": 168948099,
+      "uncompressed_size": 254836290,
+      "chunk_count": 1,
+      "manifest_file_id": "19Td1LPzmaP2UPYcEWVSfCY64LTqBdy4u",
+      "manifest_sha256": "4b0c22dcf10eb5bd43a6545956f496bc05d74da6fb836b2f9cc1934486665dc5",
+      "folder_id": "18JZdvdQ6u4lkUZWlwsHcCM4Llq_RSL3y",
+      "launch_nro": "switch/rct1sw/rct1sw.nro",
+      "description": "===========================================================\r\nTÊN GAME: RollerCoaster Tycoon\r\nNĂM PHÁT HÀNH: 1999\r\nTHỂ LOẠI: Mô phỏng, Xây dựng chiến lược\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nRollerCoaster Tycoon là tựa game mô phỏng quản lý công viên giải trí kinh điển, nơi người chơi đảm nhận vai trò ông chủ thiết kế và vận hành những khu vui chơi đầy màu sắc. Nhiệm vụ của bạn là xây dựng các đường ray tàu lượn siêu tốc thót tim, quản lý tài chính và giữ cho khách tham quan luôn vui vẻ, hài lòng. Bản port homebrew trên Nintendo Switch mang lại trải nghiệm điều khiển mượt bằng tay cầm, giúp bạn hoài niệm tựa game chiến lược huyền thoại này mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Xây dựng tự do: Thiết kế hàng loạt loại tàu lượn siêu tốc độc đáo và các công trình giải trí đa dạng.\r\n- Quản lý chi tiết: Theo dõi tài chính, thuê nhân viên vệ sinh, thợ cơ khí và kiểm xưởng để vận hành trơn tru.\r\n- Thử thách đa dạng: Hoàn thành các màn chơi với mục tiêu phong phú từ quản lý công viên cũ đến xây dựng từ đầu.\r\n- Tối ưu cho Switch: Giao diện và thao tác đã được tinh chỉnh phù hợp hoàn hảo với màn hình cảm ứng và tay cầm.",
+      "icon_sha256": "0c8db960db37159ad2acd408b4512759db636d256a08cc12b62446d8716a8308"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "c1630e4aedf960b2303b05838ada15a7f1e2d56ebe1de13eb65ad076a987c9e8",
-    "size": 6269052,
-    "updated_at": "2026-12-30T21:25:21Z",
-    "cdn_path": "icons/icons_c1630e4a.zip"
+    "sha256": "6918c78c15130dbe20f8b4f47a025ec676437ea5a9d910b3c8ca2595cf0166b3",
+    "size": 6300521,
+    "updated_at": "2026-12-30T21:26:39Z",
+    "cdn_path": "icons/icons_6918c78c.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
