@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T10:51:38Z",
+  "updated_at": "2026-12-30T12:53:47Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3894,15 +3894,30 @@
       "launch_nro": "switch/fnv-nx/fnv.nro",
       "description": "===========================================================\r\nTÊN GAME: Fallout: New Vegas (Xbox 360) [VH]\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Nhập vai (RPG) / Hành động / Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFallout: New Vegas đưa bạn vào vai Người Giao Hàng (The Courier) giữa hoang mạc Mojave hậu tận thế, nơi mọi lựa chọn phe phái đều định đoạt số phận của New Vegas. Phiên bản port FNV-NX từ Xbox 360 lên Nintendo Switch đã được tích hợp sẵn bản Việt hóa đầy đủ Base Game + 6 DLC chính thức (Việt hóa bởi Bonano, tài trợ bởi Topo Shop).\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Việt hóa 100% Base Game & 6 DLC: Trọn bộ 65.000+ chuỗi hội thoại gốc cùng 6 DLC (Dead Money, Honest Hearts, Old World Blues, Lonesome Road, Gun Runners' Arsenal, Courier's Stash).\r\n- Bộ 9 font VN chuẩn nét: Tích hợp sẵn bộ font tiếng Việt có dấu chuẩn Bethesda, bật sẵn phụ đề hội thoại và Việt hóa cả Menu chính.\r\n- Tối ưu sẵn cho Switch: Đi kèm bộ shader Deko3D, khử răng cưa SMAA, chế độ 4 core và đã lọc sạch các gói DLC trùng lặp giúp vào game mượt mà.\r\n- Tự do định hình cốt truyện: Hệ thống chỉ số S.P.E.C.I.A.L., chiến thuật V.A.T.S. cùng hàng loạt nhánh kết thúc đa dạng.",
       "icon_sha256": "454803a7871533c16d47715af0a7210da0d47d3fafe009ffbf7b182cd55650f2"
+    },
+    {
+      "game_id": "nsmbds-nx",
+      "name": "New Super Mario Bros. (NDS)",
+      "version": "0.6.0",
+      "updated_at": "2026-12-30T12:53:38Z",
+      "zip_size": 16792218,
+      "uncompressed_size": 38637914,
+      "chunk_count": 1,
+      "manifest_file_id": "1BtXML5sn7Yf7i-1nBDkW2M2DVTl6qIcZ",
+      "manifest_sha256": "0758b1a9a494da5deb8cb19aacd506b6c7e05c9fc783853775941b8a3f20943c",
+      "folder_id": "1fPEIaIhh3jXvA-pa44gpHQ7gd2lCisBg",
+      "launch_nro": "switch/NSMBDS_NX/NSMBDS_NX.nro",
+      "description": "===========================================================\r\nTÊN GAME: New Super Mario Bros. (NDS)\r\nNĂM PHÁT HÀNH: 2006\r\nTHỂ LOẠI: Đi cảnh 2D / Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNew Super Mario Bros. là tựa game đi cảnh 2D huyền thoại trên Nintendo DS đánh dấu sự trở lại ngoạn mục của Mario với đồ họa 2.5D tươi sáng và hàng loạt màn chơi sáng tạo. Bản port native NSMBDS_NX chạy siêu mượt, sắc nét và dung lượng cực nhẹ trên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi đi cảnh kinh điển: Vượt qua 8 thế giới đầy bí mật, đường tắt ẩn và các trận đấu trùm Bowser Jr. kịch tính.\r\n- Bộ Power-Up mang tính biểu tượng: Biến khổng lồ với Mega Mushroom, thu nhỏ với Mini Mushroom hay lướt mai rùa Blue Shell.\r\n- Trải nghiệm native mượt mà: Tối ưu trực tiếp trên phần cứng Switch (by xFlippy), điều khiển nhạy và hỗ trợ màn hình rộng.\r\n- Săn Star Coins & mở khóa bí mật: Thu thập đủ 3 đồng xu sao mỗi màn để mở lối đi và thử thách ẩn hấp dẫn.",
+      "icon_sha256": "243c6ba33c5ebd3a076185520e09a406bf1d4b323dfec38c715b00c938680a9f"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "980f26db2dde8b9813196eda5950df488346d5426466b6ebdb3c4526942eb6d8",
-    "size": 5341261,
-    "updated_at": "2026-12-30T06:27:50Z",
-    "cdn_path": "icons/icons_980f26db.zip"
+    "sha256": "ef23913850141fa6b71dbf0a10886189551b2766a610f01a3b87ba9dd5c2c7f1",
+    "size": 5350584,
+    "updated_at": "2026-12-30T12:53:42Z",
+    "cdn_path": "icons/icons_ef239138.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
