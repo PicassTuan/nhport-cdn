@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T22:26:36Z",
+  "updated_at": "2026-12-30T22:27:04Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4319,7 +4319,7 @@
       "game_id": "crimson-skies-high-road-to-revenge-nx",
       "name": "Crimson Skies: High Road to Revenge (Xbox)",
       "version": "0.1",
-      "updated_at": "2026-12-30T22:26:36Z",
+      "updated_at": "2026-12-30T22:27:04Z",
       "zip_size": 3908881901,
       "uncompressed_size": 4396113177,
       "chunk_count": 1,
@@ -4327,16 +4327,17 @@
       "manifest_sha256": "667664bd176f1306e1c49fb53b26ee74c73bff3bf6e4ca569301debd0d1f9b22",
       "folder_id": "1LG12-33qscG-LOGvUwk67vbBHWxBigal",
       "launch_nro": "switch/crimsonskies/crimsonskies.nro",
-      "description": "===========================================================\r\nTÊN GAME: Crimson Skies: High Road to Revenge\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Hành động, Bắn máy bay, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nCrimson Skies: High Road to Revenge đưa người chơi vào thế giới phản lịch sử thập niên 1930 đầy rẫy những tên cướp khét tiếng trên không. Bạn sẽ vào vai phi công anh hùng Nathan Zachary, điều khiển những chiếc máy bay chiến đấu tối tân để trả thù cho cái chết của người cha nuôi. Bản port lên Nintendo Switch mang lại trải nghiệm không chiến đỉnh cao, mượt mà và đầy hoài niệm cho game thủ cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Bối cảnh độc đáo: Khám phá một nước Mỹ thay thế nơi giao thông hàng không là chủ đạo và cướp trời hoành hành.\r\n- Lối chơi hành động nhanh: Tham gia vào các màn không chiến nghẹt thở kết hợp nhào lộn trên không linh hoạt.\r\n- Kho vũ khí đa dạng: Nâng cấp máy bay và trang bị nhiều loại vũ khí hạng nặng để hạ gục kẻ thù.\r\n- Đồ họa cải tiến: Tối ưu hóa hiệu suất hiển thị trên Nintendo Switch cho trải nghiệm chiến đấu sắc nét."
+      "description": "===========================================================\r\nTÊN GAME: Crimson Skies: High Road to Revenge\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Hành động, Bắn máy bay, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nCrimson Skies: High Road to Revenge đưa người chơi vào thế giới phản lịch sử thập niên 1930 đầy rẫy những tên cướp khét tiếng trên không. Bạn sẽ vào vai phi công anh hùng Nathan Zachary, điều khiển những chiếc máy bay chiến đấu tối tân để trả thù cho cái chết của người cha nuôi. Bản port lên Nintendo Switch mang lại trải nghiệm không chiến đỉnh cao, mượt mà và đầy hoài niệm cho game thủ cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Bối cảnh độc đáo: Khám phá một nước Mỹ thay thế nơi giao thông hàng không là chủ đạo và cướp trời hoành hành.\r\n- Lối chơi hành động nhanh: Tham gia vào các màn không chiến nghẹt thở kết hợp nhào lộn trên không linh hoạt.\r\n- Kho vũ khí đa dạng: Nâng cấp máy bay và trang bị nhiều loại vũ khí hạng nặng để hạ gục kẻ thù.\r\n- Đồ họa cải tiến: Tối ưu hóa hiệu suất hiển thị trên Nintendo Switch cho trải nghiệm chiến đấu sắc nét.",
+      "icon_sha256": "eb7b2085da81bfc13f9b696ff5cdd26495a7aae0c356bfecf94d20b1bbef89e1"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "4b753c4c8809ca7702c7783ad7bd97b27efc54746a10e5367b2eedd53107d7ce",
-    "size": 6393384,
-    "updated_at": "2026-12-30T22:16:06Z",
-    "cdn_path": "icons/icons_4b753c4c.zip"
+    "sha256": "a8f6da94f2e6268bacebc03ea961b1c151a3d09b5622544a25cc0352e07118bf",
+    "size": 6436874,
+    "updated_at": "2026-12-30T22:26:57Z",
+    "cdn_path": "icons/icons_a8f6da94.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
