@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T19:52:46Z",
+  "updated_at": "2026-12-30T20:00:11Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4154,7 +4154,7 @@
       "game_id": "zoot-nx",
       "name": "The Legend of Zelda: Ocarina of Time",
       "version": "1.0.0",
-      "updated_at": "2026-12-30T19:52:46Z",
+      "updated_at": "2026-12-30T20:00:11Z",
       "zip_size": 21475824244,
       "uncompressed_size": 21475823976,
       "chunk_count": 6,
@@ -4162,17 +4162,17 @@
       "manifest_sha256": "e692f2262a17f1fae9606efca485dd26271b8c6afc39dfc54634114a81a488d9",
       "folder_id": "13kaV2S0_S_cjMbxX2DVl53RVyBWsmJmi",
       "description": "===========================================================\r\nTÊN GAME: The Legend of Zelda: Ocarina of Time\r\nNĂM PHÁT HÀNH: 1998\r\nTHỂ LOẠI: Phiêu lưu, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nThe Legend of Zelda: Ocarina of Time là tựa game hành động phiêu lưu kinh điển đưa người chơi vào hành trình xuyên thời gian cùng chàng Link để ngăn chặn kẻ phản diện Ganondorf. Phiên bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, kết hợp hoàn hảo giữa hoài niệm và sự tiện lợi của hệ thống chơi game cầm tay. Người chơi sẽ được khám phá thế giới mở rộng lớn, giải các câu đố thông minh trong những hầm ngục đầy thử thách và thưởng thức những giai điệu ocarina bất hủ.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa nâng cấp: Chạy ổn định ở độ phân giải cao trên phần cứng Nintendo Switch với khung hình mượt mà.\r\n- Điều khiển tối ưu: Tận dụng hoàn hảo các nút bấm và cần analog của Joy-Con hoặc Pro Controller.\r\n- Thế giới mở rộng lớn: Tự do khám phá vùng đất Hyrule qua hai mốc thời gian tuổi thơ và trưởng thành của Link.\r\n- Hỗ trợ toàn diện: Tích hợp đầy đủ các tính năng lưu game nhanh và tùy chỉnh tiện lợi cho bản port homebrew.",
-      "icon_sha256": "9a19387a181132eb2df338caef0ec3b7e90878a81e6ad9c5e8b64fb4e00f1765",
+      "icon_sha256": "25e251739005fe70dd930a5fb1cfbd16ad2e409b32a667c201c642e9d830db42",
       "launch_nro": "Zelda.nsp"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "b9a4e6d17d5e77b0b5bb7009ca5389adcc8183312ddc0fe0761b4ef98cf1afb6",
-    "size": 6027356,
-    "updated_at": "2026-12-30T19:52:41Z",
-    "cdn_path": "icons/icons_b9a4e6d1.zip"
+    "sha256": "2ca9edc35657fd60d1e64eb3e9c3a80ace67315c13b9b56d319d8042c906db48",
+    "size": 6034956,
+    "updated_at": "2026-12-30T20:00:05Z",
+    "cdn_path": "icons/icons_2ca9edc3.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
