@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T21:56:50Z",
+  "updated_at": "2026-12-30T21:57:28Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4226,21 +4226,6 @@
       "icon_sha256": "b14c95dd74b6b977ebf9d39b4c2eadf58e88ebdefe7d969cd70cd79532db5fb8"
     },
     {
-      "game_id": "the-lost-vikings-nx",
-      "name": "The Lost Vikings (PC)",
-      "version": "1.0.0",
-      "updated_at": "2026-12-30T21:25:17Z",
-      "zip_size": 4824119,
-      "uncompressed_size": 10676423,
-      "chunk_count": 1,
-      "manifest_file_id": "1-hIxHSKyKyI0Bo0IwbUUE_nczFx_71EU",
-      "manifest_sha256": "7a96283d1c158511a15fcb89052d9134c7458d5d243656f712f31a37e1007894",
-      "folder_id": "14INF9PGBQRn0YNpK4VPptN8VvTjdM2HA",
-      "launch_nro": "switch/lost-vikings-nx/lost-vikings-nx.nro",
-      "description": "===========================================================\r\nTÊN GAME: The Lost Vikings\r\nNĂM PHÁT HÀNH: 1992\r\nTHỂ LOẠI: Giải đố, Đi cảnh\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nThe Lost Vikings là tựa game giải đố đi cảnh kinh điển, kể về cuộc phiêu lưu của ba người Viking bị bắt cóc bởi quái vật ngoài hành tinh và phải tìm đường trở về nhà. Người chơi sẽ điều khiển phiên bản port trên Nintendo Switch luân phiên giữa ba nhân vật với các kỹ năng độc đáo riêng biệt để vượt qua các chướng ngại vật hiểm trở. Trải nghiệm trên Switch mang lại cảm giác hoài niệm trọn vẹn nhờ hệ thống điều khiển mượt mà và màn hình hiển thị sắc nét.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi phối hợp: Điều khiển ba nhân vật có khả năng chiến đấu, di chuyển và giải đố hoàn toàn khác nhau.\r\n- Cốt truyện hài hước: Khám phá hành trình vượt qua nhiều thế giới thời gian và không gian kỳ lạ đầy thú vị.\r\n- Thiết kế màn chơi thông minh: Đối mặt với vô số câu đố hóc búa đòi hỏi tư duy logic cao để qua màn.\r\n- Tối ưu hóa hoàn hảo: Bản port chạy ổn định trên Nintendo Switch, mang lại trải nghiệm hoài cổ tuyệt vời.",
-      "icon_sha256": "d1544750d858290caf037f706b2cc37c59e6de85d4a296267e41dc3d71a488ae"
-    },
-    {
       "game_id": "rollercoaster-tycoon-nx",
       "name": "RollerCoaster Tycoon (PC)",
       "version": "0.8.0",
@@ -4299,6 +4284,21 @@
       "description": "===========================================================\r\nTÊN GAME: GTA Tropical Edition\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Hành động, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nGTA Tropical Edition là một phiên bản homebrew độc đáo mang bầu không khí nhiệt đới đầy mới lạ vào thế giới tội phạm quen thuộc của series Grand Theft Auto. Người chơi sẽ được khám phá những bối cảnh rực rỡ sắc màu, tham gia vào các nhiệm vụ nghẹt thở và tận hưởng lối chơi hành động tự do đặc trưng. Bản port lên Nintendo Switch mang lại trải nghiệm mượt liệt, tối ưu hóa điều khiển để game thủ thoải mái quậy phá mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Bối cảnh nhiệt đới: Khám phá bản đồ mang phong cách miền nhiệt đới mới mẻ và đầy rẫy bất ngờ.\r\n- Lối chơi tự do: Trải nghiệm phong cách hành động thế giới mở kinh điển với nhiều hoạt động thú vị.\r\n- Tối ưu cho Switch: Điều khiển được tinh chỉnh phù hợp với hệ thống nút bấm của Nintendo Switch.\r\n- Hiệu suất ổn định: Mang lại trải nghiệm chơi game mượt mà trên nền tảng console cầm tay.",
       "icon_sha256": "5177e7f3aea51b55494396dae28c889c8ee62f46c7e426d65cbee7e966112424",
       "launch_nro": "switch/ecstasy/ecstasy.nro"
+    },
+    {
+      "game_id": "the-lost-vikings-nx",
+      "name": "The Lost Vikings (PC)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T21:57:28Z",
+      "zip_size": 4824119,
+      "uncompressed_size": 10676423,
+      "chunk_count": 1,
+      "manifest_file_id": "1-cbgFsz3AMvrTHWDxiQkvz64LHjINCrQ",
+      "manifest_sha256": "03fa4d86173f395c4a2d1c4d6f84f55fdc6cec1d83be2e0c257a7920a9a6fc11",
+      "folder_id": "14INF9PGBQRn0YNpK4VPptN8VvTjdM2HA",
+      "description": "===========================================================\r\nTÊN GAME: The Lost Vikings\r\nNĂM PHÁT HÀNH: 1992\r\nTHỂ LOẠI: Giải đố, Đi cảnh\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nThe Lost Vikings là tựa game giải đố đi cảnh kinh điển xoay quanh ba chiến binh Viking bị bắt cóc bởi một bạo chúa ngoài hành tinh và phải tìm đường về nhà. Người chơi sẽ điều khiển lần lượt ba nhân vật với những khả năng độc đáo riêng biệt để vượt qua các chướng ngại vật hiểm trở. Bản port homebrew trên Nintendo Switch mang lại trải nghiệm mượt mà, tái hiện trọn vẹn sự hoài cổ cùng cơ chế phối hợp nhóm thông minh lên các hệ máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Ba nhân vật độc đáo: Điều khiển Olaf khiên chống, Erik chạy nhanh nhảy cao, và Baleog tấn công bằng kiếm và cung.\r\n- Lối chơi giải đố phối hợp: Kết hợp kỹ năng của cả ba người Viking để giải quyết các màn chơi phức tạp đòi hỏi tư duy logic.\r\n- Đồ họa pixel cổ điển: Giữ nguyên phong cách nghệ thuật retro 16-bit đặc trưng mang đậm dấu ấn thập niên 90.\r\n- Tối ưu hóa cho Switch: Chạy ổn định trên hệ thống Nintendo Switch, mang lại những giờ phút giải trí hoài niệm đầy thử thách.",
+      "icon_sha256": "d1544750d858290caf037f706b2cc37c59e6de85d4a296267e41dc3d71a488ae",
+      "launch_nro": "switch/lost-vikings-nx/lost-vikings-nx.nro"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
