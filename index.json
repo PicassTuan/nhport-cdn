@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T22:29:01Z",
+  "updated_at": "2026-12-30T22:32:07Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4319,7 +4319,7 @@
       "game_id": "crimson-skies-high-road-to-revenge-nx",
       "name": "Crimson Skies: High Road to Revenge (Xbox)",
       "version": "0.1",
-      "updated_at": "2026-12-30T22:27:04Z",
+      "updated_at": "2026-12-30T22:32:07Z",
       "zip_size": 3908881901,
       "uncompressed_size": 4396113177,
       "chunk_count": 1,
@@ -4328,7 +4328,7 @@
       "folder_id": "1LG12-33qscG-LOGvUwk67vbBHWxBigal",
       "launch_nro": "switch/crimsonskies/crimsonskies.nro",
       "description": "===========================================================\r\nTÊN GAME: Crimson Skies: High Road to Revenge\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Hành động, Bắn máy bay, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nCrimson Skies: High Road to Revenge đưa người chơi vào thế giới phản lịch sử thập niên 1930 đầy rẫy những tên cướp khét tiếng trên không. Bạn sẽ vào vai phi công anh hùng Nathan Zachary, điều khiển những chiếc máy bay chiến đấu tối tân để trả thù cho cái chết của người cha nuôi. Bản port lên Nintendo Switch mang lại trải nghiệm không chiến đỉnh cao, mượt mà và đầy hoài niệm cho game thủ cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Bối cảnh độc đáo: Khám phá một nước Mỹ thay thế nơi giao thông hàng không là chủ đạo và cướp trời hoành hành.\r\n- Lối chơi hành động nhanh: Tham gia vào các màn không chiến nghẹt thở kết hợp nhào lộn trên không linh hoạt.\r\n- Kho vũ khí đa dạng: Nâng cấp máy bay và trang bị nhiều loại vũ khí hạng nặng để hạ gục kẻ thù.\r\n- Đồ họa cải tiến: Tối ưu hóa hiệu suất hiển thị trên Nintendo Switch cho trải nghiệm chiến đấu sắc nét.",
-      "icon_sha256": "eb7b2085da81bfc13f9b696ff5cdd26495a7aae0c356bfecf94d20b1bbef89e1"
+      "icon_sha256": "808397a7eb4eecd41e7a5bd8cd26b66656dc6c427fd37ec6ac2dc39507e0942c"
     },
     {
       "game_id": "sonic-anthology-nx",
@@ -4349,10 +4349,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "265683c6dab041e2bec1341f5121dc124f152b6d4ba02506661088539af384c5",
-    "size": 6458638,
-    "updated_at": "2026-12-30T22:28:56Z",
-    "cdn_path": "icons/icons_265683c6.zip"
+    "sha256": "3fc641d49ca2d9fabde10f989ca09356592c4597de17b7e02607b95515441b6d",
+    "size": 6465018,
+    "updated_at": "2026-12-30T22:32:01Z",
+    "cdn_path": "icons/icons_3fc641d4.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
