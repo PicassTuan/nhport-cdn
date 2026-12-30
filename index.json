@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T20:28:35Z",
+  "updated_at": "2026-12-30T20:42:00Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4209,15 +4209,30 @@
       "launch_nro": "switch/Dungeons-of-Infinity-and-Beyond-Switch.nro",
       "description": "===========================================================\r\nTÊN GAME: Dungeons of Infinity and Beyond\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Nhập vai, Khám phá hầm ngục\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDungeons of Infinity and Beyond là tựa game nhập vai khám phá hầm ngục hấp dẫn, nơi người chơi dấn thân vào những mê cung vô tận đầy rẫy quái vật và kho báu cổ xưa. Bạn sẽ phải chiến đấu, thu thập trang bị và nâng cấp kỹ năng để sinh tồn trước những thử thách ngày càng khắc nghiệt. Phiên bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, điều khiển tiện lợi giúp người chơi dễ dàng chinh phục các hầm ngục mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hầm ngục vô tận: Khám phá các màn chơi được tạo ngẫu nhiên mang lại trải nghiệm mới mẻ trong mỗi lần chơi.\r\n- Hệ thống chiến đấu: Đối đầu với đa dạng kẻ thù và những tên trùm thử thách kỹ năng phản xạ.\r\n- Trang bị phong phú: Thu thập hàng trăm vật phẩm, vũ khí và áo giáp để tối ưu hóa sức mạnh nhân vật.\r\n- Tối ưu hoàn hảo: Chạy mượt mà trên Nintendo Switch với khả năng điều khiển tối ưu cho tay cầm.",
       "icon_sha256": "fbc51f220abecb8c84ad555d2bf2671a4e34a2da5e02358cf6e881dc42a4c982"
+    },
+    {
+      "game_id": "battlestations-midway-nx",
+      "name": "Battlestations: Midway (Xbox 360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T20:41:50Z",
+      "zip_size": 5253599927,
+      "uncompressed_size": 5309920306,
+      "chunk_count": 2,
+      "manifest_file_id": "1h4la3BXOt-7Nm4MvO9o0CR21-rq73nGi",
+      "manifest_sha256": "33cf23df460a0c22b91f90245dcd3349f452f79119a60c311a28e26f6bd596d0",
+      "folder_id": "12qXhYcmSnPFTMJp14jT_V4HAbqCDrn5y",
+      "launch_nro": "switch/midway-nx/midway-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Battlestations: Midway\r\nNĂM PHÁT HÀNH: 2007\r\nTHỂ LOẠI: Hành động, Chiến thuật, Mô phỏng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nBattlestations: Midway là tựa game kết hợp độc đáo giữa hành động góc nhìn thứ ba và chiến thuật thời gian thực, đặt người chơi vào bối cảnh chiến tranh khốc liệt tại Thái Bình Dương trong Thế chiến II. Bạn sẽ được trực tiếp điều khiển nhiều loại phương tiện chiến đấu khác nhau như tàu chiến, máy bay và tàu ngầm trong các trận hải chiến lịch sử. Bản port lên Nintendo Switch mang lại trải nghiệm chiến đấu hoành tráng, mượt mẽ ngay trên hệ máy cầm tay nhờ hệ thống điều khiển được tối ưu hóa.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Điều khiển đa dạng: Chuyển đổi linh hoạt giữa việc lái máy bay chiến đấu, chỉ huy tàu sân sân hay điều khiển tàu ngầm.\r\n- Lối chơi chiến thuật: Vừa tham gia chiến đấu trực tiếp vừa quản lý chiến lược toàn cục của cả hạm đội.\r\n- Bối cảnh lịch sử: Tái hiện chân thực và kịch tính các chiến dịch hải quân lớn, đỉnh điểm là trận chiến Midway huyền thoại.\r\n- Trải nghiệm tối ưu: Đưa những trận hải chiến quy mô lớn lên Nintendo Switch với hiệu năng ổn định và điều khiển tiện lợi.",
+      "icon_sha256": "b14c95dd74b6b977ebf9d39b4c2eadf58e88ebdefe7d969cd70cd79532db5fb8"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "aa3bf10d2464200480a86f4bef74876ac93c9c8d45627242d90397e35a0f8860",
-    "size": 6133600,
-    "updated_at": "2026-12-30T20:28:30Z",
-    "cdn_path": "icons/icons_aa3bf10d.zip"
+    "sha256": "6f69f16e9bbef8c7efe940ef5786a31f74b1b453216a99bd60d7e2ec7fa7b4fb",
+    "size": 6178023,
+    "updated_at": "2026-12-30T20:41:55Z",
+    "cdn_path": "icons/icons_6f69f16e.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
