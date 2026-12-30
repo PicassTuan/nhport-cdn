@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T02:37:30Z",
+  "updated_at": "2026-12-30T02:43:00Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3717,7 +3717,7 @@
       "game_id": "p3r-nx",
       "name": "Persona 3 Reload (Switch 2)",
       "version": "3.1.1",
-      "updated_at": "2026-12-30T02:37:30Z",
+      "updated_at": "2026-12-30T02:43:00Z",
       "zip_size": 23526435978,
       "uncompressed_size": 23526435680,
       "chunk_count": 6,
@@ -3749,7 +3749,17 @@
       "launch_nro": "switch/p3r-nx/install/Persona 3 Reload.nsp",
       "prev_base_folders": [
         "12ZkkK1BwZGnfceHX9K4-Gw8ycB0CuYBk"
-      ]
+      ],
+      "viethoa": {
+        "version": "1.0",
+        "updated_at": "2026-12-30T02:43:00Z",
+        "zip_size": 43537856,
+        "uncompressed_size": 66764241,
+        "chunk_count": 1,
+        "manifest_file_id": "1dLpPnLKqozQTaceXO4VWhrtIIs59pyoh",
+        "manifest_sha256": "c83c2321b021ac49d642242480bb501d863656b88aa7cd372d70a4e5f34ad553",
+        "folder_id": "1v2SVhf6Gww6O5AgXivR61px-aS580aZb"
+      }
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
