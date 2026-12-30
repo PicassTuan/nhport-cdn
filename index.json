@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T13:05:29Z",
+  "updated_at": "2026-12-30T13:14:33Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3954,15 +3954,30 @@
       "launch_nro": "switch/MarioTypingNX/MarioTypingNX.nro",
       "description": "===========================================================\r\nTÊN GAME: Mario Teaches Typing\r\nNĂM PHÁT HÀNH: 1992\r\nTHỂ LOẠI: Giáo dục, Gõ phím\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMario Teaches Typing là tựa game giáo dục cổ điển đưa nhân vật nấm lùn quen thuộc vào hành trình rèn luyện kỹ năng đánh máy cho người chơi. Bạn sẽ điều khiển Mario vượt qua các chướng ngại vật bằng cách gõ chính xác các chữ cái và từ ngữ xuất hiện trên màn hình. Phiên bản homebrew trên Nintendo Switch mang đến trải nghiệm mượt mà, giúp người chơi vừa giải trí vừa nâng cao tốc độ gõ phím ngay trên chiếc console cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Học mà chơi: Kết hợp giữa trò chơi phiêu lưu kinh điển và luyện tập kỹ năng gõ phím bổ ích.\r\n- Nhân vật quen thuộc: Đồng hành cùng Mario, Luigi và Công chúa Peach qua các bài học thú vị.\r\n- Tùy chỉnh độ khó: Phù hợp cho cả người mới bắt đầu làm quen với bàn phím lẫn người muốn nâng cao tốc độ.\r\n- Tương thích tốt: Bản port chạy ổn định trên Nintendo Switch, hỗ trợ linh hoạt các thiết bị điều khiển.",
       "icon_sha256": "23f244ddc4523bf84379df9e6ed5551d91915857f69f338c21ce881b0efbc522"
+    },
+    {
+      "game_id": "futurama-the-game-nx",
+      "name": "Futurama: The Game (PS2)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T13:14:22Z",
+      "zip_size": 891945759,
+      "uncompressed_size": 1284766416,
+      "chunk_count": 1,
+      "manifest_file_id": "1hzLzL3oUGMdyyXoYnxUpdIWTDs1RqTdA",
+      "manifest_sha256": "abbd8c41caae69acec6a4233355e1930b2e9b9d9800445d2534b7c131be0cbde",
+      "folder_id": "1IAscXhLnBLbMfYAUBnWyGYHPQMLuJWjf",
+      "launch_nro": "switch/Futurama/Futurama.nro",
+      "description": "===========================================================\r\nTÊN GAME: Futurama: The Game\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Hành động, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFuturama: The Game đưa người chơi bước vào thế giới hoạt hình hài hước và đầy màu sắc dựa trên loạt phim nổi tiếng cùng tên. Bạn sẽ điều khiển các nhân vật quen thuộc như Fry, Bender và Leela trong một cuộc phiêu lưu ngoài không gian nhằm ngăn chặn âm mưu thôn tính vũ trụ của tập đoàn Mom. Bản port lên Nintendo Switch mang lại trải nghiệm điều khiển mượt giúp người hâm mộ dễ dàng thưởng thức lại tựa game kinh điển này mọi lúc mọi nơi.\r\n\r\n[DIEM NOI BAT]\r\n- Cốt truyện hài hước: Viết bởi chính đội ngũ tác giả của series phim với nhiều tình huống cười ra nước mắt.\r\n- Điều khiển đa nhân vật: Lần lượt điều khiển Fry, Bender, Leela và Giáo sư Farnsworth với bộ kỹ năng riêng biệt.\r\n- Lối chơi đa dạng: Kết hợp giữa hành động góc nhìn thứ ba, đấu súng và các trường đoạn giải đố thú vị.\r\n- Tối ưu cho Switch: Trải nghiệm mượt mà trên hệ máy cầm tay nhờ vào các tinh chỉnh kỹ thuật của cộng đồng homebrew.",
+      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "0974cf242918b948e05d96cadc7f17e624a0081487d110fcaca1c8fb7d289610",
-    "size": 5461479,
-    "updated_at": "2026-12-30T13:05:23Z",
-    "cdn_path": "icons/icons_0974cf24.zip"
+    "sha256": "b4938f2d4fa45327604b90099f07b9ccc74745e9c3846f6f0c93af723522f8e5",
+    "size": 5468249,
+    "updated_at": "2026-12-30T13:14:28Z",
+    "cdn_path": "icons/icons_b4938f2d.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
