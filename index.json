@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T15:19:55Z",
+  "updated_at": "2026-12-30T15:22:51Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4149,21 +4149,6 @@
       "launch_nro": "switch/sonic-free-riders-nx/SonicFreeRidersNX.nro",
       "description": "===========================================================\r\nTÊN GAME: Sonic Free Riders\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Đua xe, Thể thao\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSonic Free Riders là tựa game đua ván bay tốc độ cao đưa người chơi vào những đường đua nghẹt thở cùng các nhân vật quen thuộc trong vũ trụ Sonic. Tham gia vào các giải đấu do Tiến sĩ Eggman tổ chức, bạn sẽ chọn nhân vật yêu thích, thực hiện các pha nhào lộn mạo hiểm và thu thập vật phẩm nâng cấp trên đường đi. Phiên bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, tối ưu hóa hệ thống điều khiển để người chơi dễ dàng tận hưởng những màn tranh tài kịch tính ngay trên tay cầm.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Tốc độ cao: Trải nghiệm những màn đua ván bay vô cùng tốc độ với các kỹ năng drift và tăng tốc đặc trưng.\r\n- Nhân vật đa dạng: Lựa chọn nhiều tay đua quen thuộc thuộc phe Sonic hoặc nhóm của Eggman với chỉ số riêng biệt.\r\n- Đường đua phong phú: Khám phá các màn chơi được thiết kế sáng tạo dựa trên các địa điểm kinh điển trong series.\r\n- Tối ưu cho Switch: Điều khiển mượt mà, tiện lợi cho cả chế độ cầm tay lẫn kết nối TV để giải trí cùng bạn bè.",
       "icon_sha256": "cde50f6b25036ea85d840f772451edbf7870384abebf5094f01124f14e221aa2"
-    },
-    {
-      "game_id": "cachalote-gamecube-wii-and-wii-u-nativ-nx",
-      "name": "Cachalote (GameCube, Wii and Wii U native on) (Wii U)",
-      "version": "0.1.2",
-      "updated_at": "2026-12-30T15:19:43Z",
-      "zip_size": 7151746,
-      "uncompressed_size": 16118317,
-      "chunk_count": 1,
-      "manifest_file_id": "1V_PqRKAqMrIZqHtJCl_65CPDUrSq5BkP",
-      "manifest_sha256": "e253999f707e5f801c7bff557a948f139dbec297e12ec68a439ae16599998179",
-      "folder_id": "1Q1tX3uLN9frPnC96tce2gJvEPcM5nzrc",
-      "launch_nro": "switch/cachalote/cachalote.nro",
-      "description": "===========================================================\r\nTÊN GAME: Cachalote\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Tiện ích hệ thống\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nCachalote là một ứng dụng homebrew tiện ích dành cho Nintendo Switch, hỗ trợ người dùng khám phá và tương tác với các hệ sinh thái máy chơi game cổ điển của Nintendo. Ứng dụng này mang lại trải nghiệm quản lý và truy cập thuận tiện trực tiếp trên phần cứng Switch của bạn. Bản port được tối ưu hóa tốt giúp chạy mượt mà trong hệ thống homebrew, đáp ứng nhu cầu của cộng đồng người dùng đam mê kỹ thuật số.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Tương thích tốt: Hoạt động ổn định trên môi trường homebrew của Nintendo Switch.\r\n- Giao diện tối ưu: Thiết kế trực quan, dễ dàng thao tác bằng tay cầm hoặc màn hình cảm ứng.\r\n- Cập nhật liên tục: Được duy trì và cải tiến thường xuyên để nâng cao hiệu năng sử dụng.\r\n- Nhẹ nhàng, nhanh chóng: Tải và khởi động ứng dụng gần như tức thì không tốn tài nguyên.",
-      "icon_sha256": "defec6fa0909bc860e2e86b5e5965a8348b24f50668f07f5dc6217ffadbcb8ce"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
