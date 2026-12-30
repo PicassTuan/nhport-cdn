@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T04:37:24Z",
+  "updated_at": "2026-12-30T04:59:11Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3805,15 +3805,31 @@
       "prev_base_folders": [
         "1cNdeGhpgFUky5Q1lkv6c1v-hq2PDYz_y"
       ]
+    },
+    {
+      "game_id": "bloodborne-nx",
+      "name": "Bloodborne (PS4) [VH]",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T04:58:59Z",
+      "zip_size": 16876498435,
+      "uncompressed_size": 17196320468,
+      "chunk_count": 5,
+      "manifest_file_id": "1IWlw69C-NWw6YrAsxDqJJflZ-WPYiIa6",
+      "manifest_sha256": "b4a01f9d53cac9d3504e12014c0360aa6dcec5d3b561f4daa7c5d13b95c80760",
+      "folder_id": "1Qlh9ZqbObOKT9xjGqc5YSBuWfYY35za9",
+      "launch_nro": "switch/test-bloodborne/test-bloodborne.nro",
+      "description": "===========================================================\r\nTÊN GAME: Bloodborne (PS4) [VH]\r\nNĂM PHÁT HÀNH: 2015\r\nTHỂ LOẠI: Hành động / Nhập vai / Soulslike\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nBloodborne đưa người chơi vào thành phố gothic u ám Yharnam trong đêm Săn Quái, nơi từng đòn né tránh và phản công quyết định sinh tử. Bản port tối ưu cho Nintendo Switch (by Ninh Tran) đi kèm sẵn Việt hóa giao diện, shader và cấu hình hỗ trợ LSFG + Horizon OC.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đã tích hợp sẵn Việt hóa: Hỗ trợ tiếng Việt cho menu và vật phẩm ngay khi cài xong, dễ dàng theo dõi chỉ số và trang bị.\r\n- Chiến đấu tốc độ cao: Hệ thống vũ khí biến hình Trick Weapons cùng cơ chế hồi máu Rally đậm chất Bloodborne.\r\n- Gói tối ưu trọn bộ cho Switch: Tích hợp sẵn shader, SaltySD, LSFG và cấu hình Horizon OC (khởi động lại Switch sau khi cài để ép xung có hiệu lực).\r\n- Thế giới Gothic ám ảnh: Khám phá kiến trúc u tối đầy bí mật cùng những trận đấu trùm kinh điển của FromSoftware.",
+      "credit": "by Ninh Tran",
+      "icon_sha256": "6c9bff477e18ddc258957b19293eabe0fdfbc74e4a15b7982a7acb94ecf170c6"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "3265a69a109c116e95c7651e0f3211a120981520456045c7fcfeffbe84863521",
-    "size": 5169291,
-    "updated_at": "2026-12-30T04:25:38Z",
-    "cdn_path": "icons/icons_3265a69a.zip"
+    "sha256": "39b5b444e489655361d9212c00b3e4d0cc0578fa4b0199a5f336aaeda448ca1b",
+    "size": 5189864,
+    "updated_at": "2026-12-30T04:59:06Z",
+    "cdn_path": "icons/icons_39b5b444.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
