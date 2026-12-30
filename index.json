@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T01:00:37Z",
+  "updated_at": "2026-12-30T01:13:18Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3731,6 +3731,20 @@
       "launch_nro": "switch/skate3rust/skate3rust.nro",
       "description": "===========================================================\r\nTÊN GAME: Skate 3 (Xbox 360)\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Thể thao, Trượt ván, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSkate 3 là tựa game trượt ván thế giới mở lừng danh lấy bối cảnh thành phố ven biển Port Carverton, nổi bật với cơ chế điều khiển ván Flick-It bằng cần analog độc đáo. Phiên bản port Rust Engine mang trải nghiệm trượt ván tự do đậm chất kỹ thuật lên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Điều khiển Flick-It chân thực: Thực hiện đủ loại kỹ thuật Ollie, Kickflip, Grind và Grab chính xác dựa trên thao tác cần analog.\r\n- Thành phố Port Carverton rộng mở: Khám phá 3 khu vực lớn với công viên trượt ván, cầu thang, dốc cao và vô số địa điểm biểu diễn sáng tạo.\r\n- Vật lý ragdoll hài hước: Chế độ Hall of Meat ghi lại những pha ngã nhào mãn nhãn và đầy tính giải trí.\r\n- Thử thách đa dạng: Từ thi đấu biểu diễn, quay video quảng bá thương hiệu đến tự thiết kế công viên trượt ván riêng.",
       "icon_sha256": "5a0e2099931d76f340cf6466aec0c711a4e61b5b24904d9543b2e18e693c4106"
+    },
+    {
+      "game_id": "pes18-nx",
+      "name": "PES 2018 (Xbox 360)",
+      "version": "0.98.1",
+      "updated_at": "2026-12-30T01:13:18Z",
+      "zip_size": 8439693713,
+      "uncompressed_size": 8439682681,
+      "chunk_count": 3,
+      "manifest_file_id": "1Tfuv22jGB-dVIqN9BhMoqZ9zg6XdLKMP",
+      "manifest_sha256": "505bb020f06baa9e6f07710858523dced2ef04f5d01e90a5e3f1aa2a1045a96e",
+      "folder_id": "12gLFg6FuWaWbgKNtustkNiPivtNTrk-k",
+      "launch_nro": "switch/pes18-nx/pes18.nro",
+      "description": "===========================================================\r\nTÊN GAME: PES 2018 (Xbox 360)\r\nNĂM PHÁT HÀNH: 2017\r\nTHỂ LOẠI: Thể thao, Bóng đá, Mô phỏng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nPro Evolution Soccer 2018 (PES 2018) được đông đảo game thủ đánh giá là một trong những phiên bản bóng đá có cảm giác chuyền bóng, rê dắt và dứt điểm mượt mà nhất lịch sử dòng PES. Phiên bản port Xbox 360 mang trải nghiệm túc cầu đỉnh cao này lên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi Real Touch+ tinh tế: Khống chế bóng tự nhiên bằng nhiều bộ phận cơ thể kết hợp nhịp độ trận đấu mượt mà, giàu tính chiến thuật.\r\n- Đồ họa & chuyển động chân thực: Tái hiện sắc nét khuôn mặt cầu thủ, sân vận động và các pha xử lý kỹ thuật đặc trưng.\r\n- Đầy đủ chế độ chơi kinh điển: Trải nghiệm Master League, Become a Legend, UEFA Champions League và các giải đấu cúp hấp dẫn.\r\n- Hỗ trợ chơi nhiều người hấp dẫn: Dễ dàng thi đấu giao hữu đối kháng trực tiếp cùng bạn bè với cảm giác điều khiển cực nhạy."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
