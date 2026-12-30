@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T06:34:54Z",
+  "updated_at": "2026-12-30T10:51:38Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3181,8 +3181,8 @@
     {
       "game_id": "tlou-nx",
       "name": "The Last of Us Remastered (PS4) [VH]",
-      "version": "0.1.2",
-      "updated_at": "2026-12-30T06:34:54Z",
+      "version": "0.1.3",
+      "updated_at": "2026-12-30T10:51:38Z",
       "zip_size": 26042367625,
       "uncompressed_size": 27598131414,
       "chunk_count": 7,
@@ -3203,15 +3203,18 @@
       },
       "launch_nro": "switch/tlou-nx/tlou-nx.nro",
       "patch": {
-        "version": "0.1.2",
-        "updated_at": "2026-12-30T06:34:54Z",
+        "version": "0.1.3",
+        "updated_at": "2026-12-30T10:51:38Z",
         "zip_size": 181332137,
         "uncompressed_size": 264626845,
         "chunk_count": 1,
-        "manifest_file_id": "1MWYJP5lQKtyVgKRUC1ZiJzjN8oSM-fr6",
-        "manifest_sha256": "934d77b1123675ed471c6cdd0a61537e888748515cf1e158d4f54e7fce928445",
-        "folder_id": "1q6b636P9urAqHMpKAA8n8xgGCQQkbWRq"
-      }
+        "manifest_file_id": "1grNCugFupUXnpl5jV65rzYrtv8yUS3I1",
+        "manifest_sha256": "89bb00a1d17114707ee313b42dcabbf493b906a1a499b135acfdf2b20532f93e",
+        "folder_id": "1AgkNhfE0jP7y4rkVlvMsSakNKdC_-VQ4"
+      },
+      "prev_patch_folders": [
+        "1q6b636P9urAqHMpKAA8n8xgGCQQkbWRq"
+      ]
     },
     {
       "game_id": "bloxicon-switch-b12-nsp-nx",
