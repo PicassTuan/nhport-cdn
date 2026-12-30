@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T04:32:50Z",
+  "updated_at": "2026-12-30T04:37:24Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3724,44 +3724,6 @@
       }
     },
     {
-      "game_id": "NHPort",
-      "name": "NHPort",
-      "version": "2.1.0",
-      "updated_at": "2026-12-30T03:38:02Z",
-      "zip_size": 1741268,
-      "uncompressed_size": 3458576,
-      "chunk_count": 1,
-      "manifest_file_id": "1sA1KCD4wrptaOgyhTnX0wfW6wPvaE4hW",
-      "manifest_sha256": "a26aebbe740cdaa60cb98d4f605f2f3e7feb6b094078fc2ca8db07f6f08a71c7",
-      "folder_id": "1cNdeGhpgFUky5Q1lkv6c1v-hq2PDYz_y",
-      "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
-      "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
-      "screenshots": [
-        {
-          "file_id": "1Lt7CVZxBRT0qkyuI-mZu0BHolnTI6Eix",
-          "sha256": "645086ddb270d4bc136ded428747fa5e4db8742f55f8f279098bd10f1146ed6a",
-          "size": 31212,
-          "cdn_path": "media/NHPort/shot_1_645086dd.jpg"
-        },
-        {
-          "file_id": "10sku4553N8hgVYe596AxJSJVliPuOBXA",
-          "sha256": "b69a465a403bab421a2f06746dbcbf2f825f0288562b716242125eae373f378f",
-          "size": 37853,
-          "cdn_path": "media/NHPort/shot_2_b69a465a.jpg"
-        },
-        {
-          "file_id": "1zYcB371h3XSM_nDfyOnOKuN2QTMppRha",
-          "sha256": "8e1ef9cb24facf0c79346153cb01375c616608d46ad3d15b8fe2b92102ea3dce",
-          "size": 24230,
-          "cdn_path": "media/NHPort/shot_3_8e1ef9cb.jpg"
-        }
-      ],
-      "launch_nro": "switch/NHPortNX/NHPort.nro",
-      "prev_base_folders": [
-        "1hDnQzaqvGobGSARuqfLat8X9Q8Gi2rU_"
-      ]
-    },
-    {
       "game_id": "naughty-bear-nx",
       "name": "Naughty Bear (Xbox 360)",
       "version": "1.0.0",
@@ -3805,6 +3767,44 @@
       "launch_nro": "switch/colorsplash-nx/colorsplash-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Paper Mario: Color Splash (Wii U)\r\nNĂM PHÁT HÀNH: 2016\r\nTHỂ LOẠI: Phiêu lưu / Nhập vai / Giải đố\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nPaper Mario: Color Splash đưa Mario và người bạn đồng hành Huey đến đảo Prism để tìm lại những ngôi sao sắc màu bị đánh cắp. Phiên bản port trực tiếp từ Wii U sang Nintendo Switch giữ trọn phong cách đồ họa thủ công giấy cắt tuyệt đẹp cùng những màn đối thoại hài hước đặc trưng.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa giấy cắt độc đáo: Tái hiện sống động thế giới bằng bìa cứng, sơn nước và hiệu ứng ánh sáng sắc nét.\r\n- Búa Sơn đa năng: Dùng Paint Hammer để tô lại những mảng màu bị mất, mở khóa bí mật và giải đố môi trường.\r\n- Chiến đấu thẻ bài chiến thuật: Kết hợp thẻ kỹ năng, tô màu tăng sát thương và sử dụng thẻ đồ vật (Thing Cards) đấu trùm.\r\n- Cốt truyện hài hước: Chuỗi nhiệm vụ sáng tạo cùng lời thoại dí dỏm đậm chất dòng Paper Mario.",
       "icon_sha256": "656a8b08e47b8588555365b6fd72e7ec0dc7262077ccf0b940c95e687058b539"
+    },
+    {
+      "game_id": "NHPort",
+      "name": "NHPort",
+      "version": "2.1.1",
+      "updated_at": "2026-12-30T04:37:24Z",
+      "zip_size": 1742787,
+      "uncompressed_size": 3462672,
+      "chunk_count": 1,
+      "manifest_file_id": "1_5TPHN1QUUbEMkyXWFah3QNANofAAwWH",
+      "manifest_sha256": "0f9014231b9cb9674cdbd110eace10bde03efbe9b02787fccea98107b1d7a830",
+      "folder_id": "14VzYUyT9DlvQ1UoFV4esyWTlzDCKRItl",
+      "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
+      "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
+      "screenshots": [
+        {
+          "file_id": "1Lt7CVZxBRT0qkyuI-mZu0BHolnTI6Eix",
+          "sha256": "645086ddb270d4bc136ded428747fa5e4db8742f55f8f279098bd10f1146ed6a",
+          "size": 31212,
+          "cdn_path": "media/NHPort/shot_1_645086dd.jpg"
+        },
+        {
+          "file_id": "10sku4553N8hgVYe596AxJSJVliPuOBXA",
+          "sha256": "b69a465a403bab421a2f06746dbcbf2f825f0288562b716242125eae373f378f",
+          "size": 37853,
+          "cdn_path": "media/NHPort/shot_2_b69a465a.jpg"
+        },
+        {
+          "file_id": "1zYcB371h3XSM_nDfyOnOKuN2QTMppRha",
+          "sha256": "8e1ef9cb24facf0c79346153cb01375c616608d46ad3d15b8fe2b92102ea3dce",
+          "size": 24230,
+          "cdn_path": "media/NHPort/shot_3_8e1ef9cb.jpg"
+        }
+      ],
+      "launch_nro": "switch/NHPortNX/NHPort.nro",
+      "prev_base_folders": [
+        "1cNdeGhpgFUky5Q1lkv6c1v-hq2PDYz_y"
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
