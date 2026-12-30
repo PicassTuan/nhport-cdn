@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T04:17:34Z",
+  "updated_at": "2026-12-30T04:18:21Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3775,6 +3775,20 @@
       "launch_nro": "switch/naughty-bear/naughty-bear.nro",
       "description": "===========================================================\r\nTÊN GAME: Naughty Bear (Xbox 360)\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Hành động / Lén lút / Hài hước đen tối\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNaughty Bear đặt bạn vào vai chú gấu bông bị tẩy chay trên hòn đảo Perfection quyết tâm trả đũa bữa tiệc sinh nhật mà mình không được mời. Bản port từ Xbox 360 mang lối chơi hành động lén lút pha chất hài đen độc lạ lên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi phá hoại sáng tạo: Đặt bẫy, phá đồ đạc, hù dọa khiến những chú gấu khác hoảng loạn để nhân điểm Naughty Points.\r\n- Đa dạng vũ khí & trang phục: Thu thập hàng chục bộ đồ và công cụ giúp thay đổi chỉ số cùng phong cách tiếp cận màn chơi.\r\n- Nhiều chế độ thử thách: Từ cốt truyện chia tập đến các thử thách tốc độ, không bị phát hiện và sinh tồn.\r\n- Phong cách hài đen đặc trưng: Dẫn chuyện kiểu phim thiếu nhi tương phản với những pha trả đũa cực kỳ lầy lội.",
       "icon_sha256": "5819c1dac96038c1bee0285b78924c9c98eaed26ae77c766bd7b6424a122dd55"
+    },
+    {
+      "game_id": "fnac3-nx",
+      "name": "Five Nights at Candy's 3 (PC)",
+      "version": "0.2.0",
+      "updated_at": "2026-12-30T04:18:21Z",
+      "zip_size": 145056283,
+      "uncompressed_size": 676403652,
+      "chunk_count": 1,
+      "manifest_file_id": "145bjS706pG-FhUVGHJaD4132hmv8WKKh",
+      "manifest_sha256": "2047cc71859191c3368396654dd439b4112fe28aa30dba82af1adc3a107f2149",
+      "folder_id": "1ReP5czzbaY9S9MlUXZ_GUGTiDHKW5GEF",
+      "launch_nro": "switch/fnac3/fnac3recomp.nro",
+      "description": "===========================================================\r\nTÊN GAME: Five Nights at Candy's 3 (PC)\r\nNĂM PHÁT HÀNH: 2017\r\nTHỂ LOẠI: Kinh dị / Sinh tồn / Point & Click\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFive Nights at Candy's 3 là phần khép lại bộ ba game kinh dị fangame nổi tiếng lấy cảm hứng từ FNaF, xoay quanh những cơn ác mộng thời thơ ấu của Mary Schmidt. Phiên bản recompile tối ưu mượt mà giúp trải nghiệm bầu không khí rùng rợn ngay trên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cơ chế đèn pin căng thẳng: Quan sát kỹ bóng tối trong phòng ngủ, soi đèn ngăn chặn Monster Rat và Monster Cat tấn công.\r\n- Minigame cốt truyện sâu sắc: Khám phá quá khứ bí ẩn tại nhà hát Rat & Cat Theater qua các màn chơi phong cách retro.\r\n- Âm thanh rùng rợn: Hiệu ứng tiếng động định hướng đòi hỏi lắng nghe cẩn thận từng bước chân dưới gầm giường.\r\n- Đêm chơi mở rộng & thử thách: Tích hợp nhiều bí mật, kết thúc ẩn và độ khó tăng dần cho fan dòng game kinh dị."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
