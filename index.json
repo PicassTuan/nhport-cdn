@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T22:16:11Z",
+  "updated_at": "2026-12-30T22:26:36Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4314,6 +4314,20 @@
       "launch_nro": "switch/primetrilogy/programs/mp3.nro",
       "description": "===========================================================\r\nTÊN GAME: Metroid Prime: Trilogy\r\nNĂM PHÁT HÀNH: 2009\r\nTHỂ LOẠI: Hành động, Phiêu lưu, Bắn súng góc nhìn thứ nhất\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMetroid Prime: Trilogy đưa người chơi bước vào hành trình huyền thoại của nữ thợ săn tiền thưởng Samus Aran qua ba phần game xuất sắc. Bạn sẽ khám phá những thế giới ngoài hành tinh kỳ bí, thu thập trang bị tối tân và chiến đấu với các sinh vật đột biến nguy hiểm. Bản port homebrew này mang đến trải nghiệm hành động đỉnh cao mượt mà trực tiếp trên hệ máy Nintendo Switch của bạn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Ba huyền thoại trong một: Trọn bộ ba tựa game Metroid Prime kinh điển được tối ưu hóa hoàn hảo.\r\n- Khám phá ngoài hành tinh: Tự do thám hiểm các hành tinh rộng lớn, giải đố và tìm kiếm nâng cấp sức mạnh.\r\n- Góc nhìn thứ nhất độc đáo: Lối chơi bắn súng kết hợp phiêu lưu giải đố mang lại cảm giác nhập vai cực kỳ chân thực.\r\n- Tối ưu cho Switch: Trải nghiệm điều khiển linh hoạt và hiệu năng ổn định trên hệ máy Nintendo Switch.",
       "icon_sha256": "67731f26705aacc6477a5548369d7affd45bb73826f4c3ffe66ee72120383320"
+    },
+    {
+      "game_id": "crimson-skies-high-road-to-revenge-nx",
+      "name": "Crimson Skies: High Road to Revenge (Xbox)",
+      "version": "0.1",
+      "updated_at": "2026-12-30T22:26:36Z",
+      "zip_size": 3908881901,
+      "uncompressed_size": 4396113177,
+      "chunk_count": 1,
+      "manifest_file_id": "1odLr5tBLYhY3G6j_WVeN3Nd8hkz2V_6f",
+      "manifest_sha256": "667664bd176f1306e1c49fb53b26ee74c73bff3bf6e4ca569301debd0d1f9b22",
+      "folder_id": "1LG12-33qscG-LOGvUwk67vbBHWxBigal",
+      "launch_nro": "switch/crimsonskies/crimsonskies.nro",
+      "description": "===========================================================\r\nTÊN GAME: Crimson Skies: High Road to Revenge\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Hành động, Bắn máy bay, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nCrimson Skies: High Road to Revenge đưa người chơi vào thế giới phản lịch sử thập niên 1930 đầy rẫy những tên cướp khét tiếng trên không. Bạn sẽ vào vai phi công anh hùng Nathan Zachary, điều khiển những chiếc máy bay chiến đấu tối tân để trả thù cho cái chết của người cha nuôi. Bản port lên Nintendo Switch mang lại trải nghiệm không chiến đỉnh cao, mượt mà và đầy hoài niệm cho game thủ cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Bối cảnh độc đáo: Khám phá một nước Mỹ thay thế nơi giao thông hàng không là chủ đạo và cướp trời hoành hành.\r\n- Lối chơi hành động nhanh: Tham gia vào các màn không chiến nghẹt thở kết hợp nhào lộn trên không linh hoạt.\r\n- Kho vũ khí đa dạng: Nâng cấp máy bay và trang bị nhiều loại vũ khí hạng nặng để hạ gục kẻ thù.\r\n- Đồ họa cải tiến: Tối ưu hóa hiệu suất hiển thị trên Nintendo Switch cho trải nghiệm chiến đấu sắc nét."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
