@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:09:30Z",
+  "updated_at": "2026-12-30T14:11:38Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4034,7 +4034,7 @@
       "game_id": "monster-hunter-4-ultimate-nx",
       "name": "Monster Hunter 4 Ultimate (3DS)",
       "version": "1.0.0",
-      "updated_at": "2026-12-30T14:06:11Z",
+      "updated_at": "2026-12-30T14:11:38Z",
       "zip_size": 2629289921,
       "uncompressed_size": 2928820003,
       "chunk_count": 1,
@@ -4042,7 +4042,8 @@
       "manifest_sha256": "ae4c250180204e3f5fc24678b53c53639fe994be1a99476825f991e0f58f8ce0",
       "folder_id": "1cUjJBfOEjByWLECzu080lUlVQ9MidxQD",
       "launch_nro": "switch/mh4g-genesis/mh4g-genesis.nro",
-      "description": "===========================================================\r\nTÊN GAME: Monster Hunter 4 Ultimate\r\nNĂM PHÁT HÀNH: 2015\r\nTHỂ LOẠI: Hành động, Nhập vai\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMonster Hunter 4 Ultimate là tựa game hành động săn quái vật đỉnh cao, nơi người chơi gia nhập đoàn lữ hành khám phá các vùng đất mới và tiêu thụ những loài quái vật khổng lồ. Phiên bản port lên Nintendo Switch mang lại trải nghiệm chiến đấu mượt quan hệ, đồ họa sắc nét cùng cơ chế leo trèo và chiến đấu theo chiều thẳng đứng cực kỳ sôi động. Người chơi có thể đơn độc chinh phục thử thách hoặc lập nhóm cùng bạn bè trong các trận săn bắt trực tuyến đầy kịch tính.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi hành động: Săn lùng hàng loạt quái vật khổng lồ với 14 loại vũ khí đa dạng và độc đáo.\r\n- Thế giới rộng lớn: Khám phá nhiều vùng đất mới lạ cùng cốt truyện hấp dẫn của đoàn lữ hành.\r\n- Chế độ nhiều người chơi: Hỗ trợ săn quái vật cùng bạn bè qua mạng nội bộ hoặc trực tuyến.\r\n- Tối ưu cho Switch: Tận dụng phần cứng để mang lại hiệu năng ổn định và trải nghiệm điều khiển tuyệt vời."
+      "description": "===========================================================\r\nTÊN GAME: Monster Hunter 4 Ultimate\r\nNĂM PHÁT HÀNH: 2015\r\nTHỂ LOẠI: Hành động, Nhập vai\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMonster Hunter 4 Ultimate là tựa game hành động săn quái vật đỉnh cao, nơi người chơi gia nhập đoàn lữ hành khám phá các vùng đất mới và tiêu thụ những loài quái vật khổng lồ. Phiên bản port lên Nintendo Switch mang lại trải nghiệm chiến đấu mượt quan hệ, đồ họa sắc nét cùng cơ chế leo trèo và chiến đấu theo chiều thẳng đứng cực kỳ sôi động. Người chơi có thể đơn độc chinh phục thử thách hoặc lập nhóm cùng bạn bè trong các trận săn bắt trực tuyến đầy kịch tính.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi hành động: Săn lùng hàng loạt quái vật khổng lồ với 14 loại vũ khí đa dạng và độc đáo.\r\n- Thế giới rộng lớn: Khám phá nhiều vùng đất mới lạ cùng cốt truyện hấp dẫn của đoàn lữ hành.\r\n- Chế độ nhiều người chơi: Hỗ trợ săn quái vật cùng bạn bè qua mạng nội bộ hoặc trực tuyến.\r\n- Tối ưu cho Switch: Tận dụng phần cứng để mang lại hiệu năng ổn định và trải nghiệm điều khiển tuyệt vời.",
+      "icon_sha256": "77dfc29e2e641b89c53b02dbcdeae69149e9e90e1f1d25f9c683d906f32bb7e6"
     },
     {
       "game_id": "the-legend-of-zelda-twilight-princess-nx",
@@ -4063,10 +4064,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "fb0ac7eff45bbf8e493dc83ca0b35ff2129d5a33438b033df5a695a14c751861",
-    "size": 5694277,
-    "updated_at": "2026-12-30T14:09:25Z",
-    "cdn_path": "icons/icons_fb0ac7ef.zip"
+    "sha256": "81a4d99de15ba1f3396560b38614e20f5eff339e63ef43ef245c296cbc5ad34e",
+    "size": 5736176,
+    "updated_at": "2026-12-30T14:11:32Z",
+    "cdn_path": "icons/icons_81a4d99d.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
