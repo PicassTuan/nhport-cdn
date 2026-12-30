@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T13:25:18Z",
+  "updated_at": "2026-12-30T13:30:23Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3984,15 +3984,30 @@
       "launch_nro": "switch/super-climax-heroes-nx/super-climax-heroes-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Kamen Rider Super Climax Heroes\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Hành động, Đối kháng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nKamen Rider Super Climax Heroes là tựa game đối kháng quy tụ đông đảo các anh hùng Kamen Rider từ thời kỳ Heisei. Người chơi sẽ được điều khiển các chiến binh yêu thích tham gia vào những trận chiến 3D mãn nhãn với hệ thống chiêu thức đa dạng. Phiên bản port lên Nintendo Switch này được tích hợp sẵn gói texture độ phân giải cao và các bản mod hấp dẫn, mang lại trải nghiệm đồ họa sắc nét cùng cảm giác hoài niệm đỉnh cao ngay trên thiết bị cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa nâng cấp: Gói HD Textures giúp làm sắc nét nhân vật và môi trường, vượt trội so với bản gốc trên console cũ.\r\n- Roster đa dạng: Quy tụ đầy đủ các Kamen Rider từ Kuuga cho đến Wizard cùng nhiều dạng hình thái chiến đấu quen thuộc.\r\n- Lối chơi hành động: Hệ thống điều khiển linh hoạt cho phép thực hiện các đòn combo uy lực và chiêu thức tối thượng dễ dàng.\r\n- Tối ưu hoàn hảo: Chạy mượt mà trên Nintendo Switch, mang lại những phút giây đối kháng kịch tính mọi lúc mọi nơi.",
       "icon_sha256": "695a17c0d7971b22141cb076a67c6e5871ff5270d8a39ad1d2eee2e159774cbb"
+    },
+    {
+      "game_id": "rayman-3-hd-nx",
+      "name": "Rayman 3 HD (Xbox 360)",
+      "version": "2.0.0",
+      "updated_at": "2026-12-30T13:30:12Z",
+      "zip_size": 1489412583,
+      "uncompressed_size": 2147697817,
+      "chunk_count": 1,
+      "manifest_file_id": "1GavIZI71W1V8fLBjmoQ_HSMHPhRYeOQj",
+      "manifest_sha256": "554739861c215843cc8d05a640c7997d575f46e317d9b50282075879ab9b279c",
+      "folder_id": "1Wor0vGfpwfXeZEGncHnb0HTTb0mYXib5",
+      "launch_nro": "switch/r3hd/r3hd.nro",
+      "description": "===========================================================\r\nTÊN GAME: Rayman 3 HD\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Đi cảnh, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nRayman 3 HD là tựa game đi cảnh vui nhộn, đưa người chơi bước vào cuộc phiêu lưu đầy màu sắc để ngăn chặn âm mưu đen tối của bọn Hoodlum. Bạn sẽ đồng hành cùng Rayman và người bạn thân Globox, sử dụng đôi tay linh hoạt cùng nhiều loại trang phục biến hóa sức mạnh để vượt qua các màn chơi sáng tạo. Phiên bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, giúp người chơi tận hưởng thế giới hoạt hình sống động ngay trên cả chế độ cầm tay lẫn kết nối TV.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa nâng cấp: Hình ảnh độ nét cao tái hiện thế giới phép thuật sinh động và rực rỡ sắc màu.\r\n- Lối chơi đa dạng: Kết hợp giữa nhảy nhót, giải đố và các màn chiến đấu đối kháng tốc độ cao.\r\n- Hệ thống biến thân: Khám phá các trang phục độc đáo mang lại siêu năng lực tạm thời cho nhân vật.\r\n- Tối ưu hóa hoàn hảo: Điều khiển nhạy bén và tốc độ khung hình ổn định trên hệ thống Nintendo Switch.",
+      "icon_sha256": "84de6a65fb7caec6229642cc39e4e215f056775c3546643570f845aa038be53b"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "52c4405d058386252437c9d7e58b18a9135eecc8f1b5a8fb47835b2957ee119e",
-    "size": 5517694,
-    "updated_at": "2026-12-30T13:25:13Z",
-    "cdn_path": "icons/icons_52c4405d.zip"
+    "sha256": "be33d037d8d47524d7f0f005336e803b4aff2ad33780ae7a74e6aa29af9d9cb2",
+    "size": 5537171,
+    "updated_at": "2026-12-30T13:30:18Z",
+    "cdn_path": "icons/icons_be33d037.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
