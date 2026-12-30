@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T23:27:52Z",
+  "updated_at": "2026-12-30T23:29:05Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4389,6 +4389,20 @@
       "launch_nro": "switch/MPayne3/MPayne3.nro",
       "description": "===========================================================\r\nTÊN GAME: Max Payne 3\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ ba\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMax Payne 3 đưa người chơi trở lại với cựu cảnh sát đầy đau khổ Max Payne, nay nhận làm bảo vệ tư nhân tại São Paulo, Brazil để trốn chạy quá khứ. Khi vợ của chủ thuê bị bắt cóc, Max bị cuốn vào một âmποри tàn khốc và phải chiến đấu qua những khu ổ chuột nguy hiểm lẫn các tòa nhà chọc trời. Bản port homebrew này mang đến những pha hành động nghẹt thở cùng cơ chế ngắm bắn chậm Bullet Time đặc trưng lên hệ thống Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Bullet Time: Làm chậm thời gian để tiêu diệt kẻ địch với độ chính xác tuyệt đối trong các màn đọ súng mãn nhãn.\r\n- Cốt truyện đen tối: Trải nghiệm tâm lý nặng chiều sâu và hành trình chuộc tội đầy bạo lực của nhân vật chính.\r\n- Đồ họa ấn tượng: Tái hiện chân thực bầu không khí u ám cùng hiệu ứng vật lý ragdoll sống động trên phần cứng cầm tay.\r\n- Tối ưu hóa điều khiển: Mang lại trải nghiệm chiến đấu mượt phí thuận tiện cho các game thủ yêu thích thể loại bắn súng góc nhìn thứ ba.",
       "icon_sha256": "d86ecbc9ff0978906a1115aecd8be36b817a1ddb735f3b9988c9cd0b3e1cd6f7"
+    },
+    {
+      "game_id": "magic-canvas-coloring-book-dlc-nx",
+      "name": "Magic Canvas: Coloring Book + DLC (Mobile)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T23:29:05Z",
+      "zip_size": 236988576,
+      "uncompressed_size": 236987478,
+      "chunk_count": 1,
+      "manifest_file_id": "19IqPvra3n1HGP4oSt9XJ1Rpedv59CmcP",
+      "manifest_sha256": "a9e3d3642d20149fa95e5660bf541ecf72b98401df30a51f9f9c8e6748cbdeae",
+      "folder_id": "1RU4pnf0QbO1i2rrzxd_Jvs9oAPTiS8Ph",
+      "launch_nro": "sxs-magic_canvas_coloring_book.nsp",
+      "description": "===========================================================\r\nTÊN GAME: Magic Canvas: Coloring Book + DLC\r\nNĂM PHÁT HÀNH: 2023\r\nTHỂ LOẠI: Tô màu, Thư giãn, Nghệ thuật\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMagic Canvas: Coloring Book + DLC là tựa game tô màu thư giãn dành cho mọi lứa tuổi, đưa người chơi vào thế giới nghệ thuật đầy màu sắc và sáng tạo. Trò chơi kết hợp sẵn gói nội dung mở rộng (DLC) mang đến kho tàn tranh vẽ khổng lồ với nhiều chủ đề đa dạng từ thiên nhiên, động vật đến phong cách trừu tượng. Phiên bản port trên Nintendo Switch mang lại trải nghiệm tuyệt vời khi bạn có thể tô màu trực tiếp bằng màn hình cảm ứng hoặc tay cầm một cách mượt mà, tiện lợi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Kho tranh phong phú: Hàng trăm bức tranh đa dạng chủ đề từ game gốc và toàn bộ các gói DLC đi kèm.\r\n- Điều khiển linh hoạt: Hỗ trợ tối ưu cảm ứng màn hình Nintendo Switch giúp việc tô màu chi tiết trở nên dễ dàng.\r\n- Âm thanh thư giãn: Nhạc nền nhẹ nhàng giúp xả stress hiệu quả sau những giờ phút căng thẳng.\r\n- Thỏa sức sáng tạo: Không giới hạn màu sắc, cho phép người chơi tự do tạo nên những kiệt tác mang phong cách riêng."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
