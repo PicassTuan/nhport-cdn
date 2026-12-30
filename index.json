@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T20:01:49Z",
+  "updated_at": "2026-12-30T20:04:34Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4154,14 +4154,14 @@
       "game_id": "zoot-nx",
       "name": "The Legend of Zelda: Ocarina of Time (Switch 2)",
       "version": "1.0.0",
-      "updated_at": "2026-12-30T20:01:49Z",
+      "updated_at": "2026-12-30T20:04:34Z",
       "zip_size": 21475824244,
       "uncompressed_size": 21475823976,
       "chunk_count": 6,
       "manifest_file_id": "1AAyFvoIPlLiOf9yrGfQQhpxG-ONyWk6Y",
       "manifest_sha256": "e692f2262a17f1fae9606efca485dd26271b8c6afc39dfc54634114a81a488d9",
       "folder_id": "13kaV2S0_S_cjMbxX2DVl53RVyBWsmJmi",
-      "description": "===========================================================\r\nTÊN GAME: The Legend of Zelda: Ocarina of Time\r\nNĂM PHÁT HÀNH: 1998\r\nTHỂ LOẠI: Phiêu lưu, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nThe Legend of Zelda: Ocarina of Time là tựa game hành động phiêu lưu kinh điển đưa người chơi vào hành trình xuyên thời gian cùng chàng Link để ngăn chặn kẻ phản diện Ganondorf. Phiên bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, kết hợp hoàn hảo giữa hoài niệm và sự tiện lợi của hệ thống chơi game cầm tay. Người chơi sẽ được khám phá thế giới mở rộng lớn, giải các câu đố thông minh trong những hầm ngục đầy thử thách và thưởng thức những giai điệu ocarina bất hủ.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa nâng cấp: Chạy ổn định ở độ phân giải cao trên phần cứng Nintendo Switch với khung hình mượt mà.\r\n- Điều khiển tối ưu: Tận dụng hoàn hảo các nút bấm và cần analog của Joy-Con hoặc Pro Controller.\r\n- Thế giới mở rộng lớn: Tự do khám phá vùng đất Hyrule qua hai mốc thời gian tuổi thơ và trưởng thành của Link.\r\n- Hỗ trợ toàn diện: Tích hợp đầy đủ các tính năng lưu game nhanh và tùy chỉnh tiện lợi cho bản port homebrew.",
+      "description": "===========================================================\nTÊN GAME: The Legend of Zelda: Ocarina of Time (Switch 2)\nNĂM PHÁT HÀNH: 2026\nTHỂ LOẠI: Phiêu Lưu, Hành Động, Nhập Vai\n===========================================================\n\n[GIỚI THIỆU]\nPhiên bản làm lại năm 2026 dành cho Nintendo Switch 2 của huyền thoại The Legend of Zelda: Ocarina of Time, tái hiện trọn vẹn hành trình vượt thời gian của Link để cứu lấy vương quốc Hyrule khỏi Ganondorf. Trò chơi được nâng cấp toàn diện về đồ họa, ánh sáng, hiệu năng và cơ chế điều khiển hiện đại, mang đến trải nghiệm hoàn toàn mới mẻ cho cả người chơi lâu năm lẫn thế hệ mới.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa tái thiết 2026: Mô hình nhân vật, kiến trúc đền đài và cánh đồng Hyrule được làm lại sắc nét với ánh sáng và hiệu ứng hiện đại trên Switch 2.\n- Hiệu năng mượt mà: Hỗ trợ độ phân giải cao và tốc độ khung hình ổn định trong cả chế độ cầm tay lẫn xuất TV.\n- Lối chơi kinh điển nâng tầm: Kết hợp giải đố hầm ngục sâu sắc, chiến đấu Z-Targeting tinh chỉnh mượt hơn và hệ thống bản nhạc Ocarina đặc trưng.\n- Nội dung trọn vẹn: Giữ nguyên cốt truyện vượt thời gian giữa Link thời thơ ấu và trưởng thành cùng hàng loạt nhiệm vụ phụ và bí mật hấp dẫn.",
       "icon_sha256": "25e251739005fe70dd930a5fb1cfbd16ad2e409b32a667c201c642e9d830db42",
       "launch_nro": "Zelda.nsp"
     }
