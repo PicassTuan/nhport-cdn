@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T01:22:51Z",
+  "updated_at": "2026-12-30T01:38:35Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3669,7 +3669,7 @@
       "game_id": "svr2007-nx",
       "name": "WWE SmackDown vs. Raw 2007 (Xbox 360)",
       "version": "1.0.0",
-      "updated_at": "2026-12-30T00:57:36Z",
+      "updated_at": "2026-12-30T01:38:35Z",
       "zip_size": 6129820667,
       "uncompressed_size": 6972528649,
       "chunk_count": 2,
@@ -3678,7 +3678,8 @@
       "folder_id": "1vvBvn15N1Jqn2fc_5AOrMVgFYNJNaiqx",
       "launch_nro": "switch/svr2007-nx/svr2007-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: WWE SmackDown vs. Raw 2007 (Xbox 360)\r\nNĂM PHÁT HÀNH: 2006\r\nTHỂ LOẠI: Đối kháng, Thể thao, Đấu vật\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nWWE SmackDown vs. Raw 2007 là phiên bản đấu vật biểu tượng của thế hệ Xbox 360 với đồ họa sắc nét, tương tác sàn đấu chân thực và chế độ quản lý General Manager cực kỳ gây nghiện. Tựa game được port lên Nintendo Switch giữ trọn chất hành động kịch tính của WWE.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cơ chế Ultimate Control Moves: Tự do kiểm soát hướng ném, đập bàn và tương tác môi trường trực tiếp trong các pha vật đối thủ.\r\n- Sàn đấu tương tác sống động: Tận dụng hàng rào khán giả, bàn bình luận, thang và đạo cụ xung quanh để tạo nên những pha kết liễu ấn tượng.\r\n- Chế độ General Manager & Season: Điều hành show RAW/SmackDown, ký hợp đồng đô vật và cạnh tranh rating nghẹt thở suốt cả năm.\r\n- Dàn sao WWE vàng son: Hội tụ Triple H, John Cena, Batista, Randy Orton, Shawn Michaels, Edge và nhiều huyền thoại đình đám.",
-      "icon_sha256": "d8ae3d20744fa5ae6951d2ee361806b8ac7be37a539a81b6da57664608dcceff"
+      "icon_sha256": "d8ae3d20744fa5ae6951d2ee361806b8ac7be37a539a81b6da57664608dcceff",
+      "credit": "by Hoang Nguyen"
     },
     {
       "game_id": "skate3rust-nx",
