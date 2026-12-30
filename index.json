@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T13:01:20Z",
+  "updated_at": "2026-12-30T13:04:26Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3924,15 +3924,30 @@
       "launch_nro": "switch/splatterhouse-nx/splatterhouse-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Splatterhouse (Xbox 360)\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Hành động / Chặt chém / Kinh dị\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSplatterhouse đưa bạn vào vai Rick Taylor đeo chiếc Mặt Nạ Khủng Bố (Terror Mask) với sức mạnh quái vật để giải cứu bạn gái khỏi dinh thự đẫm máu của tiến sĩ West. Bản port từ Xbox 360 mang trọn vẹn những pha chặt chém bạo liệt, nhạc nền Heavy Metal cực cháy lên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chiến đấu chặt chém đã tay: Chuỗi đòn combo tàn khốc, đòn kết liễu Splatterkills và khả năng nhặt vũ khí môi trường đa dạng.\r\n- Biến hình Berserker cuồng nộ: Tích tụ năng lượng máu để kích hoạt trạng thái hủy diệt, càn quét hàng loạt quái vật dị dạng.\r\n- Phong cách kinh dị cổ điển pha hiện đại: Kết hợp góc quay 3D hành động với những phân đoạn đi cảnh 2D tri ân bản gốc.\r\n- Nâng cấp kỹ năng & thử thách đấu trường: Mở khóa đòn đánh mới bằng điểm máu và chinh phục chế độ Survival Arena.",
       "icon_sha256": "cf0d9b11b14d4ea496cec0960437d17a5cd472d3bcf38c91e9cb8e11142af9c1"
+    },
+    {
+      "game_id": "alien-shooter-2-reloaded-nx",
+      "name": "Alien Shooter 2 - Reloaded (PC)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T13:04:17Z",
+      "zip_size": 328267288,
+      "uncompressed_size": 651211618,
+      "chunk_count": 1,
+      "manifest_file_id": "1lPUK1Rq5xN70H_J8x0_V0O-iSQ7wXbJQ",
+      "manifest_sha256": "aa59c38d53b6157381f31db42900f7a1e79b6c27d6fb59009d1f9928c7e068ea",
+      "folder_id": "1CRtBtO_3pmCgW6EDFUKg3Lq-ZjgSa8fl",
+      "launch_nro": "switch/alienshooter2/AlienShooter2.nro",
+      "description": "===========================================================\r\nTÊN GAME: Alien Shooter 2 - Reloaded\r\nNĂM PHÁT HÀNH: 2009\r\nTHỂ LOẠI: Hành động, Bắn súng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nAlien Shooter 2 - Reloaded là tựa game bắn súng góc nhìn từ trên xuống đầy kịch tính, đưa người chơi vào cuộc chiến đẫm máu chống lại hàng ngàn quái vật ngoài hành tinh. Bạn sẽ phải thu thập vũ khí, nâng cấp trang bị và chiến đấu qua các màn chơi đen tối để cứu lấy nhân loại đang bờ vực diệt vong. Bản port lên Nintendo Switch mang lại trải nghiệm điều khiển mượt bằng tay cầm, giữ trọn vẹn nhịp độ hành động nghẹt thở và những màn chiến đấu hoành tráng trên màn hình lớn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa đỉnh cao: Hiệu ứng ánh sáng ấn tượng cùng hàng trăm kẻ thù xuất hiện cùng lúc trên màn hình.\r\n- Kho vũ khí đồ sộ: Hơn 50 loại súng từ súng lục, shotgun cho đến pháo plasma và vũ khí hạng nặng.\r\n- Hệ thống nhân vật phong phú: Nhiều lớp nhân vật với các kỹ năng đặc biệt có thể nâng cấp theo ý thích.\r\n- Điều khiển tối ưu: Tương thích hoàn hảo với hệ thống nút bấm của Nintendo Switch cho những pha né tránh và xả đạn chính xác.",
+      "icon_sha256": "dd7fd31a28fc2fdbc11ec750ea611fc94fd44e45987b4021deef2b20cf7df16a"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "75403018546f5c24df2428de974d4c41a75b910b90cb54dbd56c8ca681dc1eef",
-    "size": 5385069,
-    "updated_at": "2026-12-30T13:01:15Z",
-    "cdn_path": "icons/icons_75403018.zip"
+    "sha256": "14878b2db230676ccb33d9b2cdc3a0eb5c18a0a0105d3489909e5175e5b4fc1c",
+    "size": 5426390,
+    "updated_at": "2026-12-30T13:04:21Z",
+    "cdn_path": "icons/icons_14878b2d.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
