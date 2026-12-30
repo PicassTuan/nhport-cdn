@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T21:11:36Z",
+  "updated_at": "2026-12-30T21:24:36Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4239,15 +4239,30 @@
       "launch_nro": "switch/RebelStrike-NX/RebelStrike-NX.nro",
       "description": "===========================================================\r\nTÊN GAME: Star Wars Rogue Squadron III: Rebel Strike\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Hành động, Bắn súng, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nStar Wars Rogue Squadron III: Rebel Strike đưa người chơi trở lại những trận chiến không gian và mặt đất hoành tráng trong vũ trụ Chiến tranh Giữa các Vì sao. Bạn sẽ vào vai các phi công huyền thoại tham gia vào những nhiệm vụ then chốt chống lại Đế chế Ngân hà. Phiên bản port homebrew này mang đến trải nghiệm hành động kịch tính ngay trên chiếc Nintendo Switch của bạn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa cải tiến: Tái hiện chân thực các chiến trường kinh điển của vũ trụ Star Wars.\r\n- Lối chơi đa dạng: Kết hợp giữa lái phi thuyền chiến đấu không gian và điều khiển nhân vật trên bộ.\r\n- Nhiệm vụ phong phú: Bám sát các sự kiện quan trọng trong phần ba của bộ ba kinh điển.\r\n- Tối ưu hóa tốt: Mang lại trải nghiệm mượt mà cho hệ thống máy chơi game cầm tay Nintendo Switch.",
       "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+    },
+    {
+      "game_id": "gta-tropical-edition-nx",
+      "name": "GTA Tropical Edition (Homebrew)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-30T21:24:26Z",
+      "zip_size": 2818983781,
+      "uncompressed_size": 4756362364,
+      "chunk_count": 1,
+      "manifest_file_id": "1wAb0Wh13Y3mR-8unuWqpmN0NoAz1GD9M",
+      "manifest_sha256": "1dd54a4d6bbd7bd4280c9a72f04d2fc936bb63067f926531799df60dfca8603a",
+      "folder_id": "1DCkIXKQrXFe4J6ClJ1bUFoPcDHOvTKN4",
+      "launch_nro": "switch/ecstasy/ecstasy.nro",
+      "description": "===========================================================\r\nTÊN GAME: GTA Tropical Edition\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Hành động, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nGTA Tropical Edition là một phiên bản làm lại độc đáo mang phong cách nhiệt đới đầy màu sắc lấy cảm hứng từ series game hành động thế giới mở kinh điển. Người chơi sẽ được khám phá một hòn đảo mới lạ với bãi biển đầy nắng, tham gia vào các nhiệm vụ tội phạm gay cấn và tận hưởng bầu không khí mùa hè sôi động. Bản port trên Nintendo Switch mang lại trải nghiệm điều khiển mượt khi di chuyển và khám phá thế giới tự do ngay trên thiết bị cầm tay.\r\n\r\n[Điểm nổi bật]\r\n- Bối cảnh nhiệt đới: Khám phá bản đồ hoàn toàn mới với không gian biển đảo tươi mát và rực rỡ sắc màu.\r\n- Lối chơi thế giới mở: Tự do thực hiện nhiệm vụ, lái xe và tương tác với môi trường xung quanh theo ý muốn.\r\n- Tối ưu hóa cho Switch: Đem lại hiệu năng ổn định và trải nghiệm điều khiển linh hoạt cho hệ máy cầm tay.\r\n- Nội dung tùy chỉnh: Trải nghiệm các yếu tố được chỉnh sửa và bổ sung độc quyền trong phiên bản tropical.",
+      "icon_sha256": "5177e7f3aea51b55494396dae28c889c8ee62f46c7e426d65cbee7e966112424"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "d119338535917541d5a3ab1933f8342328cfdc630d9c67ad654140ef57ef8cc8",
-    "size": 6184835,
-    "updated_at": "2026-12-30T21:11:31Z",
-    "cdn_path": "icons/icons_d1193385.zip"
+    "sha256": "e2317916fdd4ac08969751d8fc7c69939ad1e08929faa39d0a64c1e7fc041a69",
+    "size": 6237448,
+    "updated_at": "2026-12-30T21:24:31Z",
+    "cdn_path": "icons/icons_e2317916.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
