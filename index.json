@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T22:53:41Z",
+  "updated_at": "2026-12-30T23:27:52Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4374,15 +4374,30 @@
       "launch_nro": "switch/brazuca-nx/brazuca-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: 2014 FIFA World Cup Brazil\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Thể thao, Bóng đá\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\n2014 FIFA World Cup Brazil là tựa game mô phỏng bóng đá đình đám đưa người chơi đến với bầu không khí cuồng nhiệt của ngày hội bóng đá lớn nhất hành tinh tại xứ sở samba. Bạn có thể chọn từ 203 đội tuyển quốc gia chính thức để chinh phục chiếc cúp vàng danh giá qua các vòng loại và bảng đấu chân thực. Bản port lên Nintendo Switch mang lại trải nghiệm thi đấu mượt mà, cho phép người hâm mộ tận hưởng những trận cầu đỉnh cao mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đội hình đầy đủ: Gói trọn 203 đội tuyển quốc gia, sân vận động chính thức và hàng nghìn cầu thủ từ giải đấu năm 2014.\r\n- Lối chơi cải tiến: Cơ chế kiểm soát bóng, chuyền và sút được tinh chỉnh mượt mà tạo nên những pha bóng sống động.\r\n- Chế độ giải đấu: Tái hiện trọn vẹn hành trình vòng loại và vòng chung kết World Cup đầy kịch tính.\r\n- Tối ưu cho Switch: Trải nghiệm những trận cầu đỉnh cao hoàn hảo trên hệ thống máy cầm tay của Nintendo.",
       "icon_sha256": "88f0cc642fd0f53261af486e2c3029d4af504df5791685ecbf0657d1e6efa391"
+    },
+    {
+      "game_id": "max-payne-3-nx",
+      "name": "Max Payne 3 (PS3)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-30T23:27:43Z",
+      "zip_size": 16124491809,
+      "uncompressed_size": 16124081623,
+      "chunk_count": 5,
+      "manifest_file_id": "1itVDegH741soDIxW3Rkrb0HqLq_kE_A-",
+      "manifest_sha256": "dcc92a1d9c06b3ed46cad1baa41c068c5699575f922c80a8a68154fde997f132",
+      "folder_id": "1Xm8ut7OmsJq0svGGwpFx0sAOHL20Alga",
+      "launch_nro": "switch/MPayne3/MPayne3.nro",
+      "description": "===========================================================\r\nTÊN GAME: Max Payne 3\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ ba\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMax Payne 3 đưa người chơi trở lại với cựu cảnh sát đầy đau khổ Max Payne, nay nhận làm bảo vệ tư nhân tại São Paulo, Brazil để trốn chạy quá khứ. Khi vợ của chủ thuê bị bắt cóc, Max bị cuốn vào một âmποри tàn khốc và phải chiến đấu qua những khu ổ chuột nguy hiểm lẫn các tòa nhà chọc trời. Bản port homebrew này mang đến những pha hành động nghẹt thở cùng cơ chế ngắm bắn chậm Bullet Time đặc trưng lên hệ thống Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Bullet Time: Làm chậm thời gian để tiêu diệt kẻ địch với độ chính xác tuyệt đối trong các màn đọ súng mãn nhãn.\r\n- Cốt truyện đen tối: Trải nghiệm tâm lý nặng chiều sâu và hành trình chuộc tội đầy bạo lực của nhân vật chính.\r\n- Đồ họa ấn tượng: Tái hiện chân thực bầu không khí u ám cùng hiệu ứng vật lý ragdoll sống động trên phần cứng cầm tay.\r\n- Tối ưu hóa điều khiển: Mang lại trải nghiệm chiến đấu mượt phí thuận tiện cho các game thủ yêu thích thể loại bắn súng góc nhìn thứ ba.",
+      "icon_sha256": "d86ecbc9ff0978906a1115aecd8be36b817a1ddb735f3b9988c9cd0b3e1cd6f7"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "b59ab0281441e19fb3d2722b53ba85ffaadb6c29c15c2414f756a3a105d18f02",
-    "size": 6595224,
-    "updated_at": "2026-12-30T22:53:36Z",
-    "cdn_path": "icons/icons_b59ab028.zip"
+    "sha256": "39cbd7a87d6c84e19a892b5cb205b1866dcd4cd86f339d67a275a0622ef60613",
+    "size": 6629416,
+    "updated_at": "2026-12-30T23:27:48Z",
+    "cdn_path": "icons/icons_39cbd7a8.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
