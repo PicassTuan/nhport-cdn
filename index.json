@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T13:30:23Z",
+  "updated_at": "2026-12-30T13:31:30Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3999,15 +3999,30 @@
       "launch_nro": "switch/r3hd/r3hd.nro",
       "description": "===========================================================\r\nTÊN GAME: Rayman 3 HD\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Đi cảnh, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nRayman 3 HD là tựa game đi cảnh vui nhộn, đưa người chơi bước vào cuộc phiêu lưu đầy màu sắc để ngăn chặn âm mưu đen tối của bọn Hoodlum. Bạn sẽ đồng hành cùng Rayman và người bạn thân Globox, sử dụng đôi tay linh hoạt cùng nhiều loại trang phục biến hóa sức mạnh để vượt qua các màn chơi sáng tạo. Phiên bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, giúp người chơi tận hưởng thế giới hoạt hình sống động ngay trên cả chế độ cầm tay lẫn kết nối TV.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa nâng cấp: Hình ảnh độ nét cao tái hiện thế giới phép thuật sinh động và rực rỡ sắc màu.\r\n- Lối chơi đa dạng: Kết hợp giữa nhảy nhót, giải đố và các màn chiến đấu đối kháng tốc độ cao.\r\n- Hệ thống biến thân: Khám phá các trang phục độc đáo mang lại siêu năng lực tạm thời cho nhân vật.\r\n- Tối ưu hóa hoàn hảo: Điều khiển nhạy bén và tốc độ khung hình ổn định trên hệ thống Nintendo Switch.",
       "icon_sha256": "84de6a65fb7caec6229642cc39e4e215f056775c3546643570f845aa038be53b"
+    },
+    {
+      "game_id": "gunstar-heroes-nx",
+      "name": "Gunstar Heroes (Arcade)",
+      "version": "0.2.2",
+      "updated_at": "2026-12-30T13:31:19Z",
+      "zip_size": 3963741,
+      "uncompressed_size": 9213707,
+      "chunk_count": 1,
+      "manifest_file_id": "1OmRsw1G0z1L0YG80upcIjscQ3UMA9QLP",
+      "manifest_sha256": "3fc334fdd711d63c4f0323c1c3edfa044ecc5db52eea36dc39563ba5882861cd",
+      "folder_id": "1wx-Giy-YCvfrwU7hponlszrsS2VSuZjs",
+      "launch_nro": "switch/gunstarsNX/gunstars.nro",
+      "description": "===========================================================\r\nTÊN GAME: Gunstar Heroes\r\nNĂM PHÁT HÀNH: 1993\r\nTHỂ LOẠI: Hành động, Bắn súng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nGunstar Heroes là tựa game hành động bắn súng góc nhìn ngang kinh điển, nơi người chơi bước vào cuộc chiến chống lại đế chế tàn ác để bảo vệ cội nguồn sức mạnh. Bạn sẽ điều khiển những nhân vật sở hữu khả năng chiến đấu linh hoạt, kết hợp nhiều loại vũ khí độc đáo để vượt qua hàng loạt kẻ thù và trùm cuối khổng lồ. Phiên bản homebrew trên Nintendo Switch mang lại trải nghiệm hoài cổ hoàn hảo với tốc độ mượt định mức và hệ thống điều khiển tối ưu cho tay cầm.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi tốc độ cao: Trải nghiệm những màn đối đầu mãn nhãn và dồn dập từ đầu đến cuối game.\r\n- Kết hợp vũ khí đa dạng: Cho phép người chơi trộn lẫn các loại đạn khác nhau để tạo ra sức mạnh hủy diệt riêng biệt.\r\n- Chế độ co-op hấp dẫn: Hỗ trợ chơi cùng bạn bè trên cùng một hệ thống Nintendo Switch vô cùng tiện lợi.\r\n- Đồ họa pixel sắc nét: Giữ nguyên vẹn phong cách nghệ thuật 16-bit đặc trưng nhưng hiển thị hoàn hảo trên màn hình Switch.",
+      "icon_sha256": "89ae3b0ecf0a48ffa4dbf715367c99649749d261de8df7774ea063b394da8971"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "be33d037d8d47524d7f0f005336e803b4aff2ad33780ae7a74e6aa29af9d9cb2",
-    "size": 5537171,
-    "updated_at": "2026-12-30T13:30:18Z",
-    "cdn_path": "icons/icons_be33d037.zip"
+    "sha256": "5b8802843f8d870a5319ad7cb0c7e726f6026403a99759f5222070e7757c56d0",
+    "size": 5573943,
+    "updated_at": "2026-12-30T13:31:24Z",
+    "cdn_path": "icons/icons_5b880284.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
