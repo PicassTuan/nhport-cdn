@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T12:53:47Z",
+  "updated_at": "2026-12-30T13:01:20Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3909,15 +3909,30 @@
       "launch_nro": "switch/NSMBDS_NX/NSMBDS_NX.nro",
       "description": "===========================================================\r\nTÊN GAME: New Super Mario Bros. (NDS)\r\nNĂM PHÁT HÀNH: 2006\r\nTHỂ LOẠI: Đi cảnh 2D / Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNew Super Mario Bros. là tựa game đi cảnh 2D huyền thoại trên Nintendo DS đánh dấu sự trở lại ngoạn mục của Mario với đồ họa 2.5D tươi sáng và hàng loạt màn chơi sáng tạo. Bản port native NSMBDS_NX chạy siêu mượt, sắc nét và dung lượng cực nhẹ trên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi đi cảnh kinh điển: Vượt qua 8 thế giới đầy bí mật, đường tắt ẩn và các trận đấu trùm Bowser Jr. kịch tính.\r\n- Bộ Power-Up mang tính biểu tượng: Biến khổng lồ với Mega Mushroom, thu nhỏ với Mini Mushroom hay lướt mai rùa Blue Shell.\r\n- Trải nghiệm native mượt mà: Tối ưu trực tiếp trên phần cứng Switch (by xFlippy), điều khiển nhạy và hỗ trợ màn hình rộng.\r\n- Săn Star Coins & mở khóa bí mật: Thu thập đủ 3 đồng xu sao mỗi màn để mở lối đi và thử thách ẩn hấp dẫn.",
       "icon_sha256": "243c6ba33c5ebd3a076185520e09a406bf1d4b323dfec38c715b00c938680a9f"
+    },
+    {
+      "game_id": "splatterhouse-nx",
+      "name": "Splatterhouse (Xbox 360)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-30T13:01:10Z",
+      "zip_size": 4507468549,
+      "uncompressed_size": 4901323383,
+      "chunk_count": 2,
+      "manifest_file_id": "1g1hoA0ksWUEkXw0bdouwFfdZYC1ski64",
+      "manifest_sha256": "0d347a89ecd65418d038fd3bb8389742f6d9c76d60926fea81b331b25c8d4add",
+      "folder_id": "1iwQCnqZUXD4Bzw6-Q4kMoGGSdpcJ6PwK",
+      "launch_nro": "switch/splatterhouse-nx/splatterhouse-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Splatterhouse (Xbox 360)\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Hành động / Chặt chém / Kinh dị\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSplatterhouse đưa bạn vào vai Rick Taylor đeo chiếc Mặt Nạ Khủng Bố (Terror Mask) với sức mạnh quái vật để giải cứu bạn gái khỏi dinh thự đẫm máu của tiến sĩ West. Bản port từ Xbox 360 mang trọn vẹn những pha chặt chém bạo liệt, nhạc nền Heavy Metal cực cháy lên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chiến đấu chặt chém đã tay: Chuỗi đòn combo tàn khốc, đòn kết liễu Splatterkills và khả năng nhặt vũ khí môi trường đa dạng.\r\n- Biến hình Berserker cuồng nộ: Tích tụ năng lượng máu để kích hoạt trạng thái hủy diệt, càn quét hàng loạt quái vật dị dạng.\r\n- Phong cách kinh dị cổ điển pha hiện đại: Kết hợp góc quay 3D hành động với những phân đoạn đi cảnh 2D tri ân bản gốc.\r\n- Nâng cấp kỹ năng & thử thách đấu trường: Mở khóa đòn đánh mới bằng điểm máu và chinh phục chế độ Survival Arena.",
+      "icon_sha256": "cf0d9b11b14d4ea496cec0960437d17a5cd472d3bcf38c91e9cb8e11142af9c1"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "ef23913850141fa6b71dbf0a10886189551b2766a610f01a3b87ba9dd5c2c7f1",
-    "size": 5350584,
-    "updated_at": "2026-12-30T12:53:42Z",
-    "cdn_path": "icons/icons_ef239138.zip"
+    "sha256": "75403018546f5c24df2428de974d4c41a75b910b90cb54dbd56c8ca681dc1eef",
+    "size": 5385069,
+    "updated_at": "2026-12-30T13:01:15Z",
+    "cdn_path": "icons/icons_75403018.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
