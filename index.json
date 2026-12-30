@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T05:25:12Z",
+  "updated_at": "2026-12-30T05:28:26Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3836,15 +3836,30 @@
       "launch_nro": "switch/sm64ds-nx/SM64DS_NX.nro",
       "description": "===========================================================\r\nTÊN GAME: Super Mario 64 DS (NDS)\r\nNĂM PHÁT HÀNH: 2004\r\nTHỂ LOẠI: Đi cảnh 3D / Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSuper Mario 64 DS là phiên bản làm lại mở rộng của siêu phẩm Super Mario 64 với đồ họa cải tiến, 150 ngôi sao cùng 4 nhân vật điều khiển được. Bản port trực tiếp SM64DS NX chạy native mượt mà với điều khiển analog chuẩn xác trên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- 4 nhân vật riêng biệt: Mở khóa và chuyển đổi giữa Yoshi, Mario, Luigi và Wario với bộ kỹ năng độc đáo riêng.\r\n- Điều khiển analog 360 độ: Khắc phục hoàn toàn giới hạn phím D-Pad 8 hướng trên bản Nintendo DS gốc.\r\n- 150 Power Stars & màn chơi mới: Bổ sung thêm nhiều màn bí mật, trùm mới và các thử thách săn sao hấp dẫn.\r\n- Hiệu năng mượt mà, dung lượng siêu nhẹ: Tối ưu native trên Switch, vào game tức thì và sắc nét.",
       "icon_sha256": "53946d5b4b3c2e3d4cf7f40f4ba516d3f0d31867e3101f480e161dc1af3374ed"
+    },
+    {
+      "game_id": "kamen-rider-ryuki-nx",
+      "name": "Kamen Rider Ryuki (PS1)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T05:28:15Z",
+      "zip_size": 1410448640,
+      "uncompressed_size": 1523237604,
+      "chunk_count": 1,
+      "manifest_file_id": "19SvgQadaj0cOKeTe3ETjV-d4Eq4iHgrg",
+      "manifest_sha256": "b860680ec19d4002376d33560cac723e9d78a156cd0bab0ef651228554c7e0a0",
+      "folder_id": "1W-whJrw1vHw6z59NVEEG-0W9VnYD_ZJa",
+      "launch_nro": "switch/kamen-rider-ryuki-nx/kamen-rider-ryuki-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Kamen Rider Ryuki (PS1)\r\nNĂM PHÁT HÀNH: 2002\r\nTHỂ LOẠI: Đối kháng 3D / Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nKamen Rider Ryuki tái hiện cuộc chiến sinh tử trong Thế giới Gương (Mirror World) dựa trên loạt phim tokusatsu kinh điển cùng tên. Bản port tối ưu cho Nintendo Switch tích hợp sẵn gói nâng cấp đồ họa HD, PGXP chống rung đa giác và tăng tốc tải đĩa.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Dàn Rider đầy đủ: Điều khiển Ryuki, Knight, Zolda, Ouja cùng nhiều Kamen Rider biểu tượng với tuyệt chiêu đặc trưng.\r\n- Hệ thống thẻ bài Advent Cards: Triệu hồi Contract Monster, trang bị vũ khí và tung đòn kết liễu Final Vent mãn nhãn.\r\n- Nâng cấp hình ảnh sẵn có: Tích hợp sẵn HD Textures, PGXP chỉnh hình khối sắc nét và tùy chọn khung viền bezel.\r\n- Trải nghiệm mượt mà: Tích hợp mod tăng tốc đọc đĩa (Fast Loading) giúp vào trận nhanh gọn trên Switch.",
+      "icon_sha256": "59f30f65d0add8b477df697fcc8abe6fe61affeb0b754b89c1944ab4c7dfea6a"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "c4121953026cf33c43dc66f1c88f6ac4bced321531a04638bf37b14979a96318",
-    "size": 5199928,
-    "updated_at": "2026-12-30T05:25:05Z",
-    "cdn_path": "icons/icons_c4121953.zip"
+    "sha256": "10ae6664ec8ea2ff27a01cecf601a17ab1380b3e1fc713f8941d3b68ec7bade2",
+    "size": 5266471,
+    "updated_at": "2026-12-30T05:28:20Z",
+    "cdn_path": "icons/icons_10ae6664.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
