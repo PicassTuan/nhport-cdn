@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T05:28:26Z",
+  "updated_at": "2026-12-30T05:32:16Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3851,15 +3851,30 @@
       "launch_nro": "switch/kamen-rider-ryuki-nx/kamen-rider-ryuki-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Kamen Rider Ryuki (PS1)\r\nNĂM PHÁT HÀNH: 2002\r\nTHỂ LOẠI: Đối kháng 3D / Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nKamen Rider Ryuki tái hiện cuộc chiến sinh tử trong Thế giới Gương (Mirror World) dựa trên loạt phim tokusatsu kinh điển cùng tên. Bản port tối ưu cho Nintendo Switch tích hợp sẵn gói nâng cấp đồ họa HD, PGXP chống rung đa giác và tăng tốc tải đĩa.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Dàn Rider đầy đủ: Điều khiển Ryuki, Knight, Zolda, Ouja cùng nhiều Kamen Rider biểu tượng với tuyệt chiêu đặc trưng.\r\n- Hệ thống thẻ bài Advent Cards: Triệu hồi Contract Monster, trang bị vũ khí và tung đòn kết liễu Final Vent mãn nhãn.\r\n- Nâng cấp hình ảnh sẵn có: Tích hợp sẵn HD Textures, PGXP chỉnh hình khối sắc nét và tùy chọn khung viền bezel.\r\n- Trải nghiệm mượt mà: Tích hợp mod tăng tốc đọc đĩa (Fast Loading) giúp vào trận nhanh gọn trên Switch.",
       "icon_sha256": "59f30f65d0add8b477df697fcc8abe6fe61affeb0b754b89c1944ab4c7dfea6a"
+    },
+    {
+      "game_id": "ret2t-nx",
+      "name": "Prince of Persia: The Two Thrones (Xbox)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T05:32:05Z",
+      "zip_size": 2372084971,
+      "uncompressed_size": 2630837758,
+      "chunk_count": 1,
+      "manifest_file_id": "15dOSzT9UTxIYZJfpd9RONVfef-RPljtB",
+      "manifest_sha256": "795ab402748b4e1db9f04e946e667caa3c4c9454ec2a8ff968015a238164e673",
+      "folder_id": "1uWUkFWjOrSZ5FvKN-66vofl0LjayIGOo",
+      "launch_nro": "switch/reT2T/TwoThrones.nro",
+      "description": "===========================================================\r\nTÊN GAME: Prince of Persia: The Two Thrones (Xbox)\r\nNĂM PHÁT HÀNH: 2005\r\nTHỂ LOẠI: Hành động / Phiêu lưu / Parkour\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nPrince of Persia: The Two Thrones khép lại bộ ba Cát Thời Gian (Sands of Time) khi Hoàng tử trở về Babylon đang chìm trong khói lửa và phải đối đầu với chính bản ngã Dark Prince trong mình. Bản port native từ Xbox mang trọn vẹn những pha chạy tường đỉnh cao lên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Song hành hai phong cách chiến đấu: Chuyển đổi linh hoạt giữa Hoàng tử chuẩn mực và Dark Prince dùng xích Daggertail cực kỳ uy lực.\r\n- Cơ chế Speed Kill ám sát nhanh: Hạ gục kẻ địch chớp nhoáng bằng chuỗi bấm đúng nhịp đầy kịch tính.\r\n- Parkour & giải đố mượt mà: Đu xà, chạy tường, leo trèo kết hợp đảo ngược thời gian đặc trưng của dòng game.\r\n- Đã biên dịch sẵn shader: Tích hợp sẵn bộ shader và tối ưu native giúp khung hình ổn định ngay từ những màn đầu.",
+      "icon_sha256": "db6bc8e7ece2db40821c26e498d41551ae7622a25b3143107a17527824710c88"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "10ae6664ec8ea2ff27a01cecf601a17ab1380b3e1fc713f8941d3b68ec7bade2",
-    "size": 5266471,
-    "updated_at": "2026-12-30T05:28:20Z",
-    "cdn_path": "icons/icons_10ae6664.zip"
+    "sha256": "16ddeabc9315617aa7a87104a922bd111413d3a3b8a3fda57cf7d1cd035a8ddb",
+    "size": 5308825,
+    "updated_at": "2026-12-30T05:32:11Z",
+    "cdn_path": "icons/icons_16ddeabc.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
