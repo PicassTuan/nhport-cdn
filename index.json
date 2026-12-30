@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T01:38:54Z",
+  "updated_at": "2026-12-30T01:39:32Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3701,7 +3701,7 @@
       "game_id": "pes18-nx",
       "name": "PES 2018 (Xbox 360)",
       "version": "0.98.1",
-      "updated_at": "2026-12-30T01:20:41Z",
+      "updated_at": "2026-12-30T01:39:32Z",
       "zip_size": 8439693713,
       "uncompressed_size": 8439682681,
       "chunk_count": 3,
@@ -3710,7 +3710,8 @@
       "folder_id": "12gLFg6FuWaWbgKNtustkNiPivtNTrk-k",
       "launch_nro": "switch/pes18-nx/pes18.nro",
       "description": "===========================================================\r\nTÊN GAME: PES 2018 (Xbox 360)\r\nNĂM PHÁT HÀNH: 2017\r\nTHỂ LOẠI: Thể thao, Bóng đá, Mô phỏng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nPro Evolution Soccer 2018 (PES 2018) được đông đảo game thủ đánh giá là một trong những phiên bản bóng đá có cảm giác chuyền bóng, rê dắt và dứt điểm mượt mà nhất lịch sử dòng PES. Phiên bản port Xbox 360 mang trải nghiệm túc cầu đỉnh cao này lên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi Real Touch+ tinh tế: Khống chế bóng tự nhiên bằng nhiều bộ phận cơ thể kết hợp nhịp độ trận đấu mượt mà, giàu tính chiến thuật.\r\n- Đồ họa & chuyển động chân thực: Tái hiện sắc nét khuôn mặt cầu thủ, sân vận động và các pha xử lý kỹ thuật đặc trưng.\r\n- Đầy đủ chế độ chơi kinh điển: Trải nghiệm Master League, Become a Legend, UEFA Champions League và các giải đấu cúp hấp dẫn.\r\n- Hỗ trợ chơi nhiều người hấp dẫn: Dễ dàng thi đấu giao hữu đối kháng trực tiếp cùng bạn bè với cảm giác điều khiển cực nhạy.",
-      "icon_sha256": "220b90c978d841954a2e9a9e286de1d400d5d20a4a67cd27ea211fc36f46b16a"
+      "icon_sha256": "220b90c978d841954a2e9a9e286de1d400d5d20a4a67cd27ea211fc36f46b16a",
+      "credit": "by Hoang Nguyen"
     },
     {
       "game_id": "NHPort",
