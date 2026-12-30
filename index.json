@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T20:00:11Z",
+  "updated_at": "2026-12-30T20:01:49Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4152,9 +4152,9 @@
     },
     {
       "game_id": "zoot-nx",
-      "name": "The Legend of Zelda: Ocarina of Time",
+      "name": "The Legend of Zelda: Ocarina of Time (Switch 2)",
       "version": "1.0.0",
-      "updated_at": "2026-12-30T20:00:11Z",
+      "updated_at": "2026-12-30T20:01:49Z",
       "zip_size": 21475824244,
       "uncompressed_size": 21475823976,
       "chunk_count": 6,
