@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T04:59:11Z",
+  "updated_at": "2026-12-30T05:25:12Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3821,15 +3821,30 @@
       "description": "===========================================================\r\nTÊN GAME: Bloodborne (PS4) [VH]\r\nNĂM PHÁT HÀNH: 2015\r\nTHỂ LOẠI: Hành động / Nhập vai / Soulslike\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nBloodborne đưa người chơi vào thành phố gothic u ám Yharnam trong đêm Săn Quái, nơi từng đòn né tránh và phản công quyết định sinh tử. Bản port tối ưu cho Nintendo Switch (by Ninh Tran) đi kèm sẵn Việt hóa giao diện, shader và cấu hình hỗ trợ LSFG + Horizon OC.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đã tích hợp sẵn Việt hóa: Hỗ trợ tiếng Việt cho menu và vật phẩm ngay khi cài xong, dễ dàng theo dõi chỉ số và trang bị.\r\n- Chiến đấu tốc độ cao: Hệ thống vũ khí biến hình Trick Weapons cùng cơ chế hồi máu Rally đậm chất Bloodborne.\r\n- Gói tối ưu trọn bộ cho Switch: Tích hợp sẵn shader, SaltySD, LSFG và cấu hình Horizon OC (khởi động lại Switch sau khi cài để ép xung có hiệu lực).\r\n- Thế giới Gothic ám ảnh: Khám phá kiến trúc u tối đầy bí mật cùng những trận đấu trùm kinh điển của FromSoftware.",
       "credit": "by Ninh Tran",
       "icon_sha256": "6c9bff477e18ddc258957b19293eabe0fdfbc74e4a15b7982a7acb94ecf170c6"
+    },
+    {
+      "game_id": "sm64ds-nx",
+      "name": "Super Mario 64 DS (NDS)",
+      "version": "0.8.0",
+      "updated_at": "2026-12-30T05:25:00Z",
+      "zip_size": 17279687,
+      "uncompressed_size": 30089492,
+      "chunk_count": 1,
+      "manifest_file_id": "1oTq6lbg_Y1FST8yQvACeSqhvDym-kHyx",
+      "manifest_sha256": "b6300c0156a54c678df8b053f3e9fa705241058364cd13da3d7ee56526453db8",
+      "folder_id": "1eZyvYm1gDy2_v7hMEKxaflNng344mFeb",
+      "launch_nro": "switch/sm64ds-nx/SM64DS_NX.nro",
+      "description": "===========================================================\r\nTÊN GAME: Super Mario 64 DS (NDS)\r\nNĂM PHÁT HÀNH: 2004\r\nTHỂ LOẠI: Đi cảnh 3D / Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSuper Mario 64 DS là phiên bản làm lại mở rộng của siêu phẩm Super Mario 64 với đồ họa cải tiến, 150 ngôi sao cùng 4 nhân vật điều khiển được. Bản port trực tiếp SM64DS NX chạy native mượt mà với điều khiển analog chuẩn xác trên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- 4 nhân vật riêng biệt: Mở khóa và chuyển đổi giữa Yoshi, Mario, Luigi và Wario với bộ kỹ năng độc đáo riêng.\r\n- Điều khiển analog 360 độ: Khắc phục hoàn toàn giới hạn phím D-Pad 8 hướng trên bản Nintendo DS gốc.\r\n- 150 Power Stars & màn chơi mới: Bổ sung thêm nhiều màn bí mật, trùm mới và các thử thách săn sao hấp dẫn.\r\n- Hiệu năng mượt mà, dung lượng siêu nhẹ: Tối ưu native trên Switch, vào game tức thì và sắc nét.",
+      "icon_sha256": "53946d5b4b3c2e3d4cf7f40f4ba516d3f0d31867e3101f480e161dc1af3374ed"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "39b5b444e489655361d9212c00b3e4d0cc0578fa4b0199a5f336aaeda448ca1b",
-    "size": 5189864,
-    "updated_at": "2026-12-30T04:59:06Z",
-    "cdn_path": "icons/icons_39b5b444.zip"
+    "sha256": "c4121953026cf33c43dc66f1c88f6ac4bced321531a04638bf37b14979a96318",
+    "size": 5199928,
+    "updated_at": "2026-12-30T05:25:05Z",
+    "cdn_path": "icons/icons_c4121953.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
