@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:28:07Z",
+  "updated_at": "2026-12-30T14:33:29Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4089,15 +4089,30 @@
       "launch_nro": "switch/nfsu-switch/NFSU_switch.nro",
       "description": "===========================================================\r\nTÊN GAME: Need for Speed: Underground\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Đua xe đường phố\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNeed for Speed: Underground là tựa game đua xe kinh điển đưa người chơi vào thế giới ngầm đầy neon của những cuộc đua xe đường phố trái phép về đêm. Bạn sẽ phải cạnh tranh khốc liệt để giành ngôi vương, kiếm tiền thưởng và mở khóa hàng loạt siêu xe để tùy chỉnh từ trong ra ngoài. Phiên bản port lên Nintendo Switch mang lại trải nghiệm tốc độ đỉnh cao, cho phép game thủ tận hưởng những khúc cua nghẹt thở ngay trên thiết bị cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Tùy chỉnh xe chi tiết: Nâng cấp động cơ, độ body kit, mâm xe và sơn màu phong phú theo sở thích cá nhân.\r\n- Chế độ sự nghiệp hấp dẫn: Theo chân cốt truyện kịch tính để vươn lên trở thành tay đua đường phố số một.\r\n- Đồ họa cải tiến: Tái hiện hoàn hảo bầu không khí thành phố về đêm rực rỡ ánh đèn và hiệu ứng tốc độ mãn nhãn.\r\n- Điều khiển tối ưu: Tận dụng tối đa các nút bấm của Nintendo Switch cho cảm giác lái mượt mà và chuẩn xác.",
       "icon_sha256": "6427e16a99cd1e405f8fb105ccb9470e8bf00c46d60f0ed33e2b5f9cee335392"
+    },
+    {
+      "game_id": "conker-live-reloaded-nx",
+      "name": "Conker: Live & Reloaded (Xbox)",
+      "version": "0.0.1",
+      "updated_at": "2026-12-30T14:33:19Z",
+      "zip_size": 4313714182,
+      "uncompressed_size": 4789841060,
+      "chunk_count": 2,
+      "manifest_file_id": "1yk2rbtSX2rE7I4--6hDICEXnKrEaVlEV",
+      "manifest_sha256": "d738729915f2b0c626f952c31791eb29fc25b08612b848c551fa8e17ce3b142b",
+      "folder_id": "1YxqDA-cKpjB67WtpfdgCFZImYyKwfsMu",
+      "launch_nro": "switch/conkerlnr/conkerlnr.nro",
+      "description": "===========================================================\r\nTÊN GAME: Conker: Live & Reloaded\r\nNĂM PHÁT HÀNH: 2005\r\nTHỂ LOẠI: Hành động, Đi cảnh\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nConker: Live & Reloaded là tựa game hành động đi cảnh hài hước đen tối, theo chân chú sóc bựa Conker trên hành trình tìm đường về nhà sau một đêm say xỉn. Phiên bản port lên Nintendo Switch mang đến trải nghiệm đồ họa được cải tiến cùng lối chơi hỗn loạn đặc trưng của dòng game. Người chơi sẽ được thưởng thức những màn chơi đầy tính châm biếm, cơ chế chiến đấu đa dạng và các câu đố thú vị được tối ưu hóa tốt cho hệ thống.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hài hước đen tối: Cốt truyện và hội thoại đầy rẫy các chi tiết nhại lại văn hóa đại chúng và phim ảnh.\r\n- Lối chơi đa dạng: Kết hợp giữa đi cảnh truyền thống, bắn súng góc nhìn thứ ba và các tình huống giải đố bất ngờ.\r\n- Đồ họa cải tiến: Hình ảnh sắc nét hơn với hiệu ứng ánh sáng được tinh chỉnh phù hợp cho phần cứng Nintendo Switch.\r\n- Trải nghiệm mượt nhờ port: Tối ưu hóa điều khiển và hiệu suất giúp những cú nhảy và pha hành động diễn ra trơn tru.",
+      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "ef04cf0445c110fe5949b477374dc4b9c7c571a61ab01de536c5f6877db6a9eb",
-    "size": 5830483,
-    "updated_at": "2026-12-30T14:28:01Z",
-    "cdn_path": "icons/icons_ef04cf04.zip"
+    "sha256": "d29348994a4e373847cc7726cccab5255103a2470d324be14219e6164e0ddafc",
+    "size": 5837259,
+    "updated_at": "2026-12-30T14:33:24Z",
+    "cdn_path": "icons/icons_d2934899.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
