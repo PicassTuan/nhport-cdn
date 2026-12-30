@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T15:32:11Z",
+  "updated_at": "2026-12-30T19:52:18Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2644,21 +2644,6 @@
       "description": "===========================================================\nTÊN GAME: Cửu Long Tranh Bá Offline (PC) [VH]\nNĂM PHÁT HÀNH: 2006\nTHỂ LOẠI: Nhập vai kiếm hiệp / Hành động Offline Việt Hóa\n===========================================================\n\n[GIỚI THIỆU]\nCửu Long Tranh Bá (9Dragons) là tượng đài kiếm hiệp từng gắn liền với tuổi thơ của rất nhiều game thủ Việt. Phiên bản Offline Việt Hóa này cho phép bạn tự do gia nhập các đại môn phái, tu luyện võ công, khám phá bản đồ giang hồ rộng lớn và cày cấp mọi lúc mọi nơi ngay trên Nintendo Switch không cần mạng.\n\n[ĐIỂM NỔI BẬT]\n- Việt hóa hoàn chỉnh: Giao diện, nhiệm vụ, vật phẩm và hệ thống chiêu thức dễ đọc, dễ làm quen.\n- Hệ thống môn phái đặc sắc: Trải nghiệm đủ Hắc Đạo, Bạch Đạo với bộ tuyệt học và khinh công riêng.\n- Chơi Offline 100%: Không lo đóng cửa server hay mất kết nối, lưu tiến trình trực tiếp trên thẻ SD.\n- Hoài niệm chuẩn PC: Tái hiện trọn vẹn âm nhạc, bối cảnh và cảm giác luyện công kinh điển."
     },
     {
-      "game_id": "zoot-nx",
-      "name": "The Legend of Zelda Ocarina of Time (3DS) [VH]",
-      "version": "1.0.0",
-      "updated_at": "2026-12-25T14:52:48Z",
-      "zip_size": 729208343,
-      "uncompressed_size": 1001232649,
-      "chunk_count": 1,
-      "manifest_file_id": "1koxwqRsuFJVzvIUoRCAO6E77a6soAyXh",
-      "manifest_sha256": "a9acf40e838abf6eb095223c7ab79ac0d5a1d51c93bb52779b1e01b7ef31d893",
-      "folder_id": "13kaV2S0_S_cjMbxX2DVl53RVyBWsmJmi",
-      "launch_nro": "The Legend of Zelda Ocarina of Time 3D Recompiled [05C455CAB2357000][v0][Base].nsp",
-      "icon_sha256": "9c351563589e1d8d553eba9642e7f470e194746541b09d2d84e76d8b5d41a38c",
-      "description": "===========================================================\nTÊN GAME: The Legend of Zelda: Ocarina of Time (3DS) [VH]\nNĂM PHÁT HÀNH: 2011\nTHỂ LOẠI: Hành động phiêu lưu / Nhập vai Việt Hóa\n===========================================================\n\n[GIỚI THIỆU]\nĐược đánh giá là một trong những tựa game vĩ đại nhất lịch sử, The Legend of Zelda: Ocarina of Time bản làm lại 3DS nay đã có mặt trên Switch với bản dịch tiếng Việt trọn vẹn. Theo chân Link trên hành trình xuyên thời gian giữa tuổi thơ và trưởng thành để bảo vệ vương quốc Hyrule khỏi chúa tể bóng tối Ganondorf.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa 3DS nâng cấp sắc nét: Mô hình nhân vật, ánh sáng và môi trường sống động hơn hẳn bản N64.\n- Hỗ trợ Việt hóa đầy đủ: Dễ dàng theo dõi cốt truyện, lời thoại và giải đố các hầm ngục phức tạp.\n- Thiết kế dungeon đỉnh cao: Hàng loạt mê cung, trùm độc đáo và cây sáo Ocarina huyền thoại.\n- Điều khiển tối ưu trên Switch: Bản port mượt mà, giữ nguyên tinh hoa phiêu lưu giải đố kinh điển."
-    },
-    {
       "game_id": "CRPG-NX",
       "name": "Chef RPG (PC)",
       "version": "0.0.1",
@@ -4164,6 +4149,21 @@
       "launch_nro": "switch/fight-night-round-3-nx/fnr3.nro",
       "description": "===========================================================\r\nTÊN GAME: Fight Night Round 3\r\nNĂM PHÁT HÀNH: 2006\r\nTHỂ LOẠI: Thể thao, Đối kháng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFight Night Round 3 mang đến những trận đấu quyền anh đỉnh cao và chân thực nhất lên hệ thống Nintendo Switch thông qua bản port homebrew. Trò chơi nổi tiếng với hệ thống điều khiển tinh tế, cho phép game thủ tung ra các cú đấm móc, đấm thẳng và né đòn uyển chuyển bằng cần analog. Trải nghiệm trên Switch mang lại những giờ phút đối kháng nghẹt thở cùng bạn bè mọi lúc mọi nơi với đồ họa và hiệu ứng tái hiện hoàn hảo từ phiên bản gốc.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi quyền anh chân thực: Cơ chế chiến đấu vật lý chi tiết mô phỏng chính xác từng cú ra đòn và phản ứng của võ sĩ trên sàn đấu.\r\n- Đồ họa ấn tượng: Tái hiện chân thực hình ảnh các huyền thoại quyền anh cùng mồ hôi, vết thương và biểu cảm khuôn mặt sống động.\r\n- Hệ thống chấn thương: Quản lý thể lực và các vết cắt trên mặt võ sĩ để lật ngược tình thế trong những hiệp đấu cuối cùng.\r\n- Tối ưu cho Switch: Bản port hoạt động ổn định trên hệ thống Nintendo Switch, mang lại trải nghiệm thi đấu thể thao mượt mà.",
       "icon_sha256": "0f938a739ea26e5c7af3c305d5bdd159c599bce7ce2e753a0ff81ba6792aa958"
+    },
+    {
+      "game_id": "zoot-nx",
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T19:52:18Z",
+      "zip_size": 21475824244,
+      "uncompressed_size": 21475823976,
+      "chunk_count": 6,
+      "manifest_file_id": "1AAyFvoIPlLiOf9yrGfQQhpxG-ONyWk6Y",
+      "manifest_sha256": "e692f2262a17f1fae9606efca485dd26271b8c6afc39dfc54634114a81a488d9",
+      "folder_id": "13kaV2S0_S_cjMbxX2DVl53RVyBWsmJmi",
+      "description": "===========================================================\r\nTÊN GAME: The Legend of Zelda: Ocarina of Time\r\nNĂM PHÁT HÀNH: 1998\r\nTHỂ LOẠI: Phiêu lưu, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nThe Legend of Zelda: Ocarina of Time là tựa game hành động phiêu lưu kinh điển đưa người chơi vào hành trình xuyên thời gian cùng chàng Link để ngăn chặn kẻ phản diện Ganondorf. Phiên bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, kết hợp hoàn hảo giữa hoài niệm và sự tiện lợi của hệ thống chơi game cầm tay. Người chơi sẽ được khám phá thế giới mở rộng lớn, giải các câu đố thông minh trong những hầm ngục đầy thử thách và thưởng thức những giai điệu ocarina bất hủ.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa nâng cấp: Chạy ổn định ở độ phân giải cao trên phần cứng Nintendo Switch với khung hình mượt mà.\r\n- Điều khiển tối ưu: Tận dụng hoàn hảo các nút bấm và cần analog của Joy-Con hoặc Pro Controller.\r\n- Thế giới mở rộng lớn: Tự do khám phá vùng đất Hyrule qua hai mốc thời gian tuổi thơ và trưởng thành của Link.\r\n- Hỗ trợ toàn diện: Tích hợp đầy đủ các tính năng lưu game nhanh và tùy chỉnh tiện lợi cho bản port homebrew.",
+      "icon_sha256": "9c351563589e1d8d553eba9642e7f470e194746541b09d2d84e76d8b5d41a38c",
+      "launch_nro": "Zelda.nsp"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
