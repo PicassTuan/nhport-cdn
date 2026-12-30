@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:40:41Z",
+  "updated_at": "2026-12-30T14:41:40Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4076,7 +4076,7 @@
       "game_id": "conker-live-reloaded-nx",
       "name": "Conker: Live & Reloaded (Xbox)",
       "version": "0.0.1",
-      "updated_at": "2026-12-30T14:33:19Z",
+      "updated_at": "2026-12-30T14:41:40Z",
       "zip_size": 4313714182,
       "uncompressed_size": 4789841060,
       "chunk_count": 2,
@@ -4085,7 +4085,7 @@
       "folder_id": "1YxqDA-cKpjB67WtpfdgCFZImYyKwfsMu",
       "launch_nro": "switch/conkerlnr/conkerlnr.nro",
       "description": "===========================================================\r\nTÊN GAME: Conker: Live & Reloaded\r\nNĂM PHÁT HÀNH: 2005\r\nTHỂ LOẠI: Hành động, Đi cảnh\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nConker: Live & Reloaded là tựa game hành động đi cảnh hài hước đen tối, theo chân chú sóc bựa Conker trên hành trình tìm đường về nhà sau một đêm say xỉn. Phiên bản port lên Nintendo Switch mang đến trải nghiệm đồ họa được cải tiến cùng lối chơi hỗn loạn đặc trưng của dòng game. Người chơi sẽ được thưởng thức những màn chơi đầy tính châm biếm, cơ chế chiến đấu đa dạng và các câu đố thú vị được tối ưu hóa tốt cho hệ thống.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hài hước đen tối: Cốt truyện và hội thoại đầy rẫy các chi tiết nhại lại văn hóa đại chúng và phim ảnh.\r\n- Lối chơi đa dạng: Kết hợp giữa đi cảnh truyền thống, bắn súng góc nhìn thứ ba và các tình huống giải đố bất ngờ.\r\n- Đồ họa cải tiến: Hình ảnh sắc nét hơn với hiệu ứng ánh sáng được tinh chỉnh phù hợp cho phần cứng Nintendo Switch.\r\n- Trải nghiệm mượt nhờ port: Tối ưu hóa điều khiển và hiệu suất giúp những cú nhảy và pha hành động diễn ra trơn tru.",
-      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+      "icon_sha256": "6792ac7994a3732ebf5a75ebfed5ee0b26b77b1a90e834fcf3d53d15da6bdd10"
     },
     {
       "game_id": "harry-potter-and-the-chamber-of-secret-nx",
@@ -4139,10 +4139,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "b45ff6552a1321d897b3daa7bd6c5c9d69b155987d3dc690c18ab0ef710e4596",
-    "size": 5918182,
-    "updated_at": "2026-12-30T14:40:11Z",
-    "cdn_path": "icons/icons_b45ff655.zip"
+    "sha256": "b3dcb0c2cd768eb0fb6f750fd157a135fa2b6453e7bf2e1b8000e5cf16bcd745",
+    "size": 5957694,
+    "updated_at": "2026-12-30T14:41:35Z",
+    "cdn_path": "icons/icons_b3dcb0c2.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
