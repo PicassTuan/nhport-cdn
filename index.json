@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T15:13:28Z",
+  "updated_at": "2026-12-30T15:19:10Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4134,15 +4134,30 @@
       "description": "===========================================================\r\nTÊN GAME: Transformers: Revenge of the Fallen\r\nNĂM PHÁT HÀNH: 2009\r\nTHỂ LOẠI: Hành động bắn súng, Robot biến hình, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nLấy cảm hứng từ bom tấn điện ảnh cùng tên, Transformers: Revenge of the Fallen cho phép bạn lựa chọn sát cánh cùng phe Autobots bảo vệ Trái Đất hoặc gia nhập Decepticons gieo rắc hủy diệt. Điều khiển các chiến binh khổng lồ như Optimus Prime, Bumblebee, Megatron hay Starscream, biến hình linh hoạt giữa dạng robot và phương tiện chiến đấu giữa chiến trường rực lửa.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hai chiến dịch độc lập: Trải nghiệm cốt truyện đầy đủ ở cả hai phe Autobots và Decepticons với nhiệm vụ khác biệt.\r\n- Biến hình tức thì trong chiến đấu: Chuyển đổi mượt mà giữa robot và xe hơi, xe tăng hoặc máy bay để né đòn và tung đòn bất ngờ.\r\n- Dàn nhân vật biểu tượng: Điều khiển Optimus Prime, Bumblebee, Ironhide, Megatron, Starscream, Soundwave và nhiều nhân vật khác.\r\n- Nhịp độ hành động dồn dập: Phá hủy môi trường, tận dụng vũ khí đặc trưng và kỹ năng tối thượng của từng robot.",
       "icon_sha256": "42ab5cdaf5c7b3c2108b143a013fe119e20122bfcc072d815ba5a392cb133bc4",
       "launch_nro": "switch/Transformers2ROTF/T2ROTF.nro"
+    },
+    {
+      "game_id": "sonic-free-riders-nx",
+      "name": "Sonic Free Riders (Xbox 360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T15:18:58Z",
+      "zip_size": 1841781709,
+      "uncompressed_size": 1897966058,
+      "chunk_count": 1,
+      "manifest_file_id": "1krbyuz-TK1NIIJqduKGOr1ImS1HgCe21",
+      "manifest_sha256": "7c8fee618f0db3327a34a65ef2ef35cbc2c488f2c6efbdc4d392b58d811fe618",
+      "folder_id": "1eG5v_Mrrgl9pJAdQTyoQedlhSU5esfpY",
+      "launch_nro": "switch/sonic-free-riders-nx/SonicFreeRidersNX.nro",
+      "description": "===========================================================\r\nTÊN GAME: Sonic Free Riders\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Đua xe, Thể thao\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSonic Free Riders là tựa game đua ván bay tốc độ cao đưa người chơi vào những đường đua nghẹt thở cùng các nhân vật quen thuộc trong vũ trụ Sonic. Tham gia vào các giải đấu do Tiến sĩ Eggman tổ chức, bạn sẽ chọn nhân vật yêu thích, thực hiện các pha nhào lộn mạo hiểm và thu thập vật phẩm nâng cấp trên đường đi. Phiên bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, tối ưu hóa hệ thống điều khiển để người chơi dễ dàng tận hưởng những màn tranh tài kịch tính ngay trên tay cầm.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Tốc độ cao: Trải nghiệm những màn đua ván bay vô cùng tốc độ với các kỹ năng drift và tăng tốc đặc trưng.\r\n- Nhân vật đa dạng: Lựa chọn nhiều tay đua quen thuộc thuộc phe Sonic hoặc nhóm của Eggman với chỉ số riêng biệt.\r\n- Đường đua phong phú: Khám phá các màn chơi được thiết kế sáng tạo dựa trên các địa điểm kinh điển trong series.\r\n- Tối ưu cho Switch: Điều khiển mượt mà, tiện lợi cho cả chế độ cầm tay lẫn kết nối TV để giải trí cùng bạn bè.",
+      "icon_sha256": "cde50f6b25036ea85d840f772451edbf7870384abebf5094f01124f14e221aa2"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "b3dcb0c2cd768eb0fb6f750fd157a135fa2b6453e7bf2e1b8000e5cf16bcd745",
-    "size": 5957694,
-    "updated_at": "2026-12-30T14:41:35Z",
-    "cdn_path": "icons/icons_b3dcb0c2.zip"
+    "sha256": "2968b664fe91df882e2dc8ee577d4c1b2464be1bb37194d66c820f2477aa9d8e",
+    "size": 6001960,
+    "updated_at": "2026-12-30T15:19:04Z",
+    "cdn_path": "icons/icons_2968b664.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
