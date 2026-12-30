@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T20:20:00Z",
+  "updated_at": "2026-12-30T20:20:48Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4169,7 +4169,7 @@
       "game_id": "zoot-sw2-nx",
       "name": "The Legend of Zelda: Ocarina of Time (Switch 2)",
       "version": "1.0.0",
-      "updated_at": "2026-12-30T20:04:34Z",
+      "updated_at": "2026-12-30T20:20:48Z",
       "zip_size": 21475824244,
       "uncompressed_size": 21475823976,
       "chunk_count": 6,
@@ -4199,10 +4199,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "39f02d2d519ccf6419d4df83160614bdbd4282643efbcf7abb61faf9c0bf4de6",
-    "size": 6069199,
-    "updated_at": "2026-12-30T20:19:54Z",
-    "cdn_path": "icons/icons_39f02d2d.zip"
+    "sha256": "c5e81545dff2500a862c98e4fd50e88f6585de46fa7a0ec645ebd24aae830603",
+    "size": 6119168,
+    "updated_at": "2026-12-30T20:20:43Z",
+    "cdn_path": "icons/icons_c5e81545.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
