@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T04:18:21Z",
+  "updated_at": "2026-12-30T04:20:54Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3780,7 +3780,7 @@
       "game_id": "fnac3-nx",
       "name": "Five Nights at Candy's 3 (PC)",
       "version": "0.2.0",
-      "updated_at": "2026-12-30T04:18:21Z",
+      "updated_at": "2026-12-30T04:20:54Z",
       "zip_size": 145056283,
       "uncompressed_size": 676403652,
       "chunk_count": 1,
@@ -3788,16 +3788,17 @@
       "manifest_sha256": "2047cc71859191c3368396654dd439b4112fe28aa30dba82af1adc3a107f2149",
       "folder_id": "1ReP5czzbaY9S9MlUXZ_GUGTiDHKW5GEF",
       "launch_nro": "switch/fnac3/fnac3recomp.nro",
-      "description": "===========================================================\r\nTÊN GAME: Five Nights at Candy's 3 (PC)\r\nNĂM PHÁT HÀNH: 2017\r\nTHỂ LOẠI: Kinh dị / Sinh tồn / Point & Click\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFive Nights at Candy's 3 là phần khép lại bộ ba game kinh dị fangame nổi tiếng lấy cảm hứng từ FNaF, xoay quanh những cơn ác mộng thời thơ ấu của Mary Schmidt. Phiên bản recompile tối ưu mượt mà giúp trải nghiệm bầu không khí rùng rợn ngay trên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cơ chế đèn pin căng thẳng: Quan sát kỹ bóng tối trong phòng ngủ, soi đèn ngăn chặn Monster Rat và Monster Cat tấn công.\r\n- Minigame cốt truyện sâu sắc: Khám phá quá khứ bí ẩn tại nhà hát Rat & Cat Theater qua các màn chơi phong cách retro.\r\n- Âm thanh rùng rợn: Hiệu ứng tiếng động định hướng đòi hỏi lắng nghe cẩn thận từng bước chân dưới gầm giường.\r\n- Đêm chơi mở rộng & thử thách: Tích hợp nhiều bí mật, kết thúc ẩn và độ khó tăng dần cho fan dòng game kinh dị."
+      "description": "===========================================================\r\nTÊN GAME: Five Nights at Candy's 3 (PC)\r\nNĂM PHÁT HÀNH: 2017\r\nTHỂ LOẠI: Kinh dị / Sinh tồn / Point & Click\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFive Nights at Candy's 3 là phần khép lại bộ ba game kinh dị fangame nổi tiếng lấy cảm hứng từ FNaF, xoay quanh những cơn ác mộng thời thơ ấu của Mary Schmidt. Phiên bản recompile tối ưu mượt mà giúp trải nghiệm bầu không khí rùng rợn ngay trên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cơ chế đèn pin căng thẳng: Quan sát kỹ bóng tối trong phòng ngủ, soi đèn ngăn chặn Monster Rat và Monster Cat tấn công.\r\n- Minigame cốt truyện sâu sắc: Khám phá quá khứ bí ẩn tại nhà hát Rat & Cat Theater qua các màn chơi phong cách retro.\r\n- Âm thanh rùng rợn: Hiệu ứng tiếng động định hướng đòi hỏi lắng nghe cẩn thận từng bước chân dưới gầm giường.\r\n- Đêm chơi mở rộng & thử thách: Tích hợp nhiều bí mật, kết thúc ẩn và độ khó tăng dần cho fan dòng game kinh dị.",
+      "icon_sha256": "b758bcc914530e55a5e46fd39baf87c3f85a4b6ded27cd5501ad3043ff3a10f0"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "a29f9dee2cd767eb794c56bd3ae82a390c3f1940a0048396d2f7301d120f42e8",
-    "size": 5116432,
-    "updated_at": "2026-12-30T04:17:28Z",
-    "cdn_path": "icons/icons_a29f9dee.zip"
+    "sha256": "5027cf26bcf24385d10723486fa299076a1792e633357d036988b8ae12d4e6e8",
+    "size": 5136509,
+    "updated_at": "2026-12-30T04:20:48Z",
+    "cdn_path": "icons/icons_5027cf26.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
