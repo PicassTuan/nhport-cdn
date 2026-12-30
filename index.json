@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T03:38:02Z",
+  "updated_at": "2026-12-30T04:17:34Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3760,15 +3760,30 @@
       "prev_base_folders": [
         "1hDnQzaqvGobGSARuqfLat8X9Q8Gi2rU_"
       ]
+    },
+    {
+      "game_id": "naughty-bear-nx",
+      "name": "Naughty Bear (Xbox 360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T04:17:22Z",
+      "zip_size": 868339588,
+      "uncompressed_size": 987061153,
+      "chunk_count": 1,
+      "manifest_file_id": "18MflKBUl6QR3bGHeLCJK5OmsBVc5psGj",
+      "manifest_sha256": "9c2c32767bb9518535b53f1ef6b56eda665ae92b952f476ba1f84db09995781d",
+      "folder_id": "1eaGkPkC6cpSvdVDjxWiJUXd-1g3QKGuA",
+      "launch_nro": "switch/naughty-bear/naughty-bear.nro",
+      "description": "===========================================================\r\nTÊN GAME: Naughty Bear (Xbox 360)\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Hành động / Lén lút / Hài hước đen tối\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNaughty Bear đặt bạn vào vai chú gấu bông bị tẩy chay trên hòn đảo Perfection quyết tâm trả đũa bữa tiệc sinh nhật mà mình không được mời. Bản port từ Xbox 360 mang lối chơi hành động lén lút pha chất hài đen độc lạ lên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi phá hoại sáng tạo: Đặt bẫy, phá đồ đạc, hù dọa khiến những chú gấu khác hoảng loạn để nhân điểm Naughty Points.\r\n- Đa dạng vũ khí & trang phục: Thu thập hàng chục bộ đồ và công cụ giúp thay đổi chỉ số cùng phong cách tiếp cận màn chơi.\r\n- Nhiều chế độ thử thách: Từ cốt truyện chia tập đến các thử thách tốc độ, không bị phát hiện và sinh tồn.\r\n- Phong cách hài đen đặc trưng: Dẫn chuyện kiểu phim thiếu nhi tương phản với những pha trả đũa cực kỳ lầy lội.",
+      "icon_sha256": "5819c1dac96038c1bee0285b78924c9c98eaed26ae77c766bd7b6424a122dd55"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "f769beb4fcd5588691fbe0254db11419d96cef898a2b4fc3fe5fab203edd09bb",
-    "size": 5079979,
-    "updated_at": "2026-12-30T01:22:46Z",
-    "cdn_path": "icons/icons_f769beb4.zip"
+    "sha256": "a29f9dee2cd767eb794c56bd3ae82a390c3f1940a0048396d2f7301d120f42e8",
+    "size": 5116432,
+    "updated_at": "2026-12-30T04:17:28Z",
+    "cdn_path": "icons/icons_a29f9dee.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
