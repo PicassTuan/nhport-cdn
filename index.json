@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:33:29Z",
+  "updated_at": "2026-12-30T14:35:43Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4104,15 +4104,30 @@
       "launch_nro": "switch/conkerlnr/conkerlnr.nro",
       "description": "===========================================================\r\nTÊN GAME: Conker: Live & Reloaded\r\nNĂM PHÁT HÀNH: 2005\r\nTHỂ LOẠI: Hành động, Đi cảnh\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nConker: Live & Reloaded là tựa game hành động đi cảnh hài hước đen tối, theo chân chú sóc bựa Conker trên hành trình tìm đường về nhà sau một đêm say xỉn. Phiên bản port lên Nintendo Switch mang đến trải nghiệm đồ họa được cải tiến cùng lối chơi hỗn loạn đặc trưng của dòng game. Người chơi sẽ được thưởng thức những màn chơi đầy tính châm biếm, cơ chế chiến đấu đa dạng và các câu đố thú vị được tối ưu hóa tốt cho hệ thống.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Hài hước đen tối: Cốt truyện và hội thoại đầy rẫy các chi tiết nhại lại văn hóa đại chúng và phim ảnh.\r\n- Lối chơi đa dạng: Kết hợp giữa đi cảnh truyền thống, bắn súng góc nhìn thứ ba và các tình huống giải đố bất ngờ.\r\n- Đồ họa cải tiến: Hình ảnh sắc nét hơn với hiệu ứng ánh sáng được tinh chỉnh phù hợp cho phần cứng Nintendo Switch.\r\n- Trải nghiệm mượt nhờ port: Tối ưu hóa điều khiển và hiệu suất giúp những cú nhảy và pha hành động diễn ra trơn tru.",
       "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+    },
+    {
+      "game_id": "harry-potter-and-the-chamber-of-secret-nx",
+      "name": "Harry Potter and the Chamber of Secrets (PC)",
+      "version": "1.0.1",
+      "updated_at": "2026-12-30T14:35:31Z",
+      "zip_size": 329507614,
+      "uncompressed_size": 531463228,
+      "chunk_count": 1,
+      "manifest_file_id": "1VXA8LK3EkTU-h8ddoMx6tvwoYmOG5Ef-",
+      "manifest_sha256": "f61222399012ea4edd5474cf63e32909755bc0f8b53caa49408402c88ce6e14b",
+      "folder_id": "1UQPFwGVy4IWcT4Tv8fa2XkpF_RY7bYHi",
+      "launch_nro": "switch/flipendo2-nx/Flipendo-HP2-Switch.nro",
+      "description": "===========================================================\r\nTÊN GAME: Harry Potter and the Chamber of Secrets\r\nNĂM PHÁT HÀNH: 2002\r\nTHỂ LOẠI: Hành động phiêu lưu, Nhập vai\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTrò chơi đưa người chơi trở lại thế giới phép thuật kỳ diệu tại trường Hogwarts cùng cậu bé phù thủy Harry Potter trong hành trình khám phá bí mật về căn phòng chứa bí ẩn. Bạn sẽ được tham gia các lớp học phép thuật, thu thập thẻ bài, bay lượn trên chổi và chiến đấu với các sinh vật huyền bí bằng những bùa chú quen thuộc. Bản port lên Nintendo Switch mang lại trải nghiệm hoài niệm mượt mà, cho phép game thủ thưởng thức tựa game kinh điển này mọi lúc mọi nơi ngay trên hệ thống cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở: Tự do khám phá lâu đài Hogwarts và các khu vực xung quanh với nhiều bí mật ẩn giấu.\r\n- Hệ thống phép thuật: Học và nâng cấp các bùa chú mới để giải đố và chiến đấu với kẻ thù.\r\n- Mini-game hấp dẫn: Trải nghiệm các trận đấu Quidditch kịch tính và những thử thách bay lượn thú vị.\r\n- Tối ưu hóa hoàn hảo: Chạy ổn định trên Nintendo Switch với hệ thống điều khiển được tinh chỉnh tiện lợi.",
+      "icon_sha256": "7bbe3532398c28e7641a83dbb1109f755b1f09c04dbb92fe88857572c50e9a27"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "d29348994a4e373847cc7726cccab5255103a2470d324be14219e6164e0ddafc",
-    "size": 5837259,
-    "updated_at": "2026-12-30T14:33:24Z",
-    "cdn_path": "icons/icons_d2934899.zip"
+    "sha256": "95e38113fe6cdcf5b0873223cb0b5df7f3133fe86a2370000b05d62f30796160",
+    "size": 5857977,
+    "updated_at": "2026-12-30T14:35:36Z",
+    "cdn_path": "icons/icons_95e38113.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
