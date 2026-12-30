@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T20:20:48Z",
+  "updated_at": "2026-12-30T20:21:58Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4121,21 +4121,6 @@
       "launch_nro": "switch/Transformers2ROTF/T2ROTF.nro"
     },
     {
-      "game_id": "sonic-free-riders-nx",
-      "name": "Sonic Free Riders (Xbox 360)",
-      "version": "1.0.0",
-      "updated_at": "2026-12-30T15:18:58Z",
-      "zip_size": 1841781709,
-      "uncompressed_size": 1897966058,
-      "chunk_count": 1,
-      "manifest_file_id": "1krbyuz-TK1NIIJqduKGOr1ImS1HgCe21",
-      "manifest_sha256": "7c8fee618f0db3327a34a65ef2ef35cbc2c488f2c6efbdc4d392b58d811fe618",
-      "folder_id": "1eG5v_Mrrgl9pJAdQTyoQedlhSU5esfpY",
-      "launch_nro": "switch/sonic-free-riders-nx/SonicFreeRidersNX.nro",
-      "description": "===========================================================\r\nTÊN GAME: Sonic Free Riders\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Đua xe, Thể thao\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSonic Free Riders là tựa game đua ván bay tốc độ cao đưa người chơi vào những đường đua nghẹt thở cùng các nhân vật quen thuộc trong vũ trụ Sonic. Tham gia vào các giải đấu do Tiến sĩ Eggman tổ chức, bạn sẽ chọn nhân vật yêu thích, thực hiện các pha nhào lộn mạo hiểm và thu thập vật phẩm nâng cấp trên đường đi. Phiên bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, tối ưu hóa hệ thống điều khiển để người chơi dễ dàng tận hưởng những màn tranh tài kịch tính ngay trên tay cầm.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Tốc độ cao: Trải nghiệm những màn đua ván bay vô cùng tốc độ với các kỹ năng drift và tăng tốc đặc trưng.\r\n- Nhân vật đa dạng: Lựa chọn nhiều tay đua quen thuộc thuộc phe Sonic hoặc nhóm của Eggman với chỉ số riêng biệt.\r\n- Đường đua phong phú: Khám phá các màn chơi được thiết kế sáng tạo dựa trên các địa điểm kinh điển trong series.\r\n- Tối ưu cho Switch: Điều khiển mượt mà, tiện lợi cho cả chế độ cầm tay lẫn kết nối TV để giải trí cùng bạn bè.",
-      "icon_sha256": "cde50f6b25036ea85d840f772451edbf7870384abebf5094f01124f14e221aa2"
-    },
-    {
       "game_id": "fight-night-round-3-nx",
       "name": "Fight Night Round 3 (Xbox 360)",
       "version": "0.1.0",
@@ -4194,6 +4179,21 @@
       "launch_nro": "Kirby Air Riders.nsp",
       "description": "===========================================================\r\nTÊN GAME: Kirby Air Riders\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Đua xe, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nKirby Air Riders là tựa game đua xe tốc độ cao đưa người chơi vào thế giới đầy màu sắc cùng nhân vật đáng yêu Kirby và những người bạn. Trò chơi kết hợp giữa phong cách đua xe khéo léo và cơ chế chiến đấu độc đáo trên các phương tiện bay lượn kỳ diệu. Bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, điều khiển tối ưu cùng những phút giây giải trí vui nhộn bên bạn bè.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi độc đáo: Kết hợp giữa tốc độ đua xe và các đòn tấn công đặc trưng của Kirby.\r\n- Đa dạng nhân vật: Hóa thân thành Kirby với nhiều màu sắc hoặc các nhân vật quen thuộc khác trong series.\r\n- Bản đồ phong phú: Khám phá nhiều đường đua sáng tạo với chướng ngại vật và bí mật ẩn giấu.\r\n- Chế độ nhiều người chơi: Thỏa sức tranh tài cùng bạn bè trong những trận đua kịch tính và vui nhộn.",
       "icon_sha256": "4665a894cba77e7d450a63e7734e7b0c2943369a087b83d0524fef805f0a8de3"
+    },
+    {
+      "game_id": "sonic-free-riders-nx",
+      "name": "Sonic Free Riders (Xbox 360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T20:21:58Z",
+      "zip_size": 1841781709,
+      "uncompressed_size": 1897966058,
+      "chunk_count": 1,
+      "manifest_file_id": "12tq7IxRbMwRyrWbdmbRlT4EHOrWoNe9W",
+      "manifest_sha256": "2aaa15be4b3f316ea125fe6369e520f27396f199bed1cff5ba7a8bedb22fd307",
+      "folder_id": "1eG5v_Mrrgl9pJAdQTyoQedlhSU5esfpY",
+      "description": "===========================================================\r\nTÊN GAME: Sonic Free Riders\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Đua xe, Thể thao\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSonic Free Riders là tựa game đua xe ván trượt tốc độ cao lấy bối cảnh vũ trụ Sonic quen thuộc, nơi các nhân vật tham gia vào giải đua World Grand Prix do Tiến sĩ Eggman tổ chức. Người chơi sẽ chọn nhân vật yêu thích, sử dụng các loại ván trượt Extreme Gear và thực hiện những cú nhào lộn ngoạn mục trên không để vượt qua đối thủ. Bản port lên Nintendo Switch mang đến trải nghiệm mượt mà, cho phép người chơi thưởng thức những màn tranh tài tốc độ đỉnh cao ngay trên thiết bị cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Nhân vật đa dạng: Hóa thân thành các nhân vật quen thuộc như Sonic, Tails, Knuckles và nhiều tay đua khác.\r\n- Hệ thống ván trượt: Mở khóa và sử dụng nhiều loại Extreme Gear với các chỉ số và khả năng đặc biệt khác nhau.\r\n- Đường đua phong phú: Trải nghiệm các màn chơi đầy thử thách với nhiều đường tắt và chướng ngại vật tinh vi.\r\n- Tối ưu cho Switch: Tận hưởng lối chơi đua xe tốc độ mượt mà và tiện lợi trên hệ máy Nintendo Switch.",
+      "icon_sha256": "cde50f6b25036ea85d840f772451edbf7870384abebf5094f01124f14e221aa2",
+      "launch_nro": "switch/sonic-free-riders-nx/SonicFreeRidersNX.nro"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
