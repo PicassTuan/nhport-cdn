@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T00:50:13Z",
+  "updated_at": "2026-12-30T00:57:46Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3701,15 +3701,30 @@
       "launch_nro": "switch/HCTP/HCTP.nro",
       "description": "===========================================================\r\nTÊN GAME: WWE SmackDown! Here Comes the Pain (PS2)\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Đối kháng, Thể thao, Đấu vật\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nWWE SmackDown! Here Comes the Pain là tượng đài game đấu vật kinh điển thời kỳ PS2, nổi tiếng với nhịp độ trận đấu bùng nổ, dàn siêu sao huyền thoại và lối chơi vật lý cực kỳ đã tay. Phiên bản port giúp bạn sống lại những trận đấu kịch tính ngay trên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Dàn đô vật huyền thoại: Quy tụ Brock Lesnar, The Rock, Stone Cold, Undertaker, Kurt Angle, Rey Mysterio cùng hàng chục ngôi sao WWE kinh điển.\r\n- Chế độ Season Mode đỉnh cao: Tự do xây dựng cốt truyện, liên minh, phản bội và tranh đai vô địch theo lựa chọn của riêng bạn.\r\n- Đa dạng thể thức thi đấu: Hỗ trợ Elimination Chamber, Bra and Panties, First Blood, Hell in a Cell, TLC và chiến đấu hậu trường tự do.\r\n- Hệ thống đòn vật chiến thuật: Cơ chế phân vùng sát thương cơ thể và phản đòn trực quan, dễ làm quen nhưng cực kỳ cuốn hút.",
       "icon_sha256": "55b59e1fb5a7410488313b3222a0f6d61b118f5eedff1c46fcf1f43c6a9abad4"
+    },
+    {
+      "game_id": "svr2007-nx",
+      "name": "WWE SmackDown vs. Raw 2007 (Xbox 360)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T00:57:36Z",
+      "zip_size": 6129820667,
+      "uncompressed_size": 6972528649,
+      "chunk_count": 2,
+      "manifest_file_id": "1jxInlHsqmKOTk03RbbYE5yreS1KgbdSR",
+      "manifest_sha256": "d1c4ecf81708649c2219dad04e9e5e1ceeab82cab321d46629acda92164a31e9",
+      "folder_id": "1vvBvn15N1Jqn2fc_5AOrMVgFYNJNaiqx",
+      "launch_nro": "switch/svr2007-nx/svr2007-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: WWE SmackDown vs. Raw 2007 (Xbox 360)\r\nNĂM PHÁT HÀNH: 2006\r\nTHỂ LOẠI: Đối kháng, Thể thao, Đấu vật\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nWWE SmackDown vs. Raw 2007 là phiên bản đấu vật biểu tượng của thế hệ Xbox 360 với đồ họa sắc nét, tương tác sàn đấu chân thực và chế độ quản lý General Manager cực kỳ gây nghiện. Tựa game được port lên Nintendo Switch giữ trọn chất hành động kịch tính của WWE.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cơ chế Ultimate Control Moves: Tự do kiểm soát hướng ném, đập bàn và tương tác môi trường trực tiếp trong các pha vật đối thủ.\r\n- Sàn đấu tương tác sống động: Tận dụng hàng rào khán giả, bàn bình luận, thang và đạo cụ xung quanh để tạo nên những pha kết liễu ấn tượng.\r\n- Chế độ General Manager & Season: Điều hành show RAW/SmackDown, ký hợp đồng đô vật và cạnh tranh rating nghẹt thở suốt cả năm.\r\n- Dàn sao WWE vàng son: Hội tụ Triple H, John Cena, Batista, Randy Orton, Shawn Michaels, Edge và nhiều huyền thoại đình đám.",
+      "icon_sha256": "d8ae3d20744fa5ae6951d2ee361806b8ac7be37a539a81b6da57664608dcceff"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "fa6c6dfb1f0136a8c7836f5ff9ff3fe005f3ef57f7c14b9d6fce6f7df4bdf1e4",
-    "size": 4907840,
-    "updated_at": "2026-12-30T00:50:07Z",
-    "cdn_path": "icons/icons_fa6c6dfb.zip"
+    "sha256": "e96397bf41aa9297fca7891616b672706a25ff15eb4561a8f0396f75656b30fa",
+    "size": 4961441,
+    "updated_at": "2026-12-30T00:57:40Z",
+    "cdn_path": "icons/icons_e96397bf.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
