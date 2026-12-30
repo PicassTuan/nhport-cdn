@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:06:11Z",
+  "updated_at": "2026-12-30T14:07:27Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3959,7 +3959,7 @@
       "game_id": "futurama-the-game-nx",
       "name": "Futurama: The Game (PS2)",
       "version": "1.0.0",
-      "updated_at": "2026-12-30T13:14:22Z",
+      "updated_at": "2026-12-30T14:07:27Z",
       "zip_size": 891945759,
       "uncompressed_size": 1284766416,
       "chunk_count": 1,
@@ -3968,7 +3968,7 @@
       "folder_id": "1IAscXhLnBLbMfYAUBnWyGYHPQMLuJWjf",
       "launch_nro": "switch/Futurama/Futurama.nro",
       "description": "===========================================================\r\nTÊN GAME: Futurama: The Game\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Hành động, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFuturama: The Game đưa người chơi bước vào thế giới hoạt hình hài hước và đầy màu sắc dựa trên loạt phim nổi tiếng cùng tên. Bạn sẽ điều khiển các nhân vật quen thuộc như Fry, Bender và Leela trong một cuộc phiêu lưu ngoài không gian nhằm ngăn chặn âm mưu thôn tính vũ trụ của tập đoàn Mom. Bản port lên Nintendo Switch mang lại trải nghiệm điều khiển mượt giúp người hâm mộ dễ dàng thưởng thức lại tựa game kinh điển này mọi lúc mọi nơi.\r\n\r\n[DIEM NOI BAT]\r\n- Cốt truyện hài hước: Viết bởi chính đội ngũ tác giả của series phim với nhiều tình huống cười ra nước mắt.\r\n- Điều khiển đa nhân vật: Lần lượt điều khiển Fry, Bender, Leela và Giáo sư Farnsworth với bộ kỹ năng riêng biệt.\r\n- Lối chơi đa dạng: Kết hợp giữa hành động góc nhìn thứ ba, đấu súng và các trường đoạn giải đố thú vị.\r\n- Tối ưu cho Switch: Trải nghiệm mượt mà trên hệ máy cầm tay nhờ vào các tinh chỉnh kỹ thuật của cộng đồng homebrew.",
-      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+      "icon_sha256": "a585836dc3bae743123594db8a34fe0cde67e18c5e03dd7f122c350e6cd314c4"
     },
     {
       "game_id": "kamen-rider-super-climax-heroes-hd-tex-nx",
@@ -4048,10 +4048,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "bce500e714bb0b807c23235ca70e4d48fea7a1c32115f625534d73f961638c12",
-    "size": 5616684,
-    "updated_at": "2026-12-30T13:53:37Z",
-    "cdn_path": "icons/icons_bce500e7.zip"
+    "sha256": "b3ac21bdb95944e17c4517015f03604a27456e26035eb56870e192a302a30a6f",
+    "size": 5664039,
+    "updated_at": "2026-12-30T14:07:21Z",
+    "cdn_path": "icons/icons_b3ac21bd.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
