@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T13:53:42Z",
+  "updated_at": "2026-12-30T14:06:11Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4029,6 +4029,20 @@
       "launch_nro": "switch/WBrecomp/pokeparks1-1.1-usa-deko3d.nro",
       "description": "===========================================================\r\nTÊN GAME: PokéPark 2: Wonders Beyond\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Phiêu lưu, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTrò chơi đưa người chơi bước vào một thế giới Pokémon đầy màu sắc, nơi Pikachu cùng các bạn đồng hành phải giải cứu PokéPark khỏi một mối đe dọa bí ẩn tại Wish Park. Người chơi sẽ điều khiển linh hoạt bốn chú Pokémon khác nhau để khám phá môi trường, vượt qua các chướng ngại vật và tham gia vào những trận chiến thú vị. Bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, cho phép người chơi tận hưởng cuộc phiêu lưu hấp dẫn này mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Bốn nhân vật điều khiển: Luân phiên sử dụng Pikachu, Oshawott, Snivy và Tepig với các kỹ năng đặc trưng.\r\n- Thế giới mở rộng lớn: Khám phá nhiều khu vực sinh thái đa dạng từ rừng rậm đến thế giới giải trí kỳ bí.\r\n- Trò chơi phụ phong phú: Tham gia các minigame hấp dẫn và thử thách kỹ năng cùng nhiều Pokémon khác.\r\n- Tương tác sinh động: Kết bạn và giao lưu với hàng trăm loài Pokémon quen thuộc trong suốt hành trình.",
       "icon_sha256": "2c51f2c01fd05a38f965bff7f753687a8ed4c87f7081813b9644349824876234"
+    },
+    {
+      "game_id": "monster-hunter-4-ultimate-nx",
+      "name": "Monster Hunter 4 Ultimate (3DS)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T14:06:11Z",
+      "zip_size": 2629289921,
+      "uncompressed_size": 2928820003,
+      "chunk_count": 1,
+      "manifest_file_id": "15zm032IPvqqxocjT_ONJ_lcH8YtcRMXm",
+      "manifest_sha256": "ae4c250180204e3f5fc24678b53c53639fe994be1a99476825f991e0f58f8ce0",
+      "folder_id": "1cUjJBfOEjByWLECzu080lUlVQ9MidxQD",
+      "launch_nro": "switch/mh4g-genesis/mh4g-genesis.nro",
+      "description": "===========================================================\r\nTÊN GAME: Monster Hunter 4 Ultimate\r\nNĂM PHÁT HÀNH: 2015\r\nTHỂ LOẠI: Hành động, Nhập vai\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMonster Hunter 4 Ultimate là tựa game hành động săn quái vật đỉnh cao, nơi người chơi gia nhập đoàn lữ hành khám phá các vùng đất mới và tiêu thụ những loài quái vật khổng lồ. Phiên bản port lên Nintendo Switch mang lại trải nghiệm chiến đấu mượt quan hệ, đồ họa sắc nét cùng cơ chế leo trèo và chiến đấu theo chiều thẳng đứng cực kỳ sôi động. Người chơi có thể đơn độc chinh phục thử thách hoặc lập nhóm cùng bạn bè trong các trận săn bắt trực tuyến đầy kịch tính.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi hành động: Săn lùng hàng loạt quái vật khổng lồ với 14 loại vũ khí đa dạng và độc đáo.\r\n- Thế giới rộng lớn: Khám phá nhiều vùng đất mới lạ cùng cốt truyện hấp dẫn của đoàn lữ hành.\r\n- Chế độ nhiều người chơi: Hỗ trợ săn quái vật cùng bạn bè qua mạng nội bộ hoặc trực tuyến.\r\n- Tối ưu cho Switch: Tận dụng phần cứng để mang lại hiệu năng ổn định và trải nghiệm điều khiển tuyệt vời."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
