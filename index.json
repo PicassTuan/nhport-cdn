@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:07:27Z",
+  "updated_at": "2026-12-30T14:09:30Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4043,15 +4043,30 @@
       "folder_id": "1cUjJBfOEjByWLECzu080lUlVQ9MidxQD",
       "launch_nro": "switch/mh4g-genesis/mh4g-genesis.nro",
       "description": "===========================================================\r\nTÊN GAME: Monster Hunter 4 Ultimate\r\nNĂM PHÁT HÀNH: 2015\r\nTHỂ LOẠI: Hành động, Nhập vai\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMonster Hunter 4 Ultimate là tựa game hành động săn quái vật đỉnh cao, nơi người chơi gia nhập đoàn lữ hành khám phá các vùng đất mới và tiêu thụ những loài quái vật khổng lồ. Phiên bản port lên Nintendo Switch mang lại trải nghiệm chiến đấu mượt quan hệ, đồ họa sắc nét cùng cơ chế leo trèo và chiến đấu theo chiều thẳng đứng cực kỳ sôi động. Người chơi có thể đơn độc chinh phục thử thách hoặc lập nhóm cùng bạn bè trong các trận săn bắt trực tuyến đầy kịch tính.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi hành động: Săn lùng hàng loạt quái vật khổng lồ với 14 loại vũ khí đa dạng và độc đáo.\r\n- Thế giới rộng lớn: Khám phá nhiều vùng đất mới lạ cùng cốt truyện hấp dẫn của đoàn lữ hành.\r\n- Chế độ nhiều người chơi: Hỗ trợ săn quái vật cùng bạn bè qua mạng nội bộ hoặc trực tuyến.\r\n- Tối ưu cho Switch: Tận dụng phần cứng để mang lại hiệu năng ổn định và trải nghiệm điều khiển tuyệt vời."
+    },
+    {
+      "game_id": "the-legend-of-zelda-twilight-princess-nx",
+      "name": "The Legend of Zelda: Twilight Princess (Wii U)",
+      "version": "1.0.0",
+      "updated_at": "2026-12-30T14:09:18Z",
+      "zip_size": 975291354,
+      "uncompressed_size": 975282646,
+      "chunk_count": 1,
+      "manifest_file_id": "1zSKpPyzpaPTH9qGOZ7alwJDL4NUo6TAA",
+      "manifest_sha256": "2a46eaa1b9a8eba26ab95ae97f531087310129a8dffd78fb1d8c42e5d3462a66",
+      "folder_id": "1UaHr2FBID_a4xYFxs_FwIm154Jhgw9Fd",
+      "launch_nro": "switch/CourageReborn.nro",
+      "description": "===========================================================\r\nTÊN GAME: The Legend of Zelda: Twilight Princess\r\nNĂM PHÁT HÀNH: 2006\r\nTHỂ LOẠI: Hành động phiêu lưu, Nhập vai\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nThe Legend of Zelda: Twilight Princess đưa người chơi vào hành trình giải cứu vùng đất Hyrule khỏi thế giới bóng tối đang xâm chiếm thông qua sự đồng hành giữa Link và sinh vật bí ẩn Midna. Trò chơi kết hợp hoàn hảo giữa giải đố dungeon cổ điển, chiến đấu bằng kiếm thuật và cơ chế biến hình thành sói độc đáo. Bản homebrew trên Nintendo Switch mang đến trải nghiệm mượt mà, giúp game thủ thưởng thức lại tựa game kinh điển này ngay trên hệ máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cốt truyện đen tối: Khám phá một Hyrule u ám với cốt truyện có chiều sâu và cảm xúc hơn các phần trước.\r\n- Cơ chế biến hình: Chuyển đổi linh hoạt giữa hình dạng con người của Link và dạng sói với các kỹ năng đặc biệt.\r\n- Thế giới rộng lớn: Khám phá các đồng cỏ bao la, hang động kỳ bí và những ngôi đền thử thách trí tuệ.\r\n- Tối ưu hoàn hảo: Chạy ổn định trên Nintendo Switch với khả năng điều khiển linh hoạt và tiện lợi.",
+      "icon_sha256": "08a7841730aad3297e14cc8291c4aff74654603fc247991f695f8f2493e4f68d"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "b3ac21bdb95944e17c4517015f03604a27456e26035eb56870e192a302a30a6f",
-    "size": 5664039,
-    "updated_at": "2026-12-30T14:07:21Z",
-    "cdn_path": "icons/icons_b3ac21bd.zip"
+    "sha256": "fb0ac7eff45bbf8e493dc83ca0b35ff2129d5a33438b033df5a695a14c751861",
+    "size": 5694277,
+    "updated_at": "2026-12-30T14:09:25Z",
+    "cdn_path": "icons/icons_fb0ac7ef.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
