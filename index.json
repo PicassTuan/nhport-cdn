@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T23:32:39Z",
+  "updated_at": "2026-12-30T23:57:59Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4434,15 +4434,30 @@
       "launch_nro": "switch/cars_nx/cars_nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Cars: Fast as Lightning\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Đua xe, Thể thao\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nCars: Fast as Lightning là tựa game đua xe hấp dẫn dựa trên thương hiệu hoạt hình nổi tiếng của Disney Pixar, nơi người chơi được đồng hành cùng các nhân vật quen thuộc như Lightning McQueen và Mater. Trò chơi kết hợp giữa phong cách đua xe tốc độ cao và yếu tố xây dựng thị trấn Radiator Springs quen thuộc. Phiên bản homebrew trên Nintendo Switch mang đến trải nghiệm điều khiển mượt phí mã nguồn mở, cho phép người hâm mộ thưởng thức trọn vẹn những đường đua đầy màu sắc ngay trên máy console cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Nhân vật quen thuộc: Gặp gỡ và điều khiển những chiếc xe đua nổi tiếng đến từ vũ trụ Cars.\r\n- Xây dựng thị trấn: Tự tay thiết kế và phát triển Radiator Springs theo phong cách riêng của bạn.\r\n- Đồ họa sống động: Tái hiện chân thực thế giới hoạt hình đầy màu sắc ngay trên Nintendo Switch.\r\n- Lối chơi tốc độ: Trải nghiệm các màn đua xe kịch tính với hệ thống điều khiển được tối ưu hóa.",
       "icon_sha256": "30e5d7463751d4899c6ac9f54417a5b89536aaf8756fccbd75f64a2e1404ecb9"
+    },
+    {
+      "game_id": "far-cry-3-blood-dragon-nx",
+      "name": "Far Cry 3: Blood Dragon (PC)",
+      "version": "0.1",
+      "updated_at": "2026-12-30T23:57:47Z",
+      "zip_size": 7493257458,
+      "uncompressed_size": 8262569643,
+      "chunk_count": 2,
+      "manifest_file_id": "1nrpP43rJzNDayeKDUCKCQYm82esIyY5C",
+      "manifest_sha256": "bb670a8f97bd84f917e459beb4124ce9a14c30d8884de426344bdec4cb992bb6",
+      "folder_id": "1l-RmTuhEe0RA4AVkKjC0xS1xQFTB1TK2",
+      "launch_nro": "switch/fcbd-nx/fcbd.nro",
+      "description": "===========================================================\r\nTÊN GAME: Far Cry 3: Blood Dragon\r\nNĂM PHÁT HÀNH: 2013\r\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFar Cry 3: Blood Dragon là một tựa game hành động bắn súng góc nhìn thứ nhất mang phong cách hoài cổ thập niên 80 đầy màu sắc và hài hước. Người chơi sẽ vào vai trung sĩ Rex Colt, một siêu chiến binh cyborg trên hòn đảo kỳ lạ đầy rẫy quân địch và những con rồng máy phun la-de. Phiên bản port lên Nintendo Switch mang đến trải nghiệm chiến đấu bùng nổ, đồ họa neon đặc sắc và âm nhạc điện tử cực kỳ cuốn hút ngay trên thiết bị cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Phong cách độc đáo: Tái hiện hoàn hảo bầu không khí phim hành động hạng B và văn hóa thập niên 80.\r\n- Thế giới mở: Khám phá hòn đảo khoa học viễn tưởng ngập tràn ánh đèn neon và các trạm quân sự.\r\n- Vũ khí tương lai: Sử dụng súng la-de, cung tên phát sáng và hạ gục kẻ thù bằng những đòn cận chiến mãn nhãn.\r\n- Trải nghiệm di động: Thưởng thức tựa game hành động đình đám mượt mà trên hệ máy Nintendo Switch.",
+      "icon_sha256": "6db9c92d93afcb858741988c0e6a8f52154d86a38193226cfcecea55fb1340fb"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "234f822f9a81fd760ca8394d0773a3760a77ffa4a9e666e00ecf5c679d824521",
-    "size": 6774311,
-    "updated_at": "2026-12-30T23:32:34Z",
-    "cdn_path": "icons/icons_234f822f.zip"
+    "sha256": "bd66301abae9f9acaaa69a93c3d9af28aee34f377745f665a33acadc9f8c2219",
+    "size": 6798423,
+    "updated_at": "2026-12-30T23:57:53Z",
+    "cdn_path": "icons/icons_bd66301a.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
