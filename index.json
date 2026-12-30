@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T22:32:07Z",
+  "updated_at": "2026-12-30T22:32:50Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4304,7 +4304,7 @@
       "game_id": "metroid-prime-trilogy-nx",
       "name": "Metroid Prime: Trilogy (Wii U)",
       "version": "0.2",
-      "updated_at": "2026-12-30T22:16:01Z",
+      "updated_at": "2026-12-30T22:32:50Z",
       "zip_size": 7708047393,
       "uncompressed_size": 8017673478,
       "chunk_count": 2,
@@ -4313,7 +4313,7 @@
       "folder_id": "1ofzimLo8-WxasgB1GK8kQC-KlnidLmDD",
       "launch_nro": "switch/primetrilogy/programs/mp3.nro",
       "description": "===========================================================\r\nTÊN GAME: Metroid Prime: Trilogy\r\nNĂM PHÁT HÀNH: 2009\r\nTHỂ LOẠI: Hành động, Phiêu lưu, Bắn súng góc nhìn thứ nhất\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMetroid Prime: Trilogy đưa người chơi bước vào hành trình huyền thoại của nữ thợ săn tiền thưởng Samus Aran qua ba phần game xuất sắc. Bạn sẽ khám phá những thế giới ngoài hành tinh kỳ bí, thu thập trang bị tối tân và chiến đấu với các sinh vật đột biến nguy hiểm. Bản port homebrew này mang đến trải nghiệm hành động đỉnh cao mượt mà trực tiếp trên hệ máy Nintendo Switch của bạn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Ba huyền thoại trong một: Trọn bộ ba tựa game Metroid Prime kinh điển được tối ưu hóa hoàn hảo.\r\n- Khám phá ngoài hành tinh: Tự do thám hiểm các hành tinh rộng lớn, giải đố và tìm kiếm nâng cấp sức mạnh.\r\n- Góc nhìn thứ nhất độc đáo: Lối chơi bắn súng kết hợp phiêu lưu giải đố mang lại cảm giác nhập vai cực kỳ chân thực.\r\n- Tối ưu cho Switch: Trải nghiệm điều khiển linh hoạt và hiệu năng ổn định trên hệ máy Nintendo Switch.",
-      "icon_sha256": "67731f26705aacc6477a5548369d7affd45bb73826f4c3ffe66ee72120383320"
+      "icon_sha256": "06b65ec215baf2d49fcc0c6bdb880874be1bef89a26c601e3c22c0add750179f"
     },
     {
       "game_id": "crimson-skies-high-road-to-revenge-nx",
@@ -4349,10 +4349,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "3fc641d49ca2d9fabde10f989ca09356592c4597de17b7e02607b95515441b6d",
-    "size": 6465018,
-    "updated_at": "2026-12-30T22:32:01Z",
-    "cdn_path": "icons/icons_3fc641d4.zip"
+    "sha256": "62abae68e144f8536b5d3d8de2101ceed32124f840b0fe3a9be8449e5dfb986c",
+    "size": 6514773,
+    "updated_at": "2026-12-30T22:32:44Z",
+    "cdn_path": "icons/icons_62abae68.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
