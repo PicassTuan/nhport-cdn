@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T23:30:30Z",
+  "updated_at": "2026-12-30T23:30:56Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4409,7 +4409,7 @@
       "game_id": "flappy-dino-dlc-nx",
       "name": "Flappy Dino + DLC (Mobile)",
       "version": "1.0.0",
-      "updated_at": "2026-12-30T23:30:30Z",
+      "updated_at": "2026-12-30T23:30:56Z",
       "zip_size": 116146808,
       "uncompressed_size": 116146054,
       "chunk_count": 1,
@@ -4417,16 +4417,17 @@
       "manifest_sha256": "a64136cd4eccb0c1edf61a36a534b1b812255cc1d3c5b4c0f4024515e0abd78b",
       "folder_id": "1nmZhIh-60pvW0N_IG549bvH9lyWDvhhM",
       "launch_nro": "sxs-flappy_dino.nsp",
-      "description": "===========================================================\r\nTÊN GAME: Flappy Dino + DLC\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Hành động, Arcade\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFlappy Dino + DLC là tựa game arcade phong cách vượt chướng ngại vật gây nghiện, nơi người chơi điều khiển chú khủng long bay lượn khéo léo qua các khe hẹp. Phiên bản port lên Nintendo Switch mang đến trải nghiệm điều khiển mượt mà bằng các nút bấm vật lý trên tay cầm. Đóng gói kèm các nội dung DLC mở rộng, trò chơi hứa hẹn thử thách sự kiên nhẫn và phản xạ của bạn qua từng màn chơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi cổ điển: Điều khiển chú khủng long bay vượt qua các chướng ngại vật quen thuộc đầy thử thách.\r\n- Nội dung mở rộng: Bao gồm các gói DLC bổ sung thêm màn chơi, trang phục và chế độ mới.\r\n- Tối ưu cho Switch: Tận dụng hoàn hảo các nút bấm và cần analog để điều khiển chính xác.\r\n- Thư giãn nhanh: Phù hợp cho những phút giải trí ngắn với nhịp độ chơi nhanh và dồn dập."
+      "description": "===========================================================\r\nTÊN GAME: Flappy Dino + DLC\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Hành động, Arcade\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFlappy Dino + DLC là tựa game arcade phong cách vượt chướng ngại vật gây nghiện, nơi người chơi điều khiển chú khủng long bay lượn khéo léo qua các khe hẹp. Phiên bản port lên Nintendo Switch mang đến trải nghiệm điều khiển mượt mà bằng các nút bấm vật lý trên tay cầm. Đóng gói kèm các nội dung DLC mở rộng, trò chơi hứa hẹn thử thách sự kiên nhẫn và phản xạ của bạn qua từng màn chơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi cổ điển: Điều khiển chú khủng long bay vượt qua các chướng ngại vật quen thuộc đầy thử thách.\r\n- Nội dung mở rộng: Bao gồm các gói DLC bổ sung thêm màn chơi, trang phục và chế độ mới.\r\n- Tối ưu cho Switch: Tận dụng hoàn hảo các nút bấm và cần analog để điều khiển chính xác.\r\n- Thư giãn nhanh: Phù hợp cho những phút giải trí ngắn với nhịp độ chơi nhanh và dồn dập.",
+      "icon_sha256": "213de3dc6a9c344fcf0da3c0aed19af7f270e662b8037c128d1459ed80a77971"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "2717f0bf3126a65396e3c26da6a3388d6042c073acf25c59863fbd99194dbc3b",
-    "size": 6688809,
-    "updated_at": "2026-12-30T23:29:25Z",
-    "cdn_path": "icons/icons_2717f0bf.zip"
+    "sha256": "c552f49848d43bb9f9ef24988b3194f266a78b5132665c299080f9807fe5f6e2",
+    "size": 6744387,
+    "updated_at": "2026-12-30T23:30:51Z",
+    "cdn_path": "icons/icons_c552f498.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
