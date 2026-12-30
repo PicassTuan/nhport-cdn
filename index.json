@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T04:25:43Z",
+  "updated_at": "2026-12-30T04:32:50Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3661,9 +3661,9 @@
     },
     {
       "game_id": "pes18-nx",
-      "name": "PES 2018 (Xbox 360)",
+      "name": "PES 2018 (Xbox 360) [VH]",
       "version": "0.98.1",
-      "updated_at": "2026-12-30T01:39:32Z",
+      "updated_at": "2026-12-30T04:32:50Z",
       "zip_size": 8439693713,
       "uncompressed_size": 8439682681,
       "chunk_count": 3,
