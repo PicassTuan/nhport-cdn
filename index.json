@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T13:14:33Z",
+  "updated_at": "2026-12-30T13:25:18Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3969,15 +3969,30 @@
       "launch_nro": "switch/Futurama/Futurama.nro",
       "description": "===========================================================\r\nTÊN GAME: Futurama: The Game\r\nNĂM PHÁT HÀNH: 2003\r\nTHỂ LOẠI: Hành động, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFuturama: The Game đưa người chơi bước vào thế giới hoạt hình hài hước và đầy màu sắc dựa trên loạt phim nổi tiếng cùng tên. Bạn sẽ điều khiển các nhân vật quen thuộc như Fry, Bender và Leela trong một cuộc phiêu lưu ngoài không gian nhằm ngăn chặn âm mưu thôn tính vũ trụ của tập đoàn Mom. Bản port lên Nintendo Switch mang lại trải nghiệm điều khiển mượt giúp người hâm mộ dễ dàng thưởng thức lại tựa game kinh điển này mọi lúc mọi nơi.\r\n\r\n[DIEM NOI BAT]\r\n- Cốt truyện hài hước: Viết bởi chính đội ngũ tác giả của series phim với nhiều tình huống cười ra nước mắt.\r\n- Điều khiển đa nhân vật: Lần lượt điều khiển Fry, Bender, Leela và Giáo sư Farnsworth với bộ kỹ năng riêng biệt.\r\n- Lối chơi đa dạng: Kết hợp giữa hành động góc nhìn thứ ba, đấu súng và các trường đoạn giải đố thú vị.\r\n- Tối ưu cho Switch: Trải nghiệm mượt mà trên hệ máy cầm tay nhờ vào các tinh chỉnh kỹ thuật của cộng đồng homebrew.",
       "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+    },
+    {
+      "game_id": "kamen-rider-super-climax-heroes-hd-tex-nx",
+      "name": "Kamen Rider Super Climax Heroes + HD Textures & Mod (PSP)",
+      "version": "1.0",
+      "updated_at": "2026-12-30T13:25:08Z",
+      "zip_size": 2685451692,
+      "uncompressed_size": 2790747901,
+      "chunk_count": 1,
+      "manifest_file_id": "1CHtqYtq6DSvYmx2iz7LJg6Gk3k7fwrzy",
+      "manifest_sha256": "500d7f17432197bf644d819bce5208cef98f96b58a4868efc4401a261514ed54",
+      "folder_id": "1X6O47lQ7gMWwFTqIWf_sB50zCXnAFEr1",
+      "launch_nro": "switch/super-climax-heroes-nx/super-climax-heroes-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Kamen Rider Super Climax Heroes\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Hành động, Đối kháng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nKamen Rider Super Climax Heroes là tựa game đối kháng quy tụ đông đảo các anh hùng Kamen Rider từ thời kỳ Heisei. Người chơi sẽ được điều khiển các chiến binh yêu thích tham gia vào những trận chiến 3D mãn nhãn với hệ thống chiêu thức đa dạng. Phiên bản port lên Nintendo Switch này được tích hợp sẵn gói texture độ phân giải cao và các bản mod hấp dẫn, mang lại trải nghiệm đồ họa sắc nét cùng cảm giác hoài niệm đỉnh cao ngay trên thiết bị cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa nâng cấp: Gói HD Textures giúp làm sắc nét nhân vật và môi trường, vượt trội so với bản gốc trên console cũ.\r\n- Roster đa dạng: Quy tụ đầy đủ các Kamen Rider từ Kuuga cho đến Wizard cùng nhiều dạng hình thái chiến đấu quen thuộc.\r\n- Lối chơi hành động: Hệ thống điều khiển linh hoạt cho phép thực hiện các đòn combo uy lực và chiêu thức tối thượng dễ dàng.\r\n- Tối ưu hoàn hảo: Chạy mượt mà trên Nintendo Switch, mang lại những phút giây đối kháng kịch tính mọi lúc mọi nơi.",
+      "icon_sha256": "695a17c0d7971b22141cb076a67c6e5871ff5270d8a39ad1d2eee2e159774cbb"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "b4938f2d4fa45327604b90099f07b9ccc74745e9c3846f6f0c93af723522f8e5",
-    "size": 5468249,
-    "updated_at": "2026-12-30T13:14:28Z",
-    "cdn_path": "icons/icons_b4938f2d.zip"
+    "sha256": "52c4405d058386252437c9d7e58b18a9135eecc8f1b5a8fb47835b2957ee119e",
+    "size": 5517694,
+    "updated_at": "2026-12-30T13:25:13Z",
+    "cdn_path": "icons/icons_52c4405d.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
