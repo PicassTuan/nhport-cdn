@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T15:22:51Z",
+  "updated_at": "2026-12-30T15:32:11Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4149,15 +4149,30 @@
       "launch_nro": "switch/sonic-free-riders-nx/SonicFreeRidersNX.nro",
       "description": "===========================================================\r\nTÊN GAME: Sonic Free Riders\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Đua xe, Thể thao\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSonic Free Riders là tựa game đua ván bay tốc độ cao đưa người chơi vào những đường đua nghẹt thở cùng các nhân vật quen thuộc trong vũ trụ Sonic. Tham gia vào các giải đấu do Tiến sĩ Eggman tổ chức, bạn sẽ chọn nhân vật yêu thích, thực hiện các pha nhào lộn mạo hiểm và thu thập vật phẩm nâng cấp trên đường đi. Phiên bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, tối ưu hóa hệ thống điều khiển để người chơi dễ dàng tận hưởng những màn tranh tài kịch tính ngay trên tay cầm.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Tốc độ cao: Trải nghiệm những màn đua ván bay vô cùng tốc độ với các kỹ năng drift và tăng tốc đặc trưng.\r\n- Nhân vật đa dạng: Lựa chọn nhiều tay đua quen thuộc thuộc phe Sonic hoặc nhóm của Eggman với chỉ số riêng biệt.\r\n- Đường đua phong phú: Khám phá các màn chơi được thiết kế sáng tạo dựa trên các địa điểm kinh điển trong series.\r\n- Tối ưu cho Switch: Điều khiển mượt mà, tiện lợi cho cả chế độ cầm tay lẫn kết nối TV để giải trí cùng bạn bè.",
       "icon_sha256": "cde50f6b25036ea85d840f772451edbf7870384abebf5094f01124f14e221aa2"
+    },
+    {
+      "game_id": "fight-night-round-3-nx",
+      "name": "Fight Night Round 3 (Xbox 360)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-30T15:32:00Z",
+      "zip_size": 2006629149,
+      "uncompressed_size": 2435394451,
+      "chunk_count": 1,
+      "manifest_file_id": "15GR9Zzvq2jl3uq-0Rr1ysl_g0iPgtxt9",
+      "manifest_sha256": "b68c8e6bb5236f47f10d3aa8228d2f6c30198f70378e6348402aa802ae980631",
+      "folder_id": "1cRKcksEC_2k0Cy6wkQ7qf_EQdhmtnFVC",
+      "launch_nro": "switch/fight-night-round-3-nx/fnr3.nro",
+      "description": "===========================================================\r\nTÊN GAME: Fight Night Round 3\r\nNĂM PHÁT HÀNH: 2006\r\nTHỂ LOẠI: Thể thao, Đối kháng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFight Night Round 3 mang đến những trận đấu quyền anh đỉnh cao và chân thực nhất lên hệ thống Nintendo Switch thông qua bản port homebrew. Trò chơi nổi tiếng với hệ thống điều khiển tinh tế, cho phép game thủ tung ra các cú đấm móc, đấm thẳng và né đòn uyển chuyển bằng cần analog. Trải nghiệm trên Switch mang lại những giờ phút đối kháng nghẹt thở cùng bạn bè mọi lúc mọi nơi với đồ họa và hiệu ứng tái hiện hoàn hảo từ phiên bản gốc.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi quyền anh chân thực: Cơ chế chiến đấu vật lý chi tiết mô phỏng chính xác từng cú ra đòn và phản ứng của võ sĩ trên sàn đấu.\r\n- Đồ họa ấn tượng: Tái hiện chân thực hình ảnh các huyền thoại quyền anh cùng mồ hôi, vết thương và biểu cảm khuôn mặt sống động.\r\n- Hệ thống chấn thương: Quản lý thể lực và các vết cắt trên mặt võ sĩ để lật ngược tình thế trong những hiệp đấu cuối cùng.\r\n- Tối ưu cho Switch: Bản port hoạt động ổn định trên hệ thống Nintendo Switch, mang lại trải nghiệm thi đấu thể thao mượt mà.",
+      "icon_sha256": "0f938a739ea26e5c7af3c305d5bdd159c599bce7ce2e753a0ff81ba6792aa958"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "6f615a5ab9e4218971158e621295b9d8256f044ed2c92e16197f262ade669d58",
-    "size": 6018198,
-    "updated_at": "2026-12-30T15:19:49Z",
-    "cdn_path": "icons/icons_6f615a5a.zip"
+    "sha256": "e6fba7fd9079863999a2587740487dffd5453082af1463ba0444b109e3bdf260",
+    "size": 6023031,
+    "updated_at": "2026-12-30T15:32:05Z",
+    "cdn_path": "icons/icons_e6fba7fd.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
