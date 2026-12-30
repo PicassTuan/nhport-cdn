@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T22:32:50Z",
+  "updated_at": "2026-12-30T22:37:05Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4344,15 +4344,30 @@
       "launch_nro": "switch/sonicanth-nx/sonicanth-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Sonic Anthology\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Đi cảnh, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSonic Anthology là một tựa game homebrew tổng hợp các phiên bản kinh điển của chú nhím tốc độ Sonic, mang đến những trải nghiệm hoài cổ đầy thú vị trên Nintendo Switch. Người chơi sẽ được tham gia vào những màn chơi tốc độ cao quen thuộc, vượt qua các chướng ngại vật và đánh bại kẻ thù truyền kiếp Tiến sĩ Eggman. Bản port lên hệ máy Switch chạy mượt mà, tối ưu hóa tốt cho tay cầm và gợi lại ký ức tuổi thơ tuyệt đẹp.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Tổng hợp cổ điển: Mang lại các trải nghiệm Sonic nguyên bản trong một ứng dụng duy nhất trên Switch.\r\n- Tốc độ mượt mà: Lối chơi chạy nhảy tốc độ cao được tối ưu hóa hoàn hảo cho phần cứng Nintendo Switch.\r\n- Điều khiển chuẩn xác: Tương thích tuyệt đối với Joy-Con và Pro Controller cho thao tác linh hoạt.\r\n- Giao diện thân thiện: Dễ dàng lựa chọn và thưởng thức các phiên bản game yêu thích một cách nhanh chóng.",
       "icon_sha256": "5ed7635b6f7e297e25b5e718b0cecffab1f5419372ab707c6a353a9afc1ea743"
+    },
+    {
+      "game_id": "onimusha-3-demon-siege-nx",
+      "name": "Onimusha 3: Demon Siege (PS2)",
+      "version": "0.1.0",
+      "updated_at": "2026-12-30T22:36:55Z",
+      "zip_size": 2074640158,
+      "uncompressed_size": 2328097982,
+      "chunk_count": 1,
+      "manifest_file_id": "1K2tvculIE27d_90M1zgpNiS1o4bwFEOu",
+      "manifest_sha256": "24750655d57089d2792e7fe8a4a9da9d725aff63b3a3a9bcea77c96915321d96",
+      "folder_id": "1AZdWQrgJiIduIfPYSaz73syjs7z-J5kS",
+      "launch_nro": "switch/ONI3/ONI3.nro",
+      "description": "===========================================================\r\nTÊN GAME: Onimusha 3: Demon Siege\r\nNĂM PHÁT HÀNH: 2004\r\nTHỂ LOẠI: Hành động, Chặt chém, Phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nOnimusha 3: Demon Siege là tựa game hành động chặt chém đỉnh cao, đưa người chơi vào cuộc chiến xuyên thời gian giữa samurai Samanosuke và sĩ quan tương lai Jacques trong bối cảnh Paris hiện đại bị quái vật Genma tấn công. Bản port homebrew trên Nintendo Switch mang đến trải nghiệm chiến đấu mãn nhãn, kết hợp giữa cận chiến samurai và vũ khí hiện đại mượt mà. Người chơi sẽ được khám phá cốt truyện kịch tính, giải các câu đố hóc búa và tận hưởng cơ chế hấp thụ linh hồn đặc trưng của dòng game ngay trên hệ máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Bối cảnh độc đáo: Cuộc phiêu lưu kết hợp giữa Nhật Bản phong kiến và thành phố Paris hiện đại đầy lôi cuốn.\r\n- Lệnh chiến đấu linh hoạt: Điều khiển linh hoạt giữa hai nhân vật chính với phong cách chiến đấu và vũ khí hoàn toàn khác biệt.\r\n- Đồ họa tối ưu: Trải nghiệm hình ảnh sắc nét và ổn định khi chơi trên cả chế độ cầm tay lẫn dock của Nintendo Switch.\r\n- Cơ chế hấp thụ linh hồn: Thu thập linh hồn kẻ địch để nâng cấp vũ khí, giáp trụ và mở khóa kỹ năng mạnh mẽ.",
+      "icon_sha256": "d52144b87631fa63267fc59b1a32f64535ce93870ab8ad8af305e2abbfa281da"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "62abae68e144f8536b5d3d8de2101ceed32124f840b0fe3a9be8449e5dfb986c",
-    "size": 6514773,
-    "updated_at": "2026-12-30T22:32:44Z",
-    "cdn_path": "icons/icons_62abae68.zip"
+    "sha256": "de2d1a33be37039a642e1f5017a6663a612795c56628ed3baf7d54b74fbdf11e",
+    "size": 6545898,
+    "updated_at": "2026-12-30T22:37:00Z",
+    "cdn_path": "icons/icons_de2d1a33.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
