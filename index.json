@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T00:20:20Z",
+  "updated_at": "2026-12-31T03:18:50Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -40,8 +40,8 @@
     {
       "game_id": "gtav-nx",
       "name": "GTA V (Xbox 360) [VH]",
-      "version": "0.3.1",
-      "updated_at": "2026-12-26T16:19:53Z",
+      "version": "0.4.0",
+      "updated_at": "2026-12-31T03:18:50Z",
       "zip_size": 15612206878,
       "uncompressed_size": 16584004865,
       "chunk_count": 4,
@@ -72,17 +72,17 @@
         }
       ],
       "patch": {
-        "version": "0.3.1",
-        "updated_at": "2026-12-26T16:19:53Z",
-        "zip_size": 921940021,
-        "uncompressed_size": 995455250,
+        "version": "0.4.0",
+        "updated_at": "2026-12-31T03:18:50Z",
+        "zip_size": 1429720716,
+        "uncompressed_size": 1487307082,
         "chunk_count": 1,
-        "manifest_file_id": "1-CID2adhdPlE7Jt0rOB6dFXPnIrIvcWO",
-        "manifest_sha256": "e414e71c503e33a9da6f35c307ffb8812cc28b1b5e1e0319ed0e0c91d82bc18e",
-        "folder_id": "1DuGLehykjU9IJfIgZdpxEZodMbP1tkVd"
+        "manifest_file_id": "1Wrb_-FdlefrgkDDTkIsfqkcCc2oYAK9k",
+        "manifest_sha256": "02a62a50da58f4e4d77864141f539edcc8a6c47d7b7f0656ad32d8676abdb42c",
+        "folder_id": "1ElKz3wt-zCX9-dDu1i7uhhF_HVI5PymH"
       },
       "prev_patch_folders": [
-        "182wAHbscPedTkWLyW_qpupYLf9PJxdeU"
+        "1DuGLehykjU9IJfIgZdpxEZodMbP1tkVd"
       ]
     },
     {
