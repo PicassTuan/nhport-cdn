@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T18:17:23Z",
+  "updated_at": "2026-12-31T18:34:22Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4556,15 +4556,30 @@
       "launch_nro": "switch/DBME2008-NX/DBME2008-NX.nro",
       "description": "===========================================================\r\nTÊN GAME: Dragon Ball Z Mugen Edition 2008\r\nNĂM PHÁT HÀNH: 2008\r\nTHỂ LOẠI: Đối kháng, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDragon Ball Z Mugen Edition 2008 là tựa game đối kháng kinh điển dựa trên nền tảng M.U.G.E.N nổi tiếng, mang toàn bộ thương hiệu Bảy Viên Ngọc Rồng lên máy Nintendo Switch. Người chơi sẽ được điều khiển dàn nhân vật quen thuộc tham gia vào các trận chiến 2D mãn nhãn với hệ thống chiêu thức đa dạng. Bản port homebrew này mang lại trải nghiệm chiến đấu hoài niệm, mượt mà và đầy phấn khích ngay trên thiết bị cầm tay của bạn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Danh sách nhân vật phong phú: Quy tụ đông đảo các chiến binh Z và ác nhân kinh điển từ vũ trụ Dragon Ball.\r\n- Lối chơi đối kháng tốc độ cao: Tái hiện những pha giao tranh trên không và tung chưởng năng lượng đặc trưng.\r\n- Đa dạng chế độ chơi: Hỗ trợ đấu đơn với máy, chế độ sinh tồn và đấu đối kháng 2 người chơi hấp dẫn.\r\n- Tối ưu hóa cho Switch: Đem lại hiệu năng ổn định và khả năng điều khiển linh hoạt bằng tay cầm Joy-Con hoặc Pro Controller.",
       "icon_sha256": "8278c9cfe7632d5a1ea649c0d839207a1ec499bffefefd69c81e210ef075f8ac"
+    },
+    {
+      "game_id": "need-for-speed-high-stakes-nx",
+      "name": "Need for Speed: High Stakes (PC)",
+      "version": "0.2.3",
+      "updated_at": "2026-12-31T18:34:11Z",
+      "zip_size": 602680472,
+      "uncompressed_size": 749394227,
+      "chunk_count": 1,
+      "manifest_file_id": "1TrPg3T64NKMCNGCsdiTKZiDSjhYP9cf5",
+      "manifest_sha256": "5884a4664ae0816be918102cca36502de6712a33373454c0ba348704ece840f6",
+      "folder_id": "1Hz3IUF56G4dpC_G9UezTXQ3fZ6nHrogj",
+      "launch_nro": "switch/nfs4hs/nfs4.nro",
+      "description": "===========================================================\r\nTÊN GAME: Need for Speed: High Stakes\r\nNĂM PHÁT HÀNH: 1999\r\nTHỂ LOẠI: Đua xe, Thể thao\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNeed for Speed: High Stakes là tựa game đua xe kinh điển đưa người chơi vào những màn rượt đuổi nghẹt thở giữa siêu xe và cảnh sát. Bản port homebrew lên Nintendo Switch mang lại trải nghiệm tốc độ hoài niệm với hệ thống điều khiển được tinh chỉnh mượt mà cho tay cầm. Người chơi sẽ được tham gia các giải đấu gay cấn, độ xe thỏa thích và trải nghiệm cảm giác trốn chạy truy nã đầy kịch tính mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa cổ điển: Tái hiện chân thực bầu không khí đua xe đường phố cuối thập niên 90.\r\n- Chế độ High Stakes: Thử thách đặt cược chiếc xe yêu quý của bạn vào mỗi cuộc đua sinh tử.\r\n- Cảnh sát truy đuổi: Hệ thống AI cảnh sát thông minh mang lại những màn vây bắt đầy căng thẳng.\r\n- Tối ưu hóa Switch: Hoạt động ổn định trên hệ máy Nintendo Switch với cơ chế điều khiển tiện lợi.",
+      "icon_sha256": "5e7231b29026d268e50fea2a283ea740428f0e312528a4a2790d701995535de6"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "16c61f1e1545b354965bbccbbe0c2f0cff248793b9979dc13388a693c63446b0",
-    "size": 7026184,
-    "updated_at": "2026-12-31T18:17:19Z",
-    "cdn_path": "icons/icons_16c61f1e.zip"
+    "sha256": "10345fe592786de9c961a88850c5e9bea41c0565cbc90140cca9a2516ed3fe18",
+    "size": 7063306,
+    "updated_at": "2026-12-31T18:34:15Z",
+    "cdn_path": "icons/icons_10345fe5.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
