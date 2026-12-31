@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T15:48:15Z",
+  "updated_at": "2026-12-31T15:50:35Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4524,21 +4524,6 @@
       "launch_nro": "switch/starroll2/starroll2.nro",
       "description": "===========================================================\r\nTÊN GAME: Mario Party 2\r\nNĂM PHÁT HÀNH: 1999\r\nTHỂ LOẠI: Tiệc tùng, Cạnh tranh, Gia đình\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMario Party 2 là tựa game tiệc tùng kinh điển đưa các nhân vật nấm quen thuộc vào cuộc đua giành siêu sao trên các bàn cờ độc đáo với trang phục theo chủ đề. Người chơi sẽ lần lượt tung xúc xắc, di chuyển và tham gia vào hàng loạt mini-game vui nhộn để kiếm xu mua vật phẩm và sao. Phiên bản port lên Nintendo Switch mang đến trải nghiệm giải trí hoàn hảo cho các buổi họp mặt bạn bè nhờ khả năng chơi nhiều người linh hoạt. Trò chơi kết hợp giữa chiến thuật may rủi và kỹ năng phản xạ nhanh, tạo ra những tiếng cười sảng khoái và màn lật kèo đầy kịch tính.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Bàn cờ theo chủ đề: Khám phá các thế giới độc đáo như miền Tây, không gian và cướp biển với cơ chế riêng biệt.\r\n- Mini-game phong phú: Hàng chục trò chơi nhỏ đa dạng đòi hỏi sự khéo léo, tốc độ và phán đoán chính xác.\r\n- Chế độ Multiplayer: Hỗ trợ nhiều người chơi cùng lúc, mang lại những phút giây tranh tài sôi động bên gia đình.\r\n- Tối ưu trên Switch: Chạy mượt mà trên hệ thống Nintendo Switch với hệ thống điều khiển được chuyển đổi hoàn hảo.",
       "icon_sha256": "851b06607917b87a410fd5ecabc1f5706372d25879b8e08d107e227508e14dab"
-    },
-    {
-      "game_id": "dbi-english-nx",
-      "name": "DBI-English (Homebrew)",
-      "version": "912-en-v8",
-      "updated_at": "2026-12-31T15:48:15Z",
-      "zip_size": 7639842,
-      "uncompressed_size": 17487998,
-      "chunk_count": 1,
-      "manifest_file_id": "119qYJIpCQXB-TYOEf7uwwlSZco_ofmc6",
-      "manifest_sha256": "51eb4d9f3cf15e9fdb637b14a273a9ceef2e7ece6203a19ba85e37207ecbfbcd",
-      "folder_id": "1lkaQ_cm4qeSksTsulVZcfTRsaJMfQqpN",
-      "no_forwarder": true,
-      "description": "===========================================================\r\nTÊN GAME: DBI-English (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Homebrew, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDBI-English (Homebrew) là công cụ homebrew cho Nintendo Switch (English translation of DBI for Nintendo Switch, with optimized smooth scrolling. Translated by Big Cat. Based on DBIPatcher by rashevskyv. DBI by duckbill.). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản DBI 912 English v8.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
-      "icon_sha256": "4e8f16271086a256bf718b863fcae4b86d571f2d97b3f84d01d0a09850b565d9"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
