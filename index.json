@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T04:52:51Z",
+  "updated_at": "2026-12-31T04:54:10Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4494,15 +4494,30 @@
       "launch_nro": "switch/fifa16-nx/fifa16-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: FIFA 16\r\nNĂM PHÁT HÀNH: 2015\r\nTHỂ LOẠI: Thể thao, Bóng đá\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFIFA 16 là tựa game bóng đá kinh điển mang lại những trận cầu đỉnh cao với hệ thống mô phỏng chân thực và nhịp độ trận đấu hấp dẫn. Phiên bản homebrew port lên Nintendo Switch mang đến cơ hội trải nghiệm lại bầu không khí cuồng nhiệt của bộ môn túc cầu ngay trên thiết bị cầm tay. Người chơi có thể điều khiển các đội bóng yêu thích, thực hiện những chiến thuật tinh tế và tranh tài trong các giải đấu lớn mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi chân thực: Cải tiến hệ thống rê bóng, tắc bóng và AI thông minh mang lại trải nghiệm thi đấu sống động.\r\n- Đội hình phong phú: Cập nhật đầy đủ các câu lạc bộ, đội tuyển quốc gia và cầu thủ nổi tiếng ở mùa giải tương ứng.\r\n- Tối ưu hóa điều khiển: Tương thích tốt với các nút bấm của Nintendo Switch cho thao tác mượt mà.\r\n- Tính di động cao: Thỏaρ đam mê bóng đá mọi lúc mọi nơi ngay trên chiếc máy Switch của bạn.",
       "icon_sha256": "3093fe5989d9c387da61e6b516b2e9d2c206c7d15c7e3d06b6d5018fe9074867"
+    },
+    {
+      "game_id": "mario-party-3-nx",
+      "name": "Mario Party 3",
+      "version": "0.1.0",
+      "updated_at": "2026-12-31T04:53:59Z",
+      "zip_size": 47491069,
+      "uncompressed_size": 90866721,
+      "chunk_count": 1,
+      "manifest_file_id": "1D7WZyMCfNPMfuZjrLb_TlaIwjXoD2yeA",
+      "manifest_sha256": "91a031b348e5332f2e0b724d14b3c5627243b5cb1f3059471e8230d84f7b381e",
+      "folder_id": "1PU1TBH_n6Rb0brJm6cm2p9CehDC7FLWi",
+      "launch_nro": "switch/starroll3/starroll3.nro",
+      "description": "===========================================================\r\nTÊN GAME: Mario Party 3\r\nNĂM PHÁT HÀNH: 2001\r\nTHỂ LOẠI: Tiệc tùng, Cờ bàn, Gia đình\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMario Party 3 là tựa game tiệc tùng kinh điển xoay quanh các bàn cờ đầy màu sắc và hàng loạt trò chơi nhỏ vui nhộn. Người chơi sẽ tung xúc sắc, thu thập xu và giành lấy những ngôi sao quý giá để chiến thắng đối thủ. Phiên bản port lên Nintendo Switch mang lại những phút giây giải trí tuyệt vời bên gia đình và bạn bè mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi cổ điển: Trải nghiệm nguyên bản phong cách chơi cờ bàn kết hợp minigame hấp dẫn từ hệ máy Nintendo 64.\r\n- Đa dạng minigame: Hơn 70 trò chơi nhỏ độc đáo kiểm tra tốc độ, phản xạ và sự khéo léo của người chơi.\r\n- Nhân vật quen thuộc: Gặp lại các gương mặt biểu tượng của nấm mương như Mario, Luigi, Peach, Yoshi và sự xuất hiện lần đầu của Waluigi và Daisy.\r\n- Chế độ đối kháng: Tham gia vào chế độ đấu tay đôi căng thẳng với các vật phẩm và đối tác hỗ trợ chiến đấu độc quyền.",
+      "icon_sha256": "ee8724b48358c7965b86cdd3367b893c973ca03f74fa696a506f8edd1a955edd"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "d014b5297508e736aba8c4d0eaa9c4fb0154fbf480c41eba7fb440b5bcacc5b6",
-    "size": 6938665,
-    "updated_at": "2026-12-31T04:52:44Z",
-    "cdn_path": "icons/icons_d014b529.zip"
+    "sha256": "356b0730ed63ab8c0c91ec930fac26608bf8e7041b0a3e013700c7168212954d",
+    "size": 6958317,
+    "updated_at": "2026-12-31T04:54:04Z",
+    "cdn_path": "icons/icons_356b0730.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
