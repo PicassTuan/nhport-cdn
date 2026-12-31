@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T00:00:00Z",
+  "updated_at": "2026-12-31T00:19:13Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4454,7 +4454,7 @@
       "game_id": "yu-gi-oh-the-falsebound-kingdom-nx",
       "name": "Yu-Gi-Oh! The Falsebound Kingdom",
       "version": "0.21.0",
-      "updated_at": "2026-12-30T23:59:49Z",
+      "updated_at": "2026-12-31T00:19:13Z",
       "zip_size": 469841561,
       "uncompressed_size": 506669309,
       "chunk_count": 1,
@@ -4463,16 +4463,16 @@
       "folder_id": "1UV0SLfugVgfBKdw0pOOdEHq2WfKY-hSk",
       "launch_nro": "switch/falsebound/falsebound-switch.nro",
       "description": "===========================================================\r\nTÊN GAME: Yu-Gi-Oh! The Falsebound Kingdom\r\nNĂM PHÁT HÀNH: 2002\r\nTHỂ LOẠI: Chiến thuật thời gian thực, Nhập vai\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nYu-Gi-Oh! The Falsebound Kingdom là tựa game chiến thuật thời gian thực kết hợp nhập vai đưa người chơi vào thế giới ảo đầy thử thách. Bạn sẽ đồng hành cùng Yugi hoặc Kaiba để xây dựng đội hình quái vật, tham gia các trận chiến chiến lược theo thời gian thực và giải cứu vương quốc. Bản port lên Nintendo Switch mang đến trải nghiệm hoài niệm mượt mà, cho phép người chơi tận hưởng những màn giao tranh đỉnh cao ngay trên hệ máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi chiến thuật: Điều khiển các nhóm quái vật di chuyển và giao tranh trực tiếp trên bản đồ thời gian thực.\r\n- Hai chiến dịch riêng biệt: Lựa chọn cốt truyện theo góc nhìn của Yugi hoặc Seto Kaiba với những diễn biến khác nhau.\r\n- Hệ thống nhân vật quen thuộc: Gặp gỡ lại các nhân vật kinh điển và bộ bài quái vật mang tính biểu tượng từ series gốc.\r\n- Tối ưu hóa trên Switch: Trải nghiệm ổn định, điều khiển tiện lợi nhờ tay cầm linh hoạt của hệ máy Nintendo Switch.",
-      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+      "icon_sha256": "4462493f490fad2cb40ae110dd1edaf9e3d5c6fba8c94666a91768a53b8e8f68"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "0584a0d892d0c830027ee8408c96adbe966037ae323e72a63fc616c6cae68d8b",
-    "size": 6805221,
-    "updated_at": "2026-12-30T23:59:54Z",
-    "cdn_path": "icons/icons_0584a0d8.zip"
+    "sha256": "4441aacf813a2c6cda14a1b7c1ddb5c4e638a0da0a00805dc976e778c2d83e83",
+    "size": 6849357,
+    "updated_at": "2026-12-31T00:19:02Z",
+    "cdn_path": "icons/icons_4441aacf.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
