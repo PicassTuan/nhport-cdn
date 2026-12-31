@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T16:08:26Z",
+  "updated_at": "2026-12-31T18:08:49Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3549,22 +3549,6 @@
       "icon_sha256": "b75c005425594741c616cfe6e29a1eded055d91c9570435f512124b9077eda4f"
     },
     {
-      "game_id": "pes18-nx",
-      "name": "PES 2018 (Xbox 360) [VH]",
-      "version": "0.98.1",
-      "updated_at": "2026-12-30T04:32:50Z",
-      "zip_size": 8439693713,
-      "uncompressed_size": 8439682681,
-      "chunk_count": 3,
-      "manifest_file_id": "1Tfuv22jGB-dVIqN9BhMoqZ9zg6XdLKMP",
-      "manifest_sha256": "505bb020f06baa9e6f07710858523dced2ef04f5d01e90a5e3f1aa2a1045a96e",
-      "folder_id": "12gLFg6FuWaWbgKNtustkNiPivtNTrk-k",
-      "launch_nro": "switch/pes18-nx/pes18.nro",
-      "description": "===========================================================\r\nTÊN GAME: PES 2018 (Xbox 360)\r\nNĂM PHÁT HÀNH: 2017\r\nTHỂ LOẠI: Thể thao, Bóng đá, Mô phỏng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nPro Evolution Soccer 2018 (PES 2018) được đông đảo game thủ đánh giá là một trong những phiên bản bóng đá có cảm giác chuyền bóng, rê dắt và dứt điểm mượt mà nhất lịch sử dòng PES. Phiên bản port Xbox 360 mang trải nghiệm túc cầu đỉnh cao này lên Nintendo Switch.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi Real Touch+ tinh tế: Khống chế bóng tự nhiên bằng nhiều bộ phận cơ thể kết hợp nhịp độ trận đấu mượt mà, giàu tính chiến thuật.\r\n- Đồ họa & chuyển động chân thực: Tái hiện sắc nét khuôn mặt cầu thủ, sân vận động và các pha xử lý kỹ thuật đặc trưng.\r\n- Đầy đủ chế độ chơi kinh điển: Trải nghiệm Master League, Become a Legend, UEFA Champions League và các giải đấu cúp hấp dẫn.\r\n- Hỗ trợ chơi nhiều người hấp dẫn: Dễ dàng thi đấu giao hữu đối kháng trực tiếp cùng bạn bè với cảm giác điều khiển cực nhạy.",
-      "icon_sha256": "220b90c978d841954a2e9a9e286de1d400d5d20a4a67cd27ea211fc36f46b16a",
-      "credit": "by Hoang Nguyen"
-    },
-    {
       "game_id": "p3r-nx",
       "name": "Persona 3 Reload (Switch 2) [VH]",
       "version": "3.1.1",
@@ -4538,6 +4522,24 @@
       "launch_nro": "Donkey Kong Bananza [01001CD475D56000][v0][LZ4].nsp",
       "prev_base_folders": [
         "16VvErD627TXqjxGSWR1olq-LJZtEO2BO"
+      ]
+    },
+    {
+      "game_id": "pes18-nx",
+      "name": "PES 2018 (Xbox 360) [VH]",
+      "version": "1.0.0",
+      "updated_at": "2026-12-31T18:08:49Z",
+      "zip_size": 21035095546,
+      "uncompressed_size": 23175087281,
+      "chunk_count": 6,
+      "manifest_file_id": "1HBWQ2uN5JFsHdAz4sneS_aNubilze9CT",
+      "manifest_sha256": "8fe22371847675b7581db108334dd8ec5aeba3672fd1b826ef95dde92c639a4a",
+      "folder_id": "1ZSJHbRV7oBXaMh9oFNEo_IaUQ8c9Ndgd",
+      "description": "===========================================================\r\r\nTÊN GAME: PES 2018 (Xbox 360)\r\r\nNĂM PHÁT HÀNH: 2017\r\r\nTHỂ LOẠI: Thể thao, Bóng đá, Mô phỏng\r\r\n===========================================================\r\r\n\r\r\n[GIỚI THIỆU]\r\r\nPro Evolution Soccer 2018 (PES 2018) được đông đảo game thủ đánh giá là một trong những phiên bản bóng đá có cảm giác chuyền bóng, rê dắt và dứt điểm mượt mà nhất lịch sử dòng PES. Phiên bản port Xbox 360 mang trải nghiệm túc cầu đỉnh cao này lên Nintendo Switch.\r\r\n\r\r\n[ĐIỂM NỔI BẬT]\r\r\n- Lối chơi Real Touch+ tinh tế: Khống chế bóng tự nhiên bằng nhiều bộ phận cơ thể kết hợp nhịp độ trận đấu mượt mà, giàu tính chiến thuật.\r\r\n- Đồ họa & chuyển động chân thực: Tái hiện sắc nét khuôn mặt cầu thủ, sân vận động và các pha xử lý kỹ thuật đặc trưng.\r\r\n- Đầy đủ chế độ chơi kinh điển: Trải nghiệm Master League, Become a Legend, UEFA Champions League và các giải đấu cúp hấp dẫn.\r\r\n- Hỗ trợ chơi nhiều người hấp dẫn: Dễ dàng thi đấu giao hữu đối kháng trực tiếp cùng bạn bè với cảm giác điều khiển cực nhạy.",
+      "icon_sha256": "220b90c978d841954a2e9a9e286de1d400d5d20a4a67cd27ea211fc36f46b16a",
+      "launch_nro": "switch/pes18-nx/pes18.nro",
+      "prev_base_folders": [
+        "12gLFg6FuWaWbgKNtustkNiPivtNTrk-k"
       ]
     }
   ],
