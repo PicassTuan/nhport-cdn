@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T03:46:25Z",
+  "updated_at": "2026-12-31T04:07:07Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3247,44 +3247,6 @@
       "icon_sha256": "0d7430caf0eef97d1bc1cd90c2f90ce15fe86ef6f8bd6f0494113f26aa1b1cf3"
     },
     {
-      "game_id": "nfsmw2005-nx",
-      "name": "Need For Speed Most Wanted 2005 (Xbox 360)",
-      "version": "1.0.1",
-      "updated_at": "2026-12-28T03:58:02Z",
-      "zip_size": 7150162059,
-      "uncompressed_size": 7189682811,
-      "chunk_count": 2,
-      "manifest_file_id": "1H3aUf-1u5O9Ja4YRFhRZ46hUof8pAdru",
-      "manifest_sha256": "da628d86afdccee23bd0153413d7e4a169dde4518504423a352c78abb7e8725c",
-      "folder_id": "1IqUBpWLYUv_PtN78MDuHr9Pff6oRb7v4",
-      "description": "===========================================================\nTÊN GAME: Need For Speed Most Wanted 2005 (Xbox 360)\nNĂM PHÁT HÀNH: 2005\nTHỂ LOẠI: Đua xe, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nNeed For Speed Most Wanted 2005 là tượng đài đua xe đường phố đưa người chơi vào cuộc đua lật đổ danh sách Blacklist 15 tay đua khét tiếng nhất thành phố Rockport. Kết hợp giữa những màn rượt đuổi nghẹt thở với cảnh sát và độ xe tự do, đây là một trong những phần hay nhất lịch sử dòng game.\n\n[ĐIỂM NỔI BẬT]\n- Danh sách Blacklist 15: Đánh bại từng đối thủ trùm để leo hạng và giành lại chiếc BMW M3 GTR.\n- Rượt đuổi cảnh sát kịch tính: Hệ thống truy nã nhiều cấp độ với hàng rào gai, xe bọc thép và trực thăng.\n- Thành phố thế giới mở: Tự do khám phá Rockport, tìm điểm phá hủy để cắt đuôi cảnh sát.\n- Độ xe chuyên sâu: Tùy chỉnh động cơ, ngoại hình và hiệu năng cho hàng loạt siêu xe danh tiếng.",
-      "icon_sha256": "dcbb182e223b39a33445417df1c8f0e8f2e5e9ab9ca0d10b258f394e594c35d9",
-      "screenshots": [
-        {
-          "file_id": "1PrAEsqfDb0jNVjn0w4lqie04oCPuk9qc",
-          "sha256": "5b517bea08252702437d28110a27097fe6e33fbecddee927100e7a6d3ce47f9b",
-          "size": 324077,
-          "cdn_path": "media/nfsmw2005-nx/shot_1_5b517bea.jpg"
-        },
-        {
-          "file_id": "1DC3JTQkoCVUJpoSeymFIS7oxI4o4ytGv",
-          "sha256": "b43beb32215c229a7f45d0f5ade699b61cfbe28363c2230a2f8dec53b6cd9b73",
-          "size": 204155,
-          "cdn_path": "media/nfsmw2005-nx/shot_2_b43beb32.jpg"
-        },
-        {
-          "file_id": "1UkpVBk2LwXLOkZWvefYRwxffW8IlnyOp",
-          "sha256": "4e61533cbfc679d5cfc34ed9545681831ba56ebb39638a1c0e28a32e6da4c738",
-          "size": 208201,
-          "cdn_path": "media/nfsmw2005-nx/shot_3_4e61533c.jpg"
-        }
-      ],
-      "launch_nro": "switch/nfsmw-nx/nfsmw-nx.nro",
-      "prev_base_folders": [
-        "1wJuj_2rMwAqaxfYpI5ZdHC3tnnEXe9Ri"
-      ]
-    },
-    {
       "game_id": "thelaunchernx-nx",
       "name": "TheLauncherNX (Homebrew)",
       "version": "1.0.11",
@@ -4479,6 +4441,44 @@
       "launch_nro": "switch/Funkin.nro",
       "description": "===========================================================\r\nTÊN GAME: Friday Night Funkin'\r\nNĂM PHÁT HÀNH: 2020\r\nTHỂ LOẠI: Âm nhạc, Nhịp điệu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFriday Night Funkin' là tựa game âm nhạc nhịp điệu nổi tiếng nơi người chơi hóa thân thành chàng trai tóc xanh tham gia vào các trận đấu rap đầy cam go để chinh phục bạn gái. Bạn sẽ phải bấm chính xác các mũi tên theo giai điệu để vượt qua các đối thủ kỳ dị trong từng tuần đấu. Bản port trên Nintendo Switch mang đến trải nghiệm điều khiển mượt bằng tay cầm, giúp những màn đấu nhạc trở nên thú vị và bùng nổ hơn bao giờ hết.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi nhịp điệu: Thử thách phản xạ qua các mũi tên bay với tốc độ và độ khó tăng dần.\r\n- Nhân vật độc đáo: Chạm trán nhiều đối thủ thú vị với phong cách âm nhạc và tạo hình riêng biệt.\r\n- Âm nhạc cực chất: Thưởng thức những bản nhạc nền bắt tai, pha trộn giữa hip-hop và chiptune.\r\n- Tối ưu cho Switch: Điều khiển hoàn hảo bằng các nút bấm trênJoy-Con hoặc Pro Controller.",
       "icon_sha256": "103d976626f34cef4e40b2eefd5f92bd8edaba0f66de4f67c9f4a54a6040e1d4"
+    },
+    {
+      "game_id": "nfsmw2005-nx",
+      "name": "Need For Speed Most Wanted 2005 (Xbox 360)",
+      "version": "1.0.2",
+      "updated_at": "2026-12-31T04:07:07Z",
+      "zip_size": 2202925051,
+      "uncompressed_size": 3109891701,
+      "chunk_count": 1,
+      "manifest_file_id": "1TTv_agLdAlLEnn373-txLn0nkWwmsYGK",
+      "manifest_sha256": "a59629d7b2fcddfaa075c6915fd8d14200323ad311a18b0e1bd76c2ce82cc6d0",
+      "folder_id": "1X_89hWm2_gkmDtJ-6vjMxdj4VZqy8RXF",
+      "description": "===========================================================\r\nTÊN GAME: Need For Speed Most Wanted\r\nNĂM PHÁT HÀNH: 2005\r\nTHỂ LOẠI: Đua xe, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTrải nghiệm tựa game đua xe đường phố huyền thoại từ phiên bản Xbox 360 nay đã có mặt trên Nintendo Switch nhờ cộng đồng homebrew. Người chơi sẽ tham gia vào những màn rượt đuổi nghẹt thở với cảnh sát, độ xe tùy thích và leo lên vị trí số một trong danh sách truy nã Blacklist. Bản port mang đến những phút giây hoài niệm đỉnh cao với hiệu ứng hình ảnh đặc trưng và tốc độ khung hình ổn định ngay trên thiết bị cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa nâng cấp: Tái hiện chân thực phiên bản Xbox 360 với hiệu ứng ánh sáng và môi trường ấn tượng.\r\n- Đua xe thế giới mở: Tự do khám phá thành phố Rockport đầy rẫy các thử thách và đường tắt.\r\n- Hệ thống truy nã: Đối mặt với những màn vây bắt căng thẳng và kịch tính từ lực lượng cảnh sát.\r\n- Tùy biến xe phong phú: Nâng cấp và cá nhân hóa hàng loạt siêu xe từ ngoại hình đến động cơ.",
+      "icon_sha256": "dcbb182e223b39a33445417df1c8f0e8f2e5e9ab9ca0d10b258f394e594c35d9",
+      "screenshots": [
+        {
+          "file_id": "1PrAEsqfDb0jNVjn0w4lqie04oCPuk9qc",
+          "sha256": "5b517bea08252702437d28110a27097fe6e33fbecddee927100e7a6d3ce47f9b",
+          "size": 324077,
+          "cdn_path": "media/nfsmw2005-nx/shot_1_5b517bea.jpg"
+        },
+        {
+          "file_id": "1DC3JTQkoCVUJpoSeymFIS7oxI4o4ytGv",
+          "sha256": "b43beb32215c229a7f45d0f5ade699b61cfbe28363c2230a2f8dec53b6cd9b73",
+          "size": 204155,
+          "cdn_path": "media/nfsmw2005-nx/shot_2_b43beb32.jpg"
+        },
+        {
+          "file_id": "1UkpVBk2LwXLOkZWvefYRwxffW8IlnyOp",
+          "sha256": "4e61533cbfc679d5cfc34ed9545681831ba56ebb39638a1c0e28a32e6da4c738",
+          "size": 208201,
+          "cdn_path": "media/nfsmw2005-nx/shot_3_4e61533c.jpg"
+        }
+      ],
+      "launch_nro": "switch/razor/razor.nro",
+      "prev_base_folders": [
+        "1IqUBpWLYUv_PtN78MDuHr9Pff6oRb7v4"
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
