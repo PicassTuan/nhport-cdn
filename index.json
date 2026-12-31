@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T15:50:35Z",
+  "updated_at": "2026-12-31T15:53:40Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4524,15 +4524,30 @@
       "launch_nro": "switch/starroll2/starroll2.nro",
       "description": "===========================================================\r\nTÊN GAME: Mario Party 2\r\nNĂM PHÁT HÀNH: 1999\r\nTHỂ LOẠI: Tiệc tùng, Cạnh tranh, Gia đình\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMario Party 2 là tựa game tiệc tùng kinh điển đưa các nhân vật nấm quen thuộc vào cuộc đua giành siêu sao trên các bàn cờ độc đáo với trang phục theo chủ đề. Người chơi sẽ lần lượt tung xúc xắc, di chuyển và tham gia vào hàng loạt mini-game vui nhộn để kiếm xu mua vật phẩm và sao. Phiên bản port lên Nintendo Switch mang đến trải nghiệm giải trí hoàn hảo cho các buổi họp mặt bạn bè nhờ khả năng chơi nhiều người linh hoạt. Trò chơi kết hợp giữa chiến thuật may rủi và kỹ năng phản xạ nhanh, tạo ra những tiếng cười sảng khoái và màn lật kèo đầy kịch tính.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Bàn cờ theo chủ đề: Khám phá các thế giới độc đáo như miền Tây, không gian và cướp biển với cơ chế riêng biệt.\r\n- Mini-game phong phú: Hàng chục trò chơi nhỏ đa dạng đòi hỏi sự khéo léo, tốc độ và phán đoán chính xác.\r\n- Chế độ Multiplayer: Hỗ trợ nhiều người chơi cùng lúc, mang lại những phút giây tranh tài sôi động bên gia đình.\r\n- Tối ưu trên Switch: Chạy mượt mà trên hệ thống Nintendo Switch với hệ thống điều khiển được chuyển đổi hoàn hảo.",
       "icon_sha256": "851b06607917b87a410fd5ecabc1f5706372d25879b8e08d107e227508e14dab"
+    },
+    {
+      "game_id": "DBI",
+      "name": "BDI English (Homebrew)",
+      "version": "8.0.0",
+      "updated_at": "2026-12-31T15:53:29Z",
+      "zip_size": 7637929,
+      "uncompressed_size": 17484390,
+      "chunk_count": 1,
+      "manifest_file_id": "1JvmkfVkV3sbm2RIsFTlnOIR06keRdhjd",
+      "manifest_sha256": "272ec5485ab24525bf0bad484cf4bfb72b24443bfc23aab1aad34a55625a2356",
+      "folder_id": "1O-xwpjLDp8O4xjGMnhBYewwjDGkMtAqY",
+      "launch_nro": "switch/DBI/DBI.nro",
+      "description": "===========================================================\r\nTÊN GAME: DBI English\r\nNĂM PHÁT HÀNH: 2023\r\nTHỂ LOẠI: Tiện ích hệ thống, Quản lý tập tin\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDBI English là một trong những ứng dụng quản lý tập tin và cài đặt game homebrew mạnh mẽ, phổ biến nhất trên Nintendo Switch. Công cụ này cung cấp giao diện trực quan giúp người dùng dễ dàng cài đặt các tệp NSP, XCI, NSZ từ thẻ nhớ hoặc qua kết nối USB với máy tính. Trải nghiệm trên Switch vô cùng mượt mà, hỗ trợ thao tác nhanh chóng và là trợ thủ không thể thiếu cho mọi máy đã hack.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Quản lý tập tin tối ưu: Cho phép duyệt, sao chép và xóa dữ liệu trên thẻ nhớ hoặc ổ cứng ngoài dễ dàng.\r\n- Cài đặt linh hoạt: Hỗ trợ cài đặt trực tiếp game và bản cập nhật từ nhiều nguồn lưu trữ khác nhau.\r\n- Kết nối MTP tiện lợi: Truy cập trực tiếp bộ nhớ Nintendo Switch từ máy tính cá nhân qua cáp USB mà không cần tháo thẻ.\r\n- Giao diện thân thiện: Thiết kế tối giản, hiển thị đầy đủ thông tin dung lượng và trạng thái hệ thống rõ ràng.",
+      "icon_sha256": "0207855716330ec47cccfc57db076185b9273a5c900f175f70008477b3f31a70"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "6d28c625161702fab7017bb0049d5b8a068a509951cf0c4fb1552b054ba10430",
-    "size": 7003635,
-    "updated_at": "2026-12-31T15:48:09Z",
-    "cdn_path": "icons/icons_6d28c625.zip"
+    "sha256": "1417f0a1fd87539bad6392db08c35c340652665cccaa199110ea1584486cfb95",
+    "size": 6986174,
+    "updated_at": "2026-12-31T15:53:34Z",
+    "cdn_path": "icons/icons_1417f0a1.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
