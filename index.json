@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T03:43:21Z",
+  "updated_at": "2026-12-31T03:46:25Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4469,7 +4469,7 @@
       "game_id": "friday-night-funkin-nx",
       "name": "Friday Night Funkin' (Web)",
       "version": "0.8.7",
-      "updated_at": "2026-12-31T03:43:21Z",
+      "updated_at": "2026-12-31T03:46:25Z",
       "zip_size": 736507893,
       "uncompressed_size": 1007345009,
       "chunk_count": 1,
@@ -4477,16 +4477,17 @@
       "manifest_sha256": "b11f24f4a86c778a854974371ee463dbced4442646fbc4fdbde48f730afb5c1f",
       "folder_id": "1t4a6URXiAjS9YBLBSlb-ahVwvMdrVBot",
       "launch_nro": "switch/Funkin.nro",
-      "description": "===========================================================\r\nTÊN GAME: Friday Night Funkin'\r\nNĂM PHÁT HÀNH: 2020\r\nTHỂ LOẠI: Âm nhạc, Nhịp điệu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFriday Night Funkin' là tựa game âm nhạc nhịp điệu nổi tiếng nơi người chơi hóa thân thành chàng trai tóc xanh tham gia vào các trận đấu rap đầy cam go để chinh phục bạn gái. Bạn sẽ phải bấm chính xác các mũi tên theo giai điệu để vượt qua các đối thủ kỳ dị trong từng tuần đấu. Bản port trên Nintendo Switch mang đến trải nghiệm điều khiển mượt bằng tay cầm, giúp những màn đấu nhạc trở nên thú vị và bùng nổ hơn bao giờ hết.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi nhịp điệu: Thử thách phản xạ qua các mũi tên bay với tốc độ và độ khó tăng dần.\r\n- Nhân vật độc đáo: Chạm trán nhiều đối thủ thú vị với phong cách âm nhạc và tạo hình riêng biệt.\r\n- Âm nhạc cực chất: Thưởng thức những bản nhạc nền bắt tai, pha trộn giữa hip-hop và chiptune.\r\n- Tối ưu cho Switch: Điều khiển hoàn hảo bằng các nút bấm trênJoy-Con hoặc Pro Controller."
+      "description": "===========================================================\r\nTÊN GAME: Friday Night Funkin'\r\nNĂM PHÁT HÀNH: 2020\r\nTHỂ LOẠI: Âm nhạc, Nhịp điệu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFriday Night Funkin' là tựa game âm nhạc nhịp điệu nổi tiếng nơi người chơi hóa thân thành chàng trai tóc xanh tham gia vào các trận đấu rap đầy cam go để chinh phục bạn gái. Bạn sẽ phải bấm chính xác các mũi tên theo giai điệu để vượt qua các đối thủ kỳ dị trong từng tuần đấu. Bản port trên Nintendo Switch mang đến trải nghiệm điều khiển mượt bằng tay cầm, giúp những màn đấu nhạc trở nên thú vị và bùng nổ hơn bao giờ hết.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi nhịp điệu: Thử thách phản xạ qua các mũi tên bay với tốc độ và độ khó tăng dần.\r\n- Nhân vật độc đáo: Chạm trán nhiều đối thủ thú vị với phong cách âm nhạc và tạo hình riêng biệt.\r\n- Âm nhạc cực chất: Thưởng thức những bản nhạc nền bắt tai, pha trộn giữa hip-hop và chiptune.\r\n- Tối ưu cho Switch: Điều khiển hoàn hảo bằng các nút bấm trênJoy-Con hoặc Pro Controller.",
+      "icon_sha256": "103d976626f34cef4e40b2eefd5f92bd8edaba0f66de4f67c9f4a54a6040e1d4"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "c351888a392248921906f543235cfd6c5ab133a0249fab3620112dd81e27de9d",
-    "size": 6880770,
-    "updated_at": "2026-12-31T00:20:14Z",
-    "cdn_path": "icons/icons_c351888a.zip"
+    "sha256": "902d5a6631f474908ef0747b41a47cb632346b36406914255bbe8c29e2634617",
+    "size": 6917047,
+    "updated_at": "2026-12-31T03:46:20Z",
+    "cdn_path": "icons/icons_902d5a66.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
