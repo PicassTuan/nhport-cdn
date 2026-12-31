@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T03:26:02Z",
+  "updated_at": "2026-12-31T03:43:21Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4464,6 +4464,20 @@
       "launch_nro": "switch/falsebound/falsebound-switch.nro",
       "description": "===========================================================\r\nTÊN GAME: Yu-Gi-Oh! The Falsebound Kingdom\r\nNĂM PHÁT HÀNH: 2002\r\nTHỂ LOẠI: Chiến thuật thời gian thực, Nhập vai\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nYu-Gi-Oh! The Falsebound Kingdom là tựa game chiến thuật thời gian thực kết hợp nhập vai đưa người chơi vào thế giới ảo đầy thử thách. Bạn sẽ đồng hành cùng Yugi hoặc Kaiba để xây dựng đội hình quái vật, tham gia các trận chiến chiến lược theo thời gian thực và giải cứu vương quốc. Bản port lên Nintendo Switch mang đến trải nghiệm hoài niệm mượt mà, cho phép người chơi tận hưởng những màn giao tranh đỉnh cao ngay trên hệ máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi chiến thuật: Điều khiển các nhóm quái vật di chuyển và giao tranh trực tiếp trên bản đồ thời gian thực.\r\n- Hai chiến dịch riêng biệt: Lựa chọn cốt truyện theo góc nhìn của Yugi hoặc Seto Kaiba với những diễn biến khác nhau.\r\n- Hệ thống nhân vật quen thuộc: Gặp gỡ lại các nhân vật kinh điển và bộ bài quái vật mang tính biểu tượng từ series gốc.\r\n- Tối ưu hóa trên Switch: Trải nghiệm ổn định, điều khiển tiện lợi nhờ tay cầm linh hoạt của hệ máy Nintendo Switch.",
       "icon_sha256": "4462493f490fad2cb40ae110dd1edaf9e3d5c6fba8c94666a91768a53b8e8f68"
+    },
+    {
+      "game_id": "friday-night-funkin-nx",
+      "name": "Friday Night Funkin' (Web)",
+      "version": "0.8.7",
+      "updated_at": "2026-12-31T03:43:21Z",
+      "zip_size": 736507893,
+      "uncompressed_size": 1007345009,
+      "chunk_count": 1,
+      "manifest_file_id": "1wgnXbCjXiPn7OIay1-EGKpxF86s9C5dJ",
+      "manifest_sha256": "b11f24f4a86c778a854974371ee463dbced4442646fbc4fdbde48f730afb5c1f",
+      "folder_id": "1t4a6URXiAjS9YBLBSlb-ahVwvMdrVBot",
+      "launch_nro": "switch/Funkin.nro",
+      "description": "===========================================================\r\nTÊN GAME: Friday Night Funkin'\r\nNĂM PHÁT HÀNH: 2020\r\nTHỂ LOẠI: Âm nhạc, Nhịp điệu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFriday Night Funkin' là tựa game âm nhạc nhịp điệu nổi tiếng nơi người chơi hóa thân thành chàng trai tóc xanh tham gia vào các trận đấu rap đầy cam go để chinh phục bạn gái. Bạn sẽ phải bấm chính xác các mũi tên theo giai điệu để vượt qua các đối thủ kỳ dị trong từng tuần đấu. Bản port trên Nintendo Switch mang đến trải nghiệm điều khiển mượt bằng tay cầm, giúp những màn đấu nhạc trở nên thú vị và bùng nổ hơn bao giờ hết.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi nhịp điệu: Thử thách phản xạ qua các mũi tên bay với tốc độ và độ khó tăng dần.\r\n- Nhân vật độc đáo: Chạm trán nhiều đối thủ thú vị với phong cách âm nhạc và tạo hình riêng biệt.\r\n- Âm nhạc cực chất: Thưởng thức những bản nhạc nền bắt tai, pha trộn giữa hip-hop và chiptune.\r\n- Tối ưu cho Switch: Điều khiển hoàn hảo bằng các nút bấm trênJoy-Con hoặc Pro Controller."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
