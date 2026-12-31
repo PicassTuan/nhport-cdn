@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T03:18:50Z",
+  "updated_at": "2026-12-31T03:25:03Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4197,9 +4197,9 @@
     },
     {
       "game_id": "dungeons-of-infinity-and-beyond-nx",
-      "name": "Dungeons of Infinity and Beyond (PC)",
+      "name": "Ze;da: Dungeons of Infinity and Beyond (PC)",
       "version": "3.1.0",
-      "updated_at": "2026-12-30T20:28:25Z",
+      "updated_at": "2026-12-31T03:25:03Z",
       "zip_size": 23278041,
       "uncompressed_size": 41104007,
       "chunk_count": 1,
