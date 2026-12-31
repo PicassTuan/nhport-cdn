@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T15:54:03Z",
+  "updated_at": "2026-12-31T16:08:26Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -2115,44 +2115,6 @@
           "size": 240887,
           "cdn_path": "media/sonic-unleashed-nx/shot_3_2b5d70f1.jpg"
         }
-      ]
-    },
-    {
-      "game_id": "Ounce2NX_DKB",
-      "name": "Donkey Kong Bananza (Switch 2)",
-      "version": "3.0.0",
-      "updated_at": "2026-12-21T19:00:07Z",
-      "zip_size": 9868921194,
-      "uncompressed_size": 10584486239,
-      "chunk_count": 3,
-      "manifest_file_id": "17wzxqMFAsLp9DVvgsMrXYp2N6FdjNZZA",
-      "manifest_sha256": "f87ef288e3bb37404477f528e4bd752dcd4361e41e23b7263d46e9aadd1c7e15",
-      "folder_id": "16VvErD627TXqjxGSWR1olq-LJZtEO2BO",
-      "description": "===========================================================\nTÊN GAME: Donkey Kong Bananza\nNĂM PHÁT HÀNH: 2025\nTHỂ LOẠI: Đi cảnh 3D (3D Platformer), Hành động phiêu lưu\n===========================================================\n\n[GIỚI THIỆU]\nDonkey Kong Bananza đánh dấu sự trở lại ngoạn mục của chú khỉ đột huyền thoại trong một tựa game đi cảnh 3D thế giới mở hoàn toàn mới của Nintendo. Đồng hành cùng người bạn bí ẩn, Donkey Kong dấn thân vào cuộc hành trình khám phá những tầng địa chất ngầm rộng lớn để giành lại kho báu Chuối Vàng (Banandium Gems) từ tay băng nhóm VoidCo. Với sức mạnh cơ bắp phi thường, người chơi có thể đấm xuyên qua gần như mọi bề mặt địa hình, tự do tạo lối đi riêng và khám phá vô số bí mật ẩn giấu dưới lòng đất.\n\n[ĐIỂM NỔI BẬT]\n- Môi trường phá hủy toàn diện: Đấm vỡ tường đá, đào hầm xuyên lòng đất, xé mảng địa hình để ném vào kẻ địch hoặc trượt lướt tốc độ cao qua các chướng ngại vật.\n- Thế giới ngầm đa tầng sắc màu: Khám phá hàng loạt khu vực địa chất rộng lớn với thiết kế màn chơi mở sáng tạo, nhiều câu đố và thử thách ẩn.\n- Lối chơi hành động phóng khoáng: Kết hợp nhuần nhuyễn giữa leo trèo, đập phá, lăn nhào và các đòn đánh uy lực mang lại cảm giác điều khiển cực kỳ sảng khoái.\n- Trải nghiệm trên Switch: Bản port Ounce2NX mang tựa game thế hệ mới lên máy Nintendo Switch với quy trình cài đặt trực tiếp gọn nhẹ.",
-      "icon_sha256": "81d4f749f14875d4e28c71418a03991f32d7155a6a20779247ba94d0df1fd92e",
-      "screenshots": [
-        {
-          "file_id": "1KqjpUGSrkzfASKHmiOPVPor7HHwAqxuR",
-          "sha256": "5d6f0351ba70a91e5590cf3d2275ca0981c16feaf0ab9f0c4a87c039eecf0880",
-          "size": 264216,
-          "cdn_path": "media/Ounce2NX_DKB/shot_1_5d6f0351.jpg"
-        },
-        {
-          "file_id": "1Tarns6LegWitl5skhcBnUAhYsX06szfy",
-          "sha256": "7d0257b943847c28b47bbb063caac7bd75195eac539069dca55401a8fa52bf35",
-          "size": 155554,
-          "cdn_path": "media/Ounce2NX_DKB/shot_2_7d0257b9.jpg"
-        },
-        {
-          "file_id": "18PgbfCnexJZWNEWVHg0zlxVBN5QpqZNe",
-          "sha256": "999ba00aa36a88034be14fb5ef6ce523fb013d615755f58451aedb0da100506b",
-          "size": 185883,
-          "cdn_path": "media/Ounce2NX_DKB/shot_3_999ba00a.jpg"
-        }
-      ],
-      "launch_nro": "switch/ounce2nx/install/Donkey Kong Bananza.nsp",
-      "prev_base_folders": [
-        "1-jiHVfk8BAGzI584kSKFZt8tXoSVPNSJ"
       ]
     },
     {
@@ -4539,6 +4501,44 @@
       "launch_nro": "switch/DBI/DBI.nro",
       "description": "===========================================================\r\nTÊN GAME: DBI English\r\nNĂM PHÁT HÀNH: 2023\r\nTHỂ LOẠI: Tiện ích hệ thống, Quản lý tập tin\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDBI English là một trong những ứng dụng quản lý tập tin và cài đặt game homebrew mạnh mẽ, phổ biến nhất trên Nintendo Switch. Công cụ này cung cấp giao diện trực quan giúp người dùng dễ dàng cài đặt các tệp NSP, XCI, NSZ từ thẻ nhớ hoặc qua kết nối USB với máy tính. Trải nghiệm trên Switch vô cùng mượt mà, hỗ trợ thao tác nhanh chóng và là trợ thủ không thể thiếu cho mọi máy đã hack.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Quản lý tập tin tối ưu: Cho phép duyệt, sao chép và xóa dữ liệu trên thẻ nhớ hoặc ổ cứng ngoài dễ dàng.\r\n- Cài đặt linh hoạt: Hỗ trợ cài đặt trực tiếp game và bản cập nhật từ nhiều nguồn lưu trữ khác nhau.\r\n- Kết nối MTP tiện lợi: Truy cập trực tiếp bộ nhớ Nintendo Switch từ máy tính cá nhân qua cáp USB mà không cần tháo thẻ.\r\n- Giao diện thân thiện: Thiết kế tối giản, hiển thị đầy đủ thông tin dung lượng và trạng thái hệ thống rõ ràng.",
       "icon_sha256": "56811dec9eee67e95f3e8f6272c3ec19fb15467dc896181fd8880f64eef52479"
+    },
+    {
+      "game_id": "Ounce2NX_DKB",
+      "name": "Donkey Kong Bananza (Switch 2)",
+      "version": "3.1.8",
+      "updated_at": "2026-12-31T16:08:26Z",
+      "zip_size": 9013362443,
+      "uncompressed_size": 9016031236,
+      "chunk_count": 3,
+      "manifest_file_id": "1PMd25odO2g-uxbhGnrU6H_w2fYB8LTKd",
+      "manifest_sha256": "fd4f1c30c1cd83195c34297d374347a99b4a5b3b57106129783803fe9ed6772e",
+      "folder_id": "17ulm3dh9Mux6oF8J67wJ5xgXpmWG3is3",
+      "description": "===========================================================\r\nTÊN GAME: Donkey Kong Bananza\r\nNĂM PHÁT HÀNH: 2025\r\nTHỂ LOẠI: Đi cảnh 3D (3D Platformer), Hành động phiêu lưu\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDonkey Kong Bananza đánh dấu sự trở lại ngoạn mục của chú khỉ đột huyền thoại trong một tựa game đi cảnh 3D thế giới mở hoàn toàn mới của Nintendo. Đồng hành cùng người bạn bí ẩn, Donkey Kong dấn thân vào cuộc hành trình khám phá những tầng địa chất ngầm rộng lớn để giành lại kho báu Chuối Vàng (Banandium Gems) từ tay băng nhóm VoidCo. Với sức mạnh cơ bắp phi thường, người chơi có thể đấm xuyên qua gần như mọi bề mặt địa hình, tự do tạo lối đi riêng và khám phá vô số bí mật ẩn giấu dưới lòng đất.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Môi trường phá hủy toàn diện: Đấm vỡ tường đá, đào hầm xuyên lòng đất, xé mảng địa hình để ném vào kẻ địch hoặc trượt lướt tốc độ cao qua các chướng ngại vật.\r\n- Thế giới ngầm đa tầng sắc màu: Khám phá hàng loạt khu vực địa chất rộng lớn với thiết kế màn chơi mở sáng tạo, nhiều câu đố và thử thách ẩn.\r\n- Lối chơi hành động phóng khoáng: Kết hợp nhuần nhuyễn giữa leo trèo, đập phá, lăn nhào và các đòn đánh uy lực mang lại cảm giác điều khiển cực kỳ sảng khoái.\r\n- Trải nghiệm trên Switch: Bản port Ounce2NX mang tựa game thế hệ mới lên máy Nintendo Switch với quy trình cài đặt trực tiếp gọn nhẹ.",
+      "icon_sha256": "81d4f749f14875d4e28c71418a03991f32d7155a6a20779247ba94d0df1fd92e",
+      "screenshots": [
+        {
+          "file_id": "1KqjpUGSrkzfASKHmiOPVPor7HHwAqxuR",
+          "sha256": "5d6f0351ba70a91e5590cf3d2275ca0981c16feaf0ab9f0c4a87c039eecf0880",
+          "size": 264216,
+          "cdn_path": "media/Ounce2NX_DKB/shot_1_5d6f0351.jpg"
+        },
+        {
+          "file_id": "1Tarns6LegWitl5skhcBnUAhYsX06szfy",
+          "sha256": "7d0257b943847c28b47bbb063caac7bd75195eac539069dca55401a8fa52bf35",
+          "size": 155554,
+          "cdn_path": "media/Ounce2NX_DKB/shot_2_7d0257b9.jpg"
+        },
+        {
+          "file_id": "18PgbfCnexJZWNEWVHg0zlxVBN5QpqZNe",
+          "sha256": "999ba00aa36a88034be14fb5ef6ce523fb013d615755f58451aedb0da100506b",
+          "size": 185883,
+          "cdn_path": "media/Ounce2NX_DKB/shot_3_999ba00a.jpg"
+        }
+      ],
+      "launch_nro": "Donkey Kong Bananza [01001CD475D56000][v0][LZ4].nsp",
+      "prev_base_folders": [
+        "16VvErD627TXqjxGSWR1olq-LJZtEO2BO"
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
