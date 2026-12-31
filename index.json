@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T15:53:40Z",
+  "updated_at": "2026-12-31T15:54:03Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4529,7 +4529,7 @@
       "game_id": "DBI",
       "name": "BDI English (Homebrew)",
       "version": "8.0.0",
-      "updated_at": "2026-12-31T15:53:29Z",
+      "updated_at": "2026-12-31T15:54:03Z",
       "zip_size": 7637929,
       "uncompressed_size": 17484390,
       "chunk_count": 1,
@@ -4538,16 +4538,16 @@
       "folder_id": "1O-xwpjLDp8O4xjGMnhBYewwjDGkMtAqY",
       "launch_nro": "switch/DBI/DBI.nro",
       "description": "===========================================================\r\nTÊN GAME: DBI English\r\nNĂM PHÁT HÀNH: 2023\r\nTHỂ LOẠI: Tiện ích hệ thống, Quản lý tập tin\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDBI English là một trong những ứng dụng quản lý tập tin và cài đặt game homebrew mạnh mẽ, phổ biến nhất trên Nintendo Switch. Công cụ này cung cấp giao diện trực quan giúp người dùng dễ dàng cài đặt các tệp NSP, XCI, NSZ từ thẻ nhớ hoặc qua kết nối USB với máy tính. Trải nghiệm trên Switch vô cùng mượt mà, hỗ trợ thao tác nhanh chóng và là trợ thủ không thể thiếu cho mọi máy đã hack.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Quản lý tập tin tối ưu: Cho phép duyệt, sao chép và xóa dữ liệu trên thẻ nhớ hoặc ổ cứng ngoài dễ dàng.\r\n- Cài đặt linh hoạt: Hỗ trợ cài đặt trực tiếp game và bản cập nhật từ nhiều nguồn lưu trữ khác nhau.\r\n- Kết nối MTP tiện lợi: Truy cập trực tiếp bộ nhớ Nintendo Switch từ máy tính cá nhân qua cáp USB mà không cần tháo thẻ.\r\n- Giao diện thân thiện: Thiết kế tối giản, hiển thị đầy đủ thông tin dung lượng và trạng thái hệ thống rõ ràng.",
-      "icon_sha256": "0207855716330ec47cccfc57db076185b9273a5c900f175f70008477b3f31a70"
+      "icon_sha256": "56811dec9eee67e95f3e8f6272c3ec19fb15467dc896181fd8880f64eef52479"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "1417f0a1fd87539bad6392db08c35c340652665cccaa199110ea1584486cfb95",
-    "size": 6986174,
-    "updated_at": "2026-12-31T15:53:34Z",
-    "cdn_path": "icons/icons_1417f0a1.zip"
+    "sha256": "c70b19b5e8c263659fa3ab1b9770be04459dfa0fc56deb3b54e3c6432b93a5f3",
+    "size": 6986008,
+    "updated_at": "2026-12-31T15:53:57Z",
+    "cdn_path": "icons/icons_c70b19b5.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
