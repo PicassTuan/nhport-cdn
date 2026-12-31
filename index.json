@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T15:47:51Z",
+  "updated_at": "2026-12-31T15:48:15Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4529,7 +4529,7 @@
       "game_id": "dbi-english-nx",
       "name": "DBI-English (Homebrew)",
       "version": "912-en-v8",
-      "updated_at": "2026-12-31T15:47:40Z",
+      "updated_at": "2026-12-31T15:48:15Z",
       "zip_size": 7639842,
       "uncompressed_size": 17487998,
       "chunk_count": 1,
@@ -4538,16 +4538,16 @@
       "folder_id": "1lkaQ_cm4qeSksTsulVZcfTRsaJMfQqpN",
       "no_forwarder": true,
       "description": "===========================================================\r\nTÊN GAME: DBI-English (Homebrew)\r\nNĂM PHÁT HÀNH: 2026\r\nTHỂ LOẠI: Homebrew, Tiện ích Switch\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDBI-English (Homebrew) là công cụ homebrew cho Nintendo Switch (English translation of DBI for Nintendo Switch, with optimized smooth scrolling. Translated by Big Cat. Based on DBIPatcher by rashevskyv. DBI by duckbill.). Bản đóng gói trên NHPort đã được chuẩn hóa đúng cấu trúc thẻ SD để tải về, cập nhật nhanh và dùng ổn định ngay trên máy.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Chuẩn hóa sẵn cho thẻ SD: Tự động đặt đúng đường dẫn cài đặt, hạn chế tối đa thao tác thủ công.\r\n- Theo dõi bản mới thuận tiện: Cập nhật theo phiên bản DBI 912 English v8.\r\n- Tối ưu cập nhật bằng Smart Skip: Chỉ tải lại các tệp thay đổi để tiết kiệm băng thông và thời gian.\r\n- Bảo toàn an toàn hệ thống: Loại bỏ tệp bootloader/hệ thống xung đột trước khi đóng gói lên kho.",
-      "icon_sha256": "0207855716330ec47cccfc57db076185b9273a5c900f175f70008477b3f31a70"
+      "icon_sha256": "4e8f16271086a256bf718b863fcae4b86d571f2d97b3f84d01d0a09850b565d9"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "01eeba0739ee6489251dcc2bee663855672f5616f7fbe15bef1f7e687500c810",
-    "size": 6986196,
-    "updated_at": "2026-12-31T15:47:45Z",
-    "cdn_path": "icons/icons_01eeba07.zip"
+    "sha256": "6d28c625161702fab7017bb0049d5b8a068a509951cf0c4fb1552b054ba10430",
+    "size": 7003635,
+    "updated_at": "2026-12-31T15:48:09Z",
+    "cdn_path": "icons/icons_6d28c625.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
