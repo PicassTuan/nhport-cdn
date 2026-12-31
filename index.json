@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T00:19:13Z",
+  "updated_at": "2026-12-31T00:20:20Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4439,7 +4439,7 @@
       "game_id": "far-cry-3-blood-dragon-nx",
       "name": "Far Cry 3: Blood Dragon (PC)",
       "version": "0.1",
-      "updated_at": "2026-12-30T23:57:47Z",
+      "updated_at": "2026-12-31T00:20:20Z",
       "zip_size": 7493257458,
       "uncompressed_size": 8262569643,
       "chunk_count": 2,
@@ -4448,7 +4448,7 @@
       "folder_id": "1l-RmTuhEe0RA4AVkKjC0xS1xQFTB1TK2",
       "launch_nro": "switch/fcbd-nx/fcbd.nro",
       "description": "===========================================================\r\nTÊN GAME: Far Cry 3: Blood Dragon\r\nNĂM PHÁT HÀNH: 2013\r\nTHỂ LOẠI: Bắn súng góc nhìn thứ nhất, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFar Cry 3: Blood Dragon là một tựa game hành động bắn súng góc nhìn thứ nhất mang phong cách hoài cổ thập niên 80 đầy màu sắc và hài hước. Người chơi sẽ vào vai trung sĩ Rex Colt, một siêu chiến binh cyborg trên hòn đảo kỳ lạ đầy rẫy quân địch và những con rồng máy phun la-de. Phiên bản port lên Nintendo Switch mang đến trải nghiệm chiến đấu bùng nổ, đồ họa neon đặc sắc và âm nhạc điện tử cực kỳ cuốn hút ngay trên thiết bị cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Phong cách độc đáo: Tái hiện hoàn hảo bầu không khí phim hành động hạng B và văn hóa thập niên 80.\r\n- Thế giới mở: Khám phá hòn đảo khoa học viễn tưởng ngập tràn ánh đèn neon và các trạm quân sự.\r\n- Vũ khí tương lai: Sử dụng súng la-de, cung tên phát sáng và hạ gục kẻ thù bằng những đòn cận chiến mãn nhãn.\r\n- Trải nghiệm di động: Thưởng thức tựa game hành động đình đám mượt mà trên hệ máy Nintendo Switch.",
-      "icon_sha256": "6db9c92d93afcb858741988c0e6a8f52154d86a38193226cfcecea55fb1340fb"
+      "icon_sha256": "01cdb80a02163b7afee65b7f2281afc072de6863197b6c7379c6b88a3f03e948"
     },
     {
       "game_id": "yu-gi-oh-the-falsebound-kingdom-nx",
@@ -4469,10 +4469,10 @@
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "4441aacf813a2c6cda14a1b7c1ddb5c4e638a0da0a00805dc976e778c2d83e83",
-    "size": 6849357,
-    "updated_at": "2026-12-31T00:19:02Z",
-    "cdn_path": "icons/icons_4441aacf.zip"
+    "sha256": "c351888a392248921906f543235cfd6c5ab133a0249fab3620112dd81e27de9d",
+    "size": 6880770,
+    "updated_at": "2026-12-31T00:20:14Z",
+    "cdn_path": "icons/icons_c351888a.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
