@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T18:08:49Z",
+  "updated_at": "2026-12-31T18:17:23Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4541,15 +4541,30 @@
       "prev_base_folders": [
         "12gLFg6FuWaWbgKNtustkNiPivtNTrk-k"
       ]
+    },
+    {
+      "game_id": "dragon-ball-z-mugen-edition-2008-nx",
+      "name": "Dragon Ball Z Mugen Edition 2008 (PC)",
+      "version": "1.4.6",
+      "updated_at": "2026-12-31T18:17:13Z",
+      "zip_size": 394089782,
+      "uncompressed_size": 661289559,
+      "chunk_count": 1,
+      "manifest_file_id": "1wL-37ZzINzN4GI4IQbFjiYtqK5ni50eF",
+      "manifest_sha256": "ae70308eccc6fe0581ef4bd546d8557a898977b4ea840a3ab7fabe6beb751df7",
+      "folder_id": "1B966XiOT5b-fONu0-ldwFLUK6vpjVZmT",
+      "launch_nro": "switch/DBME2008-NX/DBME2008-NX.nro",
+      "description": "===========================================================\r\nTÊN GAME: Dragon Ball Z Mugen Edition 2008\r\nNĂM PHÁT HÀNH: 2008\r\nTHỂ LOẠI: Đối kháng, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDragon Ball Z Mugen Edition 2008 là tựa game đối kháng kinh điển dựa trên nền tảng M.U.G.E.N nổi tiếng, mang toàn bộ thương hiệu Bảy Viên Ngọc Rồng lên máy Nintendo Switch. Người chơi sẽ được điều khiển dàn nhân vật quen thuộc tham gia vào các trận chiến 2D mãn nhãn với hệ thống chiêu thức đa dạng. Bản port homebrew này mang lại trải nghiệm chiến đấu hoài niệm, mượt mà và đầy phấn khích ngay trên thiết bị cầm tay của bạn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Danh sách nhân vật phong phú: Quy tụ đông đảo các chiến binh Z và ác nhân kinh điển từ vũ trụ Dragon Ball.\r\n- Lối chơi đối kháng tốc độ cao: Tái hiện những pha giao tranh trên không và tung chưởng năng lượng đặc trưng.\r\n- Đa dạng chế độ chơi: Hỗ trợ đấu đơn với máy, chế độ sinh tồn và đấu đối kháng 2 người chơi hấp dẫn.\r\n- Tối ưu hóa cho Switch: Đem lại hiệu năng ổn định và khả năng điều khiển linh hoạt bằng tay cầm Joy-Con hoặc Pro Controller.",
+      "icon_sha256": "8278c9cfe7632d5a1ea649c0d839207a1ec499bffefefd69c81e210ef075f8ac"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "c70b19b5e8c263659fa3ab1b9770be04459dfa0fc56deb3b54e3c6432b93a5f3",
-    "size": 6986008,
-    "updated_at": "2026-12-31T15:53:57Z",
-    "cdn_path": "icons/icons_c70b19b5.zip"
+    "sha256": "16c61f1e1545b354965bbccbbe0c2f0cff248793b9979dc13388a693c63446b0",
+    "size": 7026184,
+    "updated_at": "2026-12-31T18:17:19Z",
+    "cdn_path": "icons/icons_16c61f1e.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
