@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T04:07:07Z",
+  "updated_at": "2026-12-31T04:52:51Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4479,15 +4479,30 @@
       "prev_base_folders": [
         "1IqUBpWLYUv_PtN78MDuHr9Pff6oRb7v4"
       ]
+    },
+    {
+      "game_id": "fifa-16-nx",
+      "name": "FIFA 16 (PC)",
+      "version": "0.2.0",
+      "updated_at": "2026-12-31T04:52:37Z",
+      "zip_size": 7243222796,
+      "uncompressed_size": 7349079173,
+      "chunk_count": 2,
+      "manifest_file_id": "1yJxR1lSacPmgzl7T3ZE_s1B0KFAzYTl4",
+      "manifest_sha256": "4e4339a662a1e73089b4e566f069220ff201f995428649ac2ae37cae3a4cc492",
+      "folder_id": "1yj99k0lgoGhyh0Xl1_4lU3R9CFUV6N1k",
+      "launch_nro": "switch/fifa16-nx/fifa16-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: FIFA 16\r\nNĂM PHÁT HÀNH: 2015\r\nTHỂ LOẠI: Thể thao, Bóng đá\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nFIFA 16 là tựa game bóng đá kinh điển mang lại những trận cầu đỉnh cao với hệ thống mô phỏng chân thực và nhịp độ trận đấu hấp dẫn. Phiên bản homebrew port lên Nintendo Switch mang đến cơ hội trải nghiệm lại bầu không khí cuồng nhiệt của bộ môn túc cầu ngay trên thiết bị cầm tay. Người chơi có thể điều khiển các đội bóng yêu thích, thực hiện những chiến thuật tinh tế và tranh tài trong các giải đấu lớn mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi chân thực: Cải tiến hệ thống rê bóng, tắc bóng và AI thông minh mang lại trải nghiệm thi đấu sống động.\r\n- Đội hình phong phú: Cập nhật đầy đủ các câu lạc bộ, đội tuyển quốc gia và cầu thủ nổi tiếng ở mùa giải tương ứng.\r\n- Tối ưu hóa điều khiển: Tương thích tốt với các nút bấm của Nintendo Switch cho thao tác mượt mà.\r\n- Tính di động cao: Thỏaρ đam mê bóng đá mọi lúc mọi nơi ngay trên chiếc máy Switch của bạn.",
+      "icon_sha256": "3093fe5989d9c387da61e6b516b2e9d2c206c7d15c7e3d06b6d5018fe9074867"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "902d5a6631f474908ef0747b41a47cb632346b36406914255bbe8c29e2634617",
-    "size": 6917047,
-    "updated_at": "2026-12-31T03:46:20Z",
-    "cdn_path": "icons/icons_902d5a66.zip"
+    "sha256": "d014b5297508e736aba8c4d0eaa9c4fb0154fbf480c41eba7fb440b5bcacc5b6",
+    "size": 6938665,
+    "updated_at": "2026-12-31T04:52:44Z",
+    "cdn_path": "icons/icons_d014b529.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
