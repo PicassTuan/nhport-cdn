@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T10:59:42Z",
+  "updated_at": "2027-01-01T11:05:59Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4601,6 +4601,20 @@
       "folder_id": "1OjZCe-jrRcmthFsPkQRXhiNWbVAxXi6d",
       "launch_nro": "switch/ounce2nx/Ounce2NX.nro",
       "description": "===========================================================\r\nTÊN GAME: Mouse: P I for Hire\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Bắn súng, Hoạt hình, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMouse: P I for Hire là tựa game bắn súng góc nhìn thứ nhất lấy cảm hứng từ phong cách hoạt hình kinh điển thập niên 1930 và phim Noir đầy hoài cổ. Người chơi sẽ vào vai một thám tử tư chuột cứng cỏi, dấn thân vào thế giới ngầm đầy tội phạm để giải quyết những vụ án hóc búa. Bản port lên Nintendo Switch mang đến trải nghiệm đồ họa vẽ tay độc đáo cùng lối chơi hành động pha trộn giải đố vô cùng mượt mà.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Phong cách nghệ thuật: Đồ họa hoạt hình cao cấp tái hiện hoàn hảo thẩm mỹ phim hoạt hình cổ điển.\r\n- Lối chơi hành động: Kết hợp giữa bắn súng góc nhìn thứ nhất và các yếu tố trinh thám hấp dẫn.\r\n- Thế giới ngầm: Khám phá thành phố noir đầy rẫy tội phạm, nguy hiểm và những bí ẩn cần lời giải.\r\n- Tối ưu trên Switch: Trải nghiệm điều khiển linh hoạt và hiệu năng ổn định trên hệ thống Nintendo Switch."
+    },
+    {
+      "game_id": "metal-gear-solid-the-twin-snakes-nx",
+      "name": "Metal Gear Solid: The Twin Snakes",
+      "version": "1.0.0",
+      "updated_at": "2027-01-01T11:05:59Z",
+      "zip_size": 2647921727,
+      "uncompressed_size": 2952484241,
+      "chunk_count": 1,
+      "manifest_file_id": "1jA_reK_mSYGtLg9uLUBG4sJZjnyXCFLm",
+      "manifest_sha256": "e7c5e33b3d9e9868f74af24faa2c31a1b00c0e2ffb907e292a753a96fa56278a",
+      "folder_id": "18W1aCqMR5Tfs0er7w105-mAcbmeZ8PVm",
+      "launch_nro": "switch/MGSTTS-USA/MGSTTS-USA.nro",
+      "description": "===========================================================\r\nTÊN GAME: Metal Gear Solid: The Twin Snakes\r\nNĂM PHÁT HÀNH: 2004\r\nTHỂ LOẠI: Hành động, Lén lút\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMetal Gear Solid: The Twin Snakes là phiên bản làm lại của tựa game lén lút kinh điển, kể về nhiệm vụ thâm nhập căn cứ khủng bố của người hùng Solid Snake. Trò chơi kết hợp cốt truyện gay cấn, điện ảnh với lối chơi chiến thuật lén lút đỉnh cao, yêu cầu người chơi né tránh tầm nhìn kẻ địch và đối đầu với những tên trùm độc đáo. Bản port homebrew trên Nintendo Switch mang đến trải nghiệm hoài cổ mượt mà, tái hiện trọn vẹn bầu không khí căng thẳng của dòng game huyền thoại này ngay trên hệ máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa cải tiến: Hình ảnh được nâng cấp đáng kể so với bản gốc trên PlayStation với các đoạn cắt cảnh được chỉ đạo bởi đạo diễn Ryuhei Kitamura.\r\n- Lối chơi lén lút kinh điển: Kết hợp cơ chế hành động ngầm hồi hộp cùng hệ thống vũ khí và trang thiết bị phong phú.\r\n- Trận đấu trùm đáng nhớ: Đối đầu với những kẻ thù sở hữu năng lực đặc biệt trong các màn đấu boss đầy thử thách.\r\n- Tối ưu cho Switch: Trải nghiệm mượt mà thông qua các công cụ giả lập và port homebrew tiện lợi."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
