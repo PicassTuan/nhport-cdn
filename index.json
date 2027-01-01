@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T11:06:57Z",
+  "updated_at": "2027-01-01T11:07:55Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4630,15 +4630,30 @@
       "launch_nro": "switch/midge-mallet/midge-mallet.nro",
       "description": "===========================================================\r\nTÊN GAME: Secret of Mana\r\nNĂM PHÁT HÀNH: 1993\r\nTHỂ LOẠI: Hành động nhập vai\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSecret of Mana là tựa game hành động nhập vai kinh điển đưa người chơi bước vào hành trình ngăn chặn đế chế hùng mạnh khai thác sức mạnh hủy diệt của Mana. Trò chơi kết hợp hoàn hảo giữa chiến đấu thời gian thực và hệ thống phép thuật phong phú, mang đến những pha giao tranh kịch tính cùng cốt truyện đầy cảm xúc. Phiên bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, giúp người hâm mộ hoài niệm lại những kỷ niệm đẹp trên hệ máy cầm tay tiện lợi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi hành động: Hệ thống chiến đấu thời gian thực không có màn hình chuyển cảnh giúp nhịp độ trận đấu luôn nhanh gọn.\r\n- Hợp tác ba người: Cho phép nhiều người chơi cùng lúc tham gia vào chuyến phiêu lưu khám phá thế giới rộng lớn.\r\n- Âm nhạc bất hủ: Tận hưởng những giai điệu tuyệt vời được soạn bởi Hiroki Kikuta, nâng tầm cảm xúc cho từng vùng đất.\r\n- Tối ưu cho Switch: Bản port chạy ổn định với các phím điều khiển được gán trực quan, mang lại sự thoải mái tối đa.",
       "icon_sha256": "e726b0f85c391097ccebbc7af91741153a8620db3fd46e31e740fd9a904f09a9"
+    },
+    {
+      "game_id": "sonic-exe-nightmare-beginning-nx",
+      "name": "Sonic exe: Nightmare Beginning (PC)",
+      "version": "0.4.0",
+      "updated_at": "2027-01-01T11:07:43Z",
+      "zip_size": 71571826,
+      "uncompressed_size": 106563817,
+      "chunk_count": 1,
+      "manifest_file_id": "1f0d-9Tt6NG1nC8td79T_s84w41qfB6BZ",
+      "manifest_sha256": "578ba7ea27b5febb1b4aec6bb4e0775917db917be49dd13993e2909db6d43023",
+      "folder_id": "1_rdGL2XFu1FJf5grY24FtDL8Zs3C6XKP",
+      "launch_nro": "switch/sonic-exe-nightmare-beginning-nx/gmrunner/gmrunner.nro",
+      "description": "===========================================================\r\nTÊN GAME: Sonic.exe: Nightmare Beginning\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Kinh dị, Đi cảnh\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSonic.exe: Nightmare Beginning là một tựa game fangame kinh dị nổi tiếng dựa trên thương hiệu Sonic the Hedgehog kinh điển. Người chơi sẽ vào vai các nhân vật quen thuộc bước vào một thế giới u ám, kỳ bí và đối mặt với những hiện tượng siêu nhiên rùng rợn. Bản port lên Nintendo Switch mang lại trải nghiệm mượt mã hóa hoàn hảo, giữ nguyên bầu không khí căng thẳng và đầy ám ảnh của phiên bản gốc trên hệ máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Bầu không khí kinh dị: Xây dựng thế giới Sonic quen thuộc nhưng bị bóp méo thành cơn ác mộng đen tối.\r\n- Lối chơi quen thuộc: Kết hợp giữa phong cách đi cảnh cổ điển và yếu tố bất ngờ, rùng rợn.\r\n- Cốt truyện đen tối: Khám phá bí ẩn đằng sau sự biến chất đáng sợ của nhân vật chính.\r\n- Tối ưu cho Switch: Chạy mượt mà, điều khiển linh hoạt trên cả chế độ TV và cầm tay.",
+      "icon_sha256": "be3cdd23699cdaa250303bbe54a7150176c46348db8b1b8f9497dd2e479c0ee2"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "740f2e735ca4d552e64ab453ccb2c21b6b58d37399eecf8dc7c2d5a7b5326346",
-    "size": 7145236,
-    "updated_at": "2027-01-01T11:06:52Z",
-    "cdn_path": "icons/icons_740f2e73.zip"
+    "sha256": "8b936aacb662395bf63f4cd161abdd2c9b011f142e772d5b6d80e5976ba9fd51",
+    "size": 7167949,
+    "updated_at": "2027-01-01T11:07:50Z",
+    "cdn_path": "icons/icons_8b936aac.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
