@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T11:05:59Z",
+  "updated_at": "2027-01-01T11:06:57Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4615,15 +4615,30 @@
       "folder_id": "18W1aCqMR5Tfs0er7w105-mAcbmeZ8PVm",
       "launch_nro": "switch/MGSTTS-USA/MGSTTS-USA.nro",
       "description": "===========================================================\r\nTÊN GAME: Metal Gear Solid: The Twin Snakes\r\nNĂM PHÁT HÀNH: 2004\r\nTHỂ LOẠI: Hành động, Lén lút\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMetal Gear Solid: The Twin Snakes là phiên bản làm lại của tựa game lén lút kinh điển, kể về nhiệm vụ thâm nhập căn cứ khủng bố của người hùng Solid Snake. Trò chơi kết hợp cốt truyện gay cấn, điện ảnh với lối chơi chiến thuật lén lút đỉnh cao, yêu cầu người chơi né tránh tầm nhìn kẻ địch và đối đầu với những tên trùm độc đáo. Bản port homebrew trên Nintendo Switch mang đến trải nghiệm hoài cổ mượt mà, tái hiện trọn vẹn bầu không khí căng thẳng của dòng game huyền thoại này ngay trên hệ máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa cải tiến: Hình ảnh được nâng cấp đáng kể so với bản gốc trên PlayStation với các đoạn cắt cảnh được chỉ đạo bởi đạo diễn Ryuhei Kitamura.\r\n- Lối chơi lén lút kinh điển: Kết hợp cơ chế hành động ngầm hồi hộp cùng hệ thống vũ khí và trang thiết bị phong phú.\r\n- Trận đấu trùm đáng nhớ: Đối đầu với những kẻ thù sở hữu năng lực đặc biệt trong các màn đấu boss đầy thử thách.\r\n- Tối ưu cho Switch: Trải nghiệm mượt mà thông qua các công cụ giả lập và port homebrew tiện lợi."
+    },
+    {
+      "game_id": "secret-of-mana-nx",
+      "name": "Secret of Mana (PC)",
+      "version": "0.2.3",
+      "updated_at": "2027-01-01T11:06:46Z",
+      "zip_size": 5911711,
+      "uncompressed_size": 15108595,
+      "chunk_count": 1,
+      "manifest_file_id": "1hlllas4iiui1d0QInu0BKBJTo2W0u_oi",
+      "manifest_sha256": "4e4ae74b918a470879e3a38cb5efa516fd4503c871e5f10e374ebfac1b374016",
+      "folder_id": "1DJ4veGm1MILyFIA0TjhV3yISB64aR3zV",
+      "launch_nro": "switch/midge-mallet/midge-mallet.nro",
+      "description": "===========================================================\r\nTÊN GAME: Secret of Mana\r\nNĂM PHÁT HÀNH: 1993\r\nTHỂ LOẠI: Hành động nhập vai\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSecret of Mana là tựa game hành động nhập vai kinh điển đưa người chơi bước vào hành trình ngăn chặn đế chế hùng mạnh khai thác sức mạnh hủy diệt của Mana. Trò chơi kết hợp hoàn hảo giữa chiến đấu thời gian thực và hệ thống phép thuật phong phú, mang đến những pha giao tranh kịch tính cùng cốt truyện đầy cảm xúc. Phiên bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, giúp người hâm mộ hoài niệm lại những kỷ niệm đẹp trên hệ máy cầm tay tiện lợi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi hành động: Hệ thống chiến đấu thời gian thực không có màn hình chuyển cảnh giúp nhịp độ trận đấu luôn nhanh gọn.\r\n- Hợp tác ba người: Cho phép nhiều người chơi cùng lúc tham gia vào chuyến phiêu lưu khám phá thế giới rộng lớn.\r\n- Âm nhạc bất hủ: Tận hưởng những giai điệu tuyệt vời được soạn bởi Hiroki Kikuta, nâng tầm cảm xúc cho từng vùng đất.\r\n- Tối ưu cho Switch: Bản port chạy ổn định với các phím điều khiển được gán trực quan, mang lại sự thoải mái tối đa.",
+      "icon_sha256": "e726b0f85c391097ccebbc7af91741153a8620db3fd46e31e740fd9a904f09a9"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "10b2bc6948e828c08627248f799a8803580764bb9c82750878f87c57e35c616b",
-    "size": 7083673,
-    "updated_at": "2027-01-01T09:27:33Z",
-    "cdn_path": "icons/icons_10b2bc69.zip"
+    "sha256": "740f2e735ca4d552e64ab453ccb2c21b6b58d37399eecf8dc7c2d5a7b5326346",
+    "size": 7145236,
+    "updated_at": "2027-01-01T11:06:52Z",
+    "cdn_path": "icons/icons_740f2e73.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
