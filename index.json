@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T17:12:32Z",
+  "updated_at": "2027-01-01T17:13:01Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4859,9 +4859,10 @@
   },
   "cleanup_rules": {
     "version": 1,
-    "updated_at": "2027-01-01T17:12:32Z",
+    "updated_at": "2027-01-01T17:13:01Z",
     "paths": [
-      "switch/switch/gtav-nx"
+      "switch/switch/gtav-nx",
+      "switch/pes18-nx/cache/vfs_index_game_root.bin"
     ]
   }
 }
