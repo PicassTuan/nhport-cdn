@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T17:13:01Z",
+  "updated_at": "2027-01-01T17:14:56Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4805,6 +4805,20 @@
       "launch_nro": "switch/DBME2007-NX/DBME2007-NX.nro",
       "description": "===========================================================\r\nTÊN GAME: Dragon Ball Z Mugen Edition 2007\r\nNĂM PHÁT HÀNH: 2007\r\nTHỂ LOẠI: Đối kháng, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDragon Ball Z Mugen Edition 2007 là tựa game đối kháng kinh điển dựa trên nền tảng M.U.G.E.N nổi tiếng, mang đến những màn so tài mãn nhãn giữa các chiến binh Z quen thuộc. Bản port lên Nintendo Switch giúp người chơi dễ dàng trải nghiệm những trận đấu tốc độ cao và hoài niệm ngay trên thiết bị cầm tay. Với hệ thống nhân vật đa dạng và các chiêu thức quen thuộc, trò chơi tái hiện hoàn hảo bầu không khí gay cấn của thương hiệu Dragon Ball.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Danh sách nhân vật phong phú: Quy tụ đông đảo các chiến binh và phản diện nổi tiếng trong vũ trụ Dragon Ball Z.\r\n- Lối chơi đối kháng tốc độ cao: Tận hưởng các pha giao tranh dồn dập với hệ thống combo và kỹ năng đặc biệt.\r\n- Tối ưu cho Nintendo Switch: Trải nghiệm mượt mà ở cả chế độ cầm tay lẫn khi kết nối với TV.\r\n- Hoài niệm cổ điển: Giữ nguyên phong cách đồ họa 2D pixel đặc trưng gợi nhớ thời kỳ hoàng kim của dòng game Mugen.",
       "icon_sha256": "5178aa1cfba5c015964484ab205adeb27220c71f28ba7c947a585f4a89b52eb5"
+    },
+    {
+      "game_id": "youtube",
+      "name": "Youtube AD BLOCK (Homebrew)",
+      "version": "1.0.0",
+      "updated_at": "2027-01-01T17:14:50Z",
+      "zip_size": 72889981,
+      "uncompressed_size": 73038771,
+      "chunk_count": 1,
+      "manifest_file_id": "1P59UrIZ3zyCD9eGocpuu6S_gfufUfPnU",
+      "manifest_sha256": "df5247a5952a71dc2342b8f3117ba55cf76c1e491e12b96cc915ae5b925586cf",
+      "folder_id": "1jrl358ecS8zdw7MJhN_Hftdvg_WnjQsx",
+      "launch_nro": "YouTube v2.0.0 Patched [05003A400C3DA000][v262144].nsp",
+      "description": "===========================================================\nTÊN GAME: Youtube AD BLOCK\nNĂM PHÁT HÀNH: Đang cập nhật\nTHỂ LOẠI: Ứng dụng, Tiện ích\n===========================================================\n\n[GIỚI THIỆU]\nYoutube AD BLOCK là ứng dụng homebrew hữu ích dành cho Nintendo Switch, mang lại trải nghiệm xem video mượt mà và không bị làm phiền. Ứng dụng này giúp người dùng tận hưởng kho nội dung khổng lồ từ YouTube mà không phải xem các đoạn quảng cáo phiền toái. Bản port tối ưu hóa giao diện thân thiện, mang lại trải nghiệm giải trí hoàn hảo ngay trên chiếc máy chơi game cầm tay của bạn.\n\n[Điểm nổi bật]\n- Chặn quảng cáo: Tự động loại bỏ các banner và video quảng cáo làm gián đoạn trải nghiệm xem.\n- Giao diện tối ưu: Thiết kế tương thích hoàn hảo với màn hình và tay cầm của Nintendo Switch.\n- Trải nghiệm mượt mà: Xem video độ nét cao ổn định mà không lo giật lag hay độ trễ lớn.\n- Dễ dàng sử dụng: Thao tác đơn giản, nhanh chóng truy cập vào các kênh và nội dung yêu thích."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
