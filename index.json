@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T11:54:29Z",
+  "updated_at": "2027-01-01T12:00:26Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4660,15 +4660,30 @@
       "launch_nro": "switch/wtno-nx/wtno-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Wolfenstein: The New Order\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ nhất\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nWolfenstein: The New Order là tựa game bắn súng góc nhìn thứ nhất đưa người chơi vào một lịch sử giả định tăm tối, nơi Đức Quốc Xã đã chiến thắng Thế chiến thứ hai nhờ công nghệ tiên tiến. Bạn sẽ vào vai chiến binh kỳ cựu William \"B.J.\" Blazkowicz trong sứ mệnh lật đổ chế độ độc tài và thắp lại ngọn lửa kháng chiến toàn cầu. Phiên bản port homebrew trên Nintendo Switch mang đến những trận chiến mãn nhãn, cốt truyện có chiều sâu và bầu không khí nghẹt thở ngay trên thiết bị cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cốt truyện đen tối: Trải nghiệm một cốt truyện lôi cuốn với dàn nhân vật phe kháng chiến đầy chiều sâu và cảm xúc.\r\n- Kho vũ khí đồ sộ: Sử dụng đa dạng các loại vũ khí hạng nặng và công nghệ hủy diệt tối tân của phe địch.\r\n- Lối chơi tự do: Lựa chọn phong cách chiến đấu linh hoạt giữa hành động ẩn nấp lén lút hoặc xả súng trực diện.\r\n- Tối ưu hóa tốt: Mang lại trải nghiệm chiến đấu mượt mà và ổn định trên hệ thống Nintendo Switch.",
       "icon_sha256": "668e8fbd22b0146615f3f1cfadaf6bd63467db553d4c975523b4f3ad1f44140e"
+    },
+    {
+      "game_id": "dungeon-defenders-nx",
+      "name": "Dungeon Defenders (PC)",
+      "version": "1.0.0",
+      "updated_at": "2027-01-01T12:00:15Z",
+      "zip_size": 3014557246,
+      "uncompressed_size": 3185974239,
+      "chunk_count": 1,
+      "manifest_file_id": "1lJsewFIrp05_2JA5mchK8X9EgH8ufd4B",
+      "manifest_sha256": "da9f4bab2f6b961999919b78e5248f3c9f004017ecf5a669daa912d01f767616",
+      "folder_id": "1zP2MXq9sAIi9cE6mNHg6lJzpE6mh1Bu2",
+      "launch_nro": "switch/dundef/dundef_switch.nro",
+      "description": "===========================================================\r\nTÊN GAME: Dungeon Defenders\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Thủ thành, Nhập vai hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDungeon Defenders là sự kết hợp độc đáo giữa thể loại thủ thành chiến thuật và nhập vai hành động góc nhìn thứ ba, nơi người chơi vừa phải xây dựng bẫy phòng thủ vừa trực tiếp điều khiển anh hùng chiến đấu. Game đưa bạn vào thế giới huyễn tưởng Etheria đầy màu sắc, nơi bốn học viên phù thủy vô tình giải thoát cho ác quỷ cổ đại. Phiên bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, cho phép game thủ thưởng thức những trận chiến hoành tráng mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi kết hợp: Đan xen hoàn hảo giữa xây dựng tháp phòng thủ và điều khiển nhân vật chặt chém đã tay.\r\n- Hệ thống anh hùng đa dạng: Chọn lựa giữa các lớp nhân vật quen thuộc như Người hầu, Thợ săn, Phù thủy hay Chiến binh với kỹ năng riêng biệt.\r\n- Chế độ co-op hấp dẫn: Hỗ trợ chơi mạng cùng bạn bè để cùng nhau lập chiến thuật chống lại các đợt tấn công của quân đoàn quái vật.\r\n- Tiến trình phát triển sâu: Thu thập trang bị, nâng cấp chỉ số và mở rộng kỹ năng cho nhân vật qua từng màn chơi thử thách.",
+      "icon_sha256": "5f3ebefcc5f7363c33dff3a2ae9233575acc89e61e4910c27474dd0e95cf4df3"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "0e0cd4ee00ae5d03daf77f937f79b3cd7d94452609e3c22b9248dd67e054adc7",
-    "size": 7183974,
-    "updated_at": "2027-01-01T11:54:24Z",
-    "cdn_path": "icons/icons_0e0cd4ee.zip"
+    "sha256": "91d64bc47bfc532ca4a6d25c8a25070cf67b60633eec51b587c64fe7b37d3ae8",
+    "size": 7197801,
+    "updated_at": "2027-01-01T12:00:21Z",
+    "cdn_path": "icons/icons_91d64bc4.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
