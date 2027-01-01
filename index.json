@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T16:55:45Z",
+  "updated_at": "2027-01-01T17:06:12Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4527,8 +4527,8 @@
     {
       "game_id": "pes18-nx",
       "name": "PES 2018 Hybird 2027 (Xbox 360) [VH]",
-      "version": "1.0.0",
-      "updated_at": "2027-01-01T09:23:47Z",
+      "version": "1.1.0",
+      "updated_at": "2027-01-01T17:06:12Z",
       "zip_size": 21035095546,
       "uncompressed_size": 23175087281,
       "chunk_count": 6,
@@ -4541,7 +4541,17 @@
       "prev_base_folders": [
         "12gLFg6FuWaWbgKNtustkNiPivtNTrk-k"
       ],
-      "credit": "by Minh Thien"
+      "credit": "by Minh Thien",
+      "patch": {
+        "version": "1.1.0",
+        "updated_at": "2027-01-01T17:06:12Z",
+        "zip_size": 878336222,
+        "uncompressed_size": 1006765565,
+        "chunk_count": 1,
+        "manifest_file_id": "151WwD07tJOuLopNeZpXvOO8bPdiDQpSC",
+        "manifest_sha256": "62f0e4bc1b40781dab5fdd8d022f5dbd61a9ef47473398317e360b91e64eb707",
+        "folder_id": "16wquqsxQnUolBlKIrO3utl7bGqFl1hjN"
+      }
     },
     {
       "game_id": "dragon-ball-z-mugen-edition-2008-nx",
