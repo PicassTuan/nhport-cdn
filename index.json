@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T09:23:47Z",
+  "updated_at": "2027-01-01T09:27:39Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4572,15 +4572,30 @@
       "launch_nro": "switch/nfs4hs/nfs4.nro",
       "description": "===========================================================\r\nTÊN GAME: Need for Speed: High Stakes\r\nNĂM PHÁT HÀNH: 1999\r\nTHỂ LOẠI: Đua xe, Thể thao\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNeed for Speed: High Stakes là tựa game đua xe kinh điển đưa người chơi vào những màn rượt đuổi nghẹt thở giữa siêu xe và cảnh sát. Bản port homebrew lên Nintendo Switch mang lại trải nghiệm tốc độ hoài niệm với hệ thống điều khiển được tinh chỉnh mượt mà cho tay cầm. Người chơi sẽ được tham gia các giải đấu gay cấn, độ xe thỏa thích và trải nghiệm cảm giác trốn chạy truy nã đầy kịch tính mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa cổ điển: Tái hiện chân thực bầu không khí đua xe đường phố cuối thập niên 90.\r\n- Chế độ High Stakes: Thử thách đặt cược chiếc xe yêu quý của bạn vào mỗi cuộc đua sinh tử.\r\n- Cảnh sát truy đuổi: Hệ thống AI cảnh sát thông minh mang lại những màn vây bắt đầy căng thẳng.\r\n- Tối ưu hóa Switch: Hoạt động ổn định trên hệ máy Nintendo Switch với cơ chế điều khiển tiện lợi.",
       "icon_sha256": "5e7231b29026d268e50fea2a283ea740428f0e312528a4a2790d701995535de6"
+    },
+    {
+      "game_id": "new-super-mario-bros-2-nx",
+      "name": "New Super Mario Bros 2 (3DS)",
+      "version": "1.0.0",
+      "updated_at": "2027-01-01T09:27:29Z",
+      "zip_size": 287995676,
+      "uncompressed_size": 442704629,
+      "chunk_count": 1,
+      "manifest_file_id": "1A4OKB7z4FJ41npvZ9Rd43igBWXJOO98o",
+      "manifest_sha256": "c9761678fd5c74ebae77dbad071338146348c0d7e94ef2e802d2eb78b08b816d",
+      "folder_id": "11toLnItZX4iNFLwpgReoww97L_2xjU-S",
+      "launch_nro": "switch/nsmb2/nsmb2.nro",
+      "description": "===========================================================\r\nTÊN GAME: New Super Mario Bros 2\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Đi cảnh, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNew Super Mario Bros 2 là tựa game đi cảnh màn hình ngang kinh điển xoay quanh hành trình giải cứu công chúa Peach quen thuộc của thợ sửa ống nước Mario. Phiên bản port lên Nintendo Switch mang lại trải nghiệm mượt vời với độ phân giải cao và khả năng điều khiển tối ưu qua tay cầm. Người chơi sẽ được hòa mình vào thế giới nấm đầy màu sắc, chinh phục các màn chơi thử thách và tận hưởng cảm giác săn tiền vàng cực kỳ thỏa mãn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa sắc nét: Hình ảnh được nâng cấp độ phân giải cao, mang lại trải nghiệm thị giác ấn tượng trên Nintendo Switch.\r\n- Chế độ Coin Rush: Thử thách kỹ năng thu thập tiền vàng trong thời gian giới hạn với độ khó tăng dần đầy kích thích.\r\n- Điều khiển tối ưu: Tận dụng hoàn hảo các nút bấm của Joy-Con và Pro Controller cho thao tác chuẩn xác.\r\n- Tương thích tốt: Hoạt động ổn định trên hệ thống homebrew của Nintendo Switch với hiệu năng khung hình mượt mà.",
+      "icon_sha256": "6e6503e6682cf9495266b5e244f64db2addd39249bd4f892a33ad98db0d9d399"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "10345fe592786de9c961a88850c5e9bea41c0565cbc90140cca9a2516ed3fe18",
-    "size": 7063306,
-    "updated_at": "2026-12-31T18:34:15Z",
-    "cdn_path": "icons/icons_10345fe5.zip"
+    "sha256": "10b2bc6948e828c08627248f799a8803580764bb9c82750878f87c57e35c616b",
+    "size": 7083673,
+    "updated_at": "2027-01-01T09:27:33Z",
+    "cdn_path": "icons/icons_10b2bc69.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
