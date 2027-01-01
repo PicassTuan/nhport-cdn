@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T12:56:33Z",
+  "updated_at": "2027-01-01T12:58:26Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4780,15 +4780,30 @@
       "launch_nro": "switch/undress.nro",
       "description": "===========================================================\r\nTÊN GAME: Undress Tournament\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Giải đố, Đối kháng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nUndress Tournament là một tựa game giải đố kết hợp đối kháng mang phong cách vui nhộn và đầy thử thách. Người chơi sẽ tham gia vào các trận đấu trí căng thẳng để vượt qua từng vòng chơi và mở khóa các nội dung mới. Bản port trên Nintendo Switch mang lại trải nghiệm mượt mà, điều khiển tiện lợi và thích hợp để giải trí nhanh.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi độc đáo: Kết hợp giữa giải đố và phong cách đối kháng cổ điển.\r\n- Điều khiển tối ưu: Tương thích hoàn hảo với các nút bấm của Nintendo Switch.\r\n- Đồ họa tươi sáng: Hình ảnh được chuyển đổi sắc nét, giữ nguyên phong cách gốc.\r\n- Tính giải trí cao: Phù hợp để chơi thư giãn trong những khoảng thời gian ngắn.",
       "icon_sha256": "464abe4640c2185824dae275c5f609aa13383b020d782ed30262a8fb85ef70cf"
+    },
+    {
+      "game_id": "dragon-ball-z-mugen-edition-2007-nx",
+      "name": "Dragon Ball Z Mugen Edition 2007 (PC)",
+      "version": "1.5.5",
+      "updated_at": "2027-01-01T12:58:15Z",
+      "zip_size": 298620320,
+      "uncompressed_size": 540760223,
+      "chunk_count": 1,
+      "manifest_file_id": "11nqVnSidkEzCcMZanm6yPZm3HCoW35-Y",
+      "manifest_sha256": "b095717a4893c98ebc3c7efd45bdb08a03de537088784f233c42c6b1976d12bd",
+      "folder_id": "11BwVPhCP6auDQc9xgnR28ybYPkR2eq6r",
+      "launch_nro": "switch/DBME2007-NX/DBME2007-NX.nro",
+      "description": "===========================================================\r\nTÊN GAME: Dragon Ball Z Mugen Edition 2007\r\nNĂM PHÁT HÀNH: 2007\r\nTHỂ LOẠI: Đối kháng, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDragon Ball Z Mugen Edition 2007 là tựa game đối kháng kinh điển dựa trên nền tảng M.U.G.E.N nổi tiếng, mang đến những màn so tài mãn nhãn giữa các chiến binh Z quen thuộc. Bản port lên Nintendo Switch giúp người chơi dễ dàng trải nghiệm những trận đấu tốc độ cao và hoài niệm ngay trên thiết bị cầm tay. Với hệ thống nhân vật đa dạng và các chiêu thức quen thuộc, trò chơi tái hiện hoàn hảo bầu không khí gay cấn của thương hiệu Dragon Ball.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Danh sách nhân vật phong phú: Quy tụ đông đảo các chiến binh và phản diện nổi tiếng trong vũ trụ Dragon Ball Z.\r\n- Lối chơi đối kháng tốc độ cao: Tận hưởng các pha giao tranh dồn dập với hệ thống combo và kỹ năng đặc biệt.\r\n- Tối ưu cho Nintendo Switch: Trải nghiệm mượt mà ở cả chế độ cầm tay lẫn khi kết nối với TV.\r\n- Hoài niệm cổ điển: Giữ nguyên phong cách đồ họa 2D pixel đặc trưng gợi nhớ thời kỳ hoàng kim của dòng game Mugen.",
+      "icon_sha256": "5178aa1cfba5c015964484ab205adeb27220c71f28ba7c947a585f4a89b52eb5"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "439e7d86508680986223915bf525d350fbc9e4645159c4cbb83ddd80076cc055",
-    "size": 7338124,
-    "updated_at": "2027-01-01T12:56:28Z",
-    "cdn_path": "icons/icons_439e7d86.zip"
+    "sha256": "65e793c5d7d6fea8c76a659fd6416f13d061904b27a51d090f7a1ddad80ccf85",
+    "size": 7382687,
+    "updated_at": "2027-01-01T12:58:21Z",
+    "cdn_path": "icons/icons_65e793c5.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
