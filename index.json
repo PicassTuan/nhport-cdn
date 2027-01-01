@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T18:42:32Z",
+  "updated_at": "2027-01-01T19:20:18Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4880,15 +4880,30 @@
       "launch_nro": "switch/mclarework-nx/mclarework-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Midnight Club: Los Angeles Complete Edition\r\nNĂM PHÁT HÀNH: 2009\r\nTHỂ LOẠI: Đua xe đường phố, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMidnight Club: Los Angeles Complete Edition là tựa game đua xe đường phố thế giới mở tốc độ cao, đưa người chơi vào những màn so tài nghẹt thở qua các con phố sầm uất của Los Angeles. Phiên bản đầy đủ này bao gồm toàn bộ nội dung gốc cùng các gói mở rộng xe và đường đua bổ sung hấp dẫn. Trải nghiệm port lên Nintendo Switch mang đến những giây phút tốc độ mãn nhãn, cho phép game thủ thỏa sức tùy chỉnh xe hơi và tranh tài mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở rộng lớn: Tự do khám phá thành phố Los Angeles chi tiết với hệ thống giao thông và chu kỳ ngày đêm năng động.\r\n- Tùy chỉnh xe cực đỉnh: Nâng cấp và độ xe chi tiết từ ngoại thất, phụ tùng đến hiệu suất động cơ theo ý thích.\r\n- Bản Complete Edition trọn vẹn: Bao gồm toàn bộ các gói DLC bổ sung xe đua, thành phố và nhiệm vụ mới.\r\n- Đồ họa tối ưu trên Switch: Mang lại trải nghiệm đua xe mượt mà và sống động ngay trên hệ máy cầm tay.",
       "icon_sha256": "579cc18f846be9a47f6e79941d88e9e74097ac59efea89546de41ee947c187e8"
+    },
+    {
+      "game_id": "dynasty-warriors-6-overhaul-mod-nx",
+      "name": "Dynasty Warriors 6 + Overhaul Mod (PC)",
+      "version": "1.0.0",
+      "updated_at": "2027-01-01T19:20:06Z",
+      "zip_size": 14814915389,
+      "uncompressed_size": 15400329937,
+      "chunk_count": 4,
+      "manifest_file_id": "10HFRR0ik4bR3OJA7mp8Zfb8L9v8Eq-ft",
+      "manifest_sha256": "a09cfed6c8c5261e8c2e65b028977769abad15b3a4bcbaab5d16609789972ab3",
+      "folder_id": "1Wrf-YvfP62yOQVd3fa0BFCUpajWr9s73",
+      "launch_nro": "switch/dw6-nx/dw6-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Dynasty Warriors 6 + Overhaul Mod\r\nNĂM PHÁT HÀNH: 2024\r\nTHỂ LOẠI: Hành động, Chặt chém, Chiến thuật\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDynasty Warriors 6 mang đến những chiến trường Tam Quốc khốc liệt với hệ thống chiến đấu hoàn toàn mới mang tên Renbu. Bản port kết hợp gói Overhaul Mod này không chỉ tối ưu hóa hiệu năng để chạy mượt mà trên Nintendo Switch mà còn cải tiến đồ họa và cân bằng lại độ khó. Người chơi sẽ có những trải nghiệm chặt chém mãn nhãn, tái hiện các trận đánh lịch sử quy mô lớn ngay trên chiếc máy cầm tay của mình.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Tối ưu hóa hiệu năng: Chạy ổn định trên hệ thống Nintendo Switch với mức khung hình tốt cho trải nghiệm hành động.\r\n- Overhaul Mod cải tiến: Tinh chỉnh lại lối chơi, nâng cấp đồ họa và mang đến trải nghiệm chiến đấu cân bằng hơn.\r\n- Hệ thống Renbu độc đáo: Cho phép nhân vật tung ra các chuỗi đòn combo liên hoàn vô cùng đẹp mắt và uy lực.\r\n- Tái hiện chiến trường lớn: Tham gia vào các trận chiến hoành tráng với hàng loạt binh lính xuất hiện cùng lúc trên màn hình.",
+      "icon_sha256": "1d10216fa3948d76928b7101e66f54c0b664b27e3104177e5886e02565d5d90e"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "6ce7e8f5596a65489b51ba0ab3b2ea3c02dbef9a34df60239dea3d3ca3792d47",
-    "size": 7484202,
-    "updated_at": "2027-01-01T18:42:26Z",
-    "cdn_path": "icons/icons_6ce7e8f5.zip"
+    "sha256": "70cdf129bd67bfbdd53aadf0283f7ce6a93fa41205814f51e602c171a0052656",
+    "size": 7523620,
+    "updated_at": "2027-01-01T19:20:12Z",
+    "cdn_path": "icons/icons_70cdf129.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
