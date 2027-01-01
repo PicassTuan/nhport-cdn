@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T12:00:26Z",
+  "updated_at": "2027-01-01T12:09:44Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4675,15 +4675,30 @@
       "launch_nro": "switch/dundef/dundef_switch.nro",
       "description": "===========================================================\r\nTÊN GAME: Dungeon Defenders\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Thủ thành, Nhập vai hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDungeon Defenders là sự kết hợp độc đáo giữa thể loại thủ thành chiến thuật và nhập vai hành động góc nhìn thứ ba, nơi người chơi vừa phải xây dựng bẫy phòng thủ vừa trực tiếp điều khiển anh hùng chiến đấu. Game đưa bạn vào thế giới huyễn tưởng Etheria đầy màu sắc, nơi bốn học viên phù thủy vô tình giải thoát cho ác quỷ cổ đại. Phiên bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, cho phép game thủ thưởng thức những trận chiến hoành tráng mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi kết hợp: Đan xen hoàn hảo giữa xây dựng tháp phòng thủ và điều khiển nhân vật chặt chém đã tay.\r\n- Hệ thống anh hùng đa dạng: Chọn lựa giữa các lớp nhân vật quen thuộc như Người hầu, Thợ săn, Phù thủy hay Chiến binh với kỹ năng riêng biệt.\r\n- Chế độ co-op hấp dẫn: Hỗ trợ chơi mạng cùng bạn bè để cùng nhau lập chiến thuật chống lại các đợt tấn công của quân đoàn quái vật.\r\n- Tiến trình phát triển sâu: Thu thập trang bị, nâng cấp chỉ số và mở rộng kỹ năng cho nhân vật qua từng màn chơi thử thách.",
       "icon_sha256": "5f3ebefcc5f7363c33dff3a2ae9233575acc89e61e4910c27474dd0e95cf4df3"
+    },
+    {
+      "game_id": "ki-ultimate-nx",
+      "name": "KI Ultimate (Arcade)",
+      "version": "1.0.0",
+      "updated_at": "2027-01-01T12:09:33Z",
+      "zip_size": 4015414864,
+      "uncompressed_size": 4411997023,
+      "chunk_count": 2,
+      "manifest_file_id": "1CUh-fu34MJ6iVkDTY_3cv6r0sPSXzYki",
+      "manifest_sha256": "ac3ad4f1cce970f988dce6288136819ab742d2c031080ed2133244d8b3ba6fcc",
+      "folder_id": "1A_FX0nZwehdrIf0xxgCn4g5FFhxXCwrk",
+      "launch_nro": "switch/ki-ultimate/ki-port.nro",
+      "description": "===========================================================\r\nTÊN GAME: KI Ultimate\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Hành động, Đối kháng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nKI Ultimate là tựa game đối kháng hấp dẫn mang phong cách arcade cổ điển, nơi người chơi bước vào những trận đấu võ thuật kịch tính và đầy hoa mỹ. Bản port lên Nintendo Switch mang lại trải nghiệm chiến đấu mượt già, hệ thống combo phong phú cùng các đòn thế tối thượng đẹp mắt. Người chơi có thể tận hưởng những phút giây so tài nghẹt thở ngay trên chiếc console cầm tay của mình.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi đối kháng: Cơ chế chiến đấu nhanh, đòi hỏi phản xạ tốt và khả năng kết hợp combo linh hoạt.\r\n- Đồ họa phong cách: Hình ảnh mang âm hưởng arcade hoài cổ nhưng được làm mới sắc nét và sống động.\r\n- Tối ưu cho Switch: Hiển thị mượt mà ở cả chế độ gắn dock lẫn cầm tay với thời gian tải nhanh chóng.\r\n- Hệ thống nhân vật: Nhiều chiến binh với các phong cách võ thuật và kỹ năng đặc biệt riêng biệt.",
+      "icon_sha256": "ff9c484150a922801aaf01bbd20bfd52ffc3df9a1bc4b497cdd2d4ff60b2f892"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "91d64bc47bfc532ca4a6d25c8a25070cf67b60633eec51b587c64fe7b37d3ae8",
-    "size": 7197801,
-    "updated_at": "2027-01-01T12:00:21Z",
-    "cdn_path": "icons/icons_91d64bc4.zip"
+    "sha256": "a4672ccff0ab08b3e5a498a0cf5a1562e6d4324cda195e2f34d00a088527cb79",
+    "size": 7209415,
+    "updated_at": "2027-01-01T12:09:39Z",
+    "cdn_path": "icons/icons_a4672ccf.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
