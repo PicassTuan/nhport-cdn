@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T12:31:06Z",
+  "updated_at": "2027-01-01T12:34:21Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4720,15 +4720,30 @@
       "launch_nro": "switch/mc3remix-nx/mc3remix-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Midnight Club 3: DUB Edition Remix\r\nNĂM PHÁT HÀNH: 2006\r\nTHỂ LOẠI: Đua xe, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMidnight Club 3: DUB Edition Remix là tựa game đua xe đường phố đỉnh cao, đưa người chơi vào những cuộc tranh tài tốc độ nghẹt thở qua các thành phố lớn với hệ thống độ xe cực kỳ chi tiết. Bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, giữ nguyên trọn vẹn cảm giác phấn khích của dòng game kinh điển này. Người chơi sẽ được thỏa sức thể hiện phong cách cá nhân qua hàng loạt dòng xe thể thao và xe độ bản quyền.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa cải tiến: Tối ưu hóa hiệu suất để mang lại khung hình ổn định trên hệ thống Nintendo Switch.\r\n- Thế giới mở rộng lớn: Tự do khám phá và thử sức trên đường đua của các thành phố biểu tượng.\r\n- Tùy chỉnh xe đỉnh cao: Hàng trăm linh kiện, phụ tùng và decal từ các thương hiệu DUB nổi tiếng.\r\n- Lối chơi tốc độ cao: Tận dụng các kỹ năng đặc biệt như lái xe hai bánh hay phá hủy chướng ngại vật để giành chiến thắng.",
       "icon_sha256": "1d7670630ffbd662a33d989a7ad1ebc9abdba6a6c7b40427a6ac28c3a3d7c584"
+    },
+    {
+      "game_id": "grand-theft-auto-iii-nx",
+      "name": "Grand Theft Auto III (PS2)",
+      "version": "1.0.0",
+      "updated_at": "2027-01-01T12:34:09Z",
+      "zip_size": 716464516,
+      "uncompressed_size": 1226626521,
+      "chunk_count": 1,
+      "manifest_file_id": "1Z116zr6XO8IybEDPDFo8iAQkGYmpqHWk",
+      "manifest_sha256": "97deb7be31dd6fff548b544a8713e538478ddd8b769bb946e2d9ffaa4744ed87",
+      "folder_id": "1OT-RcIDSPa-qJJhg76CysJsJq7n5gwKf",
+      "launch_nro": "switch/LibertyNX/LibertyNX.nro",
+      "description": "===========================================================\r\nTÊN GAME: Grand Theft Auto III\r\nNĂM PHÁT HÀNH: 2001\r\nTHỂ LOẠI: Hành động, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nGrand Theft Auto III là tựa game kinh điển đưa thể loại thế giới mở bước sang kỷ nguyên 3D hoàn toàn mới tại thành phố hư cấu Liberty City. Người chơi sẽ vào vai Claude, một tên tội phạm tìm kiếm trả thù sau khi bị phản bội trong một vụ cướp ngân hàng. Phiên bản port trên Nintendo Switch mang đến trải nghiệm hành động tội phạm mượt mà, cho phép game thủ tự do khám phá và thực hiện các nhiệm vụ nguy hiểm mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở 3D: Tự do khám phá thành phố Liberty City rộng lớn với đầy rẫy cơ hội và hiểm nguy.\r\n- Cốt truyện đen tối: Trải nghiệm câu chuyện trả thù đầy kịch tính trong thế giới ngầm tội phạm.\r\n- Lối chơi đa dạng: Tham gia vào các vụ cướp, đấu súng, lái xe và hoàn thành vô số nhiệm vụ phụ.\r\n- Tối ưu cho Switch: Điều khiển được tinh chỉnh phù hợp với phần cứng để mang lại trải nghiệm tốt nhất.",
+      "icon_sha256": "40a41f5b246e69b41ef7f6ba95137b1333f2b7d8dea1eb93151adbf30ef5c50a"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "b4e392c1fb327ccc44999f01c85abf064cbb4bbcda6b2e90ae033b21bbc748b3",
-    "size": 7261040,
-    "updated_at": "2027-01-01T12:31:01Z",
-    "cdn_path": "icons/icons_b4e392c1.zip"
+    "sha256": "863e086ac313f2cc34f762665229eff76f7b035e477ee7ec8f5029546286d3c0",
+    "size": 7280080,
+    "updated_at": "2027-01-01T12:34:15Z",
+    "cdn_path": "icons/icons_863e086a.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
