@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T11:07:55Z",
+  "updated_at": "2027-01-01T11:54:29Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4645,15 +4645,30 @@
       "launch_nro": "switch/sonic-exe-nightmare-beginning-nx/gmrunner/gmrunner.nro",
       "description": "===========================================================\r\nTÊN GAME: Sonic.exe: Nightmare Beginning\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Kinh dị, Đi cảnh\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSonic.exe: Nightmare Beginning là một tựa game fangame kinh dị nổi tiếng dựa trên thương hiệu Sonic the Hedgehog kinh điển. Người chơi sẽ vào vai các nhân vật quen thuộc bước vào một thế giới u ám, kỳ bí và đối mặt với những hiện tượng siêu nhiên rùng rợn. Bản port lên Nintendo Switch mang lại trải nghiệm mượt mã hóa hoàn hảo, giữ nguyên bầu không khí căng thẳng và đầy ám ảnh của phiên bản gốc trên hệ máy cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Bầu không khí kinh dị: Xây dựng thế giới Sonic quen thuộc nhưng bị bóp méo thành cơn ác mộng đen tối.\r\n- Lối chơi quen thuộc: Kết hợp giữa phong cách đi cảnh cổ điển và yếu tố bất ngờ, rùng rợn.\r\n- Cốt truyện đen tối: Khám phá bí ẩn đằng sau sự biến chất đáng sợ của nhân vật chính.\r\n- Tối ưu cho Switch: Chạy mượt mà, điều khiển linh hoạt trên cả chế độ TV và cầm tay.",
       "icon_sha256": "be3cdd23699cdaa250303bbe54a7150176c46348db8b1b8f9497dd2e479c0ee2"
+    },
+    {
+      "game_id": "wolfenstein-the-new-order-nx",
+      "name": "Wolfenstein: The New Order (PC)",
+      "version": "0.6.1",
+      "updated_at": "2027-01-01T11:54:16Z",
+      "zip_size": 20848088867,
+      "uncompressed_size": 23213500019,
+      "chunk_count": 6,
+      "manifest_file_id": "1o3vFF3QA4IZ00dReIgVFaQSXu45GZbMb",
+      "manifest_sha256": "4510f34b690d3a9a349e22c17fef1a3e6b4e894545b3f3fd721bf1c7e5261938",
+      "folder_id": "1BgFxhnvZb4_TfhNNB7A4GNub74Fk5C0j",
+      "launch_nro": "switch/wtno-nx/wtno-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Wolfenstein: The New Order\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Hành động, Bắn súng góc nhìn thứ nhất\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nWolfenstein: The New Order là tựa game bắn súng góc nhìn thứ nhất đưa người chơi vào một lịch sử giả định tăm tối, nơi Đức Quốc Xã đã chiến thắng Thế chiến thứ hai nhờ công nghệ tiên tiến. Bạn sẽ vào vai chiến binh kỳ cựu William \"B.J.\" Blazkowicz trong sứ mệnh lật đổ chế độ độc tài và thắp lại ngọn lửa kháng chiến toàn cầu. Phiên bản port homebrew trên Nintendo Switch mang đến những trận chiến mãn nhãn, cốt truyện có chiều sâu và bầu không khí nghẹt thở ngay trên thiết bị cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cốt truyện đen tối: Trải nghiệm một cốt truyện lôi cuốn với dàn nhân vật phe kháng chiến đầy chiều sâu và cảm xúc.\r\n- Kho vũ khí đồ sộ: Sử dụng đa dạng các loại vũ khí hạng nặng và công nghệ hủy diệt tối tân của phe địch.\r\n- Lối chơi tự do: Lựa chọn phong cách chiến đấu linh hoạt giữa hành động ẩn nấp lén lút hoặc xả súng trực diện.\r\n- Tối ưu hóa tốt: Mang lại trải nghiệm chiến đấu mượt mà và ổn định trên hệ thống Nintendo Switch.",
+      "icon_sha256": "668e8fbd22b0146615f3f1cfadaf6bd63467db553d4c975523b4f3ad1f44140e"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "8b936aacb662395bf63f4cd161abdd2c9b011f142e772d5b6d80e5976ba9fd51",
-    "size": 7167949,
-    "updated_at": "2027-01-01T11:07:50Z",
-    "cdn_path": "icons/icons_8b936aac.zip"
+    "sha256": "0e0cd4ee00ae5d03daf77f937f79b3cd7d94452609e3c22b9248dd67e054adc7",
+    "size": 7183974,
+    "updated_at": "2027-01-01T11:54:24Z",
+    "cdn_path": "icons/icons_0e0cd4ee.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
