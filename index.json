@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T12:54:19Z",
+  "updated_at": "2027-01-01T12:56:33Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4765,15 +4765,30 @@
       "launch_nro": "switch/thps4-nx/THPS4.nro",
       "description": "===========================================================\r\nTÊN GAME: Tony Hawk's Pro Skater 4\r\nNĂM PHÁT HÀNH: 2002\r\nTHỂ LOẠI: Thể thao, Trượt ván\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTony Hawk's Pro Skater 4 là tựa game trượt ván kinh điển mang đến trải nghiệm tự do hơn hẳn các phần trước nhờ hệ thống nhiệm vụ mở ngay trong màn chơi. Người chơi sẽ vào vai các huyền thoại trượt ván thực hiện những chuỗi combo mãn nhãn và khám phá nhiều địa điểm rộng lớn. Bản port homebrew trên Nintendo Switch tái hiện mượt mà không khí hoài cổ sôi động, cho phép game thủ thỏa sức biểu diễn mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi tự do: Nhận nhiệm vụ trực tiếp từ các nhân vật trong màn chơi thay vì giới hạn thời gian hai phút truyền thống.\r\n- Đồ họa tối ưu: Mang lại trải nghiệm trượt ván mượt mà và ổn định trên hệ thống Nintendo Switch.\r\n- Nhân vật huyền thoại: Gặp gỡ và điều khiển Tony Hawk cùng nhiều vận động viên trượt ván nổi tiếng thế giới.\r\n- Nhạc nền đỉnh cao: Thưởng thức danh sách bài hát punk rock và hip-hop kinh điển gắn liền với tuổi thơ game thủ.",
       "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
+    },
+    {
+      "game_id": "undress-tournament-nx",
+      "name": "Undress Tournament (Mobile)",
+      "version": "0.6",
+      "updated_at": "2027-01-01T12:56:21Z",
+      "zip_size": 421861769,
+      "uncompressed_size": 808376358,
+      "chunk_count": 1,
+      "manifest_file_id": "1HLIUiO7bhK6fYkg0v6KFoiTATt8FXkvE",
+      "manifest_sha256": "e1cf32624c215dca0126c9ef7c6acfc1b336c5d689cdb8e1c177b8003ec8581b",
+      "folder_id": "1jZe9HyG5rIFC2nFghmogvgHQNSKgEGEu",
+      "launch_nro": "switch/undress.nro",
+      "description": "===========================================================\r\nTÊN GAME: Undress Tournament\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Giải đố, Đối kháng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nUndress Tournament là một tựa game giải đố kết hợp đối kháng mang phong cách vui nhộn và đầy thử thách. Người chơi sẽ tham gia vào các trận đấu trí căng thẳng để vượt qua từng vòng chơi và mở khóa các nội dung mới. Bản port trên Nintendo Switch mang lại trải nghiệm mượt mà, điều khiển tiện lợi và thích hợp để giải trí nhanh.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi độc đáo: Kết hợp giữa giải đố và phong cách đối kháng cổ điển.\r\n- Điều khiển tối ưu: Tương thích hoàn hảo với các nút bấm của Nintendo Switch.\r\n- Đồ họa tươi sáng: Hình ảnh được chuyển đổi sắc nét, giữ nguyên phong cách gốc.\r\n- Tính giải trí cao: Phù hợp để chơi thư giãn trong những khoảng thời gian ngắn.",
+      "icon_sha256": "464abe4640c2185824dae275c5f609aa13383b020d782ed30262a8fb85ef70cf"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "51eab28d4daf4ec1b6fedef09090fc271fd6322ea8b3f51500304f2943fe47ef",
-    "size": 7317512,
-    "updated_at": "2027-01-01T12:54:14Z",
-    "cdn_path": "icons/icons_51eab28d.zip"
+    "sha256": "439e7d86508680986223915bf525d350fbc9e4645159c4cbb83ddd80076cc055",
+    "size": 7338124,
+    "updated_at": "2027-01-01T12:56:28Z",
+    "cdn_path": "icons/icons_439e7d86.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
