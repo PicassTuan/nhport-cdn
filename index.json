@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T12:50:14Z",
+  "updated_at": "2027-01-01T12:54:19Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4750,15 +4750,30 @@
       "launch_nro": "switch/ac1-nx/ac1-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Assassin's Creed\r\nNĂM PHÁT HÀNH: 2007\r\nTHỂ LOẠI: Hành động phiêu lưu, Lén lút\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nAssassin's Creed là tựa game hành động lén lút kinh điển lấy bối cảnh thời kỳ Thập tự chinh lần thứ ba tại Thánh Địa. Người chơi sẽ vào vai Altaïr Ibn-La-Úhad, một sát thủ thuộc hội Brotherhood với nhiệm vụ tiêu nhận các mục tiêu trọng yếu để khôi phục danh dự. Bản port homebrew này mang đến cơ hội trải nghiệm lại tựa game huyền thoại ngay trên hệ máy Nintendo Switch với sự mượt mà và tiện lợi.\r\n\r\n[Điểm nổi bật]\r\n- Cốt truyện hấp dẫn: Khám phá câu chuyện lịch sử pha lẫn yếu tố khoa học viễn tưởng đầy bất ngờ về cuộc chiến ngàn năm giữa Sát Thủ và Hiệp Sĩ Đền Thánh.\r\n- Lối chơi tự do: Tận dụng cơ chế parkour đỉnh cao để leo trèo, di chuyển linh hoạt trên các mái nhà và hòa mình vào đám đông để ẩn náu.\r\n- Thế giới mở rộng lớn: Tự do khám phá các thành phố cổ kính mang đậm kiến trúc Trung Đông như Jerusalem, Acre và Damascus.\r\n- Hệ thống chiến đấu: Trải nghiệm các đòn thế cận chiến đa dạng, phản công chớp nhoáng và sử dụng kho vũ khí đặc trưng của sát thủ.",
       "icon_sha256": "f63fea6a746dfb9b2debdf194430dceb849fe428b476955d932f2152b6a27127"
+    },
+    {
+      "game_id": "tony-hawk-s-pro-skater-4-nx",
+      "name": "Tony Hawk's Pro Skater 4 (PS2)",
+      "version": "0.1",
+      "updated_at": "2027-01-01T12:54:08Z",
+      "zip_size": 1575703130,
+      "uncompressed_size": 1631667987,
+      "chunk_count": 1,
+      "manifest_file_id": "1tSNtpFk-yQwKBJzuAAmuj89Urhtdwc9d",
+      "manifest_sha256": "e4d892384586641ff3d4ed2c6e22b9bc08b8739d508f76c5d00c6a0a08756ad8",
+      "folder_id": "1O9HcecAF2P7DXdR2Oxnwi9pJBRNZbWRA",
+      "launch_nro": "switch/thps4-nx/THPS4.nro",
+      "description": "===========================================================\r\nTÊN GAME: Tony Hawk's Pro Skater 4\r\nNĂM PHÁT HÀNH: 2002\r\nTHỂ LOẠI: Thể thao, Trượt ván\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nTony Hawk's Pro Skater 4 là tựa game trượt ván kinh điển mang đến trải nghiệm tự do hơn hẳn các phần trước nhờ hệ thống nhiệm vụ mở ngay trong màn chơi. Người chơi sẽ vào vai các huyền thoại trượt ván thực hiện những chuỗi combo mãn nhãn và khám phá nhiều địa điểm rộng lớn. Bản port homebrew trên Nintendo Switch tái hiện mượt mà không khí hoài cổ sôi động, cho phép game thủ thỏa sức biểu diễn mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi tự do: Nhận nhiệm vụ trực tiếp từ các nhân vật trong màn chơi thay vì giới hạn thời gian hai phút truyền thống.\r\n- Đồ họa tối ưu: Mang lại trải nghiệm trượt ván mượt mà và ổn định trên hệ thống Nintendo Switch.\r\n- Nhân vật huyền thoại: Gặp gỡ và điều khiển Tony Hawk cùng nhiều vận động viên trượt ván nổi tiếng thế giới.\r\n- Nhạc nền đỉnh cao: Thưởng thức danh sách bài hát punk rock và hip-hop kinh điển gắn liền với tuổi thơ game thủ.",
+      "icon_sha256": "8889b8fc14d4ef657a37e281889dab8077937c9514769642c26024472185f2e7"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "3af78fda15aaf4cc593282759deff522588a6404377eb814df1d5c25cc5e2045",
-    "size": 7310728,
-    "updated_at": "2027-01-01T12:50:09Z",
-    "cdn_path": "icons/icons_3af78fda.zip"
+    "sha256": "51eab28d4daf4ec1b6fedef09090fc271fd6322ea8b3f51500304f2943fe47ef",
+    "size": 7317512,
+    "updated_at": "2027-01-01T12:54:14Z",
+    "cdn_path": "icons/icons_51eab28d.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
