@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T17:14:56Z",
+  "updated_at": "2027-01-01T17:16:06Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4810,7 +4810,7 @@
       "game_id": "youtube",
       "name": "Youtube AD BLOCK (Homebrew)",
       "version": "1.0.0",
-      "updated_at": "2027-01-01T17:14:50Z",
+      "updated_at": "2027-01-01T17:16:06Z",
       "zip_size": 72889981,
       "uncompressed_size": 73038771,
       "chunk_count": 1,
@@ -4818,16 +4818,17 @@
       "manifest_sha256": "df5247a5952a71dc2342b8f3117ba55cf76c1e491e12b96cc915ae5b925586cf",
       "folder_id": "1jrl358ecS8zdw7MJhN_Hftdvg_WnjQsx",
       "launch_nro": "YouTube v2.0.0 Patched [05003A400C3DA000][v262144].nsp",
-      "description": "===========================================================\nTÊN GAME: Youtube AD BLOCK\nNĂM PHÁT HÀNH: Đang cập nhật\nTHỂ LOẠI: Ứng dụng, Tiện ích\n===========================================================\n\n[GIỚI THIỆU]\nYoutube AD BLOCK là ứng dụng homebrew hữu ích dành cho Nintendo Switch, mang lại trải nghiệm xem video mượt mà và không bị làm phiền. Ứng dụng này giúp người dùng tận hưởng kho nội dung khổng lồ từ YouTube mà không phải xem các đoạn quảng cáo phiền toái. Bản port tối ưu hóa giao diện thân thiện, mang lại trải nghiệm giải trí hoàn hảo ngay trên chiếc máy chơi game cầm tay của bạn.\n\n[Điểm nổi bật]\n- Chặn quảng cáo: Tự động loại bỏ các banner và video quảng cáo làm gián đoạn trải nghiệm xem.\n- Giao diện tối ưu: Thiết kế tương thích hoàn hảo với màn hình và tay cầm của Nintendo Switch.\n- Trải nghiệm mượt mà: Xem video độ nét cao ổn định mà không lo giật lag hay độ trễ lớn.\n- Dễ dàng sử dụng: Thao tác đơn giản, nhanh chóng truy cập vào các kênh và nội dung yêu thích."
+      "description": "===========================================================\nTÊN GAME: Youtube AD BLOCK\nNĂM PHÁT HÀNH: Đang cập nhật\nTHỂ LOẠI: Ứng dụng, Tiện ích\n===========================================================\n\n[GIỚI THIỆU]\nYoutube AD BLOCK là ứng dụng homebrew hữu ích dành cho Nintendo Switch, mang lại trải nghiệm xem video mượt mà và không bị làm phiền. Ứng dụng này giúp người dùng tận hưởng kho nội dung khổng lồ từ YouTube mà không phải xem các đoạn quảng cáo phiền toái. Bản port tối ưu hóa giao diện thân thiện, mang lại trải nghiệm giải trí hoàn hảo ngay trên chiếc máy chơi game cầm tay của bạn.\n\n[Điểm nổi bật]\n- Chặn quảng cáo: Tự động loại bỏ các banner và video quảng cáo làm gián đoạn trải nghiệm xem.\n- Giao diện tối ưu: Thiết kế tương thích hoàn hảo với màn hình và tay cầm của Nintendo Switch.\n- Trải nghiệm mượt mà: Xem video độ nét cao ổn định mà không lo giật lag hay độ trễ lớn.\n- Dễ dàng sử dụng: Thao tác đơn giản, nhanh chóng truy cập vào các kênh và nội dung yêu thích.",
+      "icon_sha256": "d17f312fa6d4c0c56718f6773ff0abfe36d9efb5cc87b81d80d521f8c941d497"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "65e793c5d7d6fea8c76a659fd6416f13d061904b27a51d090f7a1ddad80ccf85",
-    "size": 7382687,
-    "updated_at": "2027-01-01T12:58:21Z",
-    "cdn_path": "icons/icons_65e793c5.zip"
+    "sha256": "7da0e0d2b77a717f4c01fd36f950d39c84c9c5274f2c73ac5742cb6aa424b5b2",
+    "size": 7387973,
+    "updated_at": "2027-01-01T17:16:01Z",
+    "cdn_path": "icons/icons_7da0e0d2.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
