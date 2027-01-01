@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T09:27:39Z",
+  "updated_at": "2027-01-01T10:59:42Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4587,6 +4587,20 @@
       "launch_nro": "switch/nsmb2/nsmb2.nro",
       "description": "===========================================================\r\nTÊN GAME: New Super Mario Bros 2\r\nNĂM PHÁT HÀNH: 2012\r\nTHỂ LOẠI: Đi cảnh, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nNew Super Mario Bros 2 là tựa game đi cảnh màn hình ngang kinh điển xoay quanh hành trình giải cứu công chúa Peach quen thuộc của thợ sửa ống nước Mario. Phiên bản port lên Nintendo Switch mang lại trải nghiệm mượt vời với độ phân giải cao và khả năng điều khiển tối ưu qua tay cầm. Người chơi sẽ được hòa mình vào thế giới nấm đầy màu sắc, chinh phục các màn chơi thử thách và tận hưởng cảm giác săn tiền vàng cực kỳ thỏa mãn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa sắc nét: Hình ảnh được nâng cấp độ phân giải cao, mang lại trải nghiệm thị giác ấn tượng trên Nintendo Switch.\r\n- Chế độ Coin Rush: Thử thách kỹ năng thu thập tiền vàng trong thời gian giới hạn với độ khó tăng dần đầy kích thích.\r\n- Điều khiển tối ưu: Tận dụng hoàn hảo các nút bấm của Joy-Con và Pro Controller cho thao tác chuẩn xác.\r\n- Tương thích tốt: Hoạt động ổn định trên hệ thống homebrew của Nintendo Switch với hiệu năng khung hình mượt mà.",
       "icon_sha256": "6e6503e6682cf9495266b5e244f64db2addd39249bd4f892a33ad98db0d9d399"
+    },
+    {
+      "game_id": "mouse-p-i-for-hire-nx",
+      "name": "Mouse: P I for Hire (PC)",
+      "version": "0.1.5",
+      "updated_at": "2027-01-01T10:59:42Z",
+      "zip_size": 8392484669,
+      "uncompressed_size": 17640689513,
+      "chunk_count": 3,
+      "manifest_file_id": "14XC2t5XTA6wPCIJUq8II4tL0rrsi5_nh",
+      "manifest_sha256": "345653724487c85880580db7b803b81ae446b913d3048e655b97db753949b3b3",
+      "folder_id": "1OjZCe-jrRcmthFsPkQRXhiNWbVAxXi6d",
+      "launch_nro": "switch/ounce2nx/Ounce2NX.nro",
+      "description": "===========================================================\r\nTÊN GAME: Mouse: P I for Hire\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Bắn súng, Hoạt hình, Hành động\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMouse: P I for Hire là tựa game bắn súng góc nhìn thứ nhất lấy cảm hứng từ phong cách hoạt hình kinh điển thập niên 1930 và phim Noir đầy hoài cổ. Người chơi sẽ vào vai một thám tử tư chuột cứng cỏi, dấn thân vào thế giới ngầm đầy tội phạm để giải quyết những vụ án hóc búa. Bản port lên Nintendo Switch mang đến trải nghiệm đồ họa vẽ tay độc đáo cùng lối chơi hành động pha trộn giải đố vô cùng mượt mà.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Phong cách nghệ thuật: Đồ họa hoạt hình cao cấp tái hiện hoàn hảo thẩm mỹ phim hoạt hình cổ điển.\r\n- Lối chơi hành động: Kết hợp giữa bắn súng góc nhìn thứ nhất và các yếu tố trinh thám hấp dẫn.\r\n- Thế giới ngầm: Khám phá thành phố noir đầy rẫy tội phạm, nguy hiểm và những bí ẩn cần lời giải.\r\n- Tối ưu trên Switch: Trải nghiệm điều khiển linh hoạt và hiệu năng ổn định trên hệ thống Nintendo Switch."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
