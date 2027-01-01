@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T18:28:37Z",
+  "updated_at": "2027-01-01T18:42:32Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4865,15 +4865,30 @@
       "launch_nro": "switch/butterscotch/butterscotch.nro",
       "description": "===========================================================\r\nTÊN GAME: Power Bomberman\r\nNĂM PHÁT HÀNH: 2018\r\nTHỂ LOẠI: Hành động, Đặt bom, Giải trí\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nPower Bomberman là tựa game đặt bom phong cách cổ điển được làm lại đầy sống động, mang đến những giờ phút giải trí vui nhộn cho người chơi. Bạn sẽ điều khiển nhân vật di chuyển qua các mê cung, đặt bom để tiêu diệt đối thủ và phá hủy chướng ngại vật nhằm thu thập các vật phẩm nâng cấp sức mạnh. Phiên bản port lên Nintendo Switch tối ưu hóa điều khiển, giữ nguyên trọn vẹn lối chơi gây nghiện và hỗ trợ chơi cùng bạn bè cực kỳ hấp dẫn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi cổ điển: Trải nghiệm phong cách đặt bom truyền thống quen thuộc nhưng được cải tiến hiện đại.\r\n- Đa dạng vật phẩm: Thu thập các power-up tăng tốc độ, số lượng bom và tầm nổ để chiếm ưu thế.\r\n- Chế độ nhiều người chơi: Tận hưởng những trận đấu hỗn chiến vui nhộn cùng bạn bè ngay trên thiết bị.\r\n- Tối ưu cho Switch: Điều khiển mượt phí, thích hợp cho cả chơi đơn lẫn giải trí nhóm mọi lúc mọi nơi.",
       "icon_sha256": "665214daae0cbd4eb5b722d52b530b31647cbe74e68841d593fedded6bc4c384"
+    },
+    {
+      "game_id": "midnight-club-los-angeles-complete-edi-nx",
+      "name": "Midnight Club: Los Angeles Complete Edition (PS3)",
+      "version": "1.0.0",
+      "updated_at": "2027-01-01T18:42:20Z",
+      "zip_size": 6756031443,
+      "uncompressed_size": 6756014891,
+      "chunk_count": 2,
+      "manifest_file_id": "11yZmhi7EKLKhSKZhruoUxbp6vCMceMaA",
+      "manifest_sha256": "f65e82f3cb55b076a323a57514bd7eb981016c20ae7c1ef1c098f3d0577c3ee5",
+      "folder_id": "1J7h28SHDHCIk4fBXsKJQFm0oozXtjcWh",
+      "launch_nro": "switch/mclarework-nx/mclarework-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Midnight Club: Los Angeles Complete Edition\r\nNĂM PHÁT HÀNH: 2009\r\nTHỂ LOẠI: Đua xe đường phố, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMidnight Club: Los Angeles Complete Edition là tựa game đua xe đường phố thế giới mở tốc độ cao, đưa người chơi vào những màn so tài nghẹt thở qua các con phố sầm uất của Los Angeles. Phiên bản đầy đủ này bao gồm toàn bộ nội dung gốc cùng các gói mở rộng xe và đường đua bổ sung hấp dẫn. Trải nghiệm port lên Nintendo Switch mang đến những giây phút tốc độ mãn nhãn, cho phép game thủ thỏa sức tùy chỉnh xe hơi và tranh tài mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở rộng lớn: Tự do khám phá thành phố Los Angeles chi tiết với hệ thống giao thông và chu kỳ ngày đêm năng động.\r\n- Tùy chỉnh xe cực đỉnh: Nâng cấp và độ xe chi tiết từ ngoại thất, phụ tùng đến hiệu suất động cơ theo ý thích.\r\n- Bản Complete Edition trọn vẹn: Bao gồm toàn bộ các gói DLC bổ sung xe đua, thành phố và nhiệm vụ mới.\r\n- Đồ họa tối ưu trên Switch: Mang lại trải nghiệm đua xe mượt mà và sống động ngay trên hệ máy cầm tay.",
+      "icon_sha256": "579cc18f846be9a47f6e79941d88e9e74097ac59efea89546de41ee947c187e8"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "88cd9ed7185e3573c9c6f8f91053cb8525355eeaf7799149b646f5b79a5e4054",
-    "size": 7438318,
-    "updated_at": "2027-01-01T18:28:32Z",
-    "cdn_path": "icons/icons_88cd9ed7.zip"
+    "sha256": "6ce7e8f5596a65489b51ba0ab3b2ea3c02dbef9a34df60239dea3d3ca3792d47",
+    "size": 7484202,
+    "updated_at": "2027-01-01T18:42:26Z",
+    "cdn_path": "icons/icons_6ce7e8f5.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
