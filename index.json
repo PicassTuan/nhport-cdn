@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T17:41:42Z",
+  "updated_at": "2027-01-01T17:56:47Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4835,15 +4835,30 @@
       "launch_nro": "switch/mf2_nx/mf2_nx_o3_lto.nro",
       "description": "===========================================================\r\nTÊN GAME: Mafia II\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Hành động, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMafia II đưa người chơi bước vào thế giới ngầm đầy tội phạm và bạo lực của thành phố Empire Bay trong những năm 1940 và 1950. Bạn sẽ hóa thân thành Vito Scaletta, một cựu chiến binh thế chiến thứ hai từng bước leo lên các bậc thang của tổ chức mafia cùng người bạn thân thiết Joe. Bản port homebrew trên Nintendo Switch mang đến trải nghiệm cốt truyện điện ảnh kịch tính, những màn đấu súng nghẹt thở và các pha rượt đuổi ô tô mãn nhãn ngay trên thiết bị cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cốt truyện lôi cuốn: Trải nghiệm câu chuyện tội phạm có chiều sâu lấy cảm hứng từ các bộ phim mafia kinh điển.\r\n- Thế giới sống động: Khám phá thành phố Empire Bay chi tiết với âm nhạc, xe cộ và thời trang hoài cổ chân thực.\r\n- Cơ chế chiến đấu đa dạng: Tham gia vào các pha đấu súng góc nhìn thứ ba kịch tính kết hợp cận chiến tay đôi.\r\n- Tối ưu hóa tiện lợi: Thưởng thức tựa game hành động thế giới mở bom tấn một cách mượt mà trên hệ thống Nintendo Switch.",
       "icon_sha256": "660fc98fa9507176b551f6f1480572462b7dc86c7a4bac31f716da47dce7c15f"
+    },
+    {
+      "game_id": "castlevania-lords-of-shadow-2-nx",
+      "name": "Castlevania: Lords of Shadow 2 (PS3)",
+      "version": "1.0",
+      "updated_at": "2027-01-01T17:56:35Z",
+      "zip_size": 5258656992,
+      "uncompressed_size": 5333927701,
+      "chunk_count": 2,
+      "manifest_file_id": "18XhwAZgi6QMOJRx0n1rPO5xPPgffG1BI",
+      "manifest_sha256": "27e0563e766d7c2d2f4d6c0e8b05f14a06c88b6bc0a4ab7d0460b5fd45b50482",
+      "folder_id": "12AYBU95TugYynx5W9jCMYvT1F8TVoQBz",
+      "launch_nro": "switch/clos2-nx/clos2-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Castlevania: Lords of Shadow 2\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Hành động, Phiêu lưu, Chặt chém\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nCastlevania: Lords of Shadow 2 là tựa game hành động chặt chém xuất sắc, nơi người chơi tiếp tục đồng hành cùng Dracula trong cuộc chiến chống lại ác quỷ Satan. Trải qua hàng thế kỷ ngủ vùi, Chúa tể bóng tối thức dậy trong một thế giới hiện đại với cơ thể suy yếu và khát khao tìm lại sức mạnh vốn có. Phiên bản port homebrew trên Nintendo Switch mang đến trải nghiệm chiến đấu mãn nhãn, thế giới mở đen tối và cốt truyện bi tráng ngay trên thiết bị cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi hành động đỉnh cao: Hệ thống chiến đấu linh hoạt với nhiều loại vũ khí ma thuật và kỹ năng độc đáo của Dracula.\r\n- Thế giới đa chiều: Khám phá sự kết hợp độc đáo giữa lâu đài cổ kính Gothic và bối cảnh thành phố hiện đại tăm tối.\r\n- Cốt truyện có chiều sâu: Theo dõi chương cuối đầy cảm xúc về số phận bi thảm của Gabriel Belmont.\r\n- Tối ưu hóa cho Switch: Mang bom tấn hành động một thời lên hệ máy cầm tay với hiệu năng ổn định và mượt mà.",
+      "icon_sha256": "68dffb4153a94cf2bfabdd969670d31da7ef0c415a18753cca5e16f1222f9a0c"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "7bc3e06ccd02a1a141f40488320aff8431276652dccd2ab6742bba3260dcb46e",
-    "size": 7418406,
-    "updated_at": "2027-01-01T17:41:36Z",
-    "cdn_path": "icons/icons_7bc3e06c.zip"
+    "sha256": "f25db105e99f5b6c7a5a7a1d6dc4b9cf0fa7c3446843489bf72e4760d8790c68",
+    "size": 7430787,
+    "updated_at": "2027-01-01T17:56:42Z",
+    "cdn_path": "icons/icons_f25db105.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
