@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T17:56:47Z",
+  "updated_at": "2027-01-01T18:28:37Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4850,15 +4850,30 @@
       "launch_nro": "switch/clos2-nx/clos2-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Castlevania: Lords of Shadow 2\r\nNĂM PHÁT HÀNH: 2014\r\nTHỂ LOẠI: Hành động, Phiêu lưu, Chặt chém\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nCastlevania: Lords of Shadow 2 là tựa game hành động chặt chém xuất sắc, nơi người chơi tiếp tục đồng hành cùng Dracula trong cuộc chiến chống lại ác quỷ Satan. Trải qua hàng thế kỷ ngủ vùi, Chúa tể bóng tối thức dậy trong một thế giới hiện đại với cơ thể suy yếu và khát khao tìm lại sức mạnh vốn có. Phiên bản port homebrew trên Nintendo Switch mang đến trải nghiệm chiến đấu mãn nhãn, thế giới mở đen tối và cốt truyện bi tráng ngay trên thiết bị cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi hành động đỉnh cao: Hệ thống chiến đấu linh hoạt với nhiều loại vũ khí ma thuật và kỹ năng độc đáo của Dracula.\r\n- Thế giới đa chiều: Khám phá sự kết hợp độc đáo giữa lâu đài cổ kính Gothic và bối cảnh thành phố hiện đại tăm tối.\r\n- Cốt truyện có chiều sâu: Theo dõi chương cuối đầy cảm xúc về số phận bi thảm của Gabriel Belmont.\r\n- Tối ưu hóa cho Switch: Mang bom tấn hành động một thời lên hệ máy cầm tay với hiệu năng ổn định và mượt mà.",
       "icon_sha256": "68dffb4153a94cf2bfabdd969670d31da7ef0c415a18753cca5e16f1222f9a0c"
+    },
+    {
+      "game_id": "power-bomberman-nx",
+      "name": "Power Bomberman (PC)",
+      "version": "0.7.2",
+      "updated_at": "2027-01-01T18:28:26Z",
+      "zip_size": 340402519,
+      "uncompressed_size": 386884275,
+      "chunk_count": 1,
+      "manifest_file_id": "1B0SmP6dMVglKAllB74xiChGks1cY-WWV",
+      "manifest_sha256": "ab79376a00270442dfbf11975cc1851d4836372b367a456b49abb4c2c65d7c67",
+      "folder_id": "1oj73tnAf4bkDIlxPaqWilXg8VH-gBWh4",
+      "launch_nro": "switch/butterscotch/butterscotch.nro",
+      "description": "===========================================================\r\nTÊN GAME: Power Bomberman\r\nNĂM PHÁT HÀNH: 2018\r\nTHỂ LOẠI: Hành động, Đặt bom, Giải trí\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nPower Bomberman là tựa game đặt bom phong cách cổ điển được làm lại đầy sống động, mang đến những giờ phút giải trí vui nhộn cho người chơi. Bạn sẽ điều khiển nhân vật di chuyển qua các mê cung, đặt bom để tiêu diệt đối thủ và phá hủy chướng ngại vật nhằm thu thập các vật phẩm nâng cấp sức mạnh. Phiên bản port lên Nintendo Switch tối ưu hóa điều khiển, giữ nguyên trọn vẹn lối chơi gây nghiện và hỗ trợ chơi cùng bạn bè cực kỳ hấp dẫn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi cổ điển: Trải nghiệm phong cách đặt bom truyền thống quen thuộc nhưng được cải tiến hiện đại.\r\n- Đa dạng vật phẩm: Thu thập các power-up tăng tốc độ, số lượng bom và tầm nổ để chiếm ưu thế.\r\n- Chế độ nhiều người chơi: Tận hưởng những trận đấu hỗn chiến vui nhộn cùng bạn bè ngay trên thiết bị.\r\n- Tối ưu cho Switch: Điều khiển mượt phí, thích hợp cho cả chơi đơn lẫn giải trí nhóm mọi lúc mọi nơi.",
+      "icon_sha256": "665214daae0cbd4eb5b722d52b530b31647cbe74e68841d593fedded6bc4c384"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "f25db105e99f5b6c7a5a7a1d6dc4b9cf0fa7c3446843489bf72e4760d8790c68",
-    "size": 7430787,
-    "updated_at": "2027-01-01T17:56:42Z",
-    "cdn_path": "icons/icons_f25db105.zip"
+    "sha256": "88cd9ed7185e3573c9c6f8f91053cb8525355eeaf7799149b646f5b79a5e4054",
+    "size": 7438318,
+    "updated_at": "2027-01-01T18:28:32Z",
+    "cdn_path": "icons/icons_88cd9ed7.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
