@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T12:34:21Z",
+  "updated_at": "2027-01-01T12:50:14Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4735,15 +4735,30 @@
       "launch_nro": "switch/LibertyNX/LibertyNX.nro",
       "description": "===========================================================\r\nTÊN GAME: Grand Theft Auto III\r\nNĂM PHÁT HÀNH: 2001\r\nTHỂ LOẠI: Hành động, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nGrand Theft Auto III là tựa game kinh điển đưa thể loại thế giới mở bước sang kỷ nguyên 3D hoàn toàn mới tại thành phố hư cấu Liberty City. Người chơi sẽ vào vai Claude, một tên tội phạm tìm kiếm trả thù sau khi bị phản bội trong một vụ cướp ngân hàng. Phiên bản port trên Nintendo Switch mang đến trải nghiệm hành động tội phạm mượt mà, cho phép game thủ tự do khám phá và thực hiện các nhiệm vụ nguy hiểm mọi lúc mọi nơi.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Thế giới mở 3D: Tự do khám phá thành phố Liberty City rộng lớn với đầy rẫy cơ hội và hiểm nguy.\r\n- Cốt truyện đen tối: Trải nghiệm câu chuyện trả thù đầy kịch tính trong thế giới ngầm tội phạm.\r\n- Lối chơi đa dạng: Tham gia vào các vụ cướp, đấu súng, lái xe và hoàn thành vô số nhiệm vụ phụ.\r\n- Tối ưu cho Switch: Điều khiển được tinh chỉnh phù hợp với phần cứng để mang lại trải nghiệm tốt nhất.",
       "icon_sha256": "40a41f5b246e69b41ef7f6ba95137b1333f2b7d8dea1eb93151adbf30ef5c50a"
+    },
+    {
+      "game_id": "assassin-s-creed-nx",
+      "name": "Assassin's Creed (PC)",
+      "version": "1.0.0",
+      "updated_at": "2027-01-01T12:50:02Z",
+      "zip_size": 7045212565,
+      "uncompressed_size": 7415846842,
+      "chunk_count": 2,
+      "manifest_file_id": "1cwyoqsuvQG_9qLKizRK2H1HbImzTesc_",
+      "manifest_sha256": "a0c7e9379eff5c19438465537edd4c6f9332740226c941b0edd0b66ed26d6e53",
+      "folder_id": "1RUD3x_bOyB2habu3CAPoMBcGXbJjuEl3",
+      "launch_nro": "switch/ac1-nx/ac1-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Assassin's Creed\r\nNĂM PHÁT HÀNH: 2007\r\nTHỂ LOẠI: Hành động phiêu lưu, Lén lút\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nAssassin's Creed là tựa game hành động lén lút kinh điển lấy bối cảnh thời kỳ Thập tự chinh lần thứ ba tại Thánh Địa. Người chơi sẽ vào vai Altaïr Ibn-La-Úhad, một sát thủ thuộc hội Brotherhood với nhiệm vụ tiêu nhận các mục tiêu trọng yếu để khôi phục danh dự. Bản port homebrew này mang đến cơ hội trải nghiệm lại tựa game huyền thoại ngay trên hệ máy Nintendo Switch với sự mượt mà và tiện lợi.\r\n\r\n[Điểm nổi bật]\r\n- Cốt truyện hấp dẫn: Khám phá câu chuyện lịch sử pha lẫn yếu tố khoa học viễn tưởng đầy bất ngờ về cuộc chiến ngàn năm giữa Sát Thủ và Hiệp Sĩ Đền Thánh.\r\n- Lối chơi tự do: Tận dụng cơ chế parkour đỉnh cao để leo trèo, di chuyển linh hoạt trên các mái nhà và hòa mình vào đám đông để ẩn náu.\r\n- Thế giới mở rộng lớn: Tự do khám phá các thành phố cổ kính mang đậm kiến trúc Trung Đông như Jerusalem, Acre và Damascus.\r\n- Hệ thống chiến đấu: Trải nghiệm các đòn thế cận chiến đa dạng, phản công chớp nhoáng và sử dụng kho vũ khí đặc trưng của sát thủ.",
+      "icon_sha256": "f63fea6a746dfb9b2debdf194430dceb849fe428b476955d932f2152b6a27127"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "863e086ac313f2cc34f762665229eff76f7b035e477ee7ec8f5029546286d3c0",
-    "size": 7280080,
-    "updated_at": "2027-01-01T12:34:15Z",
-    "cdn_path": "icons/icons_863e086a.zip"
+    "sha256": "3af78fda15aaf4cc593282759deff522588a6404377eb814df1d5c25cc5e2045",
+    "size": 7310728,
+    "updated_at": "2027-01-01T12:50:09Z",
+    "cdn_path": "icons/icons_3af78fda.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
