@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T12:24:07Z",
+  "updated_at": "2027-01-01T12:31:06Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4705,15 +4705,30 @@
       "launch_nro": "switch/sg-pc/sg-pc.nro",
       "description": "===========================================================\r\nTÊN GAME: STEINS;GATE\r\nNĂM PHÁT HÀNH: 2009\r\nTHỂ LOẠI: Tiểu thuyết trực quan, Khoa học viễn tưởng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSTEINS;GATE là tựa game tiểu thuyết trực quan nổi tiếng kể về nhóm bạn tình cờ phát minh ra cỗ máy thời gian có khả năng gửi tin nhắn về quá khứ. Người chơi sẽ theo chân Rintaro Okabe đưa ra các quyết định thông qua hệ thống điện thoại di động để thay đổi cốt truyện và giải cứu thế giới khỏi thảm họa tương lai. Bản port lên Nintendo Switch mang đến trải nghiệm cốt truyện đầy cảm xúc và cân não mọi lúc mọi nơi ngay trên thiết bị cầm tay của bạn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cốt truyện xuất sắc: Trải nghiệm một trong những kịch bản du hành thời gian hay nhất trong lịch sử trò chơi điện tử.\r\n- Hệ thống PhoneTrigger: Tương tác bằng cách nhận, gửi tin nhắn và nghe cuộc gọi để quyết định hướng đi của câu chuyện.\r\n- Đồ họa sắc nét: Phong cách nghệ thuật độc đáo được tối ưu hóa hoàn hảo cho cả chế độ cầm tay và TV của Nintendo Switch.\r\n- Âm nhạc đỉnh cao: Tận hưởng nhạc nền và diễn xuất lồng tiếng xuất sắc từ dàn seiyuu chuyên nghiệp Nhật Bản.",
       "icon_sha256": "aeaf5a0c64cf6df18ef1506fbe48b56683cddd53ae29dc6bf6e8dafcb080ac68"
+    },
+    {
+      "game_id": "midnight-club-3-dub-edition-remix-nx",
+      "name": "Midnight Club 3 – DUB Edition Remix (PS2)",
+      "version": "1.0.0",
+      "updated_at": "2027-01-01T12:30:55Z",
+      "zip_size": 3492838327,
+      "uncompressed_size": 3595395387,
+      "chunk_count": 1,
+      "manifest_file_id": "1vOy3xivZvJw8eMZtEGMry3I6rZ64xK5U",
+      "manifest_sha256": "68836fd9d9f01cf6831234738a1885ae46ed9f4d73210b2bc635ab7df25d0d11",
+      "folder_id": "1O_PSoTYGSr3UxiQpTljXVvCzpwXmZyOl",
+      "launch_nro": "switch/mc3remix-nx/mc3remix-nx.nro",
+      "description": "===========================================================\r\nTÊN GAME: Midnight Club 3: DUB Edition Remix\r\nNĂM PHÁT HÀNH: 2006\r\nTHỂ LOẠI: Đua xe, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMidnight Club 3: DUB Edition Remix là tựa game đua xe đường phố đỉnh cao, đưa người chơi vào những cuộc tranh tài tốc độ nghẹt thở qua các thành phố lớn với hệ thống độ xe cực kỳ chi tiết. Bản port lên Nintendo Switch mang lại trải nghiệm mượt mà, giữ nguyên trọn vẹn cảm giác phấn khích của dòng game kinh điển này. Người chơi sẽ được thỏa sức thể hiện phong cách cá nhân qua hàng loạt dòng xe thể thao và xe độ bản quyền.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Đồ họa cải tiến: Tối ưu hóa hiệu suất để mang lại khung hình ổn định trên hệ thống Nintendo Switch.\r\n- Thế giới mở rộng lớn: Tự do khám phá và thử sức trên đường đua của các thành phố biểu tượng.\r\n- Tùy chỉnh xe đỉnh cao: Hàng trăm linh kiện, phụ tùng và decal từ các thương hiệu DUB nổi tiếng.\r\n- Lối chơi tốc độ cao: Tận dụng các kỹ năng đặc biệt như lái xe hai bánh hay phá hủy chướng ngại vật để giành chiến thắng.",
+      "icon_sha256": "1d7670630ffbd662a33d989a7ad1ebc9abdba6a6c7b40427a6ac28c3a3d7c584"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "5d5ba58c5b5135a02fb3e2bcab60c2f03c38d22f0b9a21572fcb15cbd18c8ffd",
-    "size": 7218943,
-    "updated_at": "2027-01-01T12:24:02Z",
-    "cdn_path": "icons/icons_5d5ba58c.zip"
+    "sha256": "b4e392c1fb327ccc44999f01c85abf064cbb4bbcda6b2e90ae033b21bbc748b3",
+    "size": 7261040,
+    "updated_at": "2027-01-01T12:31:01Z",
+    "cdn_path": "icons/icons_b4e392c1.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
