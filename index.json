@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T18:34:22Z",
+  "updated_at": "2027-01-01T09:23:17Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4526,9 +4526,9 @@
     },
     {
       "game_id": "pes18-nx",
-      "name": "PES 2018 (Xbox 360) [VH]",
+      "name": "PES 2018 Hybird 2027 (Xbox 360) [VH]",
       "version": "1.0.0",
-      "updated_at": "2026-12-31T18:08:49Z",
+      "updated_at": "2027-01-01T09:23:17Z",
       "zip_size": 21035095546,
       "uncompressed_size": 23175087281,
       "chunk_count": 6,
