@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T12:09:44Z",
+  "updated_at": "2027-01-01T12:24:07Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4690,15 +4690,30 @@
       "launch_nro": "switch/ki-ultimate/ki-port.nro",
       "description": "===========================================================\r\nTÊN GAME: KI Ultimate\r\nNĂM PHÁT HÀNH: Đang cập nhật\r\nTHỂ LOẠI: Hành động, Đối kháng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nKI Ultimate là tựa game đối kháng hấp dẫn mang phong cách arcade cổ điển, nơi người chơi bước vào những trận đấu võ thuật kịch tính và đầy hoa mỹ. Bản port lên Nintendo Switch mang lại trải nghiệm chiến đấu mượt già, hệ thống combo phong phú cùng các đòn thế tối thượng đẹp mắt. Người chơi có thể tận hưởng những phút giây so tài nghẹt thở ngay trên chiếc console cầm tay của mình.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Lối chơi đối kháng: Cơ chế chiến đấu nhanh, đòi hỏi phản xạ tốt và khả năng kết hợp combo linh hoạt.\r\n- Đồ họa phong cách: Hình ảnh mang âm hưởng arcade hoài cổ nhưng được làm mới sắc nét và sống động.\r\n- Tối ưu cho Switch: Hiển thị mượt mà ở cả chế độ gắn dock lẫn cầm tay với thời gian tải nhanh chóng.\r\n- Hệ thống nhân vật: Nhiều chiến binh với các phong cách võ thuật và kỹ năng đặc biệt riêng biệt.",
       "icon_sha256": "ff9c484150a922801aaf01bbd20bfd52ffc3df9a1bc4b497cdd2d4ff60b2f892"
+    },
+    {
+      "game_id": "steins-gate-nx",
+      "name": "STEINS;GATE (PC)",
+      "version": "1.6.1",
+      "updated_at": "2027-01-01T12:23:55Z",
+      "zip_size": 6324944841,
+      "uncompressed_size": 6526310949,
+      "chunk_count": 2,
+      "manifest_file_id": "1486I8ilEcLbL-c6nb5dHrHxmsOXzplfQ",
+      "manifest_sha256": "e2325b1b0c52793284e475ebf19f5e473bbd62759f87734d29847460f1212a4c",
+      "folder_id": "1JqEJOi7H3rKgybc3R43HmvgvIjN1t_jU",
+      "launch_nro": "switch/sg-pc/sg-pc.nro",
+      "description": "===========================================================\r\nTÊN GAME: STEINS;GATE\r\nNĂM PHÁT HÀNH: 2009\r\nTHỂ LOẠI: Tiểu thuyết trực quan, Khoa học viễn tưởng\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nSTEINS;GATE là tựa game tiểu thuyết trực quan nổi tiếng kể về nhóm bạn tình cờ phát minh ra cỗ máy thời gian có khả năng gửi tin nhắn về quá khứ. Người chơi sẽ theo chân Rintaro Okabe đưa ra các quyết định thông qua hệ thống điện thoại di động để thay đổi cốt truyện và giải cứu thế giới khỏi thảm họa tương lai. Bản port lên Nintendo Switch mang đến trải nghiệm cốt truyện đầy cảm xúc và cân não mọi lúc mọi nơi ngay trên thiết bị cầm tay của bạn.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cốt truyện xuất sắc: Trải nghiệm một trong những kịch bản du hành thời gian hay nhất trong lịch sử trò chơi điện tử.\r\n- Hệ thống PhoneTrigger: Tương tác bằng cách nhận, gửi tin nhắn và nghe cuộc gọi để quyết định hướng đi của câu chuyện.\r\n- Đồ họa sắc nét: Phong cách nghệ thuật độc đáo được tối ưu hóa hoàn hảo cho cả chế độ cầm tay và TV của Nintendo Switch.\r\n- Âm nhạc đỉnh cao: Tận hưởng nhạc nền và diễn xuất lồng tiếng xuất sắc từ dàn seiyuu chuyên nghiệp Nhật Bản.",
+      "icon_sha256": "aeaf5a0c64cf6df18ef1506fbe48b56683cddd53ae29dc6bf6e8dafcb080ac68"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "a4672ccff0ab08b3e5a498a0cf5a1562e6d4324cda195e2f34d00a088527cb79",
-    "size": 7209415,
-    "updated_at": "2027-01-01T12:09:39Z",
-    "cdn_path": "icons/icons_a4672ccf.zip"
+    "sha256": "5d5ba58c5b5135a02fb3e2bcab60c2f03c38d22f0b9a21572fcb15cbd18c8ffd",
+    "size": 7218943,
+    "updated_at": "2027-01-01T12:24:02Z",
+    "cdn_path": "icons/icons_5d5ba58c.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
