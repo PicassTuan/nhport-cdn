@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T17:16:06Z",
+  "updated_at": "2027-01-01T17:41:42Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4820,15 +4820,30 @@
       "launch_nro": "YouTube v2.0.0 Patched [05003A400C3DA000][v262144].nsp",
       "description": "===========================================================\nTÊN GAME: Youtube AD BLOCK\nNĂM PHÁT HÀNH: Đang cập nhật\nTHỂ LOẠI: Ứng dụng, Tiện ích\n===========================================================\n\n[GIỚI THIỆU]\nYoutube AD BLOCK là ứng dụng homebrew hữu ích dành cho Nintendo Switch, mang lại trải nghiệm xem video mượt mà và không bị làm phiền. Ứng dụng này giúp người dùng tận hưởng kho nội dung khổng lồ từ YouTube mà không phải xem các đoạn quảng cáo phiền toái. Bản port tối ưu hóa giao diện thân thiện, mang lại trải nghiệm giải trí hoàn hảo ngay trên chiếc máy chơi game cầm tay của bạn.\n\n[Điểm nổi bật]\n- Chặn quảng cáo: Tự động loại bỏ các banner và video quảng cáo làm gián đoạn trải nghiệm xem.\n- Giao diện tối ưu: Thiết kế tương thích hoàn hảo với màn hình và tay cầm của Nintendo Switch.\n- Trải nghiệm mượt mà: Xem video độ nét cao ổn định mà không lo giật lag hay độ trễ lớn.\n- Dễ dàng sử dụng: Thao tác đơn giản, nhanh chóng truy cập vào các kênh và nội dung yêu thích.",
       "icon_sha256": "d17f312fa6d4c0c56718f6773ff0abfe36d9efb5cc87b81d80d521f8c941d497"
+    },
+    {
+      "game_id": "mafia-ii-nx",
+      "name": "Mafia II (PC)",
+      "version": "0.1.0",
+      "updated_at": "2027-01-01T17:41:28Z",
+      "zip_size": 8714896571,
+      "uncompressed_size": 8973834893,
+      "chunk_count": 3,
+      "manifest_file_id": "1BByV7GJTNJuE4U07YgJPEvLSHis-3ZRf",
+      "manifest_sha256": "6b51245e91ddc41ba4a6f44dad844c526651bf82dd5597bcee8e68b397e150ca",
+      "folder_id": "1u-V9aW4qdjJdhaudP1blVMDCpJLBZysd",
+      "launch_nro": "switch/mf2_nx/mf2_nx_o3_lto.nro",
+      "description": "===========================================================\r\nTÊN GAME: Mafia II\r\nNĂM PHÁT HÀNH: 2010\r\nTHỂ LOẠI: Hành động, Thế giới mở\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nMafia II đưa người chơi bước vào thế giới ngầm đầy tội phạm và bạo lực của thành phố Empire Bay trong những năm 1940 và 1950. Bạn sẽ hóa thân thành Vito Scaletta, một cựu chiến binh thế chiến thứ hai từng bước leo lên các bậc thang của tổ chức mafia cùng người bạn thân thiết Joe. Bản port homebrew trên Nintendo Switch mang đến trải nghiệm cốt truyện điện ảnh kịch tính, những màn đấu súng nghẹt thở và các pha rượt đuổi ô tô mãn nhãn ngay trên thiết bị cầm tay.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Cốt truyện lôi cuốn: Trải nghiệm câu chuyện tội phạm có chiều sâu lấy cảm hứng từ các bộ phim mafia kinh điển.\r\n- Thế giới sống động: Khám phá thành phố Empire Bay chi tiết với âm nhạc, xe cộ và thời trang hoài cổ chân thực.\r\n- Cơ chế chiến đấu đa dạng: Tham gia vào các pha đấu súng góc nhìn thứ ba kịch tính kết hợp cận chiến tay đôi.\r\n- Tối ưu hóa tiện lợi: Thưởng thức tựa game hành động thế giới mở bom tấn một cách mượt mà trên hệ thống Nintendo Switch.",
+      "icon_sha256": "660fc98fa9507176b551f6f1480572462b7dc86c7a4bac31f716da47dce7c15f"
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
   "icons_pack": {
     "file_id": "16US5wmggIrhf9ST7rOnMV7VMaSCE9WCk",
-    "sha256": "7da0e0d2b77a717f4c01fd36f950d39c84c9c5274f2c73ac5742cb6aa424b5b2",
-    "size": 7387973,
-    "updated_at": "2027-01-01T17:16:01Z",
-    "cdn_path": "icons/icons_7da0e0d2.zip"
+    "sha256": "7bc3e06ccd02a1a141f40488320aff8431276652dccd2ab6742bba3260dcb46e",
+    "size": 7418406,
+    "updated_at": "2027-01-01T17:41:36Z",
+    "cdn_path": "icons/icons_7bc3e06c.zip"
   },
   "donate": {
     "qr_file_id": "1wCth7e9Gmbf8lQIWF6yX8OfokMqOj0Av",
