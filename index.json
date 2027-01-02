@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T01:00:13Z",
+  "updated_at": "2027-01-02T01:04:55Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4075,9 +4075,9 @@
     },
     {
       "game_id": "kirby-air-riders-nx",
-      "name": "Kirby Air Riders",
+      "name": "Kirby Air Riders (Switch 2)",
       "version": "1.0.0",
-      "updated_at": "2026-12-30T20:18:47Z",
+      "updated_at": "2027-01-02T01:04:55Z",
       "zip_size": 22041805200,
       "uncompressed_size": 22041804720,
       "chunk_count": 6,
@@ -4105,9 +4105,9 @@
     },
     {
       "game_id": "dungeons-of-infinity-and-beyond-nx",
-      "name": "Zelda: Dungeons of Infinity and Beyond",
+      "name": "Zelda: Dungeons of Infinity and Beyond (PC)",
       "version": "3.1.0",
-      "updated_at": "2026-12-31T03:26:02Z",
+      "updated_at": "2027-01-02T01:04:55Z",
       "zip_size": 23278041,
       "uncompressed_size": 41104007,
       "chunk_count": 1,
@@ -4135,9 +4135,9 @@
     },
     {
       "game_id": "star-wars-rogue-squadron-iii-rebel-str-nx",
-      "name": "Star Wars Rogue Squadron III: Rebel Strike",
+      "name": "Star Wars Rogue Squadron III: Rebel Strike (GameCube)",
       "version": "0.1.0",
-      "updated_at": "2026-12-30T21:44:50Z",
+      "updated_at": "2027-01-02T01:04:55Z",
       "zip_size": 1401284187,
       "uncompressed_size": 1401282951,
       "chunk_count": 1,
@@ -4360,9 +4360,9 @@
     },
     {
       "game_id": "yu-gi-oh-the-falsebound-kingdom-nx",
-      "name": "Yu-Gi-Oh! The Falsebound Kingdom",
+      "name": "Yu-Gi-Oh! The Falsebound Kingdom (GameCube)",
       "version": "0.21.0",
-      "updated_at": "2026-12-31T00:19:13Z",
+      "updated_at": "2027-01-02T01:04:55Z",
       "zip_size": 469841561,
       "uncompressed_size": 506669309,
       "chunk_count": 1,
@@ -4443,9 +4443,9 @@
     },
     {
       "game_id": "mario-party-3-nx",
-      "name": "Mario Party 3",
+      "name": "Mario Party 3 (N64)",
       "version": "0.1.0",
-      "updated_at": "2026-12-31T04:53:59Z",
+      "updated_at": "2027-01-02T01:04:55Z",
       "zip_size": 47491069,
       "uncompressed_size": 90866721,
       "chunk_count": 1,
@@ -4458,9 +4458,9 @@
     },
     {
       "game_id": "mario-party-2-nx",
-      "name": "Mario Party 2",
+      "name": "Mario Party 2 (N64)",
       "version": "0.1.1",
-      "updated_at": "2026-12-31T04:55:06Z",
+      "updated_at": "2027-01-02T01:04:55Z",
       "zip_size": 45298729,
       "uncompressed_size": 86421386,
       "chunk_count": 1,
@@ -4614,9 +4614,9 @@
     },
     {
       "game_id": "metal-gear-solid-the-twin-snakes-nx",
-      "name": "Metal Gear Solid: The Twin Snakes",
+      "name": "Metal Gear Solid: The Twin Snakes (GameCube)",
       "version": "1.0.0",
-      "updated_at": "2027-01-01T11:05:59Z",
+      "updated_at": "2027-01-02T01:04:55Z",
       "zip_size": 2647921727,
       "uncompressed_size": 2952484241,
       "chunk_count": 1,
