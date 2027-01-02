@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T19:20:18Z",
+  "updated_at": "2027-01-02T00:10:15Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4954,5 +4954,12 @@
       "switch/switch/gtav-nx",
       "switch/pes18-nx/cache/vfs_index_game_root.bin"
     ]
+  },
+  "torrent_vh": {
+    "file_id": "1N2Q3rO_egpvA8WKf9U7Fqcj7-jOippSk",
+    "cdn_path": "torrent_vh.json",
+    "sha256": "75561705832128e4eedbd4fe575f9fdcec5d78cd7378ff6cff2044a2f82a6f62",
+    "count": 1,
+    "updated_at": "2027-01-02T00:10:15Z"
   }
 }
