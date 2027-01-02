@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T01:04:55Z",
+  "updated_at": "2027-01-02T01:09:25Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -3642,44 +3642,6 @@
       "icon_sha256": "656a8b08e47b8588555365b6fd72e7ec0dc7262077ccf0b940c95e687058b539"
     },
     {
-      "game_id": "NHPort",
-      "name": "NHPort",
-      "version": "2.1.1",
-      "updated_at": "2026-12-30T04:37:24Z",
-      "zip_size": 1742787,
-      "uncompressed_size": 3462672,
-      "chunk_count": 1,
-      "manifest_file_id": "1_5TPHN1QUUbEMkyXWFah3QNANofAAwWH",
-      "manifest_sha256": "0f9014231b9cb9674cdbd110eace10bde03efbe9b02787fccea98107b1d7a830",
-      "folder_id": "14VzYUyT9DlvQ1UoFV4esyWTlzDCKRItl",
-      "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
-      "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
-      "screenshots": [
-        {
-          "file_id": "1Lt7CVZxBRT0qkyuI-mZu0BHolnTI6Eix",
-          "sha256": "645086ddb270d4bc136ded428747fa5e4db8742f55f8f279098bd10f1146ed6a",
-          "size": 31212,
-          "cdn_path": "media/NHPort/shot_1_645086dd.jpg"
-        },
-        {
-          "file_id": "10sku4553N8hgVYe596AxJSJVliPuOBXA",
-          "sha256": "b69a465a403bab421a2f06746dbcbf2f825f0288562b716242125eae373f378f",
-          "size": 37853,
-          "cdn_path": "media/NHPort/shot_2_b69a465a.jpg"
-        },
-        {
-          "file_id": "1zYcB371h3XSM_nDfyOnOKuN2QTMppRha",
-          "sha256": "8e1ef9cb24facf0c79346153cb01375c616608d46ad3d15b8fe2b92102ea3dce",
-          "size": 24230,
-          "cdn_path": "media/NHPort/shot_3_8e1ef9cb.jpg"
-        }
-      ],
-      "launch_nro": "switch/NHPortNX/NHPort.nro",
-      "prev_base_folders": [
-        "1cNdeGhpgFUky5Q1lkv6c1v-hq2PDYz_y"
-      ]
-    },
-    {
       "game_id": "bloodborne-nx",
       "name": "Bloodborne (PS4) [VH]",
       "version": "1.0.0",
@@ -4895,6 +4857,44 @@
       "launch_nro": "switch/dw6-nx/dw6-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Dynasty Warriors 6 + Overhaul Mod\r\nNĂM PHÁT HÀNH: 2024\r\nTHỂ LOẠI: Hành động, Chặt chém, Chiến thuật\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDynasty Warriors 6 mang đến những chiến trường Tam Quốc khốc liệt với hệ thống chiến đấu hoàn toàn mới mang tên Renbu. Bản port kết hợp gói Overhaul Mod này không chỉ tối ưu hóa hiệu năng để chạy mượt mà trên Nintendo Switch mà còn cải tiến đồ họa và cân bằng lại độ khó. Người chơi sẽ có những trải nghiệm chặt chém mãn nhãn, tái hiện các trận đánh lịch sử quy mô lớn ngay trên chiếc máy cầm tay của mình.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Tối ưu hóa hiệu năng: Chạy ổn định trên hệ thống Nintendo Switch với mức khung hình tốt cho trải nghiệm hành động.\r\n- Overhaul Mod cải tiến: Tinh chỉnh lại lối chơi, nâng cấp đồ họa và mang đến trải nghiệm chiến đấu cân bằng hơn.\r\n- Hệ thống Renbu độc đáo: Cho phép nhân vật tung ra các chuỗi đòn combo liên hoàn vô cùng đẹp mắt và uy lực.\r\n- Tái hiện chiến trường lớn: Tham gia vào các trận chiến hoành tráng với hàng loạt binh lính xuất hiện cùng lúc trên màn hình.",
       "icon_sha256": "1d10216fa3948d76928b7101e66f54c0b664b27e3104177e5886e02565d5d90e"
+    },
+    {
+      "game_id": "NHPort",
+      "name": "NHPort",
+      "version": "2.1.2",
+      "updated_at": "2027-01-02T01:09:25Z",
+      "zip_size": 1749044,
+      "uncompressed_size": 3479056,
+      "chunk_count": 1,
+      "manifest_file_id": "1iUFKYzNRKhGviaKTsXDvL9_SdQxNEb2C",
+      "manifest_sha256": "debf5e40425c8d850a4b1ce2b6ef0c914c311661a2f92f93f88b1d838787044a",
+      "folder_id": "1kqbzsZSGuKCKgRwaPLHmEeDGYpQM_EfK",
+      "description": "NHPort là ứng dụng homebrew dành cho Nintendo Switch giúp tải và cài đặt nhanh các bản port game trực tiếp ngay trên máy, không cần rút thẻ nhớ hay kết nối PC.\r\n\r\nTính năng nổi bật:\r\n\t- Giao diện Liquid Glass hiện đại: Trực quan, mượt mà, có biểu tượng game, mô tả chi tiết và 3 ảnh xem trước toàn màn hình.\r\n\t- Cập nhật Patch siêu nhẹ: Khi có bản cập nhật mới, chỉ tải phần file biên dịch mà không cần tải lại toàn bộ dữ liệu game.\r\n\t- Hàng chờ tải nhiều game: Chọn nhiều game cùng lúc để tự động tải và cài lần lượt, quản lý và xóa khỏi hàng chờ trực tiếp trong lúc tải.\r\n\t- Tải ngầm & chống ngủ tự động: Hỗ trợ tắt màn hình bằng nút [-] để tiết kiệm pin trong khi game vẫn tiếp tục tải, kèm chế độ tiết kiệm dung lượng thẻ SD.\r\n\t- An toàn & tiện lợi: Tự động kiểm tra toàn vẹn dữ liệu (SHA-256), hỗ trợ tiếp tục tải khi rớt mạng và gỡ cài đặt gọn gàng ngay trong app.",
+      "icon_sha256": "08431147caf3a9416ace3e2cb836923eb64162a369a98c6c71ecea04a256ceeb",
+      "screenshots": [
+        {
+          "file_id": "1Lt7CVZxBRT0qkyuI-mZu0BHolnTI6Eix",
+          "sha256": "645086ddb270d4bc136ded428747fa5e4db8742f55f8f279098bd10f1146ed6a",
+          "size": 31212,
+          "cdn_path": "media/NHPort/shot_1_645086dd.jpg"
+        },
+        {
+          "file_id": "10sku4553N8hgVYe596AxJSJVliPuOBXA",
+          "sha256": "b69a465a403bab421a2f06746dbcbf2f825f0288562b716242125eae373f378f",
+          "size": 37853,
+          "cdn_path": "media/NHPort/shot_2_b69a465a.jpg"
+        },
+        {
+          "file_id": "1zYcB371h3XSM_nDfyOnOKuN2QTMppRha",
+          "sha256": "8e1ef9cb24facf0c79346153cb01375c616608d46ad3d15b8fe2b92102ea3dce",
+          "size": 24230,
+          "cdn_path": "media/NHPort/shot_3_8e1ef9cb.jpg"
+        }
+      ],
+      "launch_nro": "switch/NHPortNX/NHPort.nro",
+      "prev_base_folders": [
+        "14VzYUyT9DlvQ1UoFV4esyWTlzDCKRItl"
+      ]
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
