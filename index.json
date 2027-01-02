@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T00:51:31Z",
+  "updated_at": "2027-01-02T01:00:13Z",
   "games": [
     {
       "game_id": "ds1-nx",
@@ -4895,20 +4895,6 @@
       "launch_nro": "switch/dw6-nx/dw6-nx.nro",
       "description": "===========================================================\r\nTÊN GAME: Dynasty Warriors 6 + Overhaul Mod\r\nNĂM PHÁT HÀNH: 2024\r\nTHỂ LOẠI: Hành động, Chặt chém, Chiến thuật\r\n===========================================================\r\n\r\n[GIỚI THIỆU]\r\nDynasty Warriors 6 mang đến những chiến trường Tam Quốc khốc liệt với hệ thống chiến đấu hoàn toàn mới mang tên Renbu. Bản port kết hợp gói Overhaul Mod này không chỉ tối ưu hóa hiệu năng để chạy mượt mà trên Nintendo Switch mà còn cải tiến đồ họa và cân bằng lại độ khó. Người chơi sẽ có những trải nghiệm chặt chém mãn nhãn, tái hiện các trận đánh lịch sử quy mô lớn ngay trên chiếc máy cầm tay của mình.\r\n\r\n[ĐIỂM NỔI BẬT]\r\n- Tối ưu hóa hiệu năng: Chạy ổn định trên hệ thống Nintendo Switch với mức khung hình tốt cho trải nghiệm hành động.\r\n- Overhaul Mod cải tiến: Tinh chỉnh lại lối chơi, nâng cấp đồ họa và mang đến trải nghiệm chiến đấu cân bằng hơn.\r\n- Hệ thống Renbu độc đáo: Cho phép nhân vật tung ra các chuỗi đòn combo liên hoàn vô cùng đẹp mắt và uy lực.\r\n- Tái hiện chiến trường lớn: Tham gia vào các trận chiến hoành tráng với hàng loạt binh lính xuất hiện cùng lúc trên màn hình.",
       "icon_sha256": "1d10216fa3948d76928b7101e66f54c0b664b27e3104177e5886e02565d5d90e"
-    },
-    {
-      "game_id": "vh",
-      "name": "ZELDA (Homebrew)",
-      "version": "1.0.0",
-      "updated_at": "2027-01-02T00:51:29Z",
-      "zip_size": 526970454,
-      "uncompressed_size": 526970136,
-      "chunk_count": 1,
-      "manifest_file_id": "1Hk81-39ELYB6Gau9uJCDhCuCoDphGNRA",
-      "manifest_sha256": "8f7f570e28f8fe4b8017f3db6454e4d49c15618b516deec2711f33e212562e96",
-      "folder_id": "1G-E89VImaTgSqfCYc1d6l7y7rcsKWZlI",
-      "launch_nro": "The Legend of Zelda Tears of the Kingdom [0100F2C0115B6800][v720896][US][Update v1.4.3p].nsp",
-      "description": "===========================================================\nTÊN GAME: ZELDA (Homebrew)\nNĂM PHÁT HÀNH: Đang cập nhật\nTHỂ LOẠI: Phiêu lưu, Hành động\n===========================================================\n\n[GIỚI THIỆU]\nTrò chơi mang người chơi bước vào một cuộc phiêu lưu hoài cổ quen thuộc nhưng được làm mới trên nền tảng Nintendo Switch thông qua bản port homebrew độc đáo. Bạn sẽ điều khiển Link vượt qua các hầm ngục tăm tối, giải đố và chiến đấu với quái vật để cứu vương quốc Hyrule. Bản port này mang đến trải nghiệm mượt đặc trưng cùng giao diện điều khiển được tinh chỉnh hoàn hảo cho tay cầm Switch.\n\n[ĐIỂM NỔI BẬT]\n- Đồ họa cổ điển: Giữ trọn vẹn nét đẹp pixel art nguyên bản đầy hoài niệm.\n- Điều khiển tối ưu: Tương thích hoàn hảo với Joy-Con và Pro Controller của Nintendo Switch.\n- Hiệu suất mượt mà: Trò chơi chạy ổn định, không giật lag trên hệ thống homebrew.\n- Trải nghiệm di động: Thưởng thức tựa game huyền thoại mọi lúc mọi nơi ở cả chế độ handheld lẫn TV."
     }
   ],
   "updated": "2026-12-14T18:56:47Z",
